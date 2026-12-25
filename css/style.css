@@ -77,18 +77,23 @@ body {
   background: var(--y);
 }
 
-.brand-badge {
-  display: inline-block;
-  background: var(--y);
-  color: var(--ink);
-  font-size: 0.75rem;
-  font-weight: 800;
-  padding: 4px 10px;
-  border-radius: 999px;
-  border: 2px solid var(--ink);
-  box-shadow: 2px 2px 0 var(--ink);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+.sync-status {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(21, 17, 43, 0.24);
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 8px;
+  letter-spacing: 0.2px;
+}
+
+.sync-status.is-synced {
+  background: rgba(46, 196, 182, 0.25);
+  color: #ffffff;
 }
 
 /* Títulos */
@@ -301,8 +306,15 @@ button.modo small {
 }
 
 .theme-icon {
-  font-size: 1.6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  font-size: 1.45rem;
   line-height: 1;
+  border-radius: 10px;
+  border: 2px solid var(--ink);
 }
 
 .theme-name {
@@ -481,7 +493,7 @@ input.nm:focus {
   height: 10px;
   background: var(--success);
   border-radius: 50%;
-  box-shadow: 0 0 6px var(--success);
+  border: 1.5px solid var(--ink);
 }
 
 /* Filtros de Categorias */
@@ -805,10 +817,9 @@ tr.imp td {
   gap: 8px;
   background: #fff9db;
   border: 2px solid var(--ink);
-  border-radius: 12px;
+  border-radius: 10px;
   padding: 7px 10px;
   margin-bottom: 10px;
-  box-shadow: 3px 3px 0 var(--ink);
   font-size: 0.82rem;
   font-weight: 800;
   color: var(--ink);

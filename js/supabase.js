@@ -138,13 +138,13 @@ const HubSupabase = {
     const badge = document.getElementById("supabase-status");
     if (!badge) return;
     if (connected) {
-      badge.textContent = "☁️ Supabase";
-      badge.title = "Conectado ao Supabase (Sincronizado)";
-      badge.style.color = "#27ae60";
+      badge.textContent = "☁️ Sincronizado";
+      badge.title = "Banco sincronizado com a nuvem";
+      badge.classList.add("is-synced");
     } else {
-      badge.textContent = "⚡ Offline";
-      badge.title = "Modo Offline ativo (Banco local)";
-      badge.style.color = "var(--mut)";
+      badge.textContent = "Banco local";
+      badge.title = "Usando banco de palavras salvo localmente";
+      badge.classList.remove("is-synced");
     }
   }
 };

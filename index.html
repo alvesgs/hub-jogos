@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="Hub de Jogos">
   <meta property="og:url" content="https://hub-jogos-iota.vercel.app/">
   <meta property="og:title" content="🎭 Hub de Jogos — Impostor, Duplas, Mímica &amp; Perguntas">
-  <meta property="og:description" content="Jogue em grupo com amigos e família! Offline no mesmo celular ou online em salas com PIN de 6 dígitos. Mais de 6.000 palavras e filtros por tema.">
+  <meta property="og:description" content="Jogue Impostor, Duplas, Mímica e Pergunta &amp; Resposta com amigos e família — offline no mesmo celular ou online em salas com PIN de 6 dígitos.">
   <meta property="og:image" content="https://hub-jogos-iota.vercel.app/og-preview.png">
   <meta property="og:image:secure_url" content="https://hub-jogos-iota.vercel.app/og-preview.png">
   <meta property="og:image:type" content="image/png">
@@ -47,7 +47,7 @@
       <button class="btn-voltar" id="btn-voltar" style="display: none;" title="Voltar à tela anterior">
         <span>←</span> Voltar
       </button>
-      <div class="brand-badge">Hub Games v2.2 · <span id="supabase-status" style="font-size: 0.88em; font-weight: 800;">☁️ Supabase</span></div>
+      <div class="sync-status" id="supabase-status" title="Banco de palavras local">Banco local</div>
     </header>
 
     <!-- Título Principal (atalho discreto para a página inicial) -->
@@ -64,20 +64,20 @@
           <span class="em">📱</span>
           <div>
             <b>Modo Offline (Mesmo celular)</b>
-            <small>Passe o celular de mão em mão · Sem internet necessária</small>
+            <small>Passe o celular de mão em mão, sem precisar de internet.</small>
           </div>
         </button>
         <button class="modo" data-action="choose-env" data-val="online" style="background: var(--b);">
           <span class="em">🌐</span>
           <div>
             <b>Modo Online (Salas Virtuais)</b>
-            <small>Cada um no seu celular com PIN de 6 dígitos · Jogue com amigos de qualquer lugar!</small>
+            <small>Cada um no seu celular com PIN de 6 dígitos, de qualquer lugar.</small>
           </div>
         </button>
       </div>
       <div class="home-help-links">
         <button type="button" class="home-text-link" data-action="start-tour">Tour guiado</button>
-        <span class="home-help-sep" aria-hidden="true">·</span>
+        <span class="home-help-sep" aria-hidden="true">|</span>
         <button type="button" class="home-text-link" data-action="toggle-tutorial" aria-expanded="false">Como jogar</button>
       </div>
     </main>

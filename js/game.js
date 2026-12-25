@@ -541,20 +541,20 @@ const HubGame = {
           <span class="em">📱</span>
           <div>
             <b>Modo Offline (Mesmo celular)</b>
-            <small>Passe o celular de mão em mão · Sem internet necessária</small>
+            <small>Passe o celular de mão em mão, sem precisar de internet.</small>
           </div>
         </button>
         <button class="modo" data-action="choose-env" data-val="online" style="background: var(--b);">
           <span class="em">🌐</span>
           <div>
             <b>Modo Online (Salas Virtuais)</b>
-            <small>Cada um no seu celular com PIN de 6 dígitos · Jogue com amigos de qualquer lugar!</small>
+            <small>Cada um no seu celular com PIN de 6 dígitos, de qualquer lugar.</small>
           </div>
         </button>
       </div>
       <div class="home-help-links">
         <button type="button" class="home-text-link" data-action="start-tour">Tour guiado</button>
-        <span class="home-help-sep" aria-hidden="true">·</span>
+        <span class="home-help-sep" aria-hidden="true">|</span>
         <button type="button" class="home-text-link" data-action="toggle-tutorial" aria-expanded="false">Como jogar</button>
       </div>
       <section class="home-tutorial" id="home-tutorial" hidden>
@@ -578,7 +578,7 @@ const HubGame = {
           <summary><span>❓ Pergunta &amp; Resposta</span><span class="tutorial-chevron" aria-hidden="true">▾</span></summary>
           <p>Cada um lê sua pergunta e digita a resposta em segredo, mas o infiltrado recebe outra pergunta. Depois a pergunta oficial aparece e vocês apontam quem respondeu fora do contexto.</p>
         </details>
-        <p class="home-tutorial-foot">📱 Offline: passe o celular · 🌐 Online: sala com PIN · ⚙️ Use Filtro nos temas</p>
+        <p class="home-tutorial-foot">📱 Offline: passe o celular | 🌐 Online: sala com PIN</p>
       </section>
     `;
 
@@ -611,7 +611,7 @@ const HubGame = {
       <div class="who" style="margin-bottom: 10px">Criar Sala</div>
       <input class="nm" id="online-host-name" maxlength="18" placeholder="Seu apelido no jogo" value="Anfitrião">
       <div style="margin-top: 14px;">
-        <button class="btn-confirm" data-action="confirm-create-room">Criar Sala e Gerar PIN ➔</button>
+        <button class="btn-confirm" data-action="confirm-create-room">Criar Sala e Gerar PIN</button>
       </div>
     `;
 
@@ -628,7 +628,7 @@ const HubGame = {
       <div style="display: flex; flex-direction: column; gap: 8px;">
         <input class="nm pin-input" id="online-pin-input" type="tel" maxlength="6" placeholder="000000" style="font-size: 1.8rem; text-align: center; letter-spacing: 6px;">
         <input class="nm" id="online-player-name" maxlength="18" placeholder="Seu apelido">
-        <button class="btn-confirm" data-action="confirm-join-room" style="margin-top: 6px;">Conectar à Sala ➔</button>
+        <button class="btn-confirm" data-action="confirm-join-room" style="margin-top: 6px;">Conectar à Sala</button>
       </div>
     `;
 
@@ -672,7 +672,7 @@ const HubGame = {
       const minPlayers = this.modo === "duplas" ? 6 : 3;
       const canStart = players.length >= minPlayers;
       const modoLabel = this.modo === "pergunta" ? "❓ PERGUNTA & RESPOSTA" : this.modo.toUpperCase();
-      const startLabel = this.modo === "pergunta" ? "Iniciar Rodada de Perguntas ➔" : "Escolher Tema & Iniciar Partida ➔";
+      const startLabel = this.modo === "pergunta" ? "Iniciar Rodada de Perguntas" : "Escolher Tema e Iniciar";
 
       html += `
         <div class="grid" style="grid-template-columns: 1fr; gap: 8px; margin-top: 14px;">
@@ -795,7 +795,7 @@ const HubGame = {
           <div style="margin-top: 14px; border-top: 2px dashed var(--ink); padding-top: 10px;">
             <p style="font-size: 0.85rem; color: var(--mut); margin-bottom: 8px;">Começa comentando: <b>${HubOnline.startsPlayer || 'Anfitrião'}</b></p>
             <button class="btn-confirm" data-action="online-pergunta-mostrar-oficial">
-              📢 Todos responderam? Mostrar Pergunta Oficial ➔
+              📢 Mostrar Pergunta Oficial
             </button>
           </div>
         `;
@@ -970,28 +970,28 @@ const HubGame = {
           <span class="em">👯</span>
           <div>
             <b>Duplas & Impostores</b>
-            <small>6 a 20 jogadores · Forme pares secretos e caçe os farsantes</small>
+            <small>6 a 20 jogadores | Forme pares secretos e cace os farsantes</small>
           </div>
         </button>
         <button class="modo" data-action="set-modo" data-value="impostor" style="background: var(--b);">
           <span class="em">🕵️</span>
           <div>
             <b>Modo Impostor</b>
-            <small>3 a 20 jogadores · Todos sabem a palavra, menos os espiões!</small>
+            <small>3 a 20 jogadores | Todos sabem a palavra, menos os espiões</small>
           </div>
         </button>
         <button class="modo" data-action="set-modo" data-value="mimica" style="background: var(--g);">
           <span class="em">🤫</span>
           <div>
             <b>Mímica Secreta</b>
-            <small>3 a 20 jogadores · Palavras semelhantes, descubra o diferente</small>
+            <small>3 a 20 jogadores | Palavras semelhantes, descubra o diferente</small>
           </div>
         </button>
         <button class="modo" data-action="set-modo" data-value="pergunta" style="background: var(--o);">
           <span class="em">❓</span>
           <div>
             <b>Pergunta & Resposta (Infiltrado)</b>
-            <small>3 a 20 jogadores · Responda sua pergunta... mas o impostor tem outra!</small>
+            <small>3 a 20 jogadores | Responda sua pergunta, mas o infiltrado tem outra</small>
           </div>
         </button>
       </div>
@@ -1097,7 +1097,7 @@ const HubGame = {
       html += `</div></div>`;
     }
 
-    const btnConfirmText = this.modo === "pergunta" ? "Iniciar Rodada de Perguntas ➔" : "Continuar para Temas ➔";
+    const btnConfirmText = this.modo === "pergunta" ? "Iniciar Rodada de Perguntas" : "Continuar para Temas";
     html += `
       <div class="grid" style="grid-template-columns: 1fr; margin-top: 14px; gap: 8px">
         <button class="sec" data-action="add-player" ${players.length >= 20 ? 'disabled' : ''}>+ Adicionar jogador</button>
@@ -1134,8 +1134,8 @@ const HubGame = {
       const count = GameFilters.getActiveWordsCount(t);
       html += `
         <div class="theme-btn-wrapper">
-          <button class="tema" data-action="select-tema" data-tema="${t}" style="border-left: 8px solid ${themeObj.color};">
-            <span class="theme-icon">${themeObj.icon || "🎯"}</span>
+          <button class="tema" data-action="select-tema" data-tema="${t}">
+            <span class="theme-icon" style="background: ${themeObj.color};">${themeObj.icon || "🎯"}</span>
             <span class="theme-name">${t}</span>
             <small style="font-size: 0.72rem; opacity: 0.7; font-weight: 700;">${count} palavras</small>
           </button>
@@ -1146,8 +1146,8 @@ const HubGame = {
 
     html += `
       <div class="theme-btn-wrapper">
-        <button class="tema" data-action="select-tema" data-tema="Misto" style="border-left: 8px solid var(--ink); background: var(--ink); color: #fff;">
-          <span class="theme-icon">🎲</span>
+        <button class="tema" data-action="select-tema" data-tema="Misto" style="background: var(--ink); color: #fff;">
+          <span class="theme-icon" style="background: var(--y); color: var(--ink);">🎲</span>
           <span class="theme-name">Misto</span>
           <small style="font-size: 0.72rem; opacity: 0.8; font-weight: 700;">Todos os temas ativos</small>
         </button>
@@ -1220,7 +1220,7 @@ const HubGame = {
       </div>
 
       <div class="grid" style="grid-template-columns: 1fr; gap: 8px; margin-top: 12px">
-        <button class="btn-confirm" data-action="filter-play-theme" ${totalActive === 0 ? 'disabled' : ''}>Jogar com Filtro ➔</button>
+        <button class="btn-confirm" data-action="filter-play-theme" ${totalActive === 0 ? 'disabled' : ''}>Jogar com Filtro</button>
       </div>
     `;
 
@@ -1686,9 +1686,9 @@ const HubGame = {
     if (this.modo === "pergunta") {
       this.elements.subText.textContent = "Passe o celular para cada jogador responder em segredo";
     } else if (this.indiceAtual >= players.length) {
-      this.elements.subText.textContent = `Tema: ${this.tema || "Geral"} · Hora de jogar e debater!`;
+      this.elements.subText.textContent = `Tema: ${this.tema || "Geral"} | Hora de jogar e debater`;
     } else {
-      this.elements.subText.textContent = `Tema: ${this.tema || "Geral"} · Passe o celular em segredo`;
+      this.elements.subText.textContent = `Tema: ${this.tema || "Geral"} | Passe o celular em segredo`;
     }
 
     // MODO PERGUNTA & RESPOSTA (INVERTIDO / IMPOSTOR)
@@ -1734,7 +1734,7 @@ const HubGame = {
               </p>
             </div>
             <button class="btn-confirm" data-action="pergunta-revelar-impostor" style="margin-top: 10px; width: 100%; background: var(--bad); color: #fff;">
-              🎭 Revelar quem era o Impostor ➔
+              🎭 Revelar quem era o Impostor
             </button>
           `;
           return;
@@ -1774,7 +1774,7 @@ const HubGame = {
             </p>
           </div>
           <button class="btn-confirm" data-action="pergunta-mostrar-oficial" style="margin-top: 14px; width: 100%;">
-            📢 Revelar Pergunta Oficial da Rodada ➔
+            📢 Revelar Pergunta Oficial da Rodada
           </button>
         `;
         return;
@@ -1978,7 +1978,7 @@ const HubGame = {
       let dicasTxt = "";
       if (this.usaDica) {
         dicasTxt = `<div class="dicas-resultado">Dica${ids.length > 1 ? 's' : ''}: ` +
-          ids.map(k => `${this.jogadoresImpostor[k]}: ${this.dicasI[k]}`).join(' · ') +
+          ids.map(k => `${this.jogadoresImpostor[k]}: ${this.dicasI[k]}`).join(' | ') +
           `</div>`;
       }
 
@@ -2032,7 +2032,7 @@ const HubGame = {
     `;
 
     if (this.usaDica && dd.length) {
-      html += `<div class="dicas-resultado">Dica${dd.length > 1 ? 's' : ''} do impostor: ${dd.join(' · ')}</div>`;
+      html += `<div class="dicas-resultado">Dica${dd.length > 1 ? 's' : ''} do impostor: ${dd.join(' | ')}</div>`;
     }
 
     card.innerHTML = html;

@@ -21,7 +21,7 @@ const HubTour = {
     const filterTheme = this.getPreferredFilterTheme();
     return [
       {
-        title: "1. Offline ou Online",
+        title: "Offline ou Online",
         text: "Escolha jogar passando o mesmo celular (Offline) ou em salas virtuais com PIN de 6 dígitos (Online).",
         prepare() {
           HubGame.gameEnvironment = "offline";
@@ -30,7 +30,7 @@ const HubTour = {
         targetSelector: '#card .grid'
       },
       {
-        title: "2. Escolha o modo",
+        title: "Escolha o modo",
         text: "Selecione entre Duplas, Impostor, Mímica Secreta ou Pergunta & Resposta.",
         prepare() {
           HubGame.gameEnvironment = "offline";
@@ -43,7 +43,7 @@ const HubTour = {
         targetSelector: '#card .grid'
       },
       {
-        title: "3. Jogadores e dicas",
+        title: "Jogadores e dicas",
         text: "Adicione os nomes, defina quantos impostores entram e escolha dica por 1 palavra ou frase.",
         prepare() {
           HubGame.modo = "impostor";
@@ -52,7 +52,7 @@ const HubTour = {
         targetSelector: '#card .opt'
       },
       {
-        title: "4. Temas e ⚙️ Filtro",
+        title: "Temas e Filtro",
         text: "Toque em um tema para começar direto ou clique em ⚙️ Filtro para escolher grupos específicos.",
         prepare() {
           HubGame.showScreen("temas", true);
@@ -60,7 +60,7 @@ const HubTour = {
         targetSelector: `[data-action="open-theme-filter"][data-theme="${filterTheme}"], .btn-filter-shortcut`
       },
       {
-        title: "5. Personalize os grupos",
+        title: "Personalize os grupos",
         text: "Marque só as categorias ou eventos que quiser no sorteio e toque em \"Jogar com Filtro\".",
         prepare() {
           HubGame.filtroTemaAtual = filterTheme;
@@ -69,7 +69,7 @@ const HubTour = {
         targetSelector: '.filter-options-box'
       },
       {
-        title: "6. Volte ao início rápido",
+        title: "Volte ao início rápido",
         text: "Toque em \"🎭 Hub de Jogos\" no topo ou em \"← Voltar\" quando quiser trocar de modo. Bom jogo!",
         prepare() {
           // Mantém a tela atual para mostrar o atalho no topo
@@ -195,7 +195,7 @@ const HubTour = {
       <p class="tour-popover-text">${step.text}</p>
       <div class="tour-popover-actions">
         ${!isFirst ? '<button type="button" class="sec tour-nav-btn" data-tour-action="prev">← Anterior</button>' : '<span></span>'}
-        <button type="button" class="btn-confirm tour-nav-btn" data-tour-action="next">${isLast ? 'Começar!' : 'Próximo ➔'}</button>
+        <button type="button" class="btn-confirm tour-nav-btn" data-tour-action="next">${isLast ? 'Começar!' : 'Próximo →'}</button>
       </div>
     `;
   },
