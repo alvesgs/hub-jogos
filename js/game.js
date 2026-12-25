@@ -280,7 +280,7 @@ const HubGame = {
       </div>
       <div class="home-help-links">
         <button type="button" class="home-text-link" data-action="start-tour">Tour guiado</button>
-        <span class="home-help-sep" aria-hidden="true">·</span>
+        <span class="home-help-sep" aria-hidden="true">|</span>
         <button type="button" class="home-text-link" data-action="toggle-tutorial" aria-expanded="false">Como jogar</button>
       </div>
       <section class="home-tutorial" id="home-tutorial" hidden>
@@ -304,7 +304,7 @@ const HubGame = {
           <summary><span>❓ Pergunta &amp; Resposta</span><span class="tutorial-chevron" aria-hidden="true">▾</span></summary>
           <p>Cada um lê sua pergunta e digita a resposta em segredo, mas o infiltrado recebe outra pergunta. Depois a pergunta oficial aparece e vocês apontam quem respondeu fora do contexto.</p>
         </details>
-        <p class="home-tutorial-foot">📱 Offline: passe o celular · 🌐 Online: sala com PIN · ⚙️ Use Filtro nos temas</p>
+        <p class="home-tutorial-foot">📱 Offline: passe o celular | 🌐 Online: sala com PIN</p>
       </section>
     `;
 

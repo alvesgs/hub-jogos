@@ -107,14 +107,11 @@ button.home-tutorial-close:active {
 
 .tutorial-item {
   background: #ffffff;
-  border: 2px solid rgba(21, 17, 43, 0.22);
-  border-radius: 10px;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
   margin-bottom: 8px;
+  box-shadow: 2px 2px 0 var(--ink);
   overflow: hidden;
-}
-
-.tutorial-item[open] {
-  border-color: var(--ink);
 }
 
 .tutorial-item summary {
