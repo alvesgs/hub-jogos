@@ -541,14 +541,14 @@ const HubGame = {
           <span class="em">📱</span>
           <div>
             <b>Modo Offline (Mesmo celular)</b>
-            <small>Passe o celular de mão em mão, sem precisar de internet.</small>
+            <small>Passe o celular de mão em mão | Sem internet necessária</small>
           </div>
         </button>
         <button class="modo" data-action="choose-env" data-val="online" style="background: var(--b);">
           <span class="em">🌐</span>
           <div>
             <b>Modo Online (Salas Virtuais)</b>
-            <small>Cada um no seu celular com PIN de 6 dígitos, de qualquer lugar.</small>
+            <small>Cada um no seu celular com PIN de 6 dígitos | Jogue com amigos de qualquer lugar!</small>
           </div>
         </button>
       </div>
@@ -611,7 +611,7 @@ const HubGame = {
       <div class="who" style="margin-bottom: 10px">Criar Sala</div>
       <input class="nm" id="online-host-name" maxlength="18" placeholder="Seu apelido no jogo" value="Anfitrião">
       <div style="margin-top: 14px;">
-        <button class="btn-confirm" data-action="confirm-create-room">Criar Sala e Gerar PIN</button>
+        <button class="btn-confirm" data-action="confirm-create-room">Criar Sala e Gerar PIN →</button>
       </div>
     `;
 
@@ -628,7 +628,7 @@ const HubGame = {
       <div style="display: flex; flex-direction: column; gap: 8px;">
         <input class="nm pin-input" id="online-pin-input" type="tel" maxlength="6" placeholder="000000" style="font-size: 1.8rem; text-align: center; letter-spacing: 6px;">
         <input class="nm" id="online-player-name" maxlength="18" placeholder="Seu apelido">
-        <button class="btn-confirm" data-action="confirm-join-room" style="margin-top: 6px;">Conectar à Sala</button>
+        <button class="btn-confirm" data-action="confirm-join-room" style="margin-top: 6px;">Conectar à Sala →</button>
       </div>
     `;
 
@@ -672,7 +672,7 @@ const HubGame = {
       const minPlayers = this.modo === "duplas" ? 6 : 3;
       const canStart = players.length >= minPlayers;
       const modoLabel = this.modo === "pergunta" ? "❓ PERGUNTA & RESPOSTA" : this.modo.toUpperCase();
-      const startLabel = this.modo === "pergunta" ? "Iniciar Rodada de Perguntas" : "Escolher Tema e Iniciar";
+      const startLabel = this.modo === "pergunta" ? "Iniciar Rodada de Perguntas" : "Escolher Tema e Iniciar →";
 
       html += `
         <div class="grid" style="grid-template-columns: 1fr; gap: 8px; margin-top: 14px;">
@@ -1097,7 +1097,7 @@ const HubGame = {
       html += `</div></div>`;
     }
 
-    const btnConfirmText = this.modo === "pergunta" ? "Iniciar Rodada de Perguntas" : "Continuar para Temas";
+    const btnConfirmText = this.modo === "pergunta" ? "Iniciar Rodada de Perguntas" : "Continuar para Temas →";
     html += `
       <div class="grid" style="grid-template-columns: 1fr; margin-top: 14px; gap: 8px">
         <button class="sec" data-action="add-player" ${players.length >= 20 ? 'disabled' : ''}>+ Adicionar jogador</button>
@@ -1134,8 +1134,8 @@ const HubGame = {
       const count = GameFilters.getActiveWordsCount(t);
       html += `
         <div class="theme-btn-wrapper">
-          <button class="tema" data-action="select-tema" data-tema="${t}">
-            <span class="theme-icon" style="background: ${themeObj.color};">${themeObj.icon || "🎯"}</span>
+          <button class="tema" data-action="select-tema" data-tema="${t}" style="border-left: 8px solid ${themeObj.color};">
+            <span class="theme-icon">${themeObj.icon || "🎯"}</span>
             <span class="theme-name">${t}</span>
             <small style="font-size: 0.72rem; opacity: 0.7; font-weight: 700;">${count} palavras</small>
           </button>
@@ -1146,8 +1146,8 @@ const HubGame = {
 
     html += `
       <div class="theme-btn-wrapper">
-        <button class="tema" data-action="select-tema" data-tema="Misto" style="background: var(--ink); color: #fff;">
-          <span class="theme-icon" style="background: var(--y); color: var(--ink);">🎲</span>
+        <button class="tema" data-action="select-tema" data-tema="Misto" style="border-left: 8px solid var(--ink); background: var(--ink); color: #fff;">
+          <span class="theme-icon">🎲</span>
           <span class="theme-name">Misto</span>
           <small style="font-size: 0.72rem; opacity: 0.8; font-weight: 700;">Todos os temas ativos</small>
         </button>
@@ -1220,7 +1220,7 @@ const HubGame = {
       </div>
 
       <div class="grid" style="grid-template-columns: 1fr; gap: 8px; margin-top: 12px">
-        <button class="btn-confirm" data-action="filter-play-theme" ${totalActive === 0 ? 'disabled' : ''}>Jogar com Filtro</button>
+        <button class="btn-confirm" data-action="filter-play-theme" ${totalActive === 0 ? 'disabled' : ''}>Jogar com Filtro →</button>
       </div>
     `;
 
