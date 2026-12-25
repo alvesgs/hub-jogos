@@ -163,6 +163,8 @@ def log_step(icon, msg):
 def check_js_syntax(repo_dir: Path) -> list:
     errors = []
     js_files = sorted((repo_dir / "js").glob("*.js"))
+    if (repo_dir / "sw.js").exists():
+        js_files.append(repo_dir / "sw.js")
     if not js_files:
         return ["Nenhum arquivo JS encontrado em js/"]
     for js_file in js_files:
@@ -188,6 +190,20 @@ def check_html_assets(repo_dir: Path) -> list:
         clean_ref = ref.split("?")[0].lstrip("/")
         if not (repo_dir / clean_ref).exists():
             errors.append(f"Asset ausente referenciado em index.html: {ref}")
+
+    manifest_path = repo_dir / "manifest.webmanifest"
+    if manifest_path.exists():
+        try:
+            m = json.loads(manifest_path.read_text(encoding="utf-8"))
+            for req_key in ("name", "short_name", "start_url", "display", "icons"):
+                if not m.get(req_key):
+                    errors.append(f"Campo obrigatório ausente em manifest.webmanifest: {req_key}")
+            for ic in m.get("icons", []):
+                ic_src = ic.get("src", "").lstrip("./")
+                if not (repo_dir / ic_src).exists():
+                    errors.append(f"Ícone ausente referenciado em manifest.webmanifest: {ic_src}")
+        except Exception as e:
+            errors.append(f"manifest.webmanifest inválido: {e}")
     return errors
 
 
@@ -584,7 +600,9 @@ def stage_static_bundle(repo_dir: Path, staging_dir: Path, preview_url: str = No
     shutil.copy2(repo_dir / "index.html", staging_dir / "index.html")
     shutil.copytree(repo_dir / "css", staging_dir / "css")
     shutil.copytree(repo_dir / "js", staging_dir / "js")
-    for extra in ("og-preview.png", "og-preview.jpg", "favicon.ico", "favicon.svg"):
+    if (repo_dir / "icons").is_dir():
+        shutil.copytree(repo_dir / "icons", staging_dir / "icons")
+    for extra in ("manifest.webmanifest", "sw.js", "og-preview.png", "og-preview.jpg", "favicon.ico", "favicon.svg"):
         src = repo_dir / extra
         if src.exists():
             shutil.copy2(src, staging_dir / extra)
@@ -627,7 +645,10 @@ def run_deploy(repo_dir: Path, account_id: str, project: str, branch: str, previ
                 b64 = base64.b64encode(raw).decode("ascii")
                 ext = full.suffix.lstrip(".")
                 key = blake3_hex((b64 + ext).encode("utf-8"))[:32]
-                ctype, _ = mimetypes.guess_type(fn)
+                if fn.endswith(".webmanifest"):
+                    ctype = "application/manifest+json"
+                else:
+                    ctype, _ = mimetypes.guess_type(fn)
                 files[key] = {
                     "key": key,
                     "value": b64,

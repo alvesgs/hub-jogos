@@ -6,6 +6,13 @@
   <title>Hub de Jogos - Duplas, Impostor & Mímica</title>
   <meta name="description" content="Jogue Impostor, Duplas, Mímica e Pergunta &amp; Resposta com amigos e família — offline no mesmo celular ou online com PIN de 6 dígitos.">
   <meta name="theme-color" content="#5b3df5">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Hub Jogos">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
 
   <!-- Open Graph / WhatsApp / Redes Sociais -->
   <meta property="og:type" content="website">
@@ -100,5 +107,12 @@
   <script src="js/online.js"></script>
   <script src="js/tour.js"></script>
   <script src="js/game.js"></script>
+  <script>
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+  </script>
 </body>
 </html>
