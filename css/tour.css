@@ -169,19 +169,22 @@ button.home-tutorial-close:active {
   font-weight: 700;
 }
 
-/* Tour Guiado (Overlay + Spotlight + Popover compacto) */
-.tour-backdrop {
+/* Tour Guiado (Recorte Cutout Spotlight + Popover compacto) */
+.tour-click-blocker {
   position: fixed;
   inset: 0;
-  background: rgba(21, 17, 43, 0.58);
+  background: transparent;
   z-index: 900;
 }
 
-.tour-spotlight-target {
-  position: relative !important;
-  z-index: 950 !important;
-  box-shadow: 0 0 0 4px var(--y), 0 0 0 8px var(--ink) !important;
+.tour-spotlight-ring {
+  position: fixed;
+  z-index: 950;
+  pointer-events: none;
+  border: 3px solid var(--y);
   border-radius: 14px;
+  box-shadow: 0 0 0 3px var(--ink), 0 0 0 9999px rgba(21, 17, 43, 0.62);
+  transition: top 0.16s ease, left 0.16s ease, width 0.16s ease, height 0.16s ease;
 }
 
 .tour-popover {
