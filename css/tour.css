@@ -82,32 +82,39 @@ button.home-text-link:focus-visible {
 }
 
 button.home-tutorial-close {
+  all: unset;
   width: 26px;
   height: 26px;
   min-width: 26px;
-  padding: 0;
-  margin: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #ffffff;
   color: var(--ink);
-  border: 2px solid var(--ink);
-  border-radius: 8px;
-  box-shadow: 2px 2px 0 var(--ink);
-  font-size: 0.8rem;
-  font-weight: 800;
+  opacity: 0.5;
+  font-size: 0.82rem;
+  font-weight: 700;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
+  transition: opacity 0.12s ease;
+}
+
+button.home-tutorial-close:hover,
+button.home-tutorial-close:active {
+  opacity: 1;
+  transform: none !important;
+  box-shadow: none !important;
 }
 
 .tutorial-item {
   background: #ffffff;
-  border: 2px solid var(--ink);
-  border-radius: 12px;
+  border: 2px solid rgba(21, 17, 43, 0.22);
+  border-radius: 10px;
   margin-bottom: 8px;
-  box-shadow: 2px 2px 0 var(--ink);
   overflow: hidden;
+}
+
+.tutorial-item[open] {
+  border-color: var(--ink);
 }
 
 .tutorial-item summary {
@@ -218,23 +225,27 @@ button.home-tutorial-close {
 }
 
 button.tour-close-btn {
-  width: 28px;
-  height: 28px;
-  min-width: 28px;
-  padding: 0;
-  margin: 0;
+  all: unset;
+  width: 26px;
+  height: 26px;
+  min-width: 26px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #ffffff;
   color: var(--ink);
-  border: 2px solid var(--ink);
-  border-radius: 8px;
-  box-shadow: 2px 2px 0 var(--ink);
+  opacity: 0.5;
   font-size: 0.85rem;
-  font-weight: 800;
+  font-weight: 700;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
+  transition: opacity 0.12s ease;
+}
+
+button.tour-close-btn:hover,
+button.tour-close-btn:active {
+  opacity: 1;
+  transform: none !important;
+  box-shadow: none !important;
 }
 
 .tour-popover-title {
