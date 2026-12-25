@@ -101,6 +101,55 @@ h1 {
   margin: 0 0 4px;
 }
 
+button.brand-home-btn {
+  all: unset;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  text-shadow: inherit;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 2px 6px;
+  border-radius: 10px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+button.brand-home-btn:hover {
+  opacity: 0.92;
+}
+
+button.brand-home-btn:active {
+  transform: scale(0.985);
+  opacity: 0.85;
+  box-shadow: none;
+}
+
+button.brand-home-btn:focus {
+  outline: none;
+}
+
+button.brand-home-btn:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.75);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button.brand-home-btn,
+  button.brand-home-btn:active {
+    transition: none;
+    transform: none;
+  }
+}
+
 #sub {
   color: #fff;
   opacity: 0.95;

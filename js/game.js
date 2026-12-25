@@ -80,6 +80,7 @@ const HubGame = {
       againBtn: document.getElementById("again"),
       trocarBtn: document.getElementById("trocar"),
       voltarBtn: document.getElementById("btn-voltar"),
+      homeLogoBtn: document.getElementById("btn-home-logo"),
       subText: document.getElementById("sub"),
       topNav: document.getElementById("top-nav")
     };
@@ -487,6 +488,30 @@ const HubGame = {
     } else {
       this.showScreen("inicio", true);
     }
+  },
+
+  goHome() {
+    // Se já estiver exibindo a tela inicial ("Escolha como jogar"), não faz nada
+    const isAlreadyHome = this.currentScreen === "inicio" &&
+      (!this.elements.card || typeof this.elements.card.querySelector !== "function" || this.elements.card.querySelector('[data-action="choose-env"]'));
+    if (isAlreadyHome) return;
+
+    if (HubOnline.isOnline && (this.currentScreen === "online_lobby" || this.currentScreen === "online_jogo_client")) {
+      if (!confirm("Deseja sair da sala online e voltar para a página inicial?")) {
+        return;
+      }
+      HubOnline.leaveRoom();
+    } else if (this.currentScreen === "jogo") {
+      if (!confirm("Partida em andamento! Deseja voltar para a página inicial?")) {
+        return;
+      }
+      if (typeof this.snapshotCurrentRound === "function") {
+        this.lastInterruptedRound = this.snapshotCurrentRound();
+      }
+    }
+
+    this.historyStack = [];
+    this.showScreen("inicio", true);
   },
 
   updateVoltarButtonVisibility() {
@@ -1989,6 +2014,10 @@ const HubGame = {
   bindGlobalEvents() {
     if (this.elements.voltarBtn) {
       this.elements.voltarBtn.addEventListener("click", () => this.goBack());
+    }
+
+    if (this.elements.homeLogoBtn) {
+      this.elements.homeLogoBtn.addEventListener("click", () => this.goHome());
     }
 
     this.elements.mainBtn.addEventListener("click", () => {
