@@ -140,10 +140,10 @@ const HubSupabase = {
     if (connected) {
       badge.textContent = "☁️ Supabase";
       badge.title = "Conectado ao Supabase (Sincronizado)";
-      badge.style.color = "#1e7e34";
+      badge.style.color = "#27ae60";
     } else {
       badge.textContent = "⚡ Offline";
-      badge.title = "Usando banco de palavras salvo localmente";
+      badge.title = "Modo Offline ativo (Banco local)";
       badge.style.color = "var(--mut)";
     }
   }
