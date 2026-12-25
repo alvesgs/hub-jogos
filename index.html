@@ -13,6 +13,7 @@
   <!-- Folhas de Estilo Modulares -->
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/tour.css">
 
   <!-- PeerJS para Salas Virtuais Online via PIN (defer para carregamento não bloqueante) -->
   <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js" defer></script>
@@ -50,6 +51,11 @@
           </div>
         </button>
       </div>
+      <div class="home-help-links">
+        <button type="button" class="home-text-link" data-action="start-tour">Tour guiado</button>
+        <span class="home-help-sep" aria-hidden="true">·</span>
+        <button type="button" class="home-text-link" data-action="toggle-tutorial" aria-expanded="false">Como jogar</button>
+      </div>
     </main>
 
     <!-- Botões de Ação do Jogo -->
@@ -68,6 +74,7 @@
   <script src="js/filters.js"></script>
   <script src="js/animations.js"></script>
   <script src="js/online.js"></script>
+  <script src="js/tour.js"></script>
   <script src="js/game.js"></script>
 </body>
 </html>

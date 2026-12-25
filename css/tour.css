@@ -1,0 +1,275 @@
+/**
+ * HUB DE JOGOS - ESTILOS DO TUTORIAL ESCRITO E TOUR GUIADO
+ */
+
+/* Links discretos na página inicial (sublinhado sutil, sem destaque pesado) */
+.home-help-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 4px;
+}
+
+button.home-text-link {
+  all: unset;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--mut);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+  cursor: pointer;
+  padding: 4px 2px;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 0.12s ease, opacity 0.12s ease;
+}
+
+button.home-text-link:hover {
+  color: var(--ink);
+}
+
+button.home-text-link:active {
+  opacity: 0.7;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+button.home-text-link:focus {
+  outline: none;
+}
+
+button.home-text-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.home-help-sep {
+  color: var(--mut);
+  opacity: 0.5;
+  font-weight: 700;
+  user-select: none;
+}
+
+/* Tutorial escrito recolhível (Como jogar) */
+.home-tutorial {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 2px dashed rgba(21, 17, 43, 0.2);
+  text-align: left;
+}
+
+.home-tutorial[hidden] {
+  display: none;
+}
+
+.home-tutorial-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--mut);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+button.home-tutorial-close {
+  width: 26px;
+  height: 26px;
+  min-width: 26px;
+  padding: 0;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 2px 2px 0 var(--ink);
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tutorial-item {
+  background: #ffffff;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  margin-bottom: 8px;
+  box-shadow: 2px 2px 0 var(--ink);
+  overflow: hidden;
+}
+
+.tutorial-item summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--ink);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tutorial-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.tutorial-chevron {
+  font-size: 0.9rem;
+  color: var(--mut);
+  transition: transform 0.15s ease;
+}
+
+.tutorial-item[open] summary {
+  background: #fff9db;
+  border-bottom: 2px solid var(--ink);
+}
+
+.tutorial-item[open] .tutorial-chevron {
+  transform: rotate(180deg);
+}
+
+.tutorial-item p {
+  margin: 0;
+  padding: 10px 12px;
+  font-size: 0.85rem;
+  line-height: 1.42;
+  color: var(--mut);
+  font-weight: 600;
+}
+
+.home-tutorial-foot {
+  margin: 8px 0 0;
+  font-size: 0.78rem;
+  color: var(--mut);
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Tour Guiado (Overlay + Spotlight + Popover compacto) */
+.tour-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(21, 17, 43, 0.58);
+  z-index: 900;
+}
+
+.tour-spotlight-target {
+  position: relative !important;
+  z-index: 950 !important;
+  box-shadow: 0 0 0 4px var(--y), 0 0 0 8px var(--ink) !important;
+  border-radius: 14px;
+}
+
+.tour-popover {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  width: min(92vw, 420px);
+  background: var(--card);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 6px 6px 0 var(--ink);
+  padding: 14px 16px;
+  z-index: 1000;
+  text-align: left;
+}
+
+.tour-popover.tour-popover-top {
+  bottom: auto;
+  top: 16px;
+}
+
+.tour-popover-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.tour-step-pill {
+  display: inline-block;
+  background: var(--y);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+button.tour-close-btn {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  padding: 0;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 2px 2px 0 var(--ink);
+  font-size: 0.85rem;
+  font-weight: 800;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tour-popover-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+  color: var(--ink);
+}
+
+.tour-popover-text {
+  margin: 0 0 12px;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: var(--mut);
+  font-weight: 600;
+}
+
+.tour-popover-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+button.tour-nav-btn {
+  width: auto;
+  margin: 0;
+  padding: 9px 16px;
+  font-size: 0.88rem;
+  border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button.home-text-link,
+  .tutorial-chevron {
+    transition: none;
+  }
+}
