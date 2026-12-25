@@ -1,7 +1,7 @@
 /**
  * HUB DE JOGOS - TOUR GUIADO INTERATIVO
- * Guia o usuário pelas telas reais do aplicativo com destaque visual sutil,
- * textos curtos e navegação passo a passo (sem dependências externas).
+ * Guia o usuário pelas telas reais do aplicativo com recorte de destaque (cutout spotlight)
+ * posicionado via getBoundingClientRect() — sem alterar o layout dos elementos reais.
  */
 
 const HubTour = {
@@ -9,6 +9,8 @@ const HubTour = {
   stepIndex: 0,
   _prevState: null,
   _keyHandler: null,
+  _repositionHandler: null,
+  _currentTarget: null,
 
   getPreferredFilterTheme() {
     if (typeof THEME_DATABASE !== "undefined" && THEME_DATABASE["Personagens Bíblicos"]) {
@@ -107,16 +109,30 @@ const HubTour = {
     };
     document.addEventListener("keydown", this._keyHandler);
 
+    this._repositionHandler = () => {
+      if (this.active) this.positionSpotlight();
+    };
+    window.addEventListener("resize", this._repositionHandler);
+    window.addEventListener("scroll", this._repositionHandler, true);
+
     this.renderStep();
   },
 
   createOverlay() {
     this.removeOverlay();
 
-    const backdrop = document.createElement("div");
-    backdrop.id = "hub-tour-backdrop";
-    backdrop.className = "tour-backdrop";
-    document.body.appendChild(backdrop);
+    // Camada bloqueadora invisível para impedir cliques acidentais fora do tour
+    const blocker = document.createElement("div");
+    blocker.id = "hub-tour-backdrop";
+    blocker.className = "tour-click-blocker";
+    document.body.appendChild(blocker);
+
+    // Anel de recorte (cutout spotlight): escurece o redor e deixa o elemento 100% nítido sem mexer no layout
+    const ring = document.createElement("div");
+    ring.id = "hub-tour-ring";
+    ring.className = "tour-spotlight-ring";
+    ring.setAttribute("aria-hidden", "true");
+    document.body.appendChild(ring);
 
     const popover = document.createElement("div");
     popover.id = "hub-tour-popover";
@@ -135,17 +151,37 @@ const HubTour = {
   },
 
   removeOverlay() {
-    this.clearSpotlight();
-    const bd = document.getElementById("hub-tour-backdrop");
-    if (bd) bd.remove();
-    const pop = document.getElementById("hub-tour-popover");
-    if (pop) pop.remove();
+    this._currentTarget = null;
+    ["hub-tour-backdrop", "hub-tour-ring", "hub-tour-popover"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.remove();
+    });
   },
 
-  clearSpotlight() {
-    document.querySelectorAll(".tour-spotlight-target").forEach(el => {
-      el.classList.remove("tour-spotlight-target");
-    });
+  positionSpotlight() {
+    const ring = document.getElementById("hub-tour-ring");
+    const popover = document.getElementById("hub-tour-popover");
+    const target = this._currentTarget;
+    if (!ring) return;
+
+    if (!target || typeof target.getBoundingClientRect !== "function") {
+      ring.style.display = "none";
+      return;
+    }
+
+    const rect = target.getBoundingClientRect();
+    const pad = 6;
+    ring.style.display = "block";
+    ring.style.left = `${Math.max(4, rect.left - pad)}px`;
+    ring.style.top = `${Math.max(4, rect.top - pad)}px`;
+    ring.style.width = `${rect.width + pad * 2}px`;
+    ring.style.height = `${rect.height + pad * 2}px`;
+
+    // Posiciona o popover no topo se o alvo estiver na metade inferior da tela
+    if (popover && typeof window !== "undefined") {
+      const centerY = rect.top + rect.height / 2;
+      popover.classList.toggle("tour-popover-top", centerY > window.innerHeight * 0.52);
+    }
   },
 
   renderStep() {
@@ -156,18 +192,18 @@ const HubTour = {
       return;
     }
 
-    this.clearSpotlight();
     if (typeof step.prepare === "function") {
       step.prepare();
     }
 
     const target = step.targetSelector ? document.querySelector(step.targetSelector) : null;
-    if (target) {
-      target.classList.add("tour-spotlight-target");
-      if (typeof target.scrollIntoView === "function") {
-        try {
-          target.scrollIntoView({ behavior: "smooth", block: "center" });
-        } catch (e) {}
+    this._currentTarget = target;
+
+    if (target && typeof target.scrollIntoView === "function") {
+      try {
+        target.scrollIntoView({ behavior: "instant", block: "center" });
+      } catch (e) {
+        try { target.scrollIntoView(); } catch (e2) {}
       }
     }
 
@@ -176,15 +212,6 @@ const HubTour = {
 
     const isFirst = this.stepIndex === 0;
     const isLast = this.stepIndex === steps.length - 1;
-
-    // Posiciona o cartão no topo se o alvo estiver na metade inferior da tela
-    popover.classList.remove("tour-popover-top");
-    if (target && typeof target.getBoundingClientRect === "function" && typeof window !== "undefined") {
-      const rect = target.getBoundingClientRect();
-      if (rect.top > window.innerHeight * 0.48) {
-        popover.classList.add("tour-popover-top");
-      }
-    }
 
     popover.innerHTML = `
       <div class="tour-popover-head">
@@ -198,6 +225,11 @@ const HubTour = {
         <button type="button" class="btn-confirm tour-nav-btn" data-tour-action="next">${isLast ? 'Começar!' : 'Próximo →'}</button>
       </div>
     `;
+
+    this.positionSpotlight();
+    if (typeof requestAnimationFrame === "function") {
+      requestAnimationFrame(() => this.positionSpotlight());
+    }
   },
 
   next() {
@@ -225,6 +257,11 @@ const HubTour = {
     if (this._keyHandler) {
       document.removeEventListener("keydown", this._keyHandler);
       this._keyHandler = null;
+    }
+    if (this._repositionHandler) {
+      window.removeEventListener("resize", this._repositionHandler);
+      window.removeEventListener("scroll", this._repositionHandler, true);
+      this._repositionHandler = null;
     }
 
     if (this._prevState) {
