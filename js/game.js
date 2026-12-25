@@ -552,6 +552,34 @@ const HubGame = {
           </div>
         </button>
       </div>
+      <div class="home-help-links">
+        <button type="button" class="home-text-link" data-action="start-tour">Tour guiado</button>
+        <span class="home-help-sep" aria-hidden="true">·</span>
+        <button type="button" class="home-text-link" data-action="toggle-tutorial" aria-expanded="false">Como jogar</button>
+      </div>
+      <section class="home-tutorial" id="home-tutorial" hidden>
+        <div class="home-tutorial-head">
+          <span>Escolha um modo para ver como jogar</span>
+          <button type="button" class="home-tutorial-close" data-action="toggle-tutorial" aria-label="Fechar tutorial" title="Fechar tutorial">✕</button>
+        </div>
+        <details class="tutorial-item" name="hub-tutorial">
+          <summary><span>🕵️ Modo Impostor</span><span class="tutorial-chevron" aria-hidden="true">▾</span></summary>
+          <p>Todos veem a mesma palavra, menos o impostor (que recebe só uma dica). Cada um dá uma pista sem entregar a palavra e depois votam no suspeito.</p>
+        </details>
+        <details class="tutorial-item" name="hub-tutorial">
+          <summary><span>👯 Duplas &amp; Impostores</span><span class="tutorial-chevron" aria-hidden="true">▾</span></summary>
+          <p>Jogadores formam pares com palavras iguais enquanto impostores tentam disfarçar. Deem dicas curtas para achar sua dupla e descobrir os infiltrados.</p>
+        </details>
+        <details class="tutorial-item" name="hub-tutorial">
+          <summary><span>🤫 Mímica Secreta</span><span class="tutorial-chevron" aria-hidden="true">▾</span></summary>
+          <p>A maioria recebe uma palavra e o diferente recebe outra bem parecida. Façam mímica um por vez para descobrir quem recebeu a palavra trocada.</p>
+        </details>
+        <details class="tutorial-item" name="hub-tutorial">
+          <summary><span>❓ Pergunta &amp; Resposta</span><span class="tutorial-chevron" aria-hidden="true">▾</span></summary>
+          <p>Cada um lê sua pergunta e digita a resposta em segredo, mas o infiltrado recebe outra pergunta. Depois a pergunta oficial aparece e vocês apontam quem respondeu fora do contexto.</p>
+        </details>
+        <p class="home-tutorial-foot">📱 Offline: passe o celular · 🌐 Online: sala com PIN · ⚙️ Use Filtro nos temas</p>
+      </section>
     `;
 
     this.elements.card.innerHTML = html;
@@ -2351,8 +2379,37 @@ const HubGame = {
           }
           break;
         }
+
+        case "start-tour":
+          if (typeof HubTour !== "undefined" && typeof HubTour.start === "function") {
+            HubTour.start();
+          }
+          break;
+
+        case "toggle-tutorial": {
+          const panel = document.getElementById("home-tutorial");
+          if (panel) {
+            const willOpen = panel.hidden;
+            panel.hidden = !willOpen;
+            const linkBtn = this.elements.card.querySelector('.home-text-link[data-action="toggle-tutorial"]');
+            if (linkBtn) linkBtn.setAttribute("aria-expanded", String(willOpen));
+          }
+          break;
+        }
       }
     });
+
+    // Garante accordion exclusivo no tutorial escrito (um modo aberto por vez)
+    this.elements.card.addEventListener("toggle", (e) => {
+      if (e.target && e.target.classList && e.target.classList.contains("tutorial-item") && e.target.open) {
+        const panel = document.getElementById("home-tutorial");
+        if (panel) {
+          panel.querySelectorAll("details.tutorial-item[open]").forEach(d => {
+            if (d !== e.target) d.open = false;
+          });
+        }
+      }
+    }, true);
 
     this.elements.card.addEventListener("change", (e) => {
       if (e.target.matches("[data-filter-theme][data-filter-sub]")) {
