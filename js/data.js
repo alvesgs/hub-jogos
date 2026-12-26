@@ -102100,92 +102100,220 @@ const THEME_DATABASE = {
       "eden_diluvio": {
         "label": "Éden & Dilúvio",
         "icon": "🌳",
-        "desc": "Adão, Eva, Caim, Abel, Noé e a arca"
+        "desc": "Adão, Eva, Caim, Abel, Noé e a arca",
+        "testament": "AT"
       },
       "patriarcas": {
         "label": "Patriarcas & Matriarcas",
         "icon": "⭐",
-        "desc": "Abraão, Sara, Isaque, Rebeca, Jacó, Raquel e Lia"
+        "desc": "Abraão, Sara, Isaque, Rebeca, Jacó, Raquel e Lia",
+        "testament": "AT"
       },
       "jose_egito": {
         "label": "José do Egito",
         "icon": "🧥",
-        "desc": "José, os irmãos, Potifar, o copeiro e o faraó dos sonhos"
+        "desc": "José, os irmãos, Potifar, o copeiro e o faraó dos sonhos",
+        "testament": "AT"
       },
       "exodo": {
         "label": "Êxodo & Deserto",
         "icon": "🔥",
-        "desc": "Moisés, Arão, Miriã, Josué, Calebe e a travessia do deserto"
+        "desc": "Moisés, Arão, Miriã, Josué, Calebe e a travessia do deserto",
+        "testament": "AT"
       },
       "conquista_juizes": {
         "label": "Conquista & Juízes",
         "icon": "🎺",
-        "desc": "Raabe, Débora, Jael, Gideão, Jefté e os juízes de Israel"
+        "desc": "Raabe, Débora, Jael, Gideão, Jefté e os juízes de Israel",
+        "testament": "AT"
       },
       "sansao_dalila": {
         "label": "Sansão & Dalila",
         "icon": "💇",
-        "desc": "Sansão, Dalila, Manoá e os filisteus"
+        "desc": "Sansão, Dalila, Manoá e os filisteus",
+        "testament": "AT"
       },
       "rute_samuel_saul": {
         "label": "Rute, Samuel & Saul",
         "icon": "🌾",
-        "desc": "Rute, Noemi, Boaz, Ana, Eli, Samuel e o rei Saul"
+        "desc": "Rute, Noemi, Boaz, Ana, Eli, Samuel e o rei Saul",
+        "testament": "AT"
       },
       "davi_golias": {
         "label": "Davi & Golias",
         "icon": "🪨",
-        "desc": "Davi, Golias, Mical, Abigail, Bate-Seba, Absalão e Natã"
+        "desc": "Davi, Golias, Mical, Abigail, Bate-Seba, Absalão e Natã",
+        "testament": "AT"
       },
       "salomao_reis": {
         "label": "Salomão & Reis",
         "icon": "👑",
-        "desc": "Salomão, Rainha de Sabá, Acabe, Jezabel e os reis divididos"
+        "desc": "Salomão, Rainha de Sabá, Acabe, Jezabel e os reis divididos",
+        "testament": "AT"
       },
       "profetas_at": {
         "label": "Profetas & Milagres do AT",
         "icon": "🐋",
-        "desc": "Elias, Eliseu, Naamã, Jonas, Isaías, Jeremias e Ezequiel"
+        "desc": "Elias, Eliseu, Naamã, Jonas, Isaías, Jeremias e Ezequiel",
+        "testament": "AT"
       },
       "daniel_ester": {
         "label": "Daniel, Ester & Exílio",
         "icon": "🦁",
-        "desc": "Daniel, fornalha ardente, Nabucodonosor, Ester, Mardoqueu e Neemias"
+        "desc": "Daniel, fornalha ardente, Nabucodonosor, Ester, Mardoqueu e Neemias",
+        "testament": "AT"
       },
       "jo_provacao": {
         "label": "Jó & a Provação",
         "icon": "🕊️",
-        "desc": "Jó, sua esposa e os quatro amigos que discursaram"
+        "desc": "Jó, sua esposa e os quatro amigos que discursaram",
+        "testament": "AT"
       },
       "natal_jesus": {
         "label": "Natal & Nascimento de Jesus",
         "icon": "🌟",
-        "desc": "Jesus, Maria, José, Isabel, João Batista, os magos e Herodes"
+        "desc": "Jesus, Maria, José, Isabel, João Batista, os magos e Herodes",
+        "testament": "NT"
       },
       "doze_apostolos": {
         "label": "Os Doze Apóstolos",
         "icon": "🎣",
-        "desc": "Pedro, André, João, Tomé, Mateus, Judas Iscariotes e os demais"
+        "desc": "Pedro, André, João, Tomé, Mateus, Judas Iscariotes e os demais",
+        "testament": "NT"
       },
       "milagres_parabolas": {
         "label": "Milagres & Parábolas",
         "icon": "🌊",
-        "desc": "Lázaro, Zaqueu, Bartimeu, o Filho Pródigo, o Bom Samaritano e a parábola da rede"
+        "desc": "Lázaro, Zaqueu, Bartimeu, o Filho Pródigo, o Bom Samaritano e a parábola da rede",
+        "testament": "NT"
       },
       "paixao_ressurreicao": {
         "label": "Paixão & Ressurreição",
         "icon": "✝️",
-        "desc": "Pilatos, Caifás, Barrabás, Dimas, José de Arimateia e a cruz"
+        "desc": "Pilatos, Caifás, Barrabás, Dimas, José de Arimateia e a cruz",
+        "testament": "NT"
       },
       "emaus_pentecostes": {
         "label": "Estrada de Emaús & Pentecostes",
         "icon": "🚶",
-        "desc": "Cleopas, o companheiro de Emaús, Maria Madalena, Matias e Ananias e Safira"
+        "desc": "Cleopas, o companheiro de Emaús, Maria Madalena, Matias e Ananias e Safira",
+        "testament": "NT"
       },
       "paulo_igreja": {
         "label": "Paulo & Igreja Primitiva",
         "icon": "📜",
-        "desc": "Paulo, Barnabé, Silas, Timóteo, Estêvão, Lídia, Priscila e Áquila"
+        "desc": "Paulo, Barnabé, Silas, Timóteo, Estêvão, Lídia, Priscila e Áquila",
+        "testament": "NT"
+      }
+    },
+    "books": {
+      "genesis": {
+        "label": "Gênesis",
+        "icon": "🌳",
+        "desc": "Criação, dilúvio, patriarcas e José no Egito",
+        "testament": "AT"
+      },
+      "exodo": {
+        "label": "Êxodo",
+        "icon": "🔥",
+        "desc": "Moisés, Arão, Miriã, Zípora, Faraó e Jetro",
+        "testament": "AT"
+      },
+      "numeros": {
+        "label": "Números",
+        "icon": "🧭",
+        "desc": "Calebe, Corá e Balaão no deserto",
+        "testament": "AT"
+      },
+      "josue": {
+        "label": "Josué",
+        "icon": "🎺",
+        "desc": "Josué, Raabe e Acã na conquista de Canaã",
+        "testament": "AT"
+      },
+      "juizes": {
+        "label": "Juízes",
+        "icon": "⚔️",
+        "desc": "Débora, Gideão, Jefté, Sansão e Dalila",
+        "testament": "AT"
+      },
+      "rute": {
+        "label": "Rute",
+        "icon": "🌾",
+        "desc": "Rute, Noemi e Boaz em Belém",
+        "testament": "AT"
+      },
+      "samuel": {
+        "label": "1 e 2 Samuel",
+        "icon": "🪨",
+        "desc": "Samuel, Saul, Jônatas, Davi, Golias e Natã",
+        "testament": "AT"
+      },
+      "reis": {
+        "label": "1 e 2 Reis",
+        "icon": "👑",
+        "desc": "Salomão, Acabe, Jezabel, Elias, Eliseu e Naamã",
+        "testament": "AT"
+      },
+      "esdras_neemias": {
+        "label": "Esdras & Neemias",
+        "icon": "🧱",
+        "desc": "Retorno do exílio e reconstrução de Jerusalém",
+        "testament": "AT"
+      },
+      "ester": {
+        "label": "Ester",
+        "icon": "✨",
+        "desc": "Ester, Mardoqueu, Hamã e o rei Assuero",
+        "testament": "AT"
+      },
+      "jo": {
+        "label": "Jó",
+        "icon": "🕊️",
+        "desc": "Jó, sua esposa e os quatro amigos",
+        "testament": "AT"
+      },
+      "daniel": {
+        "label": "Daniel",
+        "icon": "🦁",
+        "desc": "Daniel, fornalha ardente, Nabucodonosor e Dario",
+        "testament": "AT"
+      },
+      "livros_profeticos": {
+        "label": "Livros Proféticos",
+        "icon": "🐋",
+        "desc": "Isaías, Jeremias, Ezequiel, Jonas e Oseias",
+        "testament": "AT"
+      },
+      "mateus": {
+        "label": "Mateus",
+        "icon": "⭐",
+        "desc": "José, os magos, Herodes, Mateus, parábola da rede e o semeador",
+        "testament": "NT"
+      },
+      "marcos": {
+        "label": "Marcos",
+        "icon": "⚡",
+        "desc": "Bartimeu, Jairo, mulher do fluxo de sangue, centurião e discípulos",
+        "testament": "NT"
+      },
+      "lucas": {
+        "label": "Lucas",
+        "icon": "🚶",
+        "desc": "Jesus, Maria, João Batista, Zaqueu, Filho Pródigo, Bom Samaritano e Emaús",
+        "testament": "NT"
+      },
+      "joao": {
+        "label": "João",
+        "icon": "🌊",
+        "desc": "Pedro, João, Tomé, Lázaro, Nicodemos, Mulher Samaritana e Maria Madalena",
+        "testament": "NT"
+      },
+      "atos_epistolas": {
+        "label": "Atos & Cartas",
+        "icon": "📜",
+        "desc": "Paulo, Barnabé, Silas, Timóteo, Estêvão, Lídia, Priscila e Áquila",
+        "testament": "NT"
       }
     },
     "items": [
@@ -102204,7 +102332,8 @@ const THEME_DATABASE = {
           "Viveu um começo sereno antes de uma única escolha alterar todo o enredo humano.",
           "Recebeu a tarefa simbólica de identificar o que o cercava em um ambiente intocado.",
           "Representa a passagem da inocência plena para o peso da responsabilidade."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Eva",
@@ -102221,7 +102350,8 @@ const THEME_DATABASE = {
           "Participa do diálogo decisivo que transforma curiosidade em ponto de virada.",
           "Marca o início da companhia humana dentro de um cenário descrito como perfeito.",
           "Sua história costuma ser lembrada tanto pela origem quanto pelas consequências de uma escolha."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Serpente",
@@ -102238,7 +102368,8 @@ const THEME_DATABASE = {
           "Usa perguntas sutis para semear dúvida antes de qualquer ação aberta.",
           "Figura associada à astúcia que muda o tom de uma conversa aparentemente simples.",
           "Após o episódio central, carrega uma sentença ligada ao chão e à humilhação."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Caim",
@@ -102255,7 +102386,8 @@ const THEME_DATABASE = {
           "Deixou uma frustração silenciosa crescer até perder o controle diante da própria família.",
           "Respondeu com ironia fria quando questionado sobre uma ausência evidente.",
           "Passou a carregar uma marca e a viver errante longe de suas raízes."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Abel",
@@ -102272,7 +102404,8 @@ const THEME_DATABASE = {
           "Sua entrega sincera ganhou destaque mesmo sem disputar poder ou palavras.",
           "Virou vítima precoce de um ressentimento nascido dentro da própria casa.",
           "É lembrado pelo contraste entre oferta genuína e desfecho trágico."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Enoque",
@@ -102288,7 +102421,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Andou tão perto de Deus que deixou de ser visto na terra.",
           "Não experimentou a morte, foi levado."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Matusalém",
@@ -102304,7 +102438,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Viveu mais anos do que qualquer outro homem registrado.",
           "Sua idade virou sinônimo de pessoa muito velha."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Noé",
@@ -102321,7 +102456,8 @@ const THEME_DATABASE = {
           "Enfrentou anos de estranhamento e zombaria por se preparar para algo invisível.",
           "Apostou em obediência paciente durante um longo período de espera e silêncio.",
           "Enviou um mensageiro alado para saber se já havia sinal seguro de recomeço."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Sem",
@@ -102338,7 +102474,8 @@ const THEME_DATABASE = {
           "Um dos irmãos que agiu com discrição e respeito diante de um episódio embaraçoso.",
           "Recebeu uma palavra de bênção que moldou a linhagem lembrada depois dele.",
           "Escolheu cobrir uma falha familiar em vez de expô-la aos demais."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Cam",
@@ -102354,7 +102491,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Filho que viu o pai em situação constrangedora e contou aos irmãos.",
           "Seu filho Canaã recebeu uma maldição por causa do episódio."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Jafé",
@@ -102370,7 +102508,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Filho mais novo do construtor do barco, ancestral de povos do norte.",
           "Cobriu o pai de costas, junto com um irmão."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Ninrode",
@@ -102386,7 +102525,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Poderoso caçador diante do Senhor, fundador de reinos.",
           "Seu nome é ligado ao início das grandes cidades da Mesopotâmia."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Abraão",
@@ -102402,7 +102542,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Deixou sua terra sem saber para onde ia, só confiando numa promessa.",
           "Quase sacrificou o filho tão esperado, mas um carneiro apareceu."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Sara",
@@ -102418,7 +102559,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Riu ao ouvir que teria um filho aos noventa anos.",
           "Esposa do pai de muitas nações."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Agar",
@@ -102434,7 +102576,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Serva egípcia expulsa que chorou no deserto com seu menino.",
           "Ouviu uma voz que lhe mostrou um poço."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Ismael",
@@ -102450,7 +102593,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Filho primogênito do patriarca, nascido da serva.",
           "Foi mandado embora quando o meio-irmão foi desmamado."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Isaque",
@@ -102466,7 +102610,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Seu nome lembra um riso e carregou a lenha de seu próprio altar.",
           "Foi enganado na bênção por um filho astuto."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Rebeca",
@@ -102482,7 +102627,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Ofereceu água a um estranho e a todos os seus camelos.",
           "Ajudou o filho favorito a receber a bênção do pai."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Esaú",
@@ -102498,7 +102644,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Vendeu seu direito de filho mais velho por um prato de comida.",
           "Ficou furioso ao ver a bênção ir para o irmão gêmeo."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Jacó",
@@ -102514,7 +102661,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Sonhou com uma escada cheia de anjos subindo e descendo.",
           "Lutou até o amanhecer e ganhou um novo nome."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Lia",
@@ -102530,7 +102678,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Foi dada em casamento no lugar da irmã mais bela.",
           "Mãe de seis dos futuros doze tribos."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Raquel",
@@ -102546,7 +102695,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Jacó trabalhou sete anos para casar com ela.",
           "Morreu ao dar à luz o caçula."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Ló",
@@ -102562,7 +102712,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Escapou de uma cidade condenada com as duas filhas.",
           "Sua esposa virou uma estátua ao olhar para trás."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Melquisedeque",
@@ -102578,7 +102729,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Rei e sacerdote que abençoou o patriarca com pão e vinho.",
           "Aparece rapidamente e é lembrado como figura sem genealogia."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "José do Egito",
@@ -102594,7 +102746,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Teve sonhos em que os irmãos se curvavam diante dele.",
           "Foi vendido e tornou-se governador numa terra estrangeira."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Benjamim",
@@ -102610,7 +102763,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Caçula cuja taça foi achada no saco de cereais.",
           "Último filho de Raquel."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Judá",
@@ -102626,7 +102780,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Ofereceu-se como escravo no lugar do irmão mais novo.",
           "Sugeriu vender o irmão em vez de matá-lo."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Rúben",
@@ -102642,7 +102797,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Tentou salvar o irmão da cisterna, mas chegou tarde.",
           "Perdeu a primazia por um erro grave."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Potifar",
@@ -102658,7 +102814,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Oficial do faraó que confiou a casa a um escravo hebreu.",
           "Mandou prender o servidor depois de uma acusação."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Esposa de Potifar",
@@ -102674,7 +102831,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Agarrou o manto de um jovem e o acusou falsamente.",
           "Seu testemunho mandou um inocente para a prisão."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Copeiro do Faraó",
@@ -102690,7 +102848,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Sonhou com uma videira e foi esquecido dois anos na prisão.",
           "Lembrou do intérprete de sonhos quando o rei teve pesadelos."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Padeiro do Faraó",
@@ -102706,7 +102865,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Seu sonho com cestos de pão comidos por aves foi mau sinal.",
           "Teve um destino trágico na interpretação do prisioneiro."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Faraó de José",
@@ -102722,7 +102882,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Sonhou com vacas magras devorando vacas gordas.",
           "Fez de um prisioneiro hebreu seu governador."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Efraim",
@@ -102738,7 +102899,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Recebeu a bênção da mão direita mesmo sendo o caçula.",
           "Filho de José com uma egípcia."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Manassés",
@@ -102754,7 +102916,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Seu nome lembra o esquecimento das dores.",
           "Foi o neto mais velho abençoado com a mão esquerda."
-        ]
+        ],
+        "book": "genesis"
       },
       {
         "name": "Moisés",
@@ -102771,7 +102934,8 @@ const THEME_DATABASE = {
           "Cresceu entre dois mundos opostos antes de conduzir uma travessia cheia de tensão.",
           "Hesitou diante da tarefa alegando dificuldade para falar em público.",
           "Equilibrou liderança firme com a paciência exigida por décadas de incerteza."
-        ]
+        ],
+        "book": "exodo"
       },
       {
         "name": "Arão",
@@ -102787,7 +102951,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Falou ao faraó em nome do irmão gago.",
           "Fez um bezerro de ouro enquanto o líder estava no monte."
-        ]
+        ],
+        "book": "exodo"
       },
       {
         "name": "Miriã",
@@ -102803,7 +102968,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Vigiou o cesto no rio e depois dançou com pandeiro.",
           "Ficou doente por falar mal do irmão."
-        ]
+        ],
+        "book": "exodo"
       },
       {
         "name": "Zípora",
@@ -102819,7 +102985,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Esposa midianita que agiu com rapidez para salvar o marido.",
           "Filha de um sacerdote de Midiã."
-        ]
+        ],
+        "book": "exodo"
       },
       {
         "name": "Faraó do Êxodo",
@@ -102835,7 +103002,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Endureceu o coração diante de dez desastres.",
           "Perdeu os carros de guerra no mar."
-        ]
+        ],
+        "book": "exodo"
       },
       {
         "name": "Jetro",
@@ -102851,7 +103019,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Sugeriu ao genro dividir o trabalho de julgar.",
           "Sacerdote de Midiã, pai de uma esposa."
-        ]
+        ],
+        "book": "exodo"
       },
       {
         "name": "Josué",
@@ -102867,7 +103036,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Sucedeu ao grande líder e entrou na terra prometida.",
           "Mandou o sol parar no céu."
-        ]
+        ],
+        "book": "josue"
       },
       {
         "name": "Calebe",
@@ -102883,7 +103053,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Dos doze espiões, um dos dois que acreditaram na conquista.",
           "Aos oitenta e cinco anos ainda pediu uma montanha."
-        ]
+        ],
+        "book": "numeros"
       },
       {
         "name": "Corá",
@@ -102899,7 +103070,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Liderou uma revolta e a terra se abriu sob seus pés.",
           "Quis tomar o lugar do sacerdócio."
-        ]
+        ],
+        "book": "numeros"
       },
       {
         "name": "Balaão",
@@ -102915,7 +103087,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Sua jumenta enxergou o anjo antes dele.",
           "Contratado para amaldiçoar, só conseguiu abençoar."
-        ]
+        ],
+        "book": "numeros"
       },
       {
         "name": "Raabe",
@@ -102931,7 +103104,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Escondeu espiões em sua casa sobre a muralha.",
           "Sua casa foi poupada ao ser marcada por um fio vermelho."
-        ]
+        ],
+        "book": "josue"
       },
       {
         "name": "Acã",
@@ -102947,7 +103121,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Escondeu objetos proibidos e trouxe derrota ao povo.",
           "Foi apedrejado num vale."
-        ]
+        ],
+        "book": "josue"
       },
       {
         "name": "Débora",
@@ -102963,7 +103138,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Julgava o povo debaixo de uma palmeira.",
           "Foi à guerra ao lado do general hesitante."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Baraque",
@@ -102979,7 +103155,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Só foi à batalha se a juíza fosse junto.",
           "Venceu os carros de ferro, mas a honra foi para uma mulher."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Jael",
@@ -102995,7 +103172,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Ofereceu leite a um general cansado e o derrotou com uma estaca.",
           "Era mulher de uma tenda de nômades."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Sísera",
@@ -103011,7 +103189,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Fugiu a pé e se escondeu numa tenda.",
           "Comandou novecentos carros de ferro."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Gideão",
@@ -103027,7 +103206,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Pediu sinais com um tosão de lã molhado e seco.",
           "Venceu com trezentos homens, jarros e tochas."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Jefté",
@@ -103043,7 +103223,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Fez uma promessa precipitada antes da batalha.",
           "Era filho de uma prostituta e foi expulso pelos irmãos."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Eúde",
@@ -103059,7 +103240,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Juiz canhoto que escondeu uma espada curta sob a roupa.",
           "Libertou o povo de um rei moabita."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Abimeleque",
@@ -103075,7 +103257,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Matou setenta irmãos para tomar o poder.",
           "Morreu quando uma mulher jogou uma pedra de moinho."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Sansão",
@@ -103092,7 +103275,8 @@ const THEME_DATABASE = {
           "Teve força fora do comum, mas viveu preso a segredos e impulsos difíceis de conter.",
           "A perda de um compromisso antigo deixou-o vulnerável diante de seus rivais.",
           "Seu desfecho misturou humilhação, arrependimento tardio e impacto dramático."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Dalila",
@@ -103109,7 +103293,8 @@ const THEME_DATABASE = {
           "Apostou em insistência paciente e persuasão para descobrir uma fraqueza oculta.",
           "Negociou discretamente um segredo valioso em troca de grande recompensa.",
           "Mostra como intimidade pode virar armadilha quando existe interesse por trás."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Manoá",
@@ -103125,7 +103310,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Perguntou ao mensageiro celestial como criar o filho prometido.",
           "Viu um anjo subir nas chamas do sacrifício."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Mulher de Timna",
@@ -103141,7 +103327,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Chorou por sete dias até arrancar a resposta de um enigma.",
           "Seu casamento terminou em tragédia e vingança."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Príncipes Filisteus",
@@ -103157,7 +103344,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Governantes que ofereceram prata pela traição.",
           "Fizeram festa no templo enquanto o prisioneiro cego virava moinho."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Dagom",
@@ -103173,7 +103361,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Deus filisteu cuja estátua caiu diante de uma arca.",
           "Seu templo foi o palco da queda final de um juiz."
-        ]
+        ],
+        "book": "juizes"
       },
       {
         "name": "Rute",
@@ -103189,7 +103378,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Disse que o povo da sogra seria o seu povo.",
           "Colhia espigas nos campos para sustentar a família."
-        ]
+        ],
+        "book": "rute"
       },
       {
         "name": "Noemi",
@@ -103205,7 +103395,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Pediu que a chamassem de Mara, por causa da amargura.",
           "Voltou a Belém sem marido e sem filhos."
-        ]
+        ],
+        "book": "rute"
       },
       {
         "name": "Boaz",
@@ -103221,7 +103412,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Deixou propositalmente espigas para uma moabita colher.",
           "Foi o parente que resgatou a família."
-        ]
+        ],
+        "book": "rute"
       },
       {
         "name": "Ana",
@@ -103237,7 +103429,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Orava tão intensamente que o sacerdote pensou que estivesse embriagada.",
           "Prometeu dedicar o filho tão esperado."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Eli",
@@ -103253,7 +103446,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Sacerdote idoso que caiu da cadeira ao saber da perda da arca.",
           "Criou um menino que ouviu a voz à noite."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Samuel",
@@ -103269,7 +103463,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Ouviu a voz ainda menino e respondeu: fala, que teu servo ouve.",
           "Ungiu dois reis com óleo."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Saul",
@@ -103285,7 +103480,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Primeiro rei, alto, que acabou perseguindo seu sucessor.",
           "Consultou uma mulher que falava com mortos."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Jônatas",
@@ -103301,7 +103497,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Príncipe que protegeu o melhor amigo do próprio pai.",
           "Deu sua túnica e seu arco como sinal de aliança."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Bruxa de Endor",
@@ -103317,7 +103514,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Invocou um profeta falecido a pedido de um rei desesperado.",
           "Vivia numa vila onde adivinhação era proibida."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Davi",
@@ -103334,7 +103532,8 @@ const THEME_DATABASE = {
           "Começou em uma função simples longe do palácio antes de ser testado diante de todos.",
           "Sabia tanto compor em momentos de calma quanto enfrentar ameaças desproporcionais.",
           "Alternou gestos de generosidade notável com erros graves que cobraram preço alto."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Golias",
@@ -103351,7 +103550,8 @@ const THEME_DATABASE = {
           "Apoiou toda a própria confiança em tamanho, armadura e intimidação vocal.",
           "Subestimou a coragem de um oponente que recusou lutar pelas regras esperadas.",
           "Virou símbolo de quando força bruta cai diante de precisão inesperada."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Jessé",
@@ -103367,7 +103567,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Pai de oito filhos, e o caçula cuidava das ovelhas.",
           "Seu nome fica ligado a uma raiz profética."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Mical",
@@ -103383,7 +103584,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Ajudou o marido a fugir descendo por uma janela.",
           "Zombou dele ao vê-lo dançar diante da arca."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Abigail",
@@ -103399,7 +103601,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Levou pães e vinho para evitar um massacre.",
           "Foi inteligente onde o marido foi tolo."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Bate-Seba",
@@ -103415,7 +103618,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Foi vista tomando banho do terraço de um palácio.",
           "Mãe do rei que construiu o templo."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Urias",
@@ -103431,7 +103635,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Recusou-se a ir para casa enquanto seus companheiros estavam em campo.",
           "Foi enviado à linha de frente com uma carta fatal."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Natã",
@@ -103447,7 +103652,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Contou a história da ovelhinha de um pobre para confrontar o rei.",
           "Disse ao monarca: tu és o homem."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Absalão",
@@ -103463,7 +103669,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Seu cabelo ficou preso nos galhos de uma árvore.",
           "Conspirou contra o próprio pai."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Joabe",
@@ -103479,7 +103686,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Comandante do exército que não hesitava em agir.",
           "Matou o filho rebelde mesmo contra ordens."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Mefibosete",
@@ -103495,7 +103703,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Neto do primeiro rei, manco desde a infância.",
           "Foi convidado a comer sempre à mesa real."
-        ]
+        ],
+        "book": "samuel"
       },
       {
         "name": "Salomão",
@@ -103512,7 +103721,8 @@ const THEME_DATABASE = {
           "Começou pedindo discernimento em vez de riqueza e surpreendeu visitantes de longe.",
           "Sua fama de sabedoria conviveu com excessos tardios que dividiram o reino depois.",
           "Resolveu impasses difíceis expondo intenções escondidas por trás das palavras."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Rainha de Sabá",
@@ -103528,7 +103738,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Viajou de longe para testar o rei com perguntas difíceis.",
           "Disse que nem a metade lhe havia sido contada."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Roboão",
@@ -103544,7 +103755,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Ouviu os jovens e aumentou o peso dos impostos.",
           "Seu reino dividiu-se em dois."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Jeroboão",
@@ -103560,7 +103772,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Liderou dez tribos e colocou bezerros de ouro em santuários.",
           "Primeiro rei do reino do norte."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Hirão",
@@ -103576,7 +103789,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Rei de Tiro que enviou cedros para a construção.",
           "Foi aliado de Davi e de seu filho."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Acabe",
@@ -103592,7 +103806,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Desejou a vinha de um vizinho e consentiu com um crime.",
           "Rei do norte casado com uma princesa fenícia."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Jezabel",
@@ -103608,7 +103823,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Perseguiu profetas e promoveu um deus de tempestade.",
           "Foi jogada de uma janela."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Nabote",
@@ -103624,7 +103840,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Recusou vender a herança dos pais.",
           "Foi condenado por falsas testemunhas."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Ben-Hadade",
@@ -103640,7 +103857,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Rei de Damasco que cercou a capital do norte.",
           "Foi poupado pelo rei de Israel numa batalha."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Elias",
@@ -103656,7 +103874,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Foi alimentado por aves no deserto.",
           "Subiu ao céu num redemoinho com carro de fogo."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Eliseu",
@@ -103672,7 +103891,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Recebeu o manto de seu mestre.",
           "Fez um machado de ferro flutuar."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Naamã",
@@ -103688,7 +103908,8 @@ const THEME_DATABASE = {
         "phrases": [
           "General que quase recusou curar-se num rio pequeno.",
           "Mergulhou sete vezes e sua pele ficou como a de criança."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Geazi",
@@ -103704,7 +103925,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Mentiu para ficar com presentes que o mestre recusara.",
           "Herdou a doença que o outro curou."
-        ]
+        ],
+        "book": "reis"
       },
       {
         "name": "Jonas",
@@ -103721,7 +103943,8 @@ const THEME_DATABASE = {
           "Tentou fugir na direção oposta por não concordar com a mensagem que precisava entregar.",
           "Sobreviveu a um episódio extremo depois de uma tempestade parar o navio inteiro.",
           "Ficou incomodado mesmo quando sua missão terminou melhor do que ele desejava."
-        ]
+        ],
+        "book": "livros_profeticos"
       },
       {
         "name": "Isaías",
@@ -103737,7 +103960,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Teve os lábios purificados por uma brasa.",
           "Anunciou um menino chamado Deus conosco."
-        ]
+        ],
+        "book": "livros_profeticos"
       },
       {
         "name": "Jeremias",
@@ -103753,7 +103977,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Chamado de profeta chorão, ainda era jovem ao ser chamado.",
           "Foi lançado numa cisterna de lama."
-        ]
+        ],
+        "book": "livros_profeticos"
       },
       {
         "name": "Ezequiel",
@@ -103769,7 +103994,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Viu um vale de ossos secos voltar à vida.",
           "Teve visões de rodas dentro de rodas."
-        ]
+        ],
+        "book": "livros_profeticos"
       },
       {
         "name": "Oseias",
@@ -103785,7 +104011,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Casou-se com uma mulher infiel para ilustrar o amor persistente.",
           "Seus filhos receberam nomes simbólicos."
-        ]
+        ],
+        "book": "livros_profeticos"
       },
       {
         "name": "Daniel",
@@ -103801,7 +104028,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Passou a noite com feras famintas sem ser ferido.",
           "Interpretou uma escrita misteriosa na parede."
-        ]
+        ],
+        "book": "daniel"
       },
       {
         "name": "Sadraque",
@@ -103817,7 +104045,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Recusou reverenciar uma estátua e foi lançado no fogo.",
           "Saiu ileso, sem cheiro de fumaça."
-        ]
+        ],
+        "book": "daniel"
       },
       {
         "name": "Mesaque",
@@ -103833,7 +104062,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Um dos três jovens que enfrentaram o rei da Babilônia.",
           "Foi renomeado na corte estrangeira."
-        ]
+        ],
+        "book": "daniel"
       },
       {
         "name": "Abede-Nego",
@@ -103849,7 +104079,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Viu uma quarta figura caminhando entre as chamas.",
           "Mesmo ameaçado, disse que seu Deus os poderia livrar."
-        ]
+        ],
+        "book": "daniel"
       },
       {
         "name": "Nabucodonosor",
@@ -103865,7 +104096,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Comeu capim como boi por um tempo.",
           "Sonhou com uma estátua de vários metais."
-        ]
+        ],
+        "book": "daniel"
       },
       {
         "name": "Belsazar",
@@ -103881,7 +104113,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Viu dedos escrevendo numa parede durante uma festa.",
           "Usou taças do templo em sua orgia."
-        ]
+        ],
+        "book": "daniel"
       },
       {
         "name": "Dario",
@@ -103897,7 +104130,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Assinou uma lei que prejudicou seu melhor conselheiro.",
           "Passou a noite sem dormir preocupado."
-        ]
+        ],
+        "book": "daniel"
       },
       {
         "name": "Ester",
@@ -103913,7 +104147,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Arriscou a vida ao aparecer diante do rei sem ser chamada.",
           "Revelou ser do povo que seria destruído."
-        ]
+        ],
+        "book": "ester"
       },
       {
         "name": "Mardoqueu",
@@ -103929,7 +104164,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Descobriu uma conspiração e foi honrado num cavalo real.",
           "Criou a prima órfã como filha."
-        ]
+        ],
+        "book": "ester"
       },
       {
         "name": "Hamã",
@@ -103945,7 +104181,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Construiu uma forca para o inimigo e acabou nela.",
           "Conseguiu uma lei para exterminar um povo."
-        ]
+        ],
+        "book": "ester"
       },
       {
         "name": "Assuero",
@@ -103961,7 +104198,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Rei persa que escolheu uma nova rainha entre muitas jovens.",
           "Perdeu o sono e mandou ler os registros."
-        ]
+        ],
+        "book": "ester"
       },
       {
         "name": "Neemias",
@@ -103977,7 +104215,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Copeiro do rei que voltou para reconstruir muros.",
           "Trabalhou com uma mão na obra e outra na arma."
-        ]
+        ],
+        "book": "esdras_neemias"
       },
       {
         "name": "Esdras",
@@ -103993,7 +104232,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Leu o livro da lei diante de todo o povo.",
           "Liderou um retorno de exilados."
-        ]
+        ],
+        "book": "esdras_neemias"
       },
       {
         "name": "Jó",
@@ -104009,7 +104249,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Perdeu filhos, bens e saúde, mas manteve a fé.",
           "Foi desafiado por uma conversa nos céus."
-        ]
+        ],
+        "book": "jo"
       },
       {
         "name": "Esposa de Jó",
@@ -104025,7 +104266,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Sugeriu ao marido amaldiçoar a Deus e morrer.",
           "Perdeu todos os filhos num dia."
-        ]
+        ],
+        "book": "jo"
       },
       {
         "name": "Elifaz",
@@ -104041,7 +104283,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Amigo que acusou o sofredor de ter pecado.",
           "Descreveu uma visão noturna que gelou seu corpo."
-        ]
+        ],
+        "book": "jo"
       },
       {
         "name": "Bildade",
@@ -104057,7 +104300,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Defendeu que o sofrimento sempre vem de culpa.",
           "Falou depois do primeiro amigo."
-        ]
+        ],
+        "book": "jo"
       },
       {
         "name": "Zofar",
@@ -104073,7 +104317,8 @@ const THEME_DATABASE = {
         "phrases": [
           "O terceiro amigo que fez o discurso mais duro.",
           "Acusou o amigo de ser punido menos do que merecia."
-        ]
+        ],
+        "book": "jo"
       },
       {
         "name": "Eliú",
@@ -104089,7 +104334,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Jovem que falou depois dos mais velhos com raiva.",
           "Defendeu a grandeza de Deus antes da resposta final."
-        ]
+        ],
+        "book": "jo"
       },
       {
         "name": "Jesus",
@@ -104105,7 +104351,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Nasceu numa manjedoura e se tornou o centro da fé cristã.",
           "Andou sobre as águas e multiplicou pães."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Maria",
@@ -104121,7 +104368,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Disse: faça-se em mim segundo a tua palavra.",
           "Guardou todas as coisas em seu coração."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "José de Nazaré",
@@ -104137,7 +104385,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Recebeu avisos em sonhos e levou a família ao Egito.",
           "Trabalhava com madeira."
-        ]
+        ],
+        "book": "mateus"
       },
       {
         "name": "Isabel",
@@ -104153,7 +104402,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Sentiu a criança pular no ventre quando a prima chegou.",
           "Concebeu na velhice, depois de longos anos estéril."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Zacarias",
@@ -104169,7 +104419,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Ficou mudo por não acreditar numa notícia angelical.",
           "Voltou a falar ao escrever o nome do filho."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "João Batista",
@@ -104185,7 +104436,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Vestia pelos de camelo e comia mel silvestre.",
           "Foi decapitado a pedido de uma jovem."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Gabriel",
@@ -104201,7 +104453,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Mensageiro celeste que visitou uma jovem em Nazaré.",
           "Também apareceu ao profeta Daniel."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Herodes",
@@ -104217,7 +104470,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Ordenou matar meninos pequenos por temer um rival.",
           "Reinava na Judeia quando o Messias nasceu."
-        ]
+        ],
+        "book": "mateus"
       },
       {
         "name": "Gaspar",
@@ -104233,7 +104487,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Um dos viajantes que seguiu um astro até Belém.",
           "Trouxe presentes ao recém-nascido."
-        ]
+        ],
+        "book": "mateus"
       },
       {
         "name": "Melquior",
@@ -104249,7 +104504,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Um dos sábios do Oriente que se prostrou diante da criança.",
           "Viajou seguindo um brilho no céu."
-        ]
+        ],
+        "book": "mateus"
       },
       {
         "name": "Baltazar",
@@ -104265,7 +104521,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Terceiro viajante da tradição, ofereceu um presente funerário.",
           "Voltou por outro caminho para não encontrar o tirano."
-        ]
+        ],
+        "book": "mateus"
       },
       {
         "name": "Simeão",
@@ -104281,7 +104538,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Segurou o bebê no templo e disse que já podia partir em paz.",
           "Esperava a consolação de seu povo."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Ana Profetisa",
@@ -104297,7 +104555,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Viúva de oitenta e quatro anos que servia no templo.",
           "Louvou a Deus ao ver a criança."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Pedro",
@@ -104313,7 +104572,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Negou três vezes antes do canto do galo.",
           "Caminhou sobre as águas, mas afundou."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "André",
@@ -104329,7 +104589,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Apresentou o irmão ao mestre e levou um menino com pães.",
           "Foi um dos primeiros chamados."
-        ]
+        ],
+        "book": "marcos"
       },
       {
         "name": "Tiago (irmão de João)",
@@ -104345,7 +104606,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Filho do trovão que foi um dos três mais próximos.",
           "Foi o primeiro apóstolo martirizado."
-        ]
+        ],
+        "book": "marcos"
       },
       {
         "name": "João",
@@ -104361,7 +104623,8 @@ const THEME_DATABASE = {
         "phrases": [
           "O discípulo que o mestre amava, recostou-se no peito dele.",
           "Escreveu o último livro da Bíblia no exílio."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Filipe",
@@ -104377,7 +104640,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Perguntou onde comprar pão para a multidão.",
           "Trouxe um amigo debaixo da figueira."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Bartolomeu",
@@ -104393,7 +104657,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Foi visto debaixo de uma figueira antes de ser chamado.",
           "Elogiado como alguém sem falsidade."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Mateus",
@@ -104409,7 +104674,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Deixou a mesa de impostos para seguir o mestre.",
           "Escreveu um dos evangelhos."
-        ]
+        ],
+        "book": "mateus"
       },
       {
         "name": "Tomé",
@@ -104425,7 +104691,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Só acreditou ao ver as marcas.",
           "Disse: Senhor meu e Deus meu."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Tiago de Alfeu",
@@ -104441,7 +104708,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Apóstolo cujo apelido o distinguia do outro de mesmo nome.",
           "Quase nada se sabe de seus feitos."
-        ]
+        ],
+        "book": "marcos"
       },
       {
         "name": "Tadeu",
@@ -104457,7 +104725,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Apóstolo com nome parecido ao traidor.",
           "Perguntou na última ceia por que o mestre se mostraria só a eles."
-        ]
+        ],
+        "book": "marcos"
       },
       {
         "name": "Simão Zelote",
@@ -104474,7 +104743,8 @@ const THEME_DATABASE = {
           "Carregava passado de militância firme contra o domínio estrangeiro de sua época.",
           "Conviveu no mesmo grupo com alguém de postura política completamente oposta.",
           "Transformou fervor antigo em dedicação silenciosa ao novo caminho."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Judas Iscariotes",
@@ -104490,7 +104760,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Entregou o mestre com um beijo por trinta moedas de prata.",
           "Cuidava da bolsa do grupo."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Lázaro",
@@ -104506,7 +104777,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Estava há quatro dias no túmulo quando ouviu: sai para fora.",
           "Irmão de duas irmãs de Betânia."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Marta de Betânia",
@@ -104522,7 +104794,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Reclamou que a irmã não ajudava na casa.",
           "Confessou fé diante da morte do irmão."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Maria de Betânia",
@@ -104538,7 +104811,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Ungiu os pés do mestre com perfume caro.",
           "Escolheu a boa parte, sentada ouvindo."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Zaqueu",
@@ -104554,7 +104828,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Subiu numa árvore para ver o mestre passar.",
           "Prometeu devolver quatro vezes o que tinha roubado."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Bartimeu",
@@ -104570,7 +104845,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Gritou mais alto quando mandaram calar-se.",
           "Jogou o manto fora e correu para ser curado."
-        ]
+        ],
+        "book": "marcos"
       },
       {
         "name": "Nicodemos",
@@ -104586,7 +104862,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Visitou o mestre de noite para fazer perguntas.",
           "Ajudou a preparar o corpo após a crucificação."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Mulher Samaritana",
@@ -104602,7 +104879,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Encontrou um viajante cansado ao meio-dia em um poço.",
           "Deixou o cântaro para anunciar o que viu."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Jairo",
@@ -104618,7 +104896,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Chefe da sinagoga que implorou pela filha doente.",
           "Ouviu: não temas, crê somente."
-        ]
+        ],
+        "book": "marcos"
       },
       {
         "name": "Mulher do Fluxo de Sangue",
@@ -104634,7 +104913,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Tocou a borda de um manto e foi curada.",
           "Sofreu por doze anos com médicos que não ajudaram."
-        ]
+        ],
+        "book": "marcos"
       },
       {
         "name": "Filho Pródigo",
@@ -104650,7 +104930,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Gastou a herança e acabou cuidando de porcos.",
           "Foi recebido de braços abertos com um bezerro cevado."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Bom Samaritano",
@@ -104666,7 +104947,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Parou para ajudar quem foi assaltado enquanto outros passaram.",
           "Pagou a estadia do ferido."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Semeador",
@@ -104682,7 +104964,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Lançou sementes em solos diferentes.",
           "Uma parte caiu entre pedras e outra entre espinhos."
-        ]
+        ],
+        "book": "mateus"
       },
       {
         "name": "Pescadores da Rede",
@@ -104699,7 +104982,8 @@ const THEME_DATABASE = {
           "Protagonizam uma cena cotidiana usada para falar de escolha e discernimento no fim.",
           "O trabalho na margem exigia paciência para separar o que deveria ficar do que seria descartado.",
           "Uma narrativa simples do lago transformada em alerta profundo sobre o futuro."
-        ]
+        ],
+        "book": "mateus"
       },
       {
         "name": "Publicano e Fariseu",
@@ -104715,7 +104999,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Um orava com orgulho; o outro batia no peito.",
           "Só um voltou justificado para casa."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Pilatos",
@@ -104731,7 +105016,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Lavou as mãos diante da multidão.",
           "Perguntou: o que é a verdade?"
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Caifás",
@@ -104747,7 +105033,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Rasgou as vestes ao ouvir a declaração do réu.",
           "Presidiu o julgamento noturno."
-        ]
+        ],
+        "book": "mateus"
       },
       {
         "name": "Barrabás",
@@ -104763,7 +105050,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Foi solto no lugar do inocente a pedido do povo.",
           "Era um prisioneiro famoso por revolta e homicídio."
-        ]
+        ],
+        "book": "mateus"
       },
       {
         "name": "Simão Cireneu",
@@ -104779,7 +105067,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Foi obrigado a carregar a cruz de outro.",
           "Vinha do campo quando foi parado por soldados."
-        ]
+        ],
+        "book": "mateus"
       },
       {
         "name": "José de Arimateia",
@@ -104795,7 +105084,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Rico e discreto, emprestou seu túmulo novo.",
           "Pediu o corpo a um governador."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Dimas",
@@ -104811,7 +105101,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Ouviu: hoje estarás comigo no paraíso.",
           "Reconheceu a inocência do condenado ao lado."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Gestas",
@@ -104827,7 +105118,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Zombou do condenado ao seu lado em vez de pedir ajuda.",
           "Foi crucificado ao lado direito ou esquerdo do inocente."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Centurião Romano",
@@ -104843,7 +105135,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Viu os fenômenos e declarou: de fato, este era filho de Deus.",
           "Comandava a execução no monte."
-        ]
+        ],
+        "book": "marcos"
       },
       {
         "name": "Malco",
@@ -104859,7 +105152,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Teve a orelha cortada no jardim e curada logo depois.",
           "Servo do sumo sacerdote."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Herodes Antipas",
@@ -104875,7 +105169,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Mandou vestir o réu com um manto branco e zombou dele.",
           "Mandou prender e matar o precursor."
-        ]
+        ],
+        "book": "marcos"
       },
       {
         "name": "Cleopas",
@@ -104891,7 +105186,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Andou numa estrada sem reconhecer o companheiro de viagem.",
           "Disse: não ardia o nosso coração?"
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Companheiro de Emaús",
@@ -104907,7 +105203,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Caminhava ao lado do amigo sem reconhecer quem os acompanhava.",
           "Reconheceu o viajante só ao partir do pão."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Maria Madalena",
@@ -104923,7 +105220,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Foi a primeira a ver o túmulo vazio e a encontrar o ressuscitado.",
           "Confundiu-o com o jardineiro."
-        ]
+        ],
+        "book": "joao"
       },
       {
         "name": "Matias",
@@ -104939,7 +105237,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Foi escolhido por sorteio para ocupar uma vaga.",
           "Substituiu o traidor."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Ananias",
@@ -104955,7 +105254,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Reteve parte do valor da venda e mentiu aos líderes.",
           "Caiu sem vida diante dos apóstolos."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Safira",
@@ -104971,7 +105271,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Repetiu a mentira do marido poucas horas depois.",
           "Foi surpreendida quando entraram os jovens."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Tabita",
@@ -104987,7 +105288,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Fazia roupas para viúvas e foi chamada de volta à vida.",
           "Também conhecida como Dorcas."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Paulo",
@@ -105003,7 +105305,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Perseguidor que foi cegado por uma luz a caminho de uma cidade.",
           "Escreveu muitas cartas das prisões."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Barnabé",
@@ -105019,7 +105322,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Apelidado filho da consolação, vendeu um campo para ajudar.",
           "Apresentou o antigo perseguidor aos demais."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Silas",
@@ -105035,7 +105339,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Cantou na prisão à meia-noite até um terremoto abrir as portas.",
           "Viajou como parceiro missionário."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Timóteo",
@@ -105051,7 +105356,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Jovem discípulo que recebeu duas cartas de um mestre.",
           "Foi criado pela mãe e avó na fé."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Lucas",
@@ -105067,7 +105373,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Médico que escreveu um evangelho e a sequência.",
           "Viajou como companheiro de um missionário."
-        ]
+        ],
+        "book": "lucas"
       },
       {
         "name": "Marcos",
@@ -105083,7 +105390,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Segundo a tradição, escreveu o evangelho mais curto.",
           "Abandonou uma viagem missionária e depois foi reabilitado."
-        ]
+        ],
+        "book": "marcos"
       },
       {
         "name": "Estêvão",
@@ -105099,7 +105407,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Primeiro mártir, viu os céus abertos antes de morrer.",
           "Orou por quem o apedrejava."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Filipe Diácono",
@@ -105115,7 +105424,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Explicou o profeta a um viajante e o batizou no caminho.",
           "Foi levado pelo espírito de um lugar a outro."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Eunuco Etíope",
@@ -105131,7 +105441,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Lia Isaías sem entender, quando alguém se aproximou.",
           "Perguntou: o que impede que eu seja batizado?"
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Cornélio",
@@ -105147,7 +105458,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Oficial romano que recebeu uma visão e chamou um pescador.",
           "Foi o primeiro não judeu a ser acolhido na igreja."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Lídia",
@@ -105163,7 +105475,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Vendedora de tecidos caros que abriu sua casa.",
           "Foi a primeira convertida na Europa."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Priscila",
@@ -105179,7 +105492,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Fabricava tendas com o marido e ensinou um orador.",
           "Hospedou uma igreja em sua casa."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Áquila",
@@ -105195,7 +105509,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Artesão que viajou de Roma a Corinto com a esposa.",
           "Trabalhou ao lado de um missionário no mesmo ofício."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Êutico",
@@ -105211,7 +105526,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Dormiu durante um sermão longo e caiu da janela.",
           "Foi trazido de volta à vida depois de um abraço."
-        ]
+        ],
+        "book": "atos_epistolas"
       },
       {
         "name": "Herodes Agripa",
@@ -105227,7 +105543,8 @@ const THEME_DATABASE = {
         "phrases": [
           "Prendeu um apóstolo, que foi libertado por um anjo.",
           "Aceitou ser chamado de deus e sofreu consequências."
-        ]
+        ],
+        "book": "atos_epistolas"
       }
     ]
   }

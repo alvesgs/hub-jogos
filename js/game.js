@@ -1773,19 +1773,24 @@ const HubGame = {
       return;
     }
 
-    this.elements.subText.textContent = `Personalize as categorias de ${tema}`;
+    const hasBooks = typeof GameFilters.hasBooks === "function" && GameFilters.hasBooks(tema);
+    const filterMode = hasBooks ? GameFilters.getThemeFilterMode(tema) : "passages";
+    this.elements.subText.textContent = hasBooks
+      ? (filterMode === "books" ? `Escolha os livros de ${tema}` : `Escolha as passagens de ${tema}`)
+      : `Personalize as categorias de ${tema}`;
     this.hideActionButtons();
 
-    const subcategories = themeObj.subcategories || {};
     const totalActive = GameFilters.getActiveWordsCount(tema);
 
+    let modeSwitchHtml = "";
+    let testamentRowHtml = "";
     let chipsHtml = "";
-    Object.keys(subcategories).forEach(subKey => {
-      const sub = subcategories[subKey];
+
+    const buildSubChip = (subKey) => {
+      const sub = (themeObj.subcategories || {})[subKey];
       const isActive = GameFilters.isSubActive(tema, subKey);
       const subItemsCount = themeObj.items.filter(it => it.sub === subKey).length;
-
-      chipsHtml += `
+      return `
         <label class="filter-chip ${isActive ? 'active' : ''}">
           <input type="checkbox" data-filter-theme="${tema}" data-filter-sub="${subKey}" ${isActive ? 'checked' : ''}>
           <span class="chip-badge">${sub.icon || "🎯"}</span>
@@ -1795,11 +1800,71 @@ const HubGame = {
           </div>
         </label>
       `;
-    });
+    };
+
+    const buildBookChip = (bookKey) => {
+      const book = (themeObj.books || {})[bookKey];
+      const isActive = GameFilters.isBookActive(tema, bookKey);
+      const bookItemsCount = themeObj.items.filter(it => it.book === bookKey).length;
+      return `
+        <label class="filter-chip ${isActive ? 'active' : ''}">
+          <input type="checkbox" data-filter-book-theme="${tema}" data-filter-book="${bookKey}" ${isActive ? 'checked' : ''}>
+          <span class="chip-badge">${book.icon || "📕"}</span>
+          <div class="chip-info">
+            <b>${book.label} <small>(${bookItemsCount})</small></b>
+            <small>${book.desc}</small>
+          </div>
+        </label>
+      `;
+    };
+
+    if (hasBooks) {
+      const atAllOn = GameFilters.isTestamentAllActive(tema, "AT");
+      const ntAllOn = GameFilters.isTestamentAllActive(tema, "NT");
+
+      modeSwitchHtml = `
+        <div class="filter-mode-switch" role="tablist" aria-label="Modo de filtro">
+          <button type="button" class="${filterMode === 'passages' ? 'on' : ''}" data-action="filter-mode-switch" data-mode="passages">📖 Por Passagens</button>
+          <button type="button" class="${filterMode === 'books' ? 'on' : ''}" data-action="filter-mode-switch" data-mode="books">📚 Por Livros</button>
+        </div>
+      `;
+
+      testamentRowHtml = `
+        <div class="filter-testament-row">
+          <button type="button" class="${atAllOn ? 'on' : ''}" data-action="filter-toggle-testament" data-testament="AT">📜 Velho Testamento</button>
+          <button type="button" class="${ntAllOn ? 'on' : ''}" data-action="filter-toggle-testament" data-testament="NT">✝️ Novo Testamento</button>
+        </div>
+      `;
+
+      const map = filterMode === "books" ? (themeObj.books || {}) : (themeObj.subcategories || {});
+      const atKeys = Object.keys(map).filter(k => map[k] && map[k].testament === "AT");
+      const ntKeys = Object.keys(map).filter(k => map[k] && map[k].testament === "NT");
+      const builder = filterMode === "books" ? buildBookChip : buildSubChip;
+
+      if (atKeys.length) {
+        chipsHtml += `<div class="filter-group-heading">📜 Velho Testamento</div>`;
+        chipsHtml += atKeys.map(builder).join("");
+      }
+      if (ntKeys.length) {
+        chipsHtml += `<div class="filter-group-heading">✝️ Novo Testamento</div>`;
+        chipsHtml += ntKeys.map(builder).join("");
+      }
+    } else {
+      const subcategories = themeObj.subcategories || {};
+      chipsHtml = Object.keys(subcategories).map(buildSubChip).join("");
+    }
+
+    const subtitle = hasBooks
+      ? (filterMode === "books"
+          ? "Marque os livros bíblicos ou alterne Velho/Novo Testamento:"
+          : "Marque as passagens ou alterne Velho/Novo Testamento:")
+      : "Escolha quais grupos você deseja no sorteio:";
 
     const html = `
       <div class="who" style="margin-bottom: 6px">${themeObj.icon || "🎯"} Filtro: ${tema}</div>
-      <p style="margin-bottom: 10px; font-size: 0.9rem;">Escolha quais grupos você deseja no sorteio:</p>
+      <p style="margin-bottom: 10px; font-size: 0.9rem;">${subtitle}</p>
+      ${modeSwitchHtml}
+      ${testamentRowHtml}
 
       <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px;">
         <button class="sec" data-action="filter-all-theme">✓ Marcar Todas</button>
@@ -1829,14 +1894,30 @@ const HubGame = {
     if (!card) return;
     const totalActive = GameFilters.getActiveWordsCount(tema);
 
-    const inputs = card.querySelectorAll('input[data-filter-theme][data-filter-sub]');
-    inputs.forEach(inp => {
+    const subInputs = card.querySelectorAll('input[data-filter-theme][data-filter-sub]');
+    subInputs.forEach(inp => {
       const subKey = inp.getAttribute("data-filter-sub");
       const active = GameFilters.isSubActive(tema, subKey);
       inp.checked = active;
       const chip = inp.closest(".filter-chip");
       if (chip) chip.classList.toggle("active", active);
     });
+
+    const bookInputs = card.querySelectorAll('input[data-filter-book-theme][data-filter-book]');
+    bookInputs.forEach(inp => {
+      const bookKey = inp.getAttribute("data-filter-book");
+      const active = GameFilters.isBookActive(tema, bookKey);
+      inp.checked = active;
+      const chip = inp.closest(".filter-chip");
+      if (chip) chip.classList.toggle("active", active);
+    });
+
+    if (typeof GameFilters.hasBooks === "function" && GameFilters.hasBooks(tema)) {
+      const atBtn = card.querySelector('[data-action="filter-toggle-testament"][data-testament="AT"]');
+      const ntBtn = card.querySelector('[data-action="filter-toggle-testament"][data-testament="NT"]');
+      if (atBtn) atBtn.classList.toggle("on", GameFilters.isTestamentAllActive(tema, "AT"));
+      if (ntBtn) ntBtn.classList.toggle("on", GameFilters.isTestamentAllActive(tema, "NT"));
+    }
 
     const badge = card.querySelector(".filter-count-badge");
     if (badge) {
@@ -3022,6 +3103,20 @@ const HubGame = {
           this.showScreen("modo_offline");
           break;
 
+        case "filter-mode-switch": {
+          const mode = target.getAttribute("data-mode");
+          GameFilters.setThemeFilterMode(this.filtroTemaAtual, mode);
+          this.renderFiltroTema();
+          break;
+        }
+
+        case "filter-toggle-testament": {
+          const testament = target.getAttribute("data-testament");
+          GameFilters.toggleTestament(this.filtroTemaAtual, testament);
+          this.syncFiltroTemaUI(this.filtroTemaAtual);
+          break;
+        }
+
         case "filter-all-theme":
           GameFilters.selectAll(this.filtroTemaAtual);
           this.syncFiltroTemaUI(this.filtroTemaAtual);
@@ -3112,6 +3207,11 @@ const HubGame = {
         const t = e.target.getAttribute("data-filter-theme");
         const s = e.target.getAttribute("data-filter-sub");
         GameFilters.toggleFilter(t, s);
+        this.syncFiltroTemaUI(t);
+      } else if (e.target.matches("[data-filter-book-theme][data-filter-book]")) {
+        const t = e.target.getAttribute("data-filter-book-theme");
+        const b = e.target.getAttribute("data-filter-book");
+        GameFilters.toggleBookFilter(t, b);
         this.syncFiltroTemaUI(t);
       } else if (e.target.matches("[data-misto-theme]")) {
         const t = e.target.getAttribute("data-misto-theme");

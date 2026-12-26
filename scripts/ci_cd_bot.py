@@ -897,6 +897,66 @@ if (typeof HubGame.showAlert !== "function" || typeof HubGame.showConfirm !== "f
   errors.push("HubGame não expõe showAlert/showConfirm/closeModal");
 }
 
+// 16) Teste funcional: Personagens Bíblicos (Velho/Novo Testamento + modo Por Livros)
+{
+  const bib = DB["Personagens Bíblicos"];
+  if (!bib || !bib.books) {
+    errors.push("Personagens Bíblicos não possui objeto books");
+  } else {
+    const bookKeys = Object.keys(bib.books);
+    if (bookKeys.length < 15) {
+      errors.push(`Esperados >= 15 livros bíblicos, encontrados ${bookKeys.length}`);
+    }
+    for (const [sk, sv] of Object.entries(bib.subcategories)) {
+      if (sv.testament !== "AT" && sv.testament !== "NT") {
+        errors.push(`Subcategoria bíblica sem testament AT/NT: ${sk}`);
+      }
+    }
+    for (const it of bib.items) {
+      if (!it.book || !bib.books[it.book]) {
+        errors.push(`Personagem bíblico sem livro válido: ${it.name} (${it.book})`);
+      }
+    }
+
+    // Modo Por Livros: apenas Gênesis -> 35 palavras
+    GameFilters.setThemeFilterMode("Personagens Bíblicos", "books");
+    GameFilters.clearAll("Personagens Bíblicos");
+    GameFilters.toggleBookFilter("Personagens Bíblicos", "genesis");
+    const genesisWords = GameFilters.getWordsForTheme("Personagens Bíblicos");
+    if (genesisWords.length !== 35) {
+      errors.push(`Filtro por livro 'genesis' esperava 35 palavras, obteve ${genesisWords.length}`);
+    }
+
+    // Toggle Velho Testamento (AT) e Novo Testamento (NT)
+    GameFilters.selectAll("Personagens Bíblicos");
+    GameFilters.toggleTestament("Personagens Bíblicos", "AT");
+    const onlyNtCount = GameFilters.getWordsForTheme("Personagens Bíblicos").length;
+    if (onlyNtCount !== 71) {
+      errors.push(`Desativar AT em Personagens Bíblicos esperava 71 palavras do NT, obteve ${onlyNtCount}`);
+    }
+    GameFilters.toggleTestament("Personagens Bíblicos", "AT");
+    const allAgainCount = GameFilters.getWordsForTheme("Personagens Bíblicos").length;
+    if (allAgainCount !== 189) {
+      errors.push(`Reativar AT em Personagens Bíblicos esperava 189 palavras, obteve ${allAgainCount}`);
+    }
+
+    // UI renderiza botões Por Passagens / Por Livros e Testamentos
+    HubGame.filtroTemaAtual = "Personagens Bíblicos";
+    HubGame.showScreen("filtro_tema");
+    if (!elCache.card.innerHTML.includes("Por Livros") || !elCache.card.innerHTML.includes("Velho Testamento") || !elCache.card.innerHTML.includes("Novo Testamento")) {
+      errors.push("renderFiltroTema() de Personagens Bíblicos não exibiu botões de Livros e Testamentos");
+    }
+
+    // Voltar para passagens + clearAll + sair restaura todas
+    GameFilters.setThemeFilterMode("Personagens Bíblicos", "passages");
+    GameFilters.clearAll("Personagens Bíblicos");
+    HubGame.showScreen("temas");
+    if (GameFilters.getActiveWordsCount("Personagens Bíblicos") !== 189) {
+      errors.push("Sair de filtro_tema bíblico vazio não restaurou os 189 personagens");
+    }
+  }
+}
+
 if (errors.length) {
   console.error(JSON.stringify(errors, null, 2));
   process.exit(1);

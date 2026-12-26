@@ -6,7 +6,7 @@
  * - Ignora requisições externas (Supabase, PeerJS, fontes) para não interferir no modo Online.
  */
 
-const CACHE_NAME = "hub-jogos-pwa-v5";
+const CACHE_NAME = "hub-jogos-pwa-v6";
 
 const CORE_ASSETS = [
   "./",

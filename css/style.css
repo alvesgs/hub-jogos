@@ -813,12 +813,61 @@ button.btn-copy-pin.copied {
 
 
 /* Filtros de Categorias */
+.filter-mode-switch,
+.filter-testament-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.filter-mode-switch button,
+.filter-testament-row button {
+  margin: 0;
+  padding: 9px 8px;
+  font-size: 0.84rem;
+  line-height: 1.2;
+  background: #fff;
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.filter-mode-switch button.on {
+  background: var(--accent);
+  color: #fff;
+}
+
+.filter-testament-row button.on {
+  background: var(--y);
+  color: var(--ink);
+}
+
+.filter-group-heading {
+  background: #ece8ff;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  padding: 5px 10px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  text-align: left;
+  color: var(--ink);
+  margin-top: 4px;
+}
+
+.filter-group-heading:first-child {
+  margin-top: 0;
+}
+
 .filter-options-box {
   display: flex;
   flex-direction: column;
   gap: 8px;
   margin-bottom: 12px;
-  max-height: clamp(260px, 48vh, 360px);
+  max-height: clamp(240px, 44vh, 340px);
   overflow-y: auto;
   padding-right: 6px;
   -webkit-overflow-scrolling: touch;
