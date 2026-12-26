@@ -175,7 +175,7 @@ const HubGame = {
   saveSessionState() {
     try {
       if (this.gameEnvironment !== "offline") return;
-      const restorable = ["modo_offline", "jogadores", "temas", "filtro_tema", "jogo"];
+      const restorable = ["modo_offline", "jogadores", "temas", "filtro_tema", "filtro_misto", "jogo"];
       if (!restorable.includes(this.currentScreen) && !this.lastInterruptedRound) {
         localStorage.removeItem(this.sessionStorageKey);
         return;
@@ -255,7 +255,7 @@ const HubGame = {
       this.respostasPergunta = data.respostasPergunta || {};
       this.lastInterruptedRound = data.lastInterruptedRound || null;
 
-      const validScreens = ["modo_offline", "jogadores", "temas", "filtro_tema", "jogo"];
+      const validScreens = ["modo_offline", "jogadores", "temas", "filtro_tema", "filtro_misto", "jogo"];
       if (!validScreens.includes(data.currentScreen)) {
         return false;
       }
@@ -401,6 +401,9 @@ const HubGame = {
     if (this.currentScreen === "filtro_tema" && screenName !== "filtro_tema" && typeof GameFilters !== "undefined" && typeof GameFilters.ensureAtLeastOne === "function") {
       GameFilters.ensureAtLeastOne(this.filtroTemaAtual);
     }
+    if (this.currentScreen === "filtro_misto" && screenName !== "filtro_misto" && typeof GameFilters !== "undefined" && typeof GameFilters.ensureAtLeastOneMisto === "function") {
+      GameFilters.ensureAtLeastOneMisto();
+    }
     if (!skipHistory && this.currentScreen && this.currentScreen !== screenName) {
       this.historyStack.push(this.currentScreen);
     }
@@ -449,6 +452,9 @@ const HubGame = {
       case "filtro_tema":
       case "filtro_herois":
         this.renderFiltroTema();
+        break;
+      case "filtro_misto":
+        this.renderFiltroMisto();
         break;
       case "jogo":
         this.renderJogo();
@@ -1010,15 +1016,18 @@ const HubGame = {
     const players = this.getPlayers();
 
     let html = `
-      <div class="who" style="margin-bottom: 10px">Quem vai jogar? (${players.length})</div>
+      <div class="who" style="margin-bottom: 4px">Quem vai jogar? (${players.length})</div>
+      <p class="players-reorder-hint">Segure <b>⋮⋮</b> e arraste para mudar a ordem</p>
       <div class="players-list-scroll">
     `;
 
     players.forEach((p, idx) => {
+      const safeName = this.escapeHtml(p);
       html += `
-        <div class="player-input-row">
-          <input class="nm" maxlength="20" placeholder="Jogador ${idx + 1}" value="${p}" data-index="${idx}">
-          <button class="sec btn-remove" data-action="rem-player" data-index="${idx}">✕</button>
+        <div class="player-input-row" data-player-row="${idx}">
+          <button type="button" class="btn-drag-handle" aria-label="Segure e arraste para reordenar ${safeName || `Jogador ${idx + 1}`}" title="Segure e arraste para reordenar">⋮⋮</button>
+          <input class="nm" maxlength="20" placeholder="Jogador ${idx + 1}" value="${safeName}" data-index="${idx}">
+          <button class="sec btn-remove" data-action="rem-player" data-index="${idx}" aria-label="Remover jogador">✕</button>
         </div>
       `;
     });
@@ -1109,6 +1118,127 @@ const HubGame = {
     this.elements.card.style.background = "";
   },
 
+  syncPlayerRowIndices() {
+    const card = this.elements.card;
+    if (!card || typeof card.querySelectorAll !== "function") return;
+    const rows = card.querySelectorAll(".players-list-scroll .player-input-row");
+    rows.forEach((row, idx) => {
+      row.setAttribute("data-player-row", String(idx));
+      const inp = row.querySelector("input.nm");
+      if (inp) {
+        inp.setAttribute("data-index", String(idx));
+        inp.setAttribute("placeholder", `Jogador ${idx + 1}`);
+      }
+      const remBtn = row.querySelector(".btn-remove");
+      if (remBtn) {
+        remBtn.setAttribute("data-index", String(idx));
+      }
+    });
+  },
+
+  bindPlayerDragEvents() {
+    if (this._playerDragBound || !this.elements.card || typeof window === "undefined" || typeof window.addEventListener !== "function") return;
+    this._playerDragBound = true;
+
+    let dragState = null;
+
+    const finishDrag = (e) => {
+      if (!dragState) return;
+      if (e && typeof e.pointerId === "number" && e.pointerId !== dragState.pointerId) return;
+
+      const { row, list, handle, pointerId } = dragState;
+      row.classList.remove("is-dragging");
+      list.classList.remove("is-reordering");
+      if (handle && typeof handle.releasePointerCapture === "function") {
+        try { handle.releasePointerCapture(pointerId); } catch (err) {}
+      }
+      dragState = null;
+
+      this.syncPlayerRowIndices();
+      this.readPlayerInputs();
+    };
+
+    this.elements.card.addEventListener("pointerdown", (e) => {
+      const handle = e.target && e.target.closest ? e.target.closest(".btn-drag-handle") : null;
+      if (!handle) return;
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+
+      const row = handle.closest(".player-input-row");
+      const list = row ? row.closest(".players-list-scroll") : null;
+      if (!row || !list) return;
+
+      e.preventDefault();
+      if (document.activeElement && document.activeElement.classList && document.activeElement.classList.contains("nm")) {
+        document.activeElement.blur();
+      }
+      if (typeof handle.setPointerCapture === "function") {
+        try { handle.setPointerCapture(e.pointerId); } catch (err) {}
+      }
+
+      row.classList.add("is-dragging");
+      list.classList.add("is-reordering");
+      dragState = { pointerId: e.pointerId, handle, row, list };
+    });
+
+    window.addEventListener("pointermove", (e) => {
+      if (!dragState || e.pointerId !== dragState.pointerId) return;
+      if (e.cancelable) e.preventDefault();
+
+      const { row, list } = dragState;
+      const listRect = list.getBoundingClientRect();
+      const edge = 30;
+      if (e.clientY < listRect.top + edge) {
+        list.scrollTop -= 8;
+      } else if (e.clientY > listRect.bottom - edge) {
+        list.scrollTop += 8;
+      }
+
+      const siblings = Array.from(list.querySelectorAll(".player-input-row")).filter(el => el !== row);
+      let insertBeforeEl = null;
+      for (let i = 0; i < siblings.length; i++) {
+        const rect = siblings[i].getBoundingClientRect();
+        if (e.clientY < rect.top + rect.height / 2) {
+          insertBeforeEl = siblings[i];
+          break;
+        }
+      }
+
+      if (insertBeforeEl) {
+        if (row.nextElementSibling !== insertBeforeEl) {
+          list.insertBefore(row, insertBeforeEl);
+        }
+      } else if (list.lastElementChild !== row) {
+        list.appendChild(row);
+      }
+    }, { passive: false });
+
+    window.addEventListener("pointerup", finishDrag);
+    window.addEventListener("pointercancel", finishDrag);
+
+    // Suporte por teclado (Setas Cima/Baixo na alça ⋮⋮) para acessibilidade
+    this.elements.card.addEventListener("keydown", (e) => {
+      const handle = e.target && e.target.closest ? e.target.closest(".btn-drag-handle") : null;
+      if (!handle || (e.key !== "ArrowUp" && e.key !== "ArrowDown")) return;
+
+      const row = handle.closest(".player-input-row");
+      const list = row ? row.closest(".players-list-scroll") : null;
+      if (!row || !list) return;
+
+      e.preventDefault();
+      if (e.key === "ArrowUp" && row.previousElementSibling) {
+        list.insertBefore(row, row.previousElementSibling);
+      } else if (e.key === "ArrowDown" && row.nextElementSibling) {
+        list.insertBefore(row.nextElementSibling, row);
+      } else {
+        return;
+      }
+
+      this.syncPlayerRowIndices();
+      this.readPlayerInputs();
+      handle.focus();
+    });
+  },
+
   readPlayerInputs() {
     const inputs = document.querySelectorAll(".nm");
     const updated = [];
@@ -1144,13 +1274,20 @@ const HubGame = {
       `;
     });
 
+    const totalThemes = Object.keys(THEME_DATABASE).length;
+    const activeMistoThemes = GameFilters.getActiveMistoThemesCount();
+    const mistoSubtitle = activeMistoThemes === totalThemes
+      ? "Todos os temas ativos"
+      : `${activeMistoThemes} de ${totalThemes} temas`;
+
     html += `
       <div class="theme-btn-wrapper">
         <button class="tema" data-action="select-tema" data-tema="Misto" style="border-left: 8px solid var(--ink); background: var(--ink); color: #fff;">
           <span class="theme-icon">🎲</span>
           <span class="theme-name">Misto</span>
-          <small style="font-size: 0.72rem; opacity: 0.8; font-weight: 700;">Todos os temas ativos</small>
+          <small style="font-size: 0.72rem; opacity: 0.85; font-weight: 700;">${mistoSubtitle}</small>
         </button>
+        <button class="btn-filter-shortcut" data-action="open-misto-filter" title="Escolher quais temas entram no Misto">⚙️ Filtro</button>
       </div>
     `;
 
@@ -1167,6 +1304,90 @@ const HubGame = {
 
     this.elements.card.innerHTML = html;
     this.elements.card.style.background = "";
+  },
+
+  // ================= FILTRO DO MODO MISTO ================= //
+  renderFiltroMisto() {
+    this.elements.subText.textContent = "Escolha quais temas entram no modo Misto";
+    this.hideActionButtons();
+
+    const themes = Object.keys(THEME_DATABASE);
+    const activeThemesCount = GameFilters.getActiveMistoThemesCount();
+    const totalWords = GameFilters.getActiveWordsCount("Misto");
+
+    let chipsHtml = "";
+    themes.forEach(tName => {
+      const themeObj = THEME_DATABASE[tName];
+      const isActive = GameFilters.isMistoThemeActive(tName);
+      const activeWords = GameFilters.getActiveWordsCount(tName);
+
+      chipsHtml += `
+        <label class="filter-chip ${isActive ? 'active' : ''}">
+          <input type="checkbox" data-misto-theme="${tName}" ${isActive ? 'checked' : ''}>
+          <span class="chip-badge">${themeObj.icon || "🎯"}</span>
+          <div class="chip-info">
+            <b>${tName}</b>
+            <small>${activeWords} palavras ativas</small>
+          </div>
+        </label>
+      `;
+    });
+
+    const html = `
+      <div class="who" style="margin-bottom: 6px">🎲 Filtro: Misto</div>
+      <p style="margin-bottom: 10px; font-size: 0.9rem;">Marque os temas que entram no sorteio e desmarque os que ficam de fora:</p>
+
+      <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px;">
+        <button class="sec" data-action="misto-filter-all">✓ Marcar Todos</button>
+        <button class="sec" data-action="misto-filter-clear">✕ Limpar</button>
+      </div>
+
+      <div class="filter-options-box">
+        ${chipsHtml}
+      </div>
+
+      <div class="filter-count-badge" id="misto-filter-count-badge">
+        ${activeThemesCount > 0 && totalWords > 0
+          ? `🎲 <b>${activeThemesCount}</b> tema${activeThemesCount === 1 ? '' : 's'} | <b>${totalWords}</b> palavras ativas`
+          : `⚠️ Selecione ao menos 1 tema para jogar`}
+      </div>
+
+      <div class="grid" style="grid-template-columns: 1fr; gap: 8px; margin-top: 12px">
+        <button class="btn-confirm" data-action="misto-filter-play" ${activeThemesCount === 0 || totalWords === 0 ? 'disabled' : ''}>Jogar Misto →</button>
+      </div>
+    `;
+
+    this.elements.card.innerHTML = html;
+    this.elements.card.style.background = "";
+  },
+
+  // Atualiza checkboxes, destaque e contador do Misto in-place sem resetar o scroll
+  syncFiltroMistoUI() {
+    const card = this.elements.card;
+    if (!card) return;
+    const activeThemesCount = GameFilters.getActiveMistoThemesCount();
+    const totalWords = GameFilters.getActiveWordsCount("Misto");
+
+    const inputs = card.querySelectorAll('input[data-misto-theme]');
+    inputs.forEach(inp => {
+      const tName = inp.getAttribute("data-misto-theme");
+      const active = GameFilters.isMistoThemeActive(tName);
+      inp.checked = active;
+      const chip = inp.closest(".filter-chip");
+      if (chip) chip.classList.toggle("active", active);
+    });
+
+    const badge = card.querySelector("#misto-filter-count-badge");
+    if (badge) {
+      badge.innerHTML = activeThemesCount > 0 && totalWords > 0
+        ? `🎲 <b>${activeThemesCount}</b> tema${activeThemesCount === 1 ? '' : 's'} | <b>${totalWords}</b> palavras ativas`
+        : `⚠️ Selecione ao menos 1 tema para jogar`;
+    }
+
+    const playBtn = card.querySelector('[data-action="misto-filter-play"]');
+    if (playBtn) {
+      playBtn.disabled = activeThemesCount === 0 || totalWords === 0;
+    }
   },
 
   // ================= FILTRO DE QUALQUER TEMA ================= //
@@ -1278,7 +1499,19 @@ const HubGame = {
 
   getPoolSeguro(tema, minNeeded) {
     let pool = GameFilters.getWordsForTheme(tema).slice();
-    if (pool.length < minNeeded && tema !== "Misto" && THEME_DATABASE[tema]) {
+    if (pool.length < minNeeded && tema === "Misto") {
+      const set = new Set(pool);
+      GameFilters.getActiveMistoThemes().forEach(t => {
+        if (THEME_DATABASE[t]) {
+          THEME_DATABASE[t].items.forEach(it => {
+            if (!set.has(it.name)) {
+              pool.push(it.name);
+              set.add(it.name);
+            }
+          });
+        }
+      });
+    } else if (pool.length < minNeeded && tema !== "Misto" && THEME_DATABASE[tema]) {
       const set = new Set(pool);
       THEME_DATABASE[tema].items.forEach(it => {
         if (!set.has(it.name)) {
@@ -1305,10 +1538,11 @@ const HubGame = {
     const totPool = GameFilters.getWordsForTheme(tema);
     const validSet = new Set(totPool);
     let lista = GameFilters.getPairsForTheme(tema);
+    const activeMistoSet = tema === "Misto" ? new Set(GameFilters.getActiveMistoThemes()) : null;
 
     if (!lista.length) {
       const rawPairs = tema === "Misto"
-        ? Object.keys(PARES).reduce((acc, k) => acc.concat(PARES[k] || []), [])
+        ? Object.keys(PARES).filter(k => activeMistoSet.has(k)).reduce((acc, k) => acc.concat(PARES[k] || []), [])
         : (PARES[tema] || []);
       // Tenta pares onde ao menos uma palavra pertence ao filtro ativo
       lista = rawPairs.filter(p => {
@@ -1325,8 +1559,12 @@ const HubGame = {
 
     if (!lista.length) {
       lista = tema === "Misto"
-        ? Object.keys(PARES).reduce((acc, k) => acc.concat(PARES[k] || []), [])
+        ? Object.keys(PARES).filter(k => activeMistoSet.has(k)).reduce((acc, k) => acc.concat(PARES[k] || []), [])
         : (PARES[tema] || []);
+    }
+
+    if (!lista.length) {
+      lista = Object.keys(PARES).reduce((acc, k) => acc.concat(PARES[k] || []), []);
     }
 
     let livres = lista.filter(p => this.usadosP.indexOf(p) < 0);
@@ -2313,6 +2551,26 @@ const HubGame = {
           this.showScreen("filtro_tema");
           break;
 
+        case "open-misto-filter":
+          this.showScreen("filtro_misto");
+          break;
+
+        case "misto-filter-all":
+          GameFilters.selectAllMisto();
+          this.syncFiltroMistoUI();
+          break;
+
+        case "misto-filter-clear":
+          GameFilters.clearAllMisto();
+          this.syncFiltroMistoUI();
+          break;
+
+        case "misto-filter-play":
+          if (GameFilters.getActiveMistoThemesCount() > 0 && GameFilters.getActiveWordsCount("Misto") > 0) {
+            this.iniciarPartida("Misto");
+          }
+          break;
+
         case "open-hero-filter":
           this.filtroTemaAtual = "Super-herói";
           this.showScreen("filtro_tema");
@@ -2417,12 +2675,18 @@ const HubGame = {
         const s = e.target.getAttribute("data-filter-sub");
         GameFilters.toggleFilter(t, s);
         this.syncFiltroTemaUI(t);
+      } else if (e.target.matches("[data-misto-theme]")) {
+        const t = e.target.getAttribute("data-misto-theme");
+        GameFilters.toggleMistoTheme(t);
+        this.syncFiltroMistoUI();
       } else if (e.target.matches("[data-universe]")) {
         const uni = e.target.getAttribute("data-universe");
         GameFilters.toggleFilter("Super-herói", uni);
         this.syncFiltroTemaUI("Super-herói");
       }
     });
+
+    this.bindPlayerDragEvents();
   }
 };
 

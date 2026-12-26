@@ -7,6 +7,8 @@
 const GameFilters = {
   // Estado dos filtros: { [themeName]: { [subKey]: boolean } }
   filtersState: {},
+  // Estado do filtro do modo Misto: { [themeName]: boolean }
+  mistoState: {},
 
   init() {
     if (typeof THEME_DATABASE === "undefined") {
@@ -14,9 +16,10 @@ const GameFilters = {
       return;
     }
 
-    // 1. Inicializa todas as subcategorias de todos os temas como true por padrão
+    // 1. Inicializa todas as subcategorias de todos os temas e o Misto como true por padrão
     Object.keys(THEME_DATABASE).forEach(themeName => {
       this.filtersState[themeName] = {};
+      this.mistoState[themeName] = true;
       const themeObj = THEME_DATABASE[themeName];
       const subs = themeObj ? themeObj.subcategories : null;
       if (subs) {
@@ -49,6 +52,24 @@ const GameFilters = {
     } catch (e) {
       console.warn("Não foi possível carregar os filtros salvos:", e);
     }
+
+    // 3. Carrega filtro de temas do modo Misto
+    try {
+      const savedMisto = localStorage.getItem("hub_game_misto_filters");
+      if (savedMisto) {
+        const parsedMisto = JSON.parse(savedMisto);
+        Object.keys(parsedMisto).forEach(tName => {
+          if (this.mistoState.hasOwnProperty(tName)) {
+            this.mistoState[tName] = Boolean(parsedMisto[tName]);
+          }
+        });
+        if (!Object.values(this.mistoState).some(Boolean)) {
+          this.selectAllMisto();
+        }
+      }
+    } catch (e) {
+      console.warn("Não foi possível carregar os filtros do Misto:", e);
+    }
   },
 
   save() {
@@ -57,6 +78,61 @@ const GameFilters = {
     } catch (e) {
       console.warn("Não foi possível salvar os filtros:", e);
     }
+  },
+
+  saveMisto() {
+    try {
+      localStorage.setItem("hub_game_misto_filters", JSON.stringify(this.mistoState));
+    } catch (e) {
+      console.warn("Não foi possível salvar os filtros do Misto:", e);
+    }
+  },
+
+  isMistoThemeActive(themeName) {
+    if (this.mistoState && this.mistoState.hasOwnProperty(themeName)) {
+      return this.mistoState[themeName];
+    }
+    return true;
+  },
+
+  toggleMistoTheme(themeName) {
+    if (!this.mistoState || !this.mistoState.hasOwnProperty(themeName)) {
+      return false;
+    }
+    this.mistoState[themeName] = !this.mistoState[themeName];
+    const activeCount = Object.values(this.mistoState).filter(Boolean).length;
+    if (activeCount > 0) {
+      this.saveMisto();
+    }
+    return true;
+  },
+
+  clearAllMisto() {
+    Object.keys(this.mistoState).forEach(tName => {
+      this.mistoState[tName] = false;
+    });
+  },
+
+  selectAllMisto() {
+    Object.keys(this.mistoState).forEach(tName => {
+      this.mistoState[tName] = true;
+    });
+    this.saveMisto();
+  },
+
+  ensureAtLeastOneMisto() {
+    if (!Object.values(this.mistoState).some(Boolean)) {
+      this.selectAllMisto();
+    }
+  },
+
+  getActiveMistoThemes() {
+    if (typeof THEME_DATABASE === "undefined") return [];
+    return Object.keys(THEME_DATABASE).filter(tName => this.isMistoThemeActive(tName));
+  },
+
+  getActiveMistoThemesCount() {
+    return this.getActiveMistoThemes().length;
   },
 
   // Alterna o status de uma subcategoria (só persiste no localStorage quando >= 1 ativa)
@@ -116,7 +192,9 @@ const GameFilters = {
     if (themeName === "Misto") {
       let mixedPool = [];
       Object.keys(THEME_DATABASE).forEach(tName => {
-        mixedPool = mixedPool.concat(this.getWordsForTheme(tName));
+        if (this.isMistoThemeActive(tName)) {
+          mixedPool = mixedPool.concat(this.getWordsForTheme(tName));
+        }
       });
       return mixedPool;
     }
@@ -138,7 +216,9 @@ const GameFilters = {
     if (themeName === "Misto") {
       let allPairs = [];
       Object.keys(PARES).forEach(t => {
-        allPairs = allPairs.concat(PARES[t]);
+        if (this.isMistoThemeActive(t)) {
+          allPairs = allPairs.concat(PARES[t]);
+        }
       });
       return allPairs.filter(pair => {
         const parts = pair.split("|");

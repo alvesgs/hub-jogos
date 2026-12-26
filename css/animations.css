@@ -5,11 +5,11 @@
  */
 
 /* Feedback tátil imediato em botões */
-button:not(.brand-home-btn) {
+button:not(.brand-home-btn):not(.btn-drag-handle) {
   transition: transform 0.05s ease, background-color 0.1s ease !important;
 }
 
-button:not(.brand-home-btn):active {
+button:not(.brand-home-btn):not(.btn-drag-handle):active {
   transform: translate(2px, 2px) !important;
   box-shadow: 1px 1px 0 var(--ink) !important;
 }

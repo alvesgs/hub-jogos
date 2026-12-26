@@ -508,6 +508,71 @@ if (!removedBox || HubGame.lastInterruptedRound !== null) {
 }
 HubGame.clearSessionState();
 
+// 11) Teste funcional: filtro do Misto exclui temas desmarcados, preserva scroll in-place e restaura ao sair vazio
+GameFilters.selectAllMisto();
+const totalMistoBefore = GameFilters.getActiveWordsCount("Misto");
+const excludedTheme = themeNames[0];
+const excludedWords = new Set(DB[excludedTheme].items.map((it) => it.name));
+HubGame.showScreen("filtro_misto");
+const mistoInitialHtml = elCache.card.innerHTML;
+let renderMistoCalls = 0;
+const origRenderMisto = HubGame.renderFiltroMisto.bind(HubGame);
+HubGame.renderFiltroMisto = function(...args) {
+  renderMistoCalls++;
+  return origRenderMisto(...args);
+};
+const fakeMistoTarget = {
+  checked: false,
+  matches: (sel) => sel === "[data-misto-theme]",
+  getAttribute: (attr) => (attr === "data-misto-theme" ? excludedTheme : null),
+  closest: () => fakeChip,
+};
+changeListeners.forEach((fn) => fn({ target: fakeMistoTarget }));
+HubGame.renderFiltroMisto = origRenderMisto;
+if (renderMistoCalls > 0 || elCache.card.innerHTML !== mistoInitialHtml) {
+  errors.push("Mudar checkbox no filtro do Misto recriou card.innerHTML (causa reset de scroll)");
+}
+if (GameFilters.isMistoThemeActive(excludedTheme)) {
+  errors.push(`toggleMistoTheme não desativou ${excludedTheme}`);
+}
+const mistoAfterExclude = GameFilters.getWordsForTheme("Misto");
+if (mistoAfterExclude.length >= totalMistoBefore) {
+  errors.push("getWordsForTheme('Misto') não diminuiu após desmarcar um tema");
+}
+const onlyExcludedWords = DB[excludedTheme].items
+  .map((it) => it.name)
+  .filter((name) => !themeNames.slice(1).some((t) => DB[t].items.some((x) => x.name === name)));
+if (onlyExcludedWords.some((w) => mistoAfterExclude.includes(w))) {
+  errors.push(`getWordsForTheme('Misto') ainda incluiu palavras exclusivas de ${excludedTheme}`);
+}
+GameFilters.clearAllMisto();
+if (GameFilters.getActiveMistoThemesCount() !== 0) {
+  errors.push("clearAllMisto não zerou os temas selecionados");
+}
+HubGame.showScreen("temas");
+if (GameFilters.getActiveMistoThemesCount() !== themeNames.length) {
+  errors.push("Sair de filtro_misto com 0 temas marcados não restaurou todos os temas");
+}
+
+// 12) Teste funcional: tela de jogadores renderiza alça de arrastar (btn-drag-handle) e persiste reordenação
+HubGame.modo = "impostor";
+HubGame.showScreen("jogadores");
+if (!elCache.card.innerHTML.includes("btn-drag-handle")) {
+  errors.push("renderJogadores() não renderizou a alça de arrastar (btn-drag-handle)");
+}
+const origQsa = documentMock.querySelectorAll;
+documentMock.querySelectorAll = (sel) => {
+  if (sel === ".nm") {
+    return [{ value: "Bia" }, { value: "Arthur" }, { value: "Vitor" }];
+  }
+  return [];
+};
+HubGame.readPlayerInputs();
+documentMock.querySelectorAll = origQsa;
+if (HubGame.getPlayers().join(",") !== "Bia,Arthur,Vitor") {
+  errors.push(`readPlayerInputs() não salvou a nova ordem dos jogadores: ${HubGame.getPlayers().join(",")}`);
+}
+
 if (errors.length) {
   console.error(JSON.stringify(errors, null, 2));
   process.exit(1);
