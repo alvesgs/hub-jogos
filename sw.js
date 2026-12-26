@@ -6,7 +6,7 @@
  * - Ignora requisições externas (Supabase, PeerJS, fontes) para não interferir no modo Online.
  */
 
-const CACHE_NAME = "hub-jogos-pwa-v6";
+const CACHE_NAME = "hub-jogos-pwa-v7";
 
 const CORE_ASSETS = [
   "./",
@@ -14,11 +14,15 @@ const CORE_ASSETS = [
   "./manifest.webmanifest",
   "./css/style.css",
   "./css/animations.css",
+  "./css/online.css",
   "./js/data.js",
   "./js/supabase.js",
   "./js/filters.js",
   "./js/animations.js",
   "./js/online.js",
+  "./js/online-chat.js",
+  "./js/online-timer.js",
+  "./js/online-voting.js",
   "./js/game.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",

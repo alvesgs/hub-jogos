@@ -1,0 +1,853 @@
+/* ==========================================================================
+   HUB DE JOGOS - ESTILOS DOS COMPONENTES ONLINE (Neo-Brutalista)
+   Paleta: #5b3df5 (--accent), #ffd93d (--y), #fffdf7 (--card),
+           #5bd98c (--g), #e8264e (--bad), #15112b (--ink)
+   Projetado para zero overflow horizontal em 390x844.
+   ========================================================================== */
+
+/* 1. Acoes do PIN (Copiar PIN | Convidar lado a lado) */
+.pin-actions-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  margin: 0 0 8px;
+}
+
+.pin-actions-row button.btn-copy-pin,
+.pin-actions-row button.btn-share-invite,
+button.btn-share-invite {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 8px 10px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  line-height: 1.2;
+  background: var(--card);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pin-actions-row button.btn-share-invite,
+button.btn-share-invite {
+  background: var(--v);
+}
+
+.pin-actions-row button.btn-copy-pin:hover,
+.pin-actions-row button.btn-share-invite:hover,
+button.btn-share-invite:hover {
+  background: #ffffff;
+}
+
+.pin-actions-row button.btn-copy-pin.copied,
+.pin-actions-row button.btn-share-invite.copied,
+button.btn-share-invite.copied {
+  background: var(--g);
+  color: var(--ink);
+}
+
+/* 2. Botao discreto de remover jogador (kick) no lobby */
+.online-player-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.online-player-badge > span:first-child {
+  min-width: 0;
+  flex: 1;
+  text-align: left;
+}
+
+.online-player-badge .online-status-dot {
+  margin-left: auto;
+}
+
+.online-player-actions .online-status-dot {
+  margin-left: 0;
+}
+
+button.btn-kick-player {
+  all: unset;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  min-width: 26px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--mut);
+  background: transparent;
+  border: none;
+  border-radius: 7px;
+  box-shadow: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+button.btn-kick-player:hover,
+button.btn-kick-player:active {
+  color: var(--bad);
+  background: #ffe3e9;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+button.btn-kick-player:focus-visible {
+  outline: 2px solid var(--bad);
+  outline-offset: 1px;
+  color: var(--bad);
+}
+
+/* 3. CTA principal do lobby: Comecar Jogo! */
+button.btn-online-start {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin: 10px 0 6px;
+  padding: 14px 16px;
+  font-size: 1.08rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.2px;
+  background: var(--g);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+button.btn-online-start:hover:not(:disabled) {
+  background: #47d17e;
+}
+
+button.btn-online-start:disabled {
+  background: #e6e2f2;
+  color: var(--mut);
+  border-color: rgba(21, 17, 43, 0.45);
+  box-shadow: 2px 2px 0 rgba(21, 17, 43, 0.35);
+  cursor: not-allowed;
+  opacity: 0.85;
+  transform: none !important;
+}
+
+/* 4. Botao de tema no lobby (anfitriao) e metadados sincronizados (convidados) */
+button.online-theme-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  min-width: 0;
+  margin: 8px 0;
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  line-height: 1.25;
+  background: var(--card);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 var(--ink);
+  overflow-wrap: anywhere;
+}
+
+button.online-theme-btn:hover {
+  background: var(--y);
+}
+
+.online-guest-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 8px;
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px 10px;
+  background: #fff9db;
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1.3;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+/* 5. Faixa de progresso: cartas vistas e respostas enviadas */
+.online-status-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  margin: 8px 0;
+}
+
+.online-status-strip:empty {
+  display: none;
+}
+
+#online-seen-status,
+#online-answers-progress {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  max-width: 100%;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--ink);
+  background: #ece8ff;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 var(--ink);
+  overflow-wrap: anywhere;
+}
+
+#online-answers-progress {
+  background: #e3f2ff;
+}
+
+#online-seen-status:empty,
+#online-answers-progress:empty {
+  display: none;
+}
+
+/* 6. Temporizador sincronizado da rodada */
+#online-timer-slot {
+  width: 100%;
+}
+
+#online-timer-slot:empty {
+  display: none;
+}
+
+#online-timer-bar,
+.online-timer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  margin: 8px 0;
+  padding: 9px 12px;
+  background: var(--card);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.online-timer-clock {
+  font-size: 0.94rem;
+  font-weight: 800;
+  line-height: 1.25;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.online-timer-bar.is-free {
+  justify-content: center;
+  padding: 6px 10px;
+  background: #f5f2ff;
+  border-width: 2px;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.online-timer-bar.is-free .online-timer-clock {
+  font-size: 0.82rem;
+  color: var(--mut);
+}
+
+.online-timer-bar.is-paused {
+  background: #ece8ff;
+  color: var(--ink);
+}
+
+.online-timer-bar.is-warning {
+  background: var(--y);
+  color: var(--ink);
+}
+
+.online-timer-bar.is-expired {
+  background: var(--bad);
+  color: #ffffff;
+  animation: onlineTimerPulse 1.15s ease-in-out infinite;
+}
+
+@keyframes onlineTimerPulse {
+  0%, 100% {
+    box-shadow: 3px 3px 0 var(--ink);
+    filter: brightness(1);
+  }
+  50% {
+    box-shadow: 3px 3px 0 var(--ink), 0 0 0 3px rgba(232, 38, 78, 0.35);
+    filter: brightness(1.06);
+  }
+}
+
+.online-timer-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.online-timer-controls button,
+button.online-timer-btn {
+  width: auto;
+  min-width: 0;
+  margin: 0;
+  padding: 5px 9px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  line-height: 1.2;
+  background: var(--card);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 2px 2px 0 var(--ink);
+  white-space: nowrap;
+}
+
+.online-timer-controls button:hover,
+button.online-timer-btn:hover {
+  background: #ffffff;
+}
+
+/* 7. Votacao secreta no suspeito */
+#online-voting-slot {
+  width: 100%;
+  margin-top: 10px;
+}
+
+#online-voting-slot:empty {
+  display: none;
+}
+
+#online-voting-box,
+.online-voting-box {
+  width: 100%;
+  padding: 11px 12px;
+  background: var(--card);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  box-shadow: 3px 3px 0 var(--ink);
+  text-align: left;
+}
+
+.online-voting-box.is-idle {
+  padding: 8px 10px;
+  background: #f5f2ff;
+  border-width: 2px;
+  box-shadow: 2px 2px 0 var(--ink);
+  text-align: center;
+}
+
+.online-voting-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 8px;
+  margin-bottom: 8px;
+}
+
+.online-voting-title {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.online-voting-progress {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 0.73rem;
+  font-weight: 800;
+  color: var(--ink);
+  background: var(--y);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  max-width: 100%;
+}
+
+.online-vote-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.online-vote-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  margin: 0;
+  padding: 8px 8px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  line-height: 1.2;
+  background: #ffffff;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 2px 2px 0 var(--ink);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.online-vote-btn:hover {
+  background: #ece8ff;
+}
+
+.online-vote-btn.is-selected {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.online-vote-tally {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 8px 0 4px;
+}
+
+.online-vote-tally-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 7px 9px;
+  background: #ffffff;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+}
+
+.online-vote-tally-row.is-top {
+  background: #fff4cc;
+}
+
+.online-vote-tally-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.online-vote-tally-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.online-vote-tally-count {
+  flex-shrink: 0;
+  white-space: nowrap;
+  color: var(--mut);
+}
+
+.online-vote-tally-row.is-top .online-vote-tally-count {
+  color: var(--bad);
+}
+
+.online-vote-bar-track {
+  width: 100%;
+  height: 10px;
+  background: #ece8ff;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.online-vote-bar {
+  height: 100%;
+  min-width: 8%;
+  background: var(--accent);
+  border-radius: 999px;
+  transition: width 0.2s ease;
+}
+
+.online-vote-tally-row.is-top .online-vote-bar {
+  background: var(--bad);
+}
+
+.online-voting-note {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--mut);
+  overflow-wrap: anywhere;
+}
+
+.online-voting-note strong {
+  color: var(--ink);
+}
+
+.online-voting-waiting {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--mut);
+  text-align: center;
+}
+
+.online-voting-actions {
+  margin-top: 8px;
+}
+
+.online-voting-box.is-idle .online-voting-actions {
+  margin-top: 0;
+}
+
+button.online-vote-toggle {
+  width: 100%;
+  margin: 0;
+  padding: 8px 12px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  line-height: 1.2;
+  background: var(--y);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+button.online-vote-toggle.is-danger {
+  background: var(--bad);
+  color: #ffffff;
+}
+
+/* 8. Chat rapido e reacoes online */
+#online-chat-slot {
+  width: 100%;
+  margin-top: 10px;
+}
+
+#online-chat-slot:empty {
+  display: none;
+}
+
+.online-chat-wrap {
+  width: 100%;
+  background: var(--card);
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  box-shadow: 3px 3px 0 var(--ink);
+  overflow: hidden;
+  text-align: left;
+}
+
+button.online-chat-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  margin: 0;
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  line-height: 1.2;
+  background: #ece8ff;
+  color: var(--ink);
+  border: none;
+  border-radius: 0;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+button.online-chat-toggle:hover {
+  background: #e1daff;
+}
+
+button.online-chat-toggle.open {
+  background: var(--y);
+}
+
+#online-chat-unread,
+.online-chat-unread {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1;
+  background: var(--bad);
+  color: #ffffff;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+#online-chat-unread[hidden],
+#online-chat-unread.hidden,
+.online-chat-unread[hidden],
+.online-chat-unread.hidden {
+  display: none !important;
+}
+
+.online-chat-panel {
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  background: #ffffff;
+  border-top: 2px solid var(--ink);
+}
+
+.online-chat-panel.open,
+.online-chat-panel.is-open {
+  display: flex;
+}
+
+.online-chat-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 190px;
+  overflow-y: auto;
+  padding: 2px;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.chat-msg {
+  align-self: flex-start;
+  max-width: 88%;
+  padding: 6px 9px;
+  background: #f5f2ff;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.32;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.chat-msg-meta {
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--mut);
+  margin-bottom: 2px;
+}
+
+.chat-msg-text {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.chat-msg-time {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--mut);
+  white-space: nowrap;
+}
+
+.chat-msg-me {
+  align-self: flex-end;
+  background: var(--y);
+  color: var(--ink);
+}
+
+.chat-msg-me .chat-msg-meta {
+  color: rgba(21, 17, 43, 0.72);
+  text-align: right;
+}
+
+.chat-msg-sys {
+  align-self: center;
+  max-width: 96%;
+  padding: 2px 6px;
+  background: transparent;
+  color: var(--mut);
+  border: none;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.chat-quick-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  width: 100%;
+}
+
+.chat-quick-chips button,
+button.chat-quick-chip {
+  width: auto;
+  min-width: 0;
+  margin: 0;
+  padding: 4px 8px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  line-height: 1.2;
+  background: var(--card);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 var(--ink);
+  white-space: nowrap;
+}
+
+.chat-quick-chips button:hover,
+button.chat-quick-chip:hover {
+  background: #fff9db;
+}
+
+.chat-input-row {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  width: 100%;
+}
+
+.chat-input-row input,
+#online-chat-input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  padding: 8px 10px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+}
+
+.chat-input-row input:focus,
+#online-chat-input:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: var(--accent);
+}
+
+button.btn-chat-send {
+  width: auto;
+  min-width: 0;
+  margin: 0;
+  padding: 8px 12px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1.2;
+  background: var(--accent);
+  color: #ffffff;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 2px 2px 0 var(--ink);
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+button.btn-chat-send:hover {
+  background: #4b2ee0;
+}
+
+/* Acessibilidade de foco nos novos botoes */
+button.btn-copy-pin:focus-visible,
+button.btn-share-invite:focus-visible,
+button.btn-online-start:focus-visible,
+button.online-theme-btn:focus-visible,
+button.online-timer-btn:focus-visible,
+button.online-vote-btn:focus-visible,
+button.online-vote-toggle:focus-visible,
+button.online-chat-toggle:focus-visible,
+button.chat-quick-chip:focus-visible,
+button.btn-chat-send:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* 9. Correcao do selo .btn-filter-shortcut nos cards de tema em 2 colunas (390px) */
+.grid button.tema {
+  padding-top: 24px;
+}
+
+/* Ajustes finos para telas compactas (ex.: 390x844) */
+@media (max-width: 400px) {
+  .pin-digits {
+    font-size: 2.2rem;
+    letter-spacing: 5px;
+  }
+
+  .pin-actions-row button.btn-copy-pin,
+  .pin-actions-row button.btn-share-invite {
+    padding: 8px 6px;
+    font-size: 0.8rem;
+  }
+
+  .online-timer-bar {
+    padding: 8px 10px;
+  }
+
+  .online-timer-clock {
+    font-size: 0.88rem;
+  }
+
+  .online-vote-grid {
+    gap: 6px;
+  }
+
+  .online-vote-btn {
+    padding: 8px 6px;
+    font-size: 0.8rem;
+  }
+}
+
+/* 10. Respeito a prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .online-timer-bar,
+  .online-timer-bar.is-expired,
+  .online-vote-bar,
+  button.btn-kick-player {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -191,6 +191,19 @@ def check_html_assets(repo_dir: Path) -> list:
         if not (repo_dir / clean_ref).exists():
             errors.append(f"Asset ausente referenciado em index.html: {ref}")
 
+    normalized_refs = {ref.split("?")[0].lstrip("./").lstrip("/") for ref in refs}
+    required_online_assets = (
+        "css/online.css",
+        "js/online-chat.js",
+        "js/online-timer.js",
+        "js/online-voting.js",
+    )
+    for asset in required_online_assets:
+        if not (repo_dir / asset).exists():
+            errors.append(f"Asset online obrigatório ausente no repositório: {asset}")
+        if asset not in normalized_refs:
+            errors.append(f"Asset online obrigatório não referenciado em index.html: {asset}")
+
     manifest_path = repo_dir / "manifest.webmanifest"
     if manifest_path.exists():
         try:
@@ -217,13 +230,20 @@ const vm = require("vm");
 const repoDir = process.argv[1];
 const errors = [];
 
-// Mock leve de DOM/Storage para testar filters.js e game.js em isolamento
+// Mock leve de DOM/Storage para testar filters.js, módulos online e game.js em isolamento
 const storageMap = new Map();
 const localStorageMock = {
   getItem: (k) => (storageMap.has(k) ? storageMap.get(k) : null),
   setItem: (k, v) => storageMap.set(k, String(v)),
   removeItem: (k) => storageMap.delete(k),
   clear: () => storageMap.clear(),
+};
+const sessionMap = new Map();
+const sessionStorageMock = {
+  getItem: (k) => (sessionMap.has(k) ? sessionMap.get(k) : null),
+  setItem: (k, v) => sessionMap.set(k, String(v)),
+  removeItem: (k) => sessionMap.delete(k),
+  clear: () => sessionMap.clear(),
 };
 
 function makeEl(id = "") {
@@ -232,11 +252,21 @@ function makeEl(id = "") {
     innerHTML: "",
     textContent: "",
     style: {},
+    dataset: {},
+    attrs: {},
     disabled: false,
+    hidden: false,
     scrollTop: 0,
+    scrollHeight: 0,
     listeners: {},
     classList: { toggle() {}, add() {}, remove() {} },
+    setAttribute(k, v) { this.attrs[k] = String(v); },
+    getAttribute(k) { return Object.prototype.hasOwnProperty.call(this.attrs, k) ? this.attrs[k] : null; },
     addEventListener(ev, fn) { (this.listeners[ev] = this.listeners[ev] || []).push(fn); },
+    removeEventListener(ev, fn) {
+      if (!this.listeners[ev]) return;
+      this.listeners[ev] = this.listeners[ev].filter((f) => f !== fn);
+    },
     querySelector() { return null; },
     querySelectorAll() { return []; },
     click() {},
@@ -253,6 +283,12 @@ const elCache = {
   "btn-voltar": makeEl("btn-voltar"),
   sub: makeEl("sub"),
   "top-nav": makeEl("top-nav"),
+  "supabase-status": makeEl("supabase-status"),
+  "online-chat-slot": makeEl("online-chat-slot"),
+  "online-timer-slot": makeEl("online-timer-slot"),
+  "online-voting-slot": makeEl("online-voting-slot"),
+  "online-answers-progress": makeEl("online-answers-progress"),
+  "online-seen-status": makeEl("online-seen-status"),
 };
 
 const documentMock = {
@@ -260,6 +296,23 @@ const documentMock = {
   getElementById: (id) => elCache[id] || null,
   querySelectorAll: () => [],
   addEventListener: () => {},
+};
+
+let lastReplacedHistoryUrl = null;
+const locationMock = {
+  search: "",
+  pathname: "/",
+  origin: "https://hub-jogos.local",
+};
+const historyMock = {
+  replaceState(_state, _title, url) {
+    lastReplacedHistoryUrl = url;
+    if (typeof url === "string") {
+      const qIdx = url.indexOf("?");
+      locationMock.search = qIdx >= 0 ? url.slice(qIdx) : "";
+      locationMock.pathname = qIdx >= 0 ? (url.slice(0, qIdx) || "/") : (url || "/");
+    }
+  },
 };
 
 const sandbox = {
@@ -274,14 +327,20 @@ const sandbox = {
   Boolean,
   Number,
   String,
+  URLSearchParams,
   Uint32Array,
   crypto: { getRandomValues: (arr) => { arr[0] = Math.floor(Math.random() * 1e9); return arr; } },
   localStorage: localStorageMock,
+  sessionStorage: sessionStorageMock,
   document: documentMock,
+  location: locationMock,
+  history: historyMock,
   alert: () => {},
   confirm: () => true,
   clearInterval: () => {},
   setInterval: () => 1,
+  clearTimeout: () => {},
+  setTimeout: () => 1,
   navigator: { clipboard: { writeText: () => Promise.resolve() } },
 };
 sandbox.window = sandbox;
@@ -294,6 +353,9 @@ function loadJs(rel) {
 loadJs("js/data.js");
 loadJs("js/filters.js");
 loadJs("js/online.js");
+loadJs("js/online-chat.js");
+loadJs("js/online-timer.js");
+loadJs("js/online-voting.js");
 loadJs("js/game.js");
 
 const DB = vm.runInNewContext("THEME_DATABASE", sandbox);
@@ -302,6 +364,9 @@ const getHintForWord = vm.runInNewContext("getHintForWord", sandbox);
 const GameFilters = vm.runInNewContext("GameFilters", sandbox);
 const HubGame = vm.runInNewContext("HubGame", sandbox);
 const HubOnline = vm.runInNewContext("HubOnline", sandbox);
+const HubOnlineChat = vm.runInNewContext("HubOnlineChat", sandbox);
+const HubOnlineTimer = vm.runInNewContext("HubOnlineTimer", sandbox);
+const HubOnlineVoting = vm.runInNewContext("HubOnlineVoting", sandbox);
 
 // 1) Integridade de THEME_DATABASE e PARES
 const themeNames = Object.keys(DB);
@@ -955,6 +1020,270 @@ if (typeof HubGame.showAlert !== "function" || typeof HubGame.showConfirm !== "f
       errors.push("Sair de filtro_tema bíblico vazio não restaurou os 189 personagens");
     }
   }
+}
+
+// 17) Teste funcional: Anti-Duplicação, Reconexão, Kick e isConnecting
+{
+  const makeFakeConn = (peerId) => {
+    const sent = [];
+    return {
+      peer: peerId,
+      open: true,
+      closed: false,
+      sent,
+      send(msg) { sent.push(msg); },
+      close() { this.open = false; this.closed = true; },
+    };
+  };
+
+  HubOnline.leaveRoom();
+  HubOnline.isOnline = true;
+  HubOnline.isHost = true;
+  HubOnline.roomPin = "123456";
+  HubOnline.playerName = "Host";
+  HubOnline.gameState = "lobby";
+  HubOnline.currentMode = "impostor";
+  HubOnline.players = [{ id: "host", clientId: "cid-host", name: "Host", isHost: true, lastSeen: Date.now() }];
+  HubOnline.connections = {};
+
+  // Mesmo clientId enviando JOIN_ROOM duas vezes (reconexão) NÃO duplica e fecha conexão antiga
+  const connAmigo1 = makeFakeConn("p-amigo-1");
+  const connAmigo2 = makeFakeConn("p-amigo-2");
+  HubOnline.handleHostReceivedData(connAmigo1, { type: "JOIN_ROOM", name: "Amigo", clientId: "cid-amigo-1" });
+  HubOnline.handleHostReceivedData(connAmigo2, { type: "JOIN_ROOM", name: "Amigo", clientId: "cid-amigo-1" });
+  if (HubOnline.players.length !== 2) {
+    errors.push(`Reconexão com mesmo clientId duplicou jogador: players.length=${HubOnline.players.length}`);
+  }
+  const amigoPlayer = HubOnline.players.find((p) => p.clientId === "cid-amigo-1");
+  if (!amigoPlayer || amigoPlayer.name !== "Amigo" || amigoPlayer.id !== "p-amigo-2") {
+    errors.push(`Reconexão com mesmo clientId não preservou nome/substituiu conexão: ${JSON.stringify(amigoPlayer && { id: amigoPlayer.id, name: amigoPlayer.name })}`);
+  }
+  if (!connAmigo1.closed) {
+    errors.push("Reconexão com mesmo clientId não fechou a conexão antiga silenciosamente");
+  }
+  const reconnectOk = connAmigo2.sent.find((m) => m.type === "JOIN_SUCCESS");
+  if (!reconnectOk || reconnectOk.playerName !== "Amigo") {
+    errors.push(`JOIN_SUCCESS na reconexão inválido: ${JSON.stringify(reconnectOk)}`);
+  }
+
+  // clientId diferente com mesmo nome ("Amigo") deduplique para "Amigo (2)"
+  const connAmigoOutro = makeFakeConn("p-amigo-3");
+  HubOnline.handleHostReceivedData(connAmigoOutro, { type: "JOIN_ROOM", name: "Amigo", clientId: "cid-amigo-2" });
+  if (HubOnline.players.length !== 3) {
+    errors.push(`Novo clientId com mesmo nome não resultou em players.length=3 (atual=${HubOnline.players.length})`);
+  }
+  const joinDup = connAmigoOutro.sent.find((m) => m.type === "JOIN_SUCCESS");
+  if (!joinDup || joinDup.playerName !== "Amigo (2)") {
+    errors.push(`clientId diferente com mesmo nome não deduplicou para "Amigo (2)": ${JSON.stringify(joinDup)}`);
+  }
+
+  // kickPlayer remove jogador alvo, envia KICKED e faz broadcast de PLAYERS_UPDATE
+  connAmigo2.sent.length = 0;
+  const kicked = HubOnline.kickPlayer("p-amigo-3");
+  if (!kicked) {
+    errors.push("kickPlayer(\"p-amigo-3\") retornou false");
+  }
+  if (HubOnline.players.length !== 2 || HubOnline.players.some((p) => p.id === "p-amigo-3")) {
+    errors.push(`kickPlayer não removeu p-amigo-3: players=${JSON.stringify(HubOnline.getPublicPlayersList())}`);
+  }
+  const kickedMsg = connAmigoOutro.sent.find((m) => m.type === "KICKED");
+  if (!kickedMsg || !connAmigoOutro.closed) {
+    errors.push("kickPlayer não enviou KICKED e/ou não fechou a conexão do jogador removido");
+  }
+  const playersUpdateAfterKick = connAmigo2.sent.find((m) => m.type === "PLAYERS_UPDATE");
+  if (!playersUpdateAfterKick || playersUpdateAfterKick.players.some((p) => p.id === "p-amigo-3")) {
+    errors.push(`kickPlayer não fez broadcast válido de PLAYERS_UPDATE: ${JSON.stringify(playersUpdateAfterKick)}`);
+  }
+
+  // isConnecting bloqueia chamada dupla simultânea em joinRoom
+  const origPeer = sandbox.Peer;
+  let peerConstructCount = 0;
+  sandbox.Peer = function FakePeer() {
+    peerConstructCount++;
+    this.on = () => {};
+    this.connect = () => makeFakeConn("p-fake-host");
+    this.destroy = () => {};
+  };
+  let sentinelDestroyed = false;
+  const sentinelPeer = { destroy() { sentinelDestroyed = true; } };
+  HubOnline.isConnecting = true;
+  HubOnline.peer = sentinelPeer;
+  try {
+    HubOnline.joinRoom("123456", "Teste", () => {}, () => {});
+    if (peerConstructCount > 0 || sentinelDestroyed) {
+      errors.push(`joinRoom() não bloqueou chamada dupla simultânea quando isConnecting=true (newPeer=${peerConstructCount}, destroyed=${sentinelDestroyed})`);
+    }
+  } finally {
+    sandbox.Peer = origPeer;
+    HubOnline.isConnecting = false;
+    HubOnline.peer = null;
+    HubOnline.leaveRoom();
+  }
+}
+
+// 18) Teste funcional: Chat, Timer, Votação, Começar Jogo, ?pin= e Atualização Não-Destrutiva
+{
+  const makeFakeConn = (peerId) => {
+    const sent = [];
+    return {
+      peer: peerId,
+      open: true,
+      sent,
+      send(msg) { sent.push(msg); },
+      close() { this.open = false; },
+    };
+  };
+
+  HubOnline.leaveRoom();
+  HubOnlineChat.reset();
+  HubOnlineTimer.stop();
+  HubOnlineVoting.reset();
+
+  HubOnline.isOnline = true;
+  HubOnline.isHost = true;
+  HubOnline.roomPin = "654321";
+  HubOnline.playerName = "Host";
+  HubOnline.gameState = "lobby";
+  HubOnline.currentMode = "impostor";
+  HubOnline.currentTema = themeNames[0];
+  HubOnline.players = [
+    { id: "host", clientId: "cid-host", name: "Host", isHost: true, lastSeen: Date.now() },
+    { id: "p-ana", clientId: "cid-ana", name: "Ana", isHost: false, lastSeen: Date.now() },
+    { id: "p-bia", clientId: "cid-bia", name: "Bia", isHost: false, lastSeen: Date.now() },
+  ];
+  const connAna = makeFakeConn("p-ana");
+  const connBia = makeFakeConn("p-bia");
+  HubOnline.connections = { "p-ana": connAna, "p-bia": connBia };
+
+  // 18a) sendChatMessage: broadcast CHAT_MSG, limite 140 chars e rate-limit 600ms
+  HubOnline._lastChatAt = {};
+  const longText = "X".repeat(200);
+  const firstSent = HubOnline.sendChatMessage(longText);
+  const chatMsg1 = connAna.sent.find((m) => m.type === "CHAT_MSG");
+  if (!firstSent || !chatMsg1 || chatMsg1.text.length !== 140) {
+    errors.push(`sendChatMessage não fez broadcast com limite de 140 chars: sent=${firstSent}, len=${chatMsg1 && chatMsg1.text.length}`);
+  }
+  const secondSent = HubOnline.sendChatMessage("Segunda mensagem imediata");
+  const chatCount = connAna.sent.filter((m) => m.type === "CHAT_MSG").length;
+  if (secondSent !== false || chatCount !== 1) {
+    errors.push(`sendChatMessage não aplicou rate-limit de 600ms: secondSent=${secondSent}, chatCount=${chatCount}`);
+  }
+
+  // 18b) HubOnlineTimer: start(120), format(65), pause(), addSeconds(30), stop()
+  connAna.sent.length = 0;
+  if (HubOnlineTimer.format(65) !== "01:05") {
+    errors.push(`HubOnlineTimer.format(65) esperava "01:05", obteve "${HubOnlineTimer.format(65)}"`);
+  }
+  HubOnlineTimer.start(120);
+  const startSync = connAna.sent.find((m) => m.type === "TIMER_SYNC" && m.running === true);
+  if (!startSync || startSync.durationSec !== 120 || !HubOnlineTimer.running) {
+    errors.push(`HubOnlineTimer.start(120) não emitiu TIMER_SYNC running:true: ${JSON.stringify(startSync)}`);
+  }
+  HubOnlineTimer.pause();
+  const pauseSync = connAna.sent.find((m) => m.type === "TIMER_SYNC" && m.running === false);
+  if (HubOnlineTimer.running || !pauseSync) {
+    errors.push("HubOnlineTimer.pause() não pausou corretamente nem emitiu TIMER_SYNC running:false");
+  }
+  const remBeforeAdd = HubOnlineTimer.remainingSec;
+  HubOnlineTimer.addSeconds(30);
+  if (HubOnlineTimer.remainingSec !== remBeforeAdd + 30) {
+    errors.push(`HubOnlineTimer.addSeconds(30) esperava ${remBeforeAdd + 30}, obteve ${HubOnlineTimer.remainingSec}`);
+  }
+  HubOnlineTimer.stop();
+  if (HubOnlineTimer.running || HubOnlineTimer.remainingSec !== 0 || HubOnlineTimer.endsAt !== null) {
+    errors.push("HubOnlineTimer.stop() não zerou o estado do temporizador");
+  }
+
+  // 18c) HubOnlineVoting: sigilo em votação parcial (1/3) e placar revelado ao completar (3/3) ou encerrar
+  HubOnlineVoting.mount("online-voting-slot");
+  HubOnlineVoting.onUpdate({ open: true, votes: { Host: "Ana" }, totalPlayers: 3 });
+  const votePartialHtml = elCache["online-voting-slot"].innerHTML;
+  if (votePartialHtml.includes("online-vote-tally") || !votePartialHtml.includes("1/3")) {
+    errors.push(`HubOnlineVoting não manteve sigilo em votação parcial 1/3: ${votePartialHtml.slice(0, 220)}`);
+  }
+  HubOnlineVoting.onUpdate({ open: true, votes: { Host: "Ana", Ana: "Bia", Bia: "Ana" }, totalPlayers: 3 });
+  const voteFullHtml = elCache["online-voting-slot"].innerHTML;
+  if (!voteFullHtml.includes("online-vote-tally") || !voteFullHtml.includes("Mais votado")) {
+    errors.push("HubOnlineVoting não revelou o placar ao completar 3/3 votos");
+  }
+  HubOnlineVoting.onUpdate({ open: false, votes: { Host: "Ana" }, totalPlayers: 3 });
+  const voteClosedHtml = elCache["online-voting-slot"].innerHTML;
+  if (!voteClosedHtml.includes("online-vote-tally") || !voteClosedHtml.includes("Resultado da Votação")) {
+    errors.push("HubOnlineVoting não revelou o placar ao encerrar a votação");
+  }
+
+  // 18d) renderOnlineLobby exibe botões de Começar Jogo!, Convidar, Timer e Kick para não-host
+  HubGame.modo = "impostor";
+  HubGame.currentScreen = "online_lobby";
+  HubGame.renderOnlineLobby();
+  const lobbyHtml = elCache.card.innerHTML;
+  for (const token of [
+    'data-action="online-start-game"',
+    "Começar Jogo!",
+    'data-action="online-share-invite"',
+    'data-action="online-set-timer"',
+    'data-action="online-kick-player"',
+  ]) {
+    if (!lobbyHtml.includes(token)) {
+      errors.push(`renderOnlineLobby() não exibiu "${token}"`);
+    }
+  }
+  if (/data-action="online-kick-player"[^>]*data-peer-id="host"/.test(lobbyHtml)) {
+    errors.push("renderOnlineLobby() exibiu botão de kick para o próprio host");
+  }
+
+  // 18e) onOnlineAnswersUpdate() durante gameState === "playing" NÃO sobrescreve #card.innerHTML
+  HubGame.currentScreen = "online_jogo_client";
+  HubOnline.gameState = "playing";
+  const sentinelCardHtml = '<div data-sentinel="keep-card">ok</div>';
+  elCache.card.innerHTML = sentinelCardHtml;
+  elCache["online-answers-progress"].textContent = "";
+  HubGame.onOnlineAnswersUpdate({ Host: "Pizza" });
+  if (elCache.card.innerHTML !== sentinelCardHtml) {
+    errors.push("onOnlineAnswersUpdate() durante gameState='playing' sobrescreveu #card.innerHTML");
+  }
+  if (!elCache["online-answers-progress"].textContent.includes("1/3")) {
+    errors.push(`onOnlineAnswersUpdate() não atualizou progresso in-place: "${elCache["online-answers-progress"].textContent}"`);
+  }
+
+  // 18f) mostrarTabelaRevelacaoOnline() em Pergunta & Resposta exibe HubOnline.perguntaImpostor para convidados
+  HubOnline.isHost = false;
+  HubOnline.currentMode = "pergunta";
+  HubOnline.isPerguntaMode = true;
+  HubOnline.tableResults = [
+    { name: "Host", card: "OFICIAL", isImp: false },
+    { name: "Ana", card: "IMPOSTOR", isImp: true },
+    { name: "Bia", card: "OFICIAL", isImp: false },
+  ];
+  HubOnline.handleClientReceivedData({
+    type: "GAME_REVEAL",
+    table: HubOnline.tableResults,
+    perguntaReal: "Qual comida você ama?",
+    perguntaImpostor: "Qual comida você detesta?",
+  });
+  HubGame.mostrarTabelaRevelacaoOnline();
+  const revealPerguntaHtml = elCache.card.innerHTML;
+  if (!revealPerguntaHtml.includes("Qual comida você detesta?") || !revealPerguntaHtml.includes("Qual comida você ama?")) {
+    errors.push("mostrarTabelaRevelacaoOnline() não exibiu perguntaImpostor/perguntaReal para convidado em Pergunta & Resposta");
+  }
+
+  // 18g) Deep-link ?pin=654321 em HubGame.init() preenche online-pin-input e limpa URL com replaceState
+  lastReplacedHistoryUrl = null;
+  locationMock.search = "?pin=654321";
+  locationMock.pathname = "/";
+  HubGame.pendingJoinPin = "";
+  HubGame.init();
+  if (
+    HubGame.currentScreen !== "online_entrar" ||
+    HubGame.pendingJoinPin !== "654321" ||
+    lastReplacedHistoryUrl !== "/" ||
+    !elCache.card.innerHTML.includes('value="654321"')
+  ) {
+    errors.push(`Deep-link ?pin=654321 falhou: screen=${HubGame.currentScreen}, pendingJoinPin=${HubGame.pendingJoinPin}, replacedUrl=${lastReplacedHistoryUrl}`);
+  }
+  locationMock.search = "";
+  HubGame.pendingJoinPin = "";
+  HubOnline.leaveRoom();
 }
 
 if (errors.length) {

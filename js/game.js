@@ -57,6 +57,7 @@ const HubGame = {
   lastInterruptedRound: null,
   _navGuardsBound: false,
   _handlingPopState: false,
+  pendingJoinPin: "",
 
   init() {
     this.cacheElements();
@@ -66,6 +67,21 @@ const HubGame = {
     }
     this.bindGlobalEvents();
     this.bindBrowserNavigationGuards();
+    if (typeof window !== "undefined" && window.location && window.location.search) {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const pinParam = (params.get("pin") || "").trim();
+        if (/^\d{6}$/.test(pinParam)) {
+          this.gameEnvironment = "online";
+          this.pendingJoinPin = pinParam;
+          if (window.history && typeof window.history.replaceState === "function") {
+            window.history.replaceState({}, "", window.location.pathname || "/");
+          }
+          this.showScreen("online_entrar", true);
+          return;
+        }
+      } catch (e) {}
+    }
     if (!this.restoreSessionState()) {
       this.showScreen("inicio", true);
     }
@@ -811,6 +827,94 @@ const HubGame = {
     }
   },
 
+  formatTimerLabel(sec) {
+    const n = Number(sec) || 0;
+    if (n <= 0) return "Sem tempo";
+    if (n % 60 === 0) return `${n / 60}m`;
+    return `${n}s`;
+  },
+
+  getOnlineTimerDuration() {
+    if (typeof HubOnline !== "undefined" && typeof HubOnline.timerDuration === "number") {
+      return HubOnline.timerDuration;
+    }
+    if (typeof HubOnlineTimer !== "undefined" && typeof HubOnlineTimer.durationSec === "number") {
+      return HubOnlineTimer.durationSec;
+    }
+    return 120;
+  },
+
+  shareOnlineInvite(btn) {
+    const pin = String(HubOnline.roomPin || "");
+    if (!pin) return;
+    const origin = (typeof window !== "undefined" && window.location && window.location.origin) ? window.location.origin : "";
+    const pathname = (typeof window !== "undefined" && window.location && window.location.pathname) ? window.location.pathname : "";
+    const inviteUrl = `${origin}${pathname}?pin=${encodeURIComponent(pin)}`;
+
+    const showFeedback = () => {
+      if (!btn) return;
+      if (!btn.dataset.origLabel) btn.dataset.origLabel = btn.textContent;
+      btn.textContent = "✓ Link copiado!";
+      btn.classList.add("copied");
+      clearTimeout(this._shareInviteTimer);
+      this._shareInviteTimer = setTimeout(() => {
+        if (btn && btn.dataset && btn.dataset.origLabel) {
+          btn.textContent = btn.dataset.origLabel;
+          btn.classList.remove("copied");
+        }
+      }, 1800);
+    };
+
+    const fallbackCopy = () => {
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = inviteUrl;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "-9999px";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, inviteUrl.length);
+        const ok = document.execCommand && document.execCommand("copy");
+        document.body.removeChild(ta);
+        if (ok) showFeedback();
+      } catch (e) {}
+    };
+
+    const copyLink = () => {
+      if (typeof navigator !== "undefined" && navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        navigator.clipboard.writeText(inviteUrl).then(showFeedback).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+    };
+
+    if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
+      navigator.share({
+        title: "Hub de Jogos - Sala Online",
+        text: `Entre na minha sala online! PIN: ${pin}`,
+        url: inviteUrl
+      }).catch((err) => {
+        if (!err || err.name !== "AbortError") copyLink();
+      });
+    } else {
+      copyLink();
+    }
+  },
+
+  mountOnlineRoundWidgets() {
+    if (typeof HubOnlineTimer !== "undefined" && typeof HubOnlineTimer.mount === "function") {
+      HubOnlineTimer.mount("online-timer-slot");
+    }
+    if (typeof HubOnlineVoting !== "undefined" && typeof HubOnlineVoting.mount === "function") {
+      HubOnlineVoting.mount("online-voting-slot");
+    }
+    if (typeof HubOnlineChat !== "undefined" && typeof HubOnlineChat.mount === "function") {
+      HubOnlineChat.mount("online-chat-slot");
+    }
+  },
+
   renderOnlineMenu() {
     this.elements.subText.textContent = "Crie uma sala ou entre com um código PIN";
     this.hideActionButtons();
@@ -858,11 +962,12 @@ const HubGame = {
   renderOnlineEntrar() {
     this.elements.subText.textContent = "Digite o PIN de 6 dígitos fornecido pelo anfitrião";
     this.hideActionButtons();
+    const prefillPin = this.escapeHtml(this.pendingJoinPin || "");
 
     const html = `
       <div class="who" style="margin-bottom: 10px">Entrar em uma Sala</div>
       <div style="display: flex; flex-direction: column; gap: 8px;">
-        <input class="nm pin-input" id="online-pin-input" type="tel" maxlength="6" placeholder="000000" style="font-size: 1.8rem; text-align: center; letter-spacing: 6px;">
+        <input class="nm pin-input" id="online-pin-input" type="tel" maxlength="6" placeholder="000000" value="${prefillPin}" style="font-size: 1.8rem; text-align: center; letter-spacing: 6px;">
         <input class="nm" id="online-player-name" maxlength="18" placeholder="Seu apelido">
         <button class="btn-confirm" data-action="confirm-join-room" style="margin-top: 6px;">Conectar à Sala →</button>
       </div>
@@ -881,6 +986,12 @@ const HubGame = {
     const meta = this.getOnlineModeMeta(activeMode);
     this.modo = activeMode;
     HubOnline.currentMode = activeMode;
+    if (isHost && activeMode !== "pergunta") {
+      this.tema = this.tema || HubOnline.currentTema || "Misto";
+      HubOnline.currentTema = this.tema;
+    }
+    const currTimer = this.getOnlineTimerDuration();
+    const timerLabel = this.formatTimerLabel(currTimer);
 
     this.elements.subText.textContent = isHost
       ? "Compartilhe o PIN com seus amigos para eles entrarem!"
@@ -890,8 +1001,11 @@ const HubGame = {
       <div class="pin-display-box">
         <div class="pin-display-label">PIN DA SALA</div>
         <div class="pin-digits">${this.escapeHtml(pin)}</div>
-        <button type="button" class="btn-copy-pin" data-action="online-copy-pin">📋 Copiar PIN</button>
-        <small class="pin-display-sub">Amigos entram digitando este código</small>
+        <div class="pin-actions-row">
+          <button type="button" class="btn-copy-pin" data-action="online-copy-pin">📋 Copiar PIN</button>
+          <button type="button" class="btn-share-invite" data-action="online-share-invite">🔗 Convidar</button>
+        </div>
+        <small class="pin-display-sub">Amigos entram digitando este código ou pelo link</small>
       </div>
 
       <div class="online-mode-banner" style="background: ${meta.color};">
@@ -909,10 +1023,16 @@ const HubGame = {
     `;
 
     players.forEach(p => {
+      const kickBtn = (isHost && !p.isHost)
+        ? `<button type="button" class="btn-kick-player" data-action="online-kick-player" data-peer-id="${this.escapeHtml(p.id)}" data-player-name="${this.escapeHtml(p.name)}" aria-label="Remover jogador" title="Remover jogador">✕</button>`
+        : "";
       html += `
         <div class="online-player-badge">
           <span>${p.isHost ? '👑' : '🎮'} <b>${this.escapeHtml(p.name)}</b></span>
-          <span class="online-status-dot"></span>
+          <span class="online-player-actions">
+            <span class="online-status-dot"></span>
+            ${kickBtn}
+          </span>
         </div>
       `;
     });
@@ -923,7 +1043,9 @@ const HubGame = {
       const N = players.length;
       const minPlayers = meta.minPlayers;
       const canStart = N >= minPlayers;
-      const startLabel = activeMode === "pergunta" ? "Iniciar Rodada de Perguntas" : "Escolher Tema e Iniciar →";
+      const themeBtnHtml = activeMode === "pergunta"
+        ? ""
+        : `<button type="button" class="sec online-theme-btn" data-action="online-host-choose-theme" style="margin-top: 0;">🎨 Tema: ${this.escapeHtml(this.tema || "Misto")} (Trocar)</button>`;
 
       let configHtml = `<div class="online-host-config">`;
 
@@ -984,23 +1106,46 @@ const HubGame = {
         }
       }
 
+      configHtml += `
+        <div class="opt">
+          <span>⏱️ Tempo</span>
+          <div class="seg">
+            ${[{ v: 0, l: "Sem" }, { v: 60, l: "1m" }, { v: 120, l: "2m" }, { v: 180, l: "3m" }].map(opt => `
+              <button type="button" class="${currTimer === opt.v ? 'on' : ''}" data-action="online-set-timer" data-val="${opt.v}">${opt.l}</button>
+            `).join("")}
+          </div>
+        </div>
+      `;
+
       configHtml += `</div>`;
 
       html += `
         <div class="grid" style="grid-template-columns: 1fr; gap: 8px; margin-top: 12px;">
           <button type="button" class="sec" data-action="online-change-mode" style="margin-top: 0;">⚙️ Trocar Modo: ${meta.label}</button>
+          ${themeBtnHtml}
           ${configHtml}
-          <button type="button" class="btn-confirm" data-action="online-host-choose-theme" ${!canStart ? 'disabled' : ''}>
-            ${canStart ? startLabel : `Mínimo de ${minPlayers} jogadores`}
-          </button>
+          <button type="button" class="btn-confirm btn-online-start" data-action="online-start-game" ${!canStart ? 'disabled' : ''}>${canStart ? '▶️ Começar Jogo!' : `Mínimo de ${minPlayers} jogadores`}</button>
         </div>
       `;
     } else {
-      html += `<p class="online-guest-wait">Aguardando o anfitrião escolher o tema e iniciar a rodada.</p>`;
+      const guestTema = activeMode === "pergunta" ? "Perguntas" : (HubOnline.currentTema || this.tema || "Misto");
+      html += `
+        <div class="online-guest-meta">
+          <span>🎨 Tema: <b>${this.escapeHtml(guestTema)}</b></span>
+          <span class="online-meta-sep" aria-hidden="true">|</span>
+          <span>⏱️ <b>${this.escapeHtml(timerLabel)}</b></span>
+        </div>
+        <p class="online-guest-wait">Aguardando o anfitrião iniciar a rodada.</p>
+      `;
     }
+
+    html += `<div id="online-chat-slot"></div>`;
 
     this.elements.card.innerHTML = html;
     this.elements.card.style.background = "";
+    if (typeof HubOnlineChat !== "undefined" && typeof HubOnlineChat.mount === "function") {
+      HubOnlineChat.mount("online-chat-slot");
+    }
   },
 
   // Celular do Jogador no Modo Online (Client)
@@ -1015,6 +1160,12 @@ const HubGame = {
     const temaSafe = this.escapeHtml(HubOnline.currentTema || "Geral");
     const startsSafe = this.escapeHtml(HubOnline.startsPlayer || "Anfitrião");
     const playerSafe = this.escapeHtml(HubOnline.playerName || "Jogador");
+    const players = HubOnline.players || [];
+    const totalPlayers = players.length;
+    const seenMap = HubOnline.seenMap || {};
+    const seenCount = Object.keys(seenMap).filter(k => seenMap[k]).length;
+    const answersMap = HubOnline.playerAnswers || {};
+    const answeredCount = players.filter(p => answersMap[p.name] && String(answersMap[p.name]).trim() !== "").length;
 
     const metaStripHtml = `
       <div class="online-round-meta">
@@ -1024,6 +1175,11 @@ const HubGame = {
       </div>
       <div class="online-starter-badge">
         🎯 Quem começa: <b>${startsSafe}</b>
+      </div>
+      <div id="online-timer-slot"></div>
+      <div class="online-status-strip">
+        <span id="online-seen-status" class="online-status-pill">👁️ ${seenCount}/${totalPlayers} viram a carta</span>
+        ${HubOnline.isPerguntaMode ? `<span id="online-answers-progress" class="online-status-pill">✍️ ${answeredCount}/${totalPlayers} responderam</span>` : ""}
       </div>
     `;
 
@@ -1039,7 +1195,7 @@ const HubGame = {
       if (HubOnline.gameState === "question_revealed") {
         const officialQ = this.escapeHtml(HubOnline.officialQuestion || HubOnline.perguntaReal);
         card.style.background = "";
-        card.innerHTML = `
+        let html = `
           <div class="who-badge" style="background: var(--o); color: #fff;">📢 Pergunta Oficial da Rodada</div>
           ${metaStripHtml}
           <div class="pergunta-box oficial-highlight">
@@ -1051,8 +1207,8 @@ const HubGame = {
               📝 Respostas dos Jogadores:
             </div>
             <div class="pergunta-respostas-list">
-              ${HubOnline.players.map(p => {
-                const resp = (HubOnline.playerAnswers && HubOnline.playerAnswers[p.name]) ? this.escapeHtml(HubOnline.playerAnswers[p.name]) : '<i style="color:var(--mut); font-weight:normal;">(não digitou)</i>';
+              ${players.map(p => {
+                const resp = (answersMap[p.name]) ? this.escapeHtml(answersMap[p.name]) : '<i style="color:var(--mut); font-weight:normal;">(não digitou)</i>';
                 return `
                   <div class="pergunta-resposta-item">
                     <span class="resp-autor">👤 <b>${this.escapeHtml(p.name)}</b>:</span>
@@ -1072,22 +1228,26 @@ const HubGame = {
           </div>
         `;
         if (HubOnline.isHost) {
-          card.innerHTML += `
+          html += `
             <button class="btn-confirm" data-action="online-host-reveal" style="margin-top: 12px; width: 100%; background: var(--bad); color: #fff;">
               🎭 Revelar quem era o Impostor para Todos
             </button>
           `;
         } else {
-          card.innerHTML += `
+          html += `
             <p style="margin-top: 12px; font-weight: 700; color: var(--mut); font-size: 0.9rem;">Aguardando o anfitrião revelar o impostor...</p>
           `;
         }
+        html += `<div id="online-voting-slot"></div><div id="online-chat-slot"></div>`;
+        card.innerHTML = html;
+        this.mountOnlineRoundWidgets();
         return;
       }
 
+      let html = "";
+      card.style.background = "";
       if (!this.visivel) {
-        card.style.background = "";
-        card.innerHTML = `
+        html = `
           <div class="who-badge" style="background: var(--o); color: #fff;">❓ Sala Online</div>
           ${metaStripHtml}
           <div class="who" style="margin: 8px 0 12px;">${playerSafe}</div>
@@ -1095,9 +1255,8 @@ const HubGame = {
           <button class="btn-confirm" data-action="online-toggle-word">👁️ Ver Minha Pergunta</button>
         `;
       } else {
-        card.style.background = "";
         const myResp = HubOnline.mySubmittedAnswer ? this.escapeHtml(HubOnline.mySubmittedAnswer) : "";
-        card.innerHTML = `
+        html = `
           <div class="who-badge" style="background: var(--o); color: #fff;">❓ Sua Pergunta Secreta</div>
           ${metaStripHtml}
           <div class="who" style="margin: 6px 0 10px;">${playerSafe}</div>
@@ -1128,7 +1287,7 @@ const HubGame = {
       }
 
       if (HubOnline.isHost) {
-        card.innerHTML += `
+        html += `
           <div style="margin-top: 14px; border-top: 2px dashed var(--ink); padding-top: 10px;">
             <p style="font-size: 0.85rem; color: var(--mut); margin-bottom: 8px;">Começa comentando: <b>${startsSafe}</b></p>
             <button class="btn-confirm" data-action="online-pergunta-mostrar-oficial">
@@ -1137,6 +1296,9 @@ const HubGame = {
           </div>
         `;
       }
+      html += `<div id="online-voting-slot"></div><div id="online-chat-slot"></div>`;
+      card.innerHTML = html;
+      this.mountOnlineRoundWidgets();
       return;
     }
 
@@ -1144,9 +1306,10 @@ const HubGame = {
       ? `<div class="online-mode-tip">🤫 Faça mímica na câmera ou pessoalmente (em áudio, dê 1 pista curta). Alguém recebeu uma palavra diferente!</div>`
       : "";
 
+    let html = "";
     if (!this.visivel) {
       card.style.background = "";
-      card.innerHTML = `
+      html = `
         <div class="who-badge">Sua Carta Online</div>
         ${metaStripHtml}
         <div class="who" style="margin: 8px 0 12px;">${playerSafe}</div>
@@ -1155,18 +1318,13 @@ const HubGame = {
         <button class="btn-confirm" data-action="online-toggle-word">👁️ Ver Minha Palavra</button>
       `;
     } else {
-      if (isImp) {
-        card.style.background = "#FFD1DC";
-      } else {
-        card.style.background = "";
-      }
-
+      card.style.background = isImp ? "#FFD1DC" : "";
       let hintHtml = "";
       if (isImp && hint) {
         hintHtml = `<div class="impostor-hint-badge">💡 Dica secreta: <b>${this.escapeHtml(hint)}</b></div>`;
       }
 
-      card.innerHTML = `
+      html = `
         <div class="who-badge">Sua Carta Online</div>
         ${metaStripHtml}
         <div class="word ${isImp ? 'imp' : ''}">${this.escapeHtml(cardWord)}</div>
@@ -1177,12 +1335,15 @@ const HubGame = {
     }
 
     if (HubOnline.isHost) {
-      card.innerHTML += `
+      html += `
         <div style="margin-top: 14px; border-top: 2px dashed var(--ink); padding-top: 10px;">
           <button class="btn-confirm" data-action="online-host-reveal">📢 Revelar Resultado para Todos</button>
         </div>
       `;
     }
+    html += `<div id="online-voting-slot"></div><div id="online-chat-slot"></div>`;
+    card.innerHTML = html;
+    this.mountOnlineRoundWidgets();
   },
 
   mostrarTabelaRevelacaoOnline() {
@@ -1206,7 +1367,7 @@ const HubGame = {
     if (HubOnline.isPerguntaMode) {
       const imps = t.filter(r => r.isImp).map(r => this.escapeHtml(r.name));
       const qReal = this.escapeHtml(HubOnline.officialQuestion || HubOnline.perguntaReal || (this.perguntaAtual && this.perguntaAtual.pergunta) || "");
-      const qImp = this.escapeHtml((this.perguntaAtual && this.perguntaAtual.impostor) ? this.perguntaAtual.impostor : "(Pergunta Invertida do Infiltrado)");
+      const qImp = this.escapeHtml(HubOnline.perguntaImpostor || (this.perguntaAtual && this.perguntaAtual.impostor) || "(Pergunta Invertida do Infiltrado)");
 
       let html = `
         <div class="who success-title" style="margin-bottom: 6px;">🎭 Revelação Final!</div>
@@ -1242,12 +1403,17 @@ const HubGame = {
 
       if (HubOnline.isHost) {
         html += `
-          <button class="btn-confirm" data-action="online-host-back-lobby" style="margin-top: 10px;">
-            🔄 Voltar ao Lobby para Nova Rodada
-          </button>
+          <div class="grid" style="grid-template-columns: 1fr; gap: 8px; margin-top: 10px;">
+            <button type="button" class="btn-confirm btn-online-start" data-action="online-play-again">
+              🎲 Jogar Novamente (Mesmo Tema)
+            </button>
+            <button type="button" class="sec" data-action="online-host-back-lobby" style="margin-top: 0;">
+              🔄 Voltar ao Lobby para Nova Rodada
+            </button>
+          </div>
         `;
       } else {
-        html += `<p style="margin-top: 10px; font-weight: 700;">Aguardando anfitrião voltar ao lobby...</p>`;
+        html += `<p style="margin-top: 10px; font-weight: 700;">Aguardando anfitrião iniciar próxima rodada...</p>`;
       }
 
       card.innerHTML = html;
@@ -1286,20 +1452,63 @@ const HubGame = {
 
     if (HubOnline.isHost) {
       html += `
-        <button class="btn-confirm" data-action="online-host-back-lobby" style="margin-top: 10px;">
-          🔄 Voltar ao Lobby para Nova Rodada
-        </button>
+        <div class="grid" style="grid-template-columns: 1fr; gap: 8px; margin-top: 10px;">
+          <button type="button" class="btn-confirm btn-online-start" data-action="online-play-again">
+            🎲 Jogar Novamente (Mesmo Tema)
+          </button>
+          <button type="button" class="sec" data-action="online-host-back-lobby" style="margin-top: 0;">
+            🔄 Voltar ao Lobby para Nova Rodada
+          </button>
+        </div>
       `;
     } else {
-      html += `<p style="margin-top: 10px; font-weight: 700;">Aguardando anfitrião voltar ao lobby...</p>`;
+      html += `<p style="margin-top: 10px; font-weight: 700;">Aguardando anfitrião iniciar próxima rodada...</p>`;
     }
 
     card.innerHTML = html;
   },
 
   onOnlineAnswersUpdate(answers) {
-    if (this.currentScreen === "online_jogo_client") {
-      this.renderOnlineJogoClient();
+    if (this.currentScreen !== "online_jogo_client") return;
+    if (typeof HubOnline !== "undefined" && HubOnline.gameState === "playing") {
+      const el = typeof document !== "undefined" ? document.getElementById("online-answers-progress") : null;
+      if (el) {
+        const players = HubOnline.players || [];
+        const map = answers || HubOnline.playerAnswers || {};
+        const count = players.filter(p => map[p.name] && String(map[p.name]).trim() !== "").length;
+        el.textContent = `✍️ ${count}/${players.length} responderam`;
+      }
+      return;
+    }
+    this.renderOnlineJogoClient();
+  },
+
+  onOnlineSeenUpdate(seenCount, totalPlayers) {
+    const el = typeof document !== "undefined" ? document.getElementById("online-seen-status") : null;
+    if (!el) return;
+    const total = typeof totalPlayers === "number"
+      ? totalPlayers
+      : (typeof HubOnline !== "undefined" ? (HubOnline.players || []).length : 0);
+    const seen = typeof seenCount === "number" ? seenCount : 0;
+    el.textContent = `👁️ ${seen}/${total} viram a carta`;
+  },
+
+  onOnlineSettingsUpdated(settings) {
+    if (!settings) return;
+    if (typeof settings.tema === "string" && settings.tema) {
+      this.tema = settings.tema;
+    }
+    if (typeof settings.usaDica === "boolean") {
+      this.usaDica = settings.usaDica;
+    }
+    if (settings.hintType === "word" || settings.hintType === "phrase") {
+      this.hintType = settings.hintType;
+    }
+    if (typeof settings.timerDuration === "number" && typeof HubOnlineTimer !== "undefined") {
+      HubOnlineTimer.durationSec = settings.timerDuration;
+    }
+    if (this.currentScreen === "online_lobby") {
+      this.renderOnlineLobby();
     }
   },
 
@@ -1322,10 +1531,16 @@ const HubGame = {
 
   onOnlineGameStarted(data) {
     this.visivel = false;
+    if (typeof HubOnlineVoting !== "undefined" && typeof HubOnlineVoting.reset === "function") {
+      HubOnlineVoting.reset();
+    }
     this.showScreen("online_jogo_client");
   },
 
   onOnlineGameRevealed(data) {
+    if (typeof HubOnlineTimer !== "undefined" && typeof HubOnlineTimer.stop === "function") {
+      HubOnlineTimer.stop();
+    }
     HubOnline.tableResults = data.table;
     this.renderOnlineJogoClient();
   },
@@ -1335,6 +1550,12 @@ const HubGame = {
   },
 
   onOnlineBackToLobby() {
+    if (typeof HubOnlineTimer !== "undefined" && typeof HubOnlineTimer.stop === "function") {
+      HubOnlineTimer.stop();
+    }
+    if (typeof HubOnlineVoting !== "undefined" && typeof HubOnlineVoting.reset === "function") {
+      HubOnlineVoting.reset();
+    }
     this.showScreen("online_lobby");
   },
 
@@ -2225,6 +2446,16 @@ const HubGame = {
 
   // Sorteio Online (distribuição privada entre os celulares)
   iniciarPartidaOnline() {
+    if (typeof HubOnlineVoting !== "undefined" && typeof HubOnlineVoting.reset === "function") {
+      HubOnlineVoting.reset();
+    }
+    const timerSec = this.getOnlineTimerDuration();
+    const startTimer = () => {
+      if (typeof HubOnlineTimer !== "undefined" && typeof HubOnlineTimer.start === "function") {
+        HubOnlineTimer.start(timerSec);
+      }
+    };
+
     if (this.modo === "pergunta") {
       const questions = typeof getPerguntasInvertidas === "function" ? getPerguntasInvertidas() : (typeof PERGUNTAS_INVERTIDAS !== "undefined" ? PERGUNTAS_INVERTIDAS : []);
       const players = HubOnline.players;
@@ -2271,11 +2502,17 @@ const HubGame = {
         });
       });
 
-      HubOnline.hostDistributeCards(assignedMap, starts, "Pergunta & Resposta", tableResults, this.modo);
+      HubOnline.hostDistributeCards(assignedMap, starts, "Pergunta & Resposta", tableResults, this.modo, {
+        perguntaReal: escolhida.pergunta,
+        perguntaImpostor: escolhida.impostor
+      });
+      startTimer();
       this.visivel = false;
       this.showScreen("online_jogo_client");
       return;
     }
+
+    this.tema = this.tema || "Misto";
 
     if (this.modo === "mimica") {
       const parEscolhido = this.escolherParMimica(this.tema);
@@ -2307,6 +2544,7 @@ const HubGame = {
       });
 
       HubOnline.hostDistributeCards(assignedMap, starts, this.tema, tableResults, this.modo);
+      startTimer();
       this.visivel = false;
       this.showScreen("online_jogo_client");
       return;
@@ -2364,6 +2602,7 @@ const HubGame = {
     });
 
     HubOnline.hostDistributeCards(assignedMap, starts, this.tema, tableResults, this.modo);
+    startTimer();
     this.visivel = false;
     this.showScreen("online_jogo_client");
   },
@@ -2838,48 +3077,103 @@ const HubGame = {
           this.showScreen("online_entrar");
           break;
 
-        case "confirm-create-room":
+        case "confirm-create-room": {
+          if (typeof HubOnline !== "undefined" && HubOnline.isConnecting) return;
           this.gameEnvironment = "online";
           this.modo = this.normalizeOnlineMode(this.modo);
+          this.tema = this.tema || "Misto";
           HubOnline.currentMode = this.modo;
+          HubOnline.currentTema = this.tema;
           HubOnline.usaDica = this.usaDica;
           HubOnline.hintType = this.hintType;
           const hostName = document.getElementById("online-host-name").value;
+          const origLabel = target.textContent;
+          target.disabled = true;
+          target.textContent = "⏳ Conectando...";
+          const restoreBtn = () => {
+            target.disabled = false;
+            target.textContent = origLabel;
+          };
           HubOnline.createRoom(
             hostName,
             () => {
+              restoreBtn();
               this.showScreen("online_lobby");
             },
-            (err) => this.showAlert(err, { title: "Erro ao criar sala" })
+            (err) => {
+              restoreBtn();
+              this.showAlert(err, { title: "Erro ao criar sala" });
+            }
           );
           break;
+        }
 
-        case "confirm-join-room":
-          const pinVal = document.getElementById("online-pin-input").value;
+        case "confirm-join-room": {
+          if (typeof HubOnline !== "undefined" && HubOnline.isConnecting) return;
+          const pinVal = (document.getElementById("online-pin-input").value || "").trim();
           const pNameVal = document.getElementById("online-player-name").value;
           if (!pinVal || pinVal.length < 6) {
             this.showAlert("Digite o PIN de 6 dígitos completo.", { title: "PIN incompleto" });
             return;
           }
           this.gameEnvironment = "online";
+          const origLabel = target.textContent;
+          target.disabled = true;
+          target.textContent = "⏳ Conectando...";
+          const restoreBtn = () => {
+            target.disabled = false;
+            target.textContent = origLabel;
+          };
           HubOnline.joinRoom(
             pinVal,
             pNameVal,
             (data) => {
-              if (data && data.mode) {
-                this.modo = this.normalizeOnlineMode(data.mode);
+              restoreBtn();
+              this.pendingJoinPin = "";
+              if (data) {
+                if (data.mode) this.modo = this.normalizeOnlineMode(data.mode);
+                if (data.tema) this.tema = data.tema;
+                if (typeof data.usaDica === "boolean") this.usaDica = data.usaDica;
+                if (data.hintType === "word" || data.hintType === "phrase") this.hintType = data.hintType;
+                if (typeof data.timerDuration === "number" && typeof HubOnlineTimer !== "undefined") {
+                  HubOnlineTimer.durationSec = data.timerDuration;
+                }
               }
               this.showScreen("online_lobby");
             },
-            (err) => this.showAlert(err, { title: "Não foi possível entrar" })
+            (err) => {
+              restoreBtn();
+              this.showAlert(err, { title: "Não foi possível entrar" });
+            }
           );
           break;
+        }
 
         case "online-copy-pin":
           this.copyOnlinePin(target);
           break;
 
-        case "online-change-mode":
+        case "online-share-invite":
+          this.shareOnlineInvite(target);
+          break;
+
+        case "online-kick-player": {
+          const peerId = target.getAttribute("data-peer-id");
+          const pName = target.getAttribute("data-player-name") || "este jogador";
+          if (!peerId) break;
+          this.showConfirm(
+            `Remover "${pName}" da sala?`,
+            () => {
+              if (typeof HubOnline !== "undefined" && typeof HubOnline.kickPlayer === "function") {
+                HubOnline.kickPlayer(peerId);
+              }
+            },
+            { title: "Remover jogador?", confirmLabel: "Remover", cancelLabel: "Cancelar", danger: true }
+          );
+          break;
+        }
+
+        case "online-change-mode": {
           const modos = ["duplas", "impostor", "mimica", "pergunta"];
           const currentIdx = modos.indexOf(this.normalizeOnlineMode(HubOnline.currentMode || this.modo));
           const nextModo = modos[(currentIdx + 1) % modos.length];
@@ -2887,6 +3181,7 @@ const HubGame = {
           HubOnline.hostUpdateMode(nextModo);
           this.renderOnlineLobby();
           break;
+        }
 
         case "online-set-imp": {
           const val = parseInt(target.getAttribute("data-val"), 10);
@@ -2911,15 +3206,37 @@ const HubGame = {
         case "online-toggle-dica":
           this.usaDica = target.getAttribute("data-val") === "1";
           HubOnline.usaDica = this.usaDica;
+          if (typeof HubOnline.hostUpdateSettings === "function") {
+            HubOnline.hostUpdateSettings({ usaDica: this.usaDica });
+          }
           this.renderOnlineLobby();
           break;
 
         case "online-set-hint-type":
           this.hintType = target.getAttribute("data-val") === "phrase" ? "phrase" : "word";
           HubOnline.hintType = this.hintType;
+          if (typeof HubOnline.hostUpdateSettings === "function") {
+            HubOnline.hostUpdateSettings({ hintType: this.hintType });
+          }
           this.saveData();
           this.renderOnlineLobby();
           break;
+
+        case "online-set-timer": {
+          const val = parseInt(target.getAttribute("data-val"), 10);
+          if (!Number.isFinite(val) || val < 0) break;
+          if (typeof HubOnline !== "undefined") {
+            HubOnline.timerDuration = val;
+            if (typeof HubOnline.hostUpdateSettings === "function") {
+              HubOnline.hostUpdateSettings({ timerDuration: val });
+            }
+          }
+          if (typeof HubOnlineTimer !== "undefined") {
+            HubOnlineTimer.durationSec = val;
+          }
+          this.renderOnlineLobby();
+          break;
+        }
 
         case "online-pergunta-mostrar-oficial":
           const qText = this.perguntaAtual ? this.perguntaAtual.pergunta : HubOnline.perguntaReal;
@@ -2958,10 +3275,10 @@ const HubGame = {
 
         case "online-host-choose-theme": {
           const activeMode = this.normalizeOnlineMode(HubOnline.currentMode || this.modo);
-          const minPlayers = activeMode === "duplas" ? 6 : 3;
-          if ((HubOnline.players || []).length < minPlayers) return;
           this.modo = activeMode;
           if (activeMode === "pergunta") {
+            const minPlayers = activeMode === "duplas" ? 6 : 3;
+            if ((HubOnline.players || []).length < minPlayers) return;
             this.iniciarPartida("Perguntas");
           } else {
             this.showScreen("temas");
@@ -2969,8 +3286,24 @@ const HubGame = {
           break;
         }
 
+        case "online-start-game":
+        case "online-play-again": {
+          const activeMode = this.normalizeOnlineMode(HubOnline.currentMode || this.modo);
+          const minPlayers = activeMode === "duplas" ? 6 : 3;
+          if ((HubOnline.players || []).length < minPlayers) return;
+          this.modo = activeMode;
+          const targetTema = activeMode === "pergunta"
+            ? "Perguntas"
+            : (this.tema || (typeof HubOnline !== "undefined" ? HubOnline.currentTema : null) || "Misto");
+          this.iniciarPartida(targetTema);
+          break;
+        }
+
         case "online-toggle-word":
           this.visivel = !this.visivel;
+          if (this.visivel && typeof HubOnline !== "undefined" && typeof HubOnline.markCardSeen === "function") {
+            HubOnline.markCardSeen();
+          }
           this.renderOnlineJogoClient();
           break;
 
@@ -2979,6 +3312,12 @@ const HubGame = {
           break;
 
         case "online-host-back-lobby":
+          if (typeof HubOnlineTimer !== "undefined" && typeof HubOnlineTimer.stop === "function") {
+            HubOnlineTimer.stop();
+          }
+          if (typeof HubOnlineVoting !== "undefined" && typeof HubOnlineVoting.reset === "function") {
+            HubOnlineVoting.reset();
+          }
           HubOnline.hostBackToLobby();
           this.showScreen("online_lobby");
           break;
@@ -3060,10 +3399,22 @@ const HubGame = {
           }
           break;
 
-        case "select-tema":
+        case "select-tema": {
           const tName = target.getAttribute("data-tema");
-          this.iniciarPartida(tName);
+          if (this.gameEnvironment === "online" && this.currentScreen !== "online_lobby") {
+            this.tema = tName;
+            if (typeof HubOnline !== "undefined") {
+              HubOnline.currentTema = tName;
+              if (typeof HubOnline.hostUpdateSettings === "function") {
+                HubOnline.hostUpdateSettings({ tema: tName });
+              }
+            }
+            this.showScreen("online_lobby");
+          } else {
+            this.iniciarPartida(tName);
+          }
           break;
+        }
 
         case "open-theme-filter":
           this.filtroTemaAtual = target.getAttribute("data-theme");
@@ -3086,7 +3437,18 @@ const HubGame = {
 
         case "misto-filter-play":
           if (GameFilters.getActiveMistoThemesCount() > 0 && GameFilters.getActiveWordsCount("Misto") > 0) {
-            this.iniciarPartida("Misto");
+            if (this.gameEnvironment === "online" && this.currentScreen !== "online_lobby") {
+              this.tema = "Misto";
+              if (typeof HubOnline !== "undefined") {
+                HubOnline.currentTema = "Misto";
+                if (typeof HubOnline.hostUpdateSettings === "function") {
+                  HubOnline.hostUpdateSettings({ tema: "Misto" });
+                }
+              }
+              this.showScreen("online_lobby");
+            } else {
+              this.iniciarPartida("Misto");
+            }
           }
           break;
 
@@ -3129,7 +3491,18 @@ const HubGame = {
 
         case "filter-play-theme":
           if (GameFilters.getActiveWordsCount(this.filtroTemaAtual) > 0) {
-            this.iniciarPartida(this.filtroTemaAtual);
+            if (this.gameEnvironment === "online" && this.currentScreen !== "online_lobby") {
+              this.tema = this.filtroTemaAtual;
+              if (typeof HubOnline !== "undefined") {
+                HubOnline.currentTema = this.filtroTemaAtual;
+                if (typeof HubOnline.hostUpdateSettings === "function") {
+                  HubOnline.hostUpdateSettings({ tema: this.filtroTemaAtual });
+                }
+              }
+              this.showScreen("online_lobby");
+            } else {
+              this.iniciarPartida(this.filtroTemaAtual);
+            }
           }
           break;
 
@@ -3140,7 +3513,19 @@ const HubGame = {
 
         case "filter-play":
           if (GameFilters.getActiveWordsCount(this.filtroTemaAtual || "Super-herói") > 0) {
-            this.iniciarPartida(this.filtroTemaAtual || "Super-herói");
+            const chosenTema = this.filtroTemaAtual || "Super-herói";
+            if (this.gameEnvironment === "online" && this.currentScreen !== "online_lobby") {
+              this.tema = chosenTema;
+              if (typeof HubOnline !== "undefined") {
+                HubOnline.currentTema = chosenTema;
+                if (typeof HubOnline.hostUpdateSettings === "function") {
+                  HubOnline.hostUpdateSettings({ tema: chosenTema });
+                }
+              }
+              this.showScreen("online_lobby");
+            } else {
+              this.iniciarPartida(chosenTema);
+            }
           }
           break;
 
