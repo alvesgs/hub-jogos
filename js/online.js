@@ -16,6 +16,11 @@ const HubOnline = {
   myCard: null,
   myHint: null,
   gameState: "lobby", // "lobby" | "playing" | "revealed"
+  currentMode: "impostor",
+  currentTema: null,
+  startsPlayer: "",
+  usaDica: true,
+  hintType: "word",
   playerAnswers: {}, // { playerName: text }
   mySubmittedAnswer: "",
 
@@ -30,6 +35,7 @@ const HubOnline = {
 
   // ================= CRIAÇÃO DE SALA (HOST) ================= //
   createRoom(hostName, onReady, onError) {
+    const validModes = ["duplas", "impostor", "mimica", "pergunta"];
     this.isOnline = true;
     this.isHost = true;
     this.playerName = hostName.trim() || "Anfitrião";
@@ -37,6 +43,18 @@ const HubOnline = {
     this.connections = {};
     this.players = [{ id: "host", name: this.playerName, isHost: true }];
     this.gameState = "lobby";
+    if (!validModes.includes(this.currentMode)) this.currentMode = "impostor";
+    this.currentTema = null;
+    this.startsPlayer = "";
+    this.myCard = null;
+    this.myHint = null;
+    this.myCardData = null;
+    this.isPerguntaMode = false;
+    this.perguntaReal = "";
+    this.officialQuestion = null;
+    this.tableResults = null;
+    this.playerAnswers = {};
+    this.mySubmittedAnswer = "";
 
     const hostPeerId = this.getPeerIdForPin(this.roomPin);
 
@@ -99,19 +117,41 @@ const HubOnline = {
 
     if (data.type === "SUBMIT_ANSWER") {
       if (!this.playerAnswers) this.playerAnswers = {};
-      this.playerAnswers[data.playerName] = (data.answer || "").trim();
+      const playerObj = this.players.find(p => p.id === conn.peer);
+      const authorName = playerObj ? playerObj.name : data.playerName;
+      if (authorName) {
+        this.playerAnswers[authorName] = (data.answer || "").trim();
+      }
       this.broadcast({
         type: "ANSWERS_UPDATE",
         answers: this.playerAnswers
       });
-      if (HubGame && HubGame.onOnlineAnswersUpdate) {
+      if (typeof HubGame !== "undefined" && HubGame.onOnlineAnswersUpdate) {
         HubGame.onOnlineAnswersUpdate(this.playerAnswers);
       }
       return;
     }
 
     if (data.type === "JOIN_ROOM") {
-      const pName = (data.name || "Jogador").slice(0, 18);
+      if (this.gameState !== "lobby") {
+        conn.send({
+          type: "JOIN_ERROR",
+          message: "Partida já em andamento. Aguarde voltar ao lobby."
+        });
+        return;
+      }
+
+      const rawName = (data.name || "Jogador").trim().slice(0, 18) || "Jogador";
+      const existingNames = new Set(this.players.map(p => String(p.name || "").trim().toLowerCase()));
+      let pName = rawName;
+      if (existingNames.has(pName.toLowerCase())) {
+        let suffix = 2;
+        while (existingNames.has(`${rawName} (${suffix})`.toLowerCase())) {
+          suffix++;
+        }
+        pName = `${rawName} (${suffix})`;
+      }
+
       const playerObj = {
         id: conn.peer,
         name: pName,
@@ -126,22 +166,28 @@ const HubOnline = {
         type: "JOIN_SUCCESS",
         pin: this.roomPin,
         players: this.getPublicPlayersList(),
-        gameState: this.gameState
+        gameState: this.gameState,
+        mode: this.currentMode,
+        playerName: pName
       });
 
       this.broadcastPlayersList();
-      if (HubGame && HubGame.onOnlinePlayersUpdated) {
+      if (typeof HubGame !== "undefined" && HubGame.onOnlinePlayersUpdated) {
         HubGame.onOnlinePlayersUpdated(this.players);
       }
     }
   },
 
   removePlayerByConn(conn) {
+    const hadConn = !!this.connections[conn.peer];
+    const prevLen = this.players.length;
     delete this.connections[conn.peer];
     this.players = this.players.filter(p => p.id !== conn.peer);
-    this.broadcastPlayersList();
-    if (HubGame && HubGame.onOnlinePlayersUpdated) {
-      HubGame.onOnlinePlayersUpdated(this.players);
+    if (hadConn || this.players.length !== prevLen) {
+      this.broadcastPlayersList();
+      if (typeof HubGame !== "undefined" && HubGame.onOnlinePlayersUpdated) {
+        HubGame.onOnlinePlayersUpdated(this.players);
+      }
     }
   },
 
@@ -205,9 +251,10 @@ const HubOnline = {
         });
 
         this.hostConn.on("close", () => {
+          if (!this.isOnline) return;
           alert("A conexão com o anfitrião foi perdida.");
           this.leaveRoom();
-          if (HubGame) HubGame.showScreen("inicio");
+          if (typeof HubGame !== "undefined" && HubGame.showScreen) HubGame.showScreen("inicio");
         });
 
         this.hostConn.on("error", () => {
@@ -228,10 +275,23 @@ const HubOnline = {
 
     if (data.type === "JOIN_SUCCESS") {
       this.players = data.players || [];
+      this.gameState = data.gameState || "lobby";
+      this.currentMode = data.mode || this.currentMode || "impostor";
+      if (data.playerName) this.playerName = data.playerName;
       if (onJoinSuccess) onJoinSuccess(data);
+    } else if (data.type === "JOIN_ERROR") {
+      const msg = data.message || "Não foi possível entrar na sala.";
+      this.leaveRoom();
+      if (onError) onError(msg);
+      else alert(msg);
+    } else if (data.type === "MODE_UPDATE") {
+      this.currentMode = data.mode || "impostor";
+      if (typeof HubGame !== "undefined" && HubGame.onOnlineModeUpdated) {
+        HubGame.onOnlineModeUpdated(this.currentMode);
+      }
     } else if (data.type === "PLAYERS_UPDATE") {
       this.players = data.players || [];
-      if (HubGame && HubGame.onOnlinePlayersUpdated) {
+      if (typeof HubGame !== "undefined" && HubGame.onOnlinePlayersUpdated) {
         HubGame.onOnlinePlayersUpdated(this.players);
       }
     } else if (data.type === "GAME_START_PRIVATE") {
@@ -241,40 +301,61 @@ const HubOnline = {
       this.myCardData = data.cardData || null;
       this.isPerguntaMode = !!data.isPerguntaMode;
       this.perguntaReal = data.perguntaReal || "";
+      this.currentMode = data.mode || this.currentMode || "impostor";
+      this.startsPlayer = data.startsPlayer || "";
+      this.currentTema = data.tema || null;
       this.officialQuestion = null;
       this.playerAnswers = {};
       this.mySubmittedAnswer = "";
-      if (HubGame && HubGame.onOnlineGameStarted) {
+      if (typeof HubGame !== "undefined" && HubGame.onOnlineGameStarted) {
         HubGame.onOnlineGameStarted(data);
       }
     } else if (data.type === "ANSWERS_UPDATE") {
       this.playerAnswers = data.answers || {};
-      if (HubGame && HubGame.onOnlineAnswersUpdate) {
+      if (typeof HubGame !== "undefined" && HubGame.onOnlineAnswersUpdate) {
         HubGame.onOnlineAnswersUpdate(this.playerAnswers);
       }
     } else if (data.type === "SHOW_OFFICIAL_QUESTION") {
       this.gameState = "question_revealed";
       this.officialQuestion = data.question;
       if (data.answers) this.playerAnswers = data.answers;
-      if (HubGame && HubGame.onOnlineShowOfficialQuestion) {
+      if (typeof HubGame !== "undefined" && HubGame.onOnlineShowOfficialQuestion) {
         HubGame.onOnlineShowOfficialQuestion(data.question);
       }
     } else if (data.type === "GAME_REVEAL") {
       this.gameState = "revealed";
-      if (HubGame && HubGame.onOnlineGameRevealed) {
+      if (typeof HubGame !== "undefined" && HubGame.onOnlineGameRevealed) {
         HubGame.onOnlineGameRevealed(data);
       }
     } else if (data.type === "BACK_TO_LOBBY") {
       this.gameState = "lobby";
-      if (HubGame && HubGame.onOnlineBackToLobby) {
+      this.myCard = null;
+      this.myHint = null;
+      this.myCardData = null;
+      this.officialQuestion = null;
+      this.tableResults = null;
+      this.playerAnswers = {};
+      this.mySubmittedAnswer = "";
+      if (typeof HubGame !== "undefined" && HubGame.onOnlineBackToLobby) {
         HubGame.onOnlineBackToLobby();
       }
     }
   },
 
+  hostUpdateMode(mode) {
+    this.currentMode = mode || "impostor";
+    this.broadcast({
+      type: "MODE_UPDATE",
+      mode: this.currentMode
+    });
+  },
+
   // ================= HOST: DISTRIBUIR CARTAS PRIVADAS ================= //
-  hostDistributeCards(assignedCardsMap, startsPlayerName, temaName, tableResultsData) {
+  hostDistributeCards(assignedCardsMap, startsPlayerName, temaName, tableResultsData, modeName) {
     this.gameState = "playing";
+    this.startsPlayer = startsPlayerName || "";
+    this.currentTema = temaName || null;
+    this.currentMode = modeName || this.currentMode || "impostor";
     this.tableResults = tableResultsData;
     this.officialQuestion = null;
     this.playerAnswers = {};
@@ -300,8 +381,9 @@ const HubOnline = {
             cardData: cardInfo,
             isPerguntaMode: !!cardInfo.isPerguntaMode,
             perguntaReal: cardInfo.perguntaReal || "",
-            startsPlayer: startsPlayerName,
-            tema: temaName
+            mode: this.currentMode,
+            startsPlayer: this.startsPlayer,
+            tema: this.currentTema
           });
         }
       }
@@ -319,7 +401,7 @@ const HubOnline = {
         type: "ANSWERS_UPDATE",
         answers: this.playerAnswers
       });
-      if (HubGame && HubGame.onOnlineAnswersUpdate) {
+      if (typeof HubGame !== "undefined" && HubGame.onOnlineAnswersUpdate) {
         HubGame.onOnlineAnswersUpdate(this.playerAnswers);
       }
     } else if (this.hostConn && this.hostConn.open) {
@@ -347,10 +429,20 @@ const HubOnline = {
       type: "GAME_REVEAL",
       table: this.tableResults
     });
+    if (typeof HubGame !== "undefined" && HubGame.onOnlineGameRevealed) {
+      HubGame.onOnlineGameRevealed({ table: this.tableResults });
+    }
   },
 
   hostBackToLobby() {
     this.gameState = "lobby";
+    this.myCard = null;
+    this.myHint = null;
+    this.myCardData = null;
+    this.officialQuestion = null;
+    this.tableResults = null;
+    this.playerAnswers = {};
+    this.mySubmittedAnswer = "";
     this.broadcast({
       type: "BACK_TO_LOBBY"
     });
@@ -358,17 +450,22 @@ const HubOnline = {
 
   // Sair da sala de forma limpa (sem chamar HubGame.showScreen para evitar recursão)
   leaveRoom() {
+    this.isOnline = false;
     if (this.peer) {
       try { this.peer.destroy(); } catch (e) {}
       this.peer = null;
     }
-    this.isOnline = false;
     this.isHost = false;
     this.roomPin = null;
     this.connections = {};
     this.hostConn = null;
     this.players = [];
     this.gameState = "lobby";
+    this.currentMode = "impostor";
+    this.currentTema = null;
+    this.startsPlayer = "";
+    this.usaDica = true;
+    this.hintType = "word";
     this.myCard = null;
     this.myHint = null;
     this.myCardData = null;

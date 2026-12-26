@@ -282,6 +282,7 @@ const sandbox = {
   confirm: () => true,
   clearInterval: () => {},
   setInterval: () => 1,
+  navigator: { clipboard: { writeText: () => Promise.resolve() } },
 };
 sandbox.window = sandbox;
 
@@ -571,6 +572,317 @@ HubGame.readPlayerInputs();
 documentMock.querySelectorAll = origQsa;
 if (HubGame.getPlayers().join(",") !== "Bia,Arthur,Vitor") {
   errors.push(`readPlayerInputs() não salvou a nova ordem dos jogadores: ${HubGame.getPlayers().join(",")}`);
+}
+
+// 13) Teste funcional: Online QA (sync de modo, dedupe, rejeição fora do lobby, revelação do host, UI e reset)
+{
+  const makeFakeConn = (peerId) => {
+    const sent = [];
+    return {
+      peer: peerId,
+      open: true,
+      sent,
+      send(msg) { sent.push(msg); },
+    };
+  };
+
+  HubOnline.leaveRoom();
+  HubOnline.isOnline = true;
+  HubOnline.isHost = true;
+  HubOnline.roomPin = "654321";
+  HubOnline.gameState = "lobby";
+  HubOnline.currentMode = "impostor";
+  HubOnline.players = [{ id: "host", name: "Host", isHost: true }];
+  HubOnline.connections = {};
+
+  const connAna1 = makeFakeConn("p-ana-1");
+  const connAna2 = makeFakeConn("p-ana-2");
+  const connAna3 = makeFakeConn("p-ana-3");
+  const connLate = makeFakeConn("p-late");
+
+  HubOnline.handleHostReceivedData(connAna1, { type: "JOIN_ROOM", name: "Ana" });
+  HubOnline.handleHostReceivedData(connAna2, { type: "JOIN_ROOM", name: "Ana" });
+  HubOnline.handleHostReceivedData(connAna3, { type: "JOIN_ROOM", name: "Ana" });
+
+  const join1 = connAna1.sent.find((m) => m.type === "JOIN_SUCCESS");
+  const join2 = connAna2.sent.find((m) => m.type === "JOIN_SUCCESS");
+  const join3 = connAna3.sent.find((m) => m.type === "JOIN_SUCCESS");
+  if (!join1 || join1.playerName !== "Ana" || join1.mode !== "impostor") {
+    errors.push(`JOIN_SUCCESS inicial inválido: ${JSON.stringify(join1)}`);
+  }
+  if (!join2 || join2.playerName !== "Ana (2)" || join2.mode !== "impostor") {
+    errors.push(`JOIN_ROOM não deduplicou 2ª "Ana" para "Ana (2)": ${JSON.stringify(join2)}`);
+  }
+  if (!join3 || join3.playerName !== "Ana (3)" || join3.mode !== "impostor") {
+    errors.push(`JOIN_ROOM não deduplicou 3ª "Ana" para "Ana (3)": ${JSON.stringify(join3)}`);
+  }
+
+  // hostUpdateMode atualiza currentMode e faz broadcast MODE_UPDATE
+  HubOnline.hostUpdateMode("mimica");
+  if (HubOnline.currentMode !== "mimica") {
+    errors.push(`hostUpdateMode("mimica") não atualizou currentMode: ${HubOnline.currentMode}`);
+  }
+  const modeMsg = connAna1.sent.find((m) => m.type === "MODE_UPDATE" && m.mode === "mimica");
+  if (!modeMsg) {
+    errors.push("hostUpdateMode(\"mimica\") não fez broadcast de MODE_UPDATE para os convidados");
+  }
+
+  // hostDistributeCards salva startsPlayer, currentTema e currentMode
+  const sampleTema = themeNames[0];
+  const assignedMap = {
+    host: { card: "Violão", hint: null, isDif: false },
+    "p-ana-1": { card: "Guitarra", hint: null, isDif: true },
+    "p-ana-2": { card: "Violão", hint: null, isDif: false },
+    "p-ana-3": { card: "Violão", hint: null, isDif: false },
+  };
+  const tableMimica = [
+    { name: "Host", card: "Violão", isDif: false },
+    { name: "Ana", card: "Guitarra (Diferente)", isDif: true },
+    { name: "Ana (2)", card: "Violão", isDif: false },
+    { name: "Ana (3)", card: "Violão", isDif: false },
+  ];
+  HubOnline.hostDistributeCards(assignedMap, "Ana (2)", sampleTema, tableMimica, "mimica");
+  if (HubOnline.startsPlayer !== "Ana (2)" || HubOnline.currentTema !== sampleTema || HubOnline.currentMode !== "mimica") {
+    errors.push(`hostDistributeCards() não salvou metadados: starts=${HubOnline.startsPlayer}, tema=${HubOnline.currentTema}, mode=${HubOnline.currentMode}`);
+  }
+
+  // Rejeição de entrada fora do lobby com JOIN_ERROR
+  const playersCountDuringGame = HubOnline.players.length;
+  HubOnline.handleHostReceivedData(connLate, { type: "JOIN_ROOM", name: "Tardio" });
+  const joinErr = connLate.sent.find((m) => m.type === "JOIN_ERROR");
+  if (!joinErr || HubOnline.players.length !== playersCountDuringGame) {
+    errors.push(`JOIN_ROOM fora do lobby não foi rejeitado com JOIN_ERROR: ${JSON.stringify(joinErr)}`);
+  }
+
+  // renderOnlineMenu renderiza tutorial recolhível
+  HubGame.renderOnlineMenu();
+  if (!elCache.card.innerHTML.includes('<details class="online-tutorial-box">') || !elCache.card.innerHTML.includes("Como funciona o Modo Online?")) {
+    errors.push("renderOnlineMenu() não renderizou <details class=\"online-tutorial-box\"> com 'Como funciona o Modo Online?'");
+  }
+
+  // renderOnlineLobby renderiza Copiar PIN e regra da Mímica Secreta Online
+  HubOnline.currentMode = "mimica";
+  HubGame.modo = "mimica";
+  HubGame.currentScreen = "online_lobby";
+  HubGame.renderOnlineLobby();
+  if (!elCache.card.innerHTML.includes('data-action="online-copy-pin"')) {
+    errors.push("renderOnlineLobby() não renderizou botão data-action=\"online-copy-pin\"");
+  }
+  if (!elCache.card.innerHTML.includes("Mímica Secreta Online")) {
+    errors.push("renderOnlineLobby() no modo mimica não exibiu a regra da Mímica Secreta Online");
+  }
+
+  // renderOnlineJogoClient exibe Tema: e Quem começa: em TODOS os modos e dica contextual na Mímica
+  HubOnline.gameState = "playing";
+  HubGame.visivel = false;
+  for (const mode of ["impostor", "duplas", "mimica", "pergunta"]) {
+    HubOnline.currentMode = mode;
+    HubOnline.isPerguntaMode = mode === "pergunta";
+    HubOnline.currentTema = sampleTema;
+    HubOnline.startsPlayer = "Ana (2)";
+    HubOnline.myCard = mode === "pergunta" ? "Pergunta teste?" : "Violão";
+    HubOnline.myHint = null;
+    HubGame.modo = mode;
+    HubGame.renderOnlineJogoClient();
+    const html = elCache.card.innerHTML;
+    if (!html.includes("Tema:") || !html.includes("Quem começa:")) {
+      errors.push(`renderOnlineJogoClient() não exibiu 'Tema:' e 'Quem começa:' no modo ${mode}`);
+    }
+    if (mode === "mimica" && (!html.includes("mímica") || !html.includes("palavra diferente"))) {
+      errors.push("renderOnlineJogoClient() no modo mimica não exibiu dica contextual da Mímica");
+    }
+  }
+
+  // Restaura estado mímica e testa hostRevealGame() disparando HubGame.onOnlineGameRevealed
+  HubOnline.currentMode = "mimica";
+  HubOnline.isPerguntaMode = false;
+  HubOnline.tableResults = tableMimica;
+  let revealCallbackCalled = 0;
+  const origOnRevealed = HubGame.onOnlineGameRevealed.bind(HubGame);
+  HubGame.onOnlineGameRevealed = (data) => {
+    revealCallbackCalled++;
+    return origOnRevealed(data);
+  };
+  HubOnline.hostRevealGame();
+  HubGame.onOnlineGameRevealed = origOnRevealed;
+  if (HubOnline.gameState !== "revealed") {
+    errors.push(`hostRevealGame() não mudou gameState para "revealed": ${HubOnline.gameState}`);
+  }
+  if (revealCallbackCalled !== 1) {
+    errors.push(`hostRevealGame() não disparou HubGame.onOnlineGameRevealed (chamadas=${revealCallbackCalled})`);
+  }
+  if (!/<tr class="imp">[\s\S]*?\(Diferente\)/.test(elCache.card.innerHTML)) {
+    errors.push("mostrarTabelaRevelacaoOnline() não destacou '(Diferente)' com classe imp");
+  }
+
+  // mostrarTabelaRevelacaoOnline exibe dica do impostor quando row.hint existe
+  HubOnline.currentMode = "impostor";
+  HubOnline.isPerguntaMode = false;
+  HubOnline.tableResults = [
+    { name: "Host", card: "Violão", isImp: false, hint: null },
+    { name: "Ana", card: "IMPOSTOR", isImp: true, hint: "madeira" },
+  ];
+  HubGame.mostrarTabelaRevelacaoOnline();
+  if (!elCache.card.innerHTML.includes("dicas-resultado") || !elCache.card.innerHTML.includes("madeira")) {
+    errors.push("mostrarTabelaRevelacaoOnline() não exibiu a dica do impostor quando row.hint existe");
+  }
+
+  // leaveRoom() reseta todos os metadados da sala online
+  HubOnline.usaDica = false;
+  HubOnline.hintType = "phrase";
+  HubOnline.leaveRoom();
+  if (
+    HubOnline.currentMode !== "impostor" ||
+    HubOnline.currentTema !== null ||
+    HubOnline.startsPlayer !== "" ||
+    HubOnline.usaDica !== true ||
+    HubOnline.hintType !== "word"
+  ) {
+    errors.push(`leaveRoom() não resetou campos online: mode=${HubOnline.currentMode}, tema=${HubOnline.currentTema}, starts=${HubOnline.startsPlayer}, usaDica=${HubOnline.usaDica}, hintType=${HubOnline.hintType}`);
+  }
+}
+
+// 14) Teste funcional: Hints Quality Gate (auditoria completa de THEME_DATABASE)
+{
+  const norm = (s) => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const STOPWORDS = new Set([
+    "para", "como", "mais", "entre", "sobre", "pelo", "pela", "pelos", "pelas",
+    "esse", "essa", "isso", "este", "esta", "isto", "aquele", "aquela",
+    "quando", "onde", "qual", "quais", "todo", "toda", "todos", "todas",
+    "muito", "muita", "pouco", "pouca", "seus", "suas", "dele", "dela",
+    "deles", "delas", "sempre", "nunca", "ainda", "depois", "antes", "mesmo",
+    "mesma", "outro", "outra", "outros", "outras", "contra", "desde", "apos",
+    "ate", "cada", "qualquer", "tudo", "nada", "algo", "ninguem", "alguem",
+    "aqui", "ali", "agora", "hoje", "ontem", "amanha", "logo", "quase",
+    "apenas", "somente", "menos", "tambem", "porem", "contudo", "entanto",
+    "porque", "portanto", "assim", "entao", "sendo", "tendo", "sido", "fosse",
+    "foram", "eram", "estava", "estao", "esta", "esteja", "pode", "podem",
+    "podia", "deve", "devem", "fazer", "feito", "feita",
+    "the", "and", "for", "with", "from", "into", "over", "under", "that", "this", "your",
+  ]);
+  const TEMPLATE_MARKER = "Geralmente associado e lembrado por";
+  const GENERIC_FILLERS = new Set([
+    "Preste atenção especial nas características desta rodada.",
+    "Carrega uma marca inconfundível conhecida em todo o seu universo.",
+    "Sua presença mobiliza milhões de fãs por onde quer que passe.",
+    "É servido em ocasiões especiais reunindo famílias à mesa.",
+    "Facilita o dia a dia e é encontrado em quase qualquer ambiente.",
+    "Possui sentidos aguçados e sobrevive em perfeito equilíbrio com seu bioma.",
+    "Um local de grande magnetismo que atrai viajantes de todos os cantos.",
+    "Prende o jogador por horas diante da tela tentando vencer os obstáculos.",
+    "Exige anos de prática e dedicação para dominar todos os seus segredos.",
+    "Cenas marcantes desta produção entraram para a história da cultura pop.",
+    "Marcou a infância ou adolescência de gerações na televisão e no streaming.",
+    "Move multidões apaixonadas e exige preparo físico impecável de quem compete.",
+    "Preste muita atenção.",
+    "Preste atenção aos outros.",
+    "Preste muita atenção no que os outros disserem.",
+  ]);
+  const VALID_PT_COMPOUNDS_MULTI = new Set([
+    "tra-la-la", "verde-e-rosa", "papagaios-do-mar", "sul-mato-grossense",
+    "coruja-da-igreja", "anêmonas-do-mar", "pé-de-cabra", "pedra-papel-tesoura",
+    "asa-de-gaivota", "anck-su-namun", "foras-da-lei", "fora-da-lei",
+    "bumba-meu-boi", "castanha-do-pará", "castanha-de-caju", "flor-de-lis",
+    "cara-de-prego", "cravo-da-índia", "proto-indo-europeu", "tigres-de-bengala",
+    "cor-de-rosa", "pôr-do-sol", "por-do-sol", "pão-de-queijo", "pé-de-moleque",
+    "grão-de-bico", "estrela-do-mar", "louva-a-deus", "joão-de-barro",
+    "boto-cor-de-rosa", "passo-a-passo", "dia-a-dia", "mão-de-obra",
+    "fim-de-semana", "boca-a-boca", "face-a-face", "frente-a-frente",
+    "corpo-a-corpo", "ponto-e-vírgula", "pimenta-do-reino", "água-de-coco",
+    "bife-à-milanesa", "cabo-de-guerra", "cão-de-guarda", "lua-de-mel",
+    "pau-de-arara", "olho-de-sogra", "mãe-de-ouro", "rei-do-rio",
+  ]);
+  const nameTokens = (name) => (norm(name).match(/[a-z0-9]+/g) || []).filter((t) => t.length >= 4 && !STOPWORDS.has(t));
+  const textTokens = (text) => new Set(norm(text).match(/[a-z0-9]+/g) || []);
+  const wordLeaks = (word, ntoks) => {
+    const wn = norm(word).trim();
+    for (const nt of ntoks) {
+      if (wn === nt) return nt;
+      if (nt.length >= 5 && wn.length >= 5 && (nt.includes(wn) || wn.includes(nt))) return nt;
+    }
+    return null;
+  };
+  const phraseLeaks = (phrase, ntoks) => {
+    const ptoks = textTokens(phrase);
+    for (const nt of ntoks) {
+      if (ptoks.has(nt)) return nt;
+    }
+    return null;
+  };
+  const hasRawHyphenSlug = (phrase) => {
+    if (phrase.includes(TEMPLATE_MARKER) && /[a-zà-ÿ]{2,}-[a-zà-ÿ]{2,}/i.test(phrase)) return true;
+    if (/[a-zà-ÿ]{2,}-[a-zà-ÿ]{2,}\s+ou\s+[a-zà-ÿ]{2,}-[a-zà-ÿ]{2,}/i.test(phrase)) return true;
+    const multis = phrase.match(/[A-Za-zÀ-ÿ]+(?:-[A-Za-zÀ-ÿ]+){2,}/g) || [];
+    return multis.some((m) => !VALID_PT_COMPOUNDS_MULTI.has(m.toLowerCase()));
+  };
+
+  let totalItems = 0;
+  let wordLeakCount = 0;
+  let shortWordsCount = 0;
+  let geralTemplateCount = 0;
+  let rawHyphenCount = 0;
+  let fillerCount = 0;
+  let phraseLeakCount = 0;
+  let shortPhrasesCount = 0;
+  const samples = [];
+
+  for (const tName of themeNames) {
+    for (const it of DB[tName].items) {
+      totalItems++;
+      const ntoks = nameTokens(it.name);
+      const words = Array.isArray(it.words) ? it.words : (it.word ? [it.word] : []);
+      const allWords = (it.word && !words.includes(it.word)) ? [it.word, ...words] : words;
+      const uniqueWords = new Set(words.map((w) => String(w).trim().toLowerCase()).filter(Boolean));
+      if (uniqueWords.size < 3) {
+        shortWordsCount++;
+        if (samples.length < 5) samples.push(`<3 palavras em [${tName}] ${it.name}: ${JSON.stringify(words)}`);
+      }
+      for (const w of allWords) {
+        const leak = wordLeaks(w, ntoks);
+        if (leak) {
+          wordLeakCount++;
+          if (samples.length < 5) samples.push(`word leak (${leak}) em [${tName}] ${it.name}: "${w}"`);
+        }
+      }
+
+      const phrases = Array.isArray(it.phrases) ? it.phrases : (it.phrase ? [it.phrase] : []);
+      const allPhrases = (it.phrase && !phrases.includes(it.phrase)) ? [it.phrase, ...phrases] : phrases;
+      if (phrases.length < 2) {
+        shortPhrasesCount++;
+        if (samples.length < 5) samples.push(`<2 frases em [${tName}] ${it.name}: ${JSON.stringify(phrases)}`);
+      }
+      for (const p of allPhrases) {
+        const ps = String(p).trim();
+        if (ps.includes(TEMPLATE_MARKER)) {
+          geralTemplateCount++;
+          if (samples.length < 5) samples.push(`template em [${tName}] ${it.name}: "${ps}"`);
+        }
+        if (hasRawHyphenSlug(ps)) {
+          rawHyphenCount++;
+          if (samples.length < 5) samples.push(`hyphen slug em [${tName}] ${it.name}: "${ps}"`);
+        }
+        if (GENERIC_FILLERS.has(ps)) {
+          fillerCount++;
+          if (samples.length < 5) samples.push(`filler em [${tName}] ${it.name}: "${ps}"`);
+        }
+        const plead = phraseLeaks(ps, ntoks);
+        if (plead) {
+          phraseLeakCount++;
+          if (samples.length < 5) samples.push(`phrase leak (${plead}) em [${tName}] ${it.name}: "${ps}"`);
+        }
+      }
+    }
+  }
+
+  if (totalItems < 6238) errors.push(`Hints Quality Gate esperava >= 6238 itens, encontrou ${totalItems}`);
+  if (wordLeakCount > 0) errors.push(`Hints Quality Gate: ${wordLeakCount} vazamento(s) em word/words`);
+  if (shortWordsCount > 0) errors.push(`Hints Quality Gate: ${shortWordsCount} item(ns) com < 3 palavras-dica únicas`);
+  if (geralTemplateCount > 0) errors.push(`Hints Quality Gate: ${geralTemplateCount} frase(s) com "${TEMPLATE_MARKER}"`);
+  if (rawHyphenCount > 0) errors.push(`Hints Quality Gate: ${rawHyphenCount} slug(s) cru(s) com hífen em phrases`);
+  if (fillerCount > 0) errors.push(`Hints Quality Gate: ${fillerCount} filler(s) banido(s) em phrases`);
+  if (phraseLeakCount > 0) errors.push(`Hints Quality Gate: ${phraseLeakCount} vazamento(s) direto(s) em phrases`);
+  if (shortPhrasesCount > 0) errors.push(`Hints Quality Gate: ${shortPhrasesCount} item(ns) com < 2 frases em phrases`);
+  if (samples.length) errors.push(`Exemplos Hints Quality Gate: ${samples.join(" | ")}`);
 }
 
 if (errors.length) {

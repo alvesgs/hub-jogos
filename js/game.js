@@ -593,6 +593,96 @@ const HubGame = {
   },
 
   // ================= MENU ONLINE ================= //
+  normalizeOnlineMode(mode) {
+    const valid = ["duplas", "impostor", "mimica", "pergunta"];
+    return valid.includes(mode) ? mode : "impostor";
+  },
+
+  getOnlineModeMeta(mode) {
+    const m = this.normalizeOnlineMode(mode);
+    switch (m) {
+      case "duplas":
+        return {
+          mode: "duplas",
+          label: "👯 Duplas & Impostores",
+          shortLabel: "👯 Duplas",
+          minPlayers: 6,
+          color: "var(--p)",
+          rule: "👯 Duplas & Impostores Online (mín. 6 jogadores): formem pares com palavras iguais enquanto os impostores tentam disfarçar. Deem pistas para achar sua dupla e descobrir os infiltrados."
+        };
+      case "mimica":
+        return {
+          mode: "mimica",
+          label: "🤫 Mímica Secreta",
+          shortLabel: "🤫 Mímica",
+          minPlayers: 3,
+          color: "var(--g)",
+          rule: "🤫 Mímica Secreta Online: ideal para videochamada ou na mesma sala. A maioria recebe uma palavra e o diferente recebe outra parecida — façam mímica na câmera/ao vivo (ou, se estiverem só por áudio, dê 1 pista curta sem falar a palavra) para achar o diferente."
+        };
+      case "pergunta":
+        return {
+          mode: "pergunta",
+          label: "❓ Pergunta & Resposta",
+          shortLabel: "❓ Pergunta",
+          minPlayers: 3,
+          color: "var(--o)",
+          rule: "❓ Pergunta & Resposta Online: cada jogador responde em segredo no próprio celular, mas o infiltrado recebe outra pergunta. Depois a pergunta oficial e as respostas aparecem para o debate!"
+        };
+      case "impostor":
+      default:
+        return {
+          mode: "impostor",
+          label: "🕵️ Modo Impostor",
+          shortLabel: "🕵️ Impostor",
+          minPlayers: 3,
+          color: "var(--b)",
+          rule: "🕵️ Modo Impostor Online: todos recebem a mesma palavra, menos o impostor (que recebe só uma dica opcional). Deem pistas por voz ou chamada e votem no suspeito."
+        };
+    }
+  },
+
+  copyOnlinePin(btn) {
+    const pin = String(HubOnline.roomPin || "");
+    if (!pin) return;
+
+    const showFeedback = () => {
+      if (!btn) return;
+      if (!btn.dataset.origLabel) btn.dataset.origLabel = btn.textContent;
+      btn.textContent = "✓ PIN copiado!";
+      btn.classList.add("copied");
+      clearTimeout(this._copyPinTimer);
+      this._copyPinTimer = setTimeout(() => {
+        if (btn && btn.dataset && btn.dataset.origLabel) {
+          btn.textContent = btn.dataset.origLabel;
+          btn.classList.remove("copied");
+        }
+      }, 1800);
+    };
+
+    const fallbackCopy = () => {
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = pin;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "-9999px";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, pin.length);
+        const ok = document.execCommand && document.execCommand("copy");
+        document.body.removeChild(ta);
+        if (ok) showFeedback();
+      } catch (e) {}
+    };
+
+    if (typeof navigator !== "undefined" && navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      navigator.clipboard.writeText(pin).then(showFeedback).catch(fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+  },
+
   renderOnlineMenu() {
     this.elements.subText.textContent = "Crie uma sala ou entre com um código PIN";
     this.hideActionButtons();
@@ -603,6 +693,18 @@ const HubGame = {
         <button class="btn-confirm" data-action="go-online-criar">➕ Criar Nova Sala</button>
         <button class="sec" data-action="go-online-entrar">🔢 Entrar com PIN de 6 dígitos</button>
       </div>
+      <details class="online-tutorial-box">
+        <summary>
+          <span>📖 Como funciona o Modo Online?</span>
+          <span class="tutorial-chevron" aria-hidden="true">▾</span>
+        </summary>
+        <ol class="online-tutorial-steps">
+          <li><b>1.</b> Anfitrião cria a sala e gera um <b>PIN de 6 dígitos</b>.</li>
+          <li><b>2.</b> Amigos entram com o PIN, cada um no seu celular.</li>
+          <li><b>3.</b> Cada pessoa vê sua carta secreta sem passar o aparelho.</li>
+          <li><b>4.</b> Conversem pessoalmente ou por chamada e o anfitrião revela o resultado.</li>
+        </ol>
+      </details>
     `;
 
     this.elements.card.innerHTML = html;
@@ -646,27 +748,42 @@ const HubGame = {
     this.hideActionButtons();
     const isHost = HubOnline.isHost;
     const pin = HubOnline.roomPin;
-    const players = HubOnline.players;
+    const players = HubOnline.players || [];
+    const activeMode = this.normalizeOnlineMode(HubOnline.currentMode || this.modo);
+    const meta = this.getOnlineModeMeta(activeMode);
+    this.modo = activeMode;
+    HubOnline.currentMode = activeMode;
 
-    this.elements.subText.textContent = isHost 
-      ? "Compartilhe o PIN com seus amigos para eles entrarem!" 
+    this.elements.subText.textContent = isHost
+      ? "Compartilhe o PIN com seus amigos para eles entrarem!"
       : "Aguardando o anfitrião iniciar a partida...";
 
     let html = `
       <div class="pin-display-box">
-        <div style="font-size: 0.85rem; font-weight: 700; text-transform: uppercase;">PIN DA SALA</div>
-        <div class="pin-digits">${pin}</div>
-        <small style="opacity: 0.8;">Amigos entram digitando este código</small>
+        <div class="pin-display-label">PIN DA SALA</div>
+        <div class="pin-digits">${this.escapeHtml(pin)}</div>
+        <button type="button" class="btn-copy-pin" data-action="online-copy-pin">📋 Copiar PIN</button>
+        <small class="pin-display-sub">Amigos entram digitando este código</small>
       </div>
 
-      <div class="who" style="margin: 12px 0 6px;">Jogadores Conectados (${players.length})</div>
+      <div class="online-mode-banner" style="background: ${meta.color};">
+        <div class="online-mode-banner-head">
+          <span>MODO ATUAL</span>
+          <span class="online-mode-min">mín. ${meta.minPlayers} jogadores</span>
+        </div>
+        <div class="online-mode-banner-title">${meta.label}</div>
+      </div>
+
+      <div class="online-mode-rule">${meta.rule}</div>
+
+      <div class="who" style="margin: 10px 0 6px;">Jogadores Conectados (${players.length})</div>
       <div class="online-players-list">
     `;
 
     players.forEach(p => {
       html += `
         <div class="online-player-badge">
-          <span>${p.isHost ? '👑' : '🎮'} <b>${p.name}</b></span>
+          <span>${p.isHost ? '👑' : '🎮'} <b>${this.escapeHtml(p.name)}</b></span>
           <span class="online-status-dot"></span>
         </div>
       `;
@@ -675,19 +792,83 @@ const HubGame = {
     html += `</div>`;
 
     if (isHost) {
-      const minPlayers = this.modo === "duplas" ? 6 : 3;
-      const canStart = players.length >= minPlayers;
-      const modoLabel = this.modo === "pergunta" ? "❓ PERGUNTA & RESPOSTA" : this.modo.toUpperCase();
-      const startLabel = this.modo === "pergunta" ? "Iniciar Rodada de Perguntas" : "Escolher Tema e Iniciar →";
+      const N = players.length;
+      const minPlayers = meta.minPlayers;
+      const canStart = N >= minPlayers;
+      const startLabel = activeMode === "pergunta" ? "Iniciar Rodada de Perguntas" : "Escolher Tema e Iniciar →";
+
+      let configHtml = `<div class="online-host-config">`;
+
+      if (activeMode === "duplas") {
+        const defaultImp = (N % 2 === 0) ? 2 : 1;
+        let currImp = this.numImpostoresCustom;
+        if (currImp == null || (currImp % 2) !== (N % 2) || currImp < defaultImp || currImp > N - 4) {
+          currImp = defaultImp;
+        }
+        const canMinus = N >= 6 && (currImp - 2) >= defaultImp;
+        const canPlus = N >= 6 && (currImp + 2) <= N - 4;
+        configHtml += `
+          <div class="opt">
+            <span>🕵️ Impostores</span>
+            <div class="seg online-imp-stepper">
+              <button type="button" data-action="online-set-imp" data-val="${currImp - 2}" ${!canMinus ? 'disabled' : ''} aria-label="Diminuir impostores">−</button>
+              <span class="online-imp-val">${currImp}</span>
+              <button type="button" data-action="online-set-imp" data-val="${currImp + 2}" ${!canPlus ? 'disabled' : ''} aria-label="Aumentar impostores">+</button>
+            </div>
+          </div>
+        `;
+      } else {
+        const maxImp = Math.max(1, Math.ceil(N / 2) - 1);
+        const currImp = Math.min(this.numImpostoresOutros, maxImp);
+        const impLabel = activeMode === "mimica" ? "🎭 Diferentes" : (activeMode === "pergunta" ? "❓ Infiltrados" : "🕵️ Impostores");
+        configHtml += `
+          <div class="opt">
+            <span>${impLabel}</span>
+            <div class="seg">
+              ${[1, 2, 3].map(n => `
+                <button type="button" class="${n === currImp ? 'on' : ''}" data-action="online-set-imp" data-val="${n}" ${n > maxImp ? 'disabled' : ''}>${n}</button>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }
+
+      if (activeMode === "impostor" || activeMode === "duplas") {
+        configHtml += `
+          <div class="opt">
+            <span>💡 Dica do impostor</span>
+            <div class="seg">
+              <button type="button" class="${this.usaDica ? 'on' : ''}" data-action="online-toggle-dica" data-val="1">Com</button>
+              <button type="button" class="${!this.usaDica ? 'on' : ''}" data-action="online-toggle-dica" data-val="0">Sem</button>
+            </div>
+          </div>
+        `;
+        if (this.usaDica) {
+          configHtml += `
+            <div class="opt">
+              <span>📝 Estilo da dica</span>
+              <div class="seg">
+                <button type="button" class="${this.hintType === 'word' ? 'on' : ''}" data-action="online-set-hint-type" data-val="word">Palavra</button>
+                <button type="button" class="${this.hintType === 'phrase' ? 'on' : ''}" data-action="online-set-hint-type" data-val="phrase">Frase</button>
+              </div>
+            </div>
+          `;
+        }
+      }
+
+      configHtml += `</div>`;
 
       html += `
-        <div class="grid" style="grid-template-columns: 1fr; gap: 8px; margin-top: 14px;">
-          <button class="sec" data-action="online-change-mode">⚙️ Modo: ${modoLabel}</button>
-          <button class="btn-confirm" data-action="online-host-choose-theme" ${!canStart ? 'disabled' : ''}>
+        <div class="grid" style="grid-template-columns: 1fr; gap: 8px; margin-top: 12px;">
+          <button type="button" class="sec" data-action="online-change-mode" style="margin-top: 0;">⚙️ Trocar Modo: ${meta.label}</button>
+          ${configHtml}
+          <button type="button" class="btn-confirm" data-action="online-host-choose-theme" ${!canStart ? 'disabled' : ''}>
             ${canStart ? startLabel : `Mínimo de ${minPlayers} jogadores`}
           </button>
         </div>
       `;
+    } else {
+      html += `<p class="online-guest-wait">Aguardando o anfitrião escolher o tema e iniciar a rodada.</p>`;
     }
 
     this.elements.card.innerHTML = html;
@@ -701,6 +882,24 @@ const HubGame = {
     const cardWord = HubOnline.myCard;
     const hint = HubOnline.myHint;
     const isImp = cardWord === "IMPOSTOR";
+    const activeMode = this.normalizeOnlineMode(HubOnline.currentMode || (HubOnline.isPerguntaMode ? "pergunta" : this.modo));
+    const modeMeta = this.getOnlineModeMeta(activeMode);
+    const temaSafe = this.escapeHtml(HubOnline.currentTema || "Geral");
+    const startsSafe = this.escapeHtml(HubOnline.startsPlayer || "Anfitrião");
+    const playerSafe = this.escapeHtml(HubOnline.playerName || "Jogador");
+
+    const metaStripHtml = `
+      <div class="online-round-meta">
+        <span class="online-meta-pill">${modeMeta.shortLabel}</span>
+        <span class="online-meta-sep" aria-hidden="true">|</span>
+        <span>Tema: <b>${temaSafe}</b></span>
+      </div>
+      <div class="online-starter-badge">
+        🎯 Quem começa: <b>${startsSafe}</b>
+      </div>
+    `;
+
+    this.elements.subText.textContent = `${modeMeta.shortLabel} | Tema: ${HubOnline.currentTema || "Geral"}`;
 
     if (HubOnline.gameState === "revealed") {
       this.mostrarTabelaRevelacaoOnline();
@@ -710,11 +909,13 @@ const HubGame = {
     // Modo Pergunta & Resposta Online
     if (HubOnline.isPerguntaMode) {
       if (HubOnline.gameState === "question_revealed") {
+        const officialQ = this.escapeHtml(HubOnline.officialQuestion || HubOnline.perguntaReal);
         card.style.background = "";
         card.innerHTML = `
           <div class="who-badge" style="background: var(--o); color: #fff;">📢 Pergunta Oficial da Rodada</div>
+          ${metaStripHtml}
           <div class="pergunta-box oficial-highlight">
-            "${HubOnline.officialQuestion || HubOnline.perguntaReal}"
+            "${officialQ}"
           </div>
 
           <div style="margin: 12px 0 6px; text-align: left;">
@@ -726,7 +927,7 @@ const HubGame = {
                 const resp = (HubOnline.playerAnswers && HubOnline.playerAnswers[p.name]) ? this.escapeHtml(HubOnline.playerAnswers[p.name]) : '<i style="color:var(--mut); font-weight:normal;">(não digitou)</i>';
                 return `
                   <div class="pergunta-resposta-item">
-                    <span class="resp-autor">👤 <b>${p.name}</b>:</span>
+                    <span class="resp-autor">👤 <b>${this.escapeHtml(p.name)}</b>:</span>
                     <span class="resp-balao">"${resp}"</span>
                   </div>
                 `;
@@ -760,7 +961,8 @@ const HubGame = {
         card.style.background = "";
         card.innerHTML = `
           <div class="who-badge" style="background: var(--o); color: #fff;">❓ Sala Online</div>
-          <div class="who" style="margin: 8px 0 12px;">${HubOnline.playerName}</div>
+          ${metaStripHtml}
+          <div class="who" style="margin: 8px 0 12px;">${playerSafe}</div>
           <p style="margin: 8px 0 14px;">Toque no botão abaixo para ver sua pergunta secreta.</p>
           <button class="btn-confirm" data-action="online-toggle-word">👁️ Ver Minha Pergunta</button>
         `;
@@ -769,8 +971,9 @@ const HubGame = {
         const myResp = HubOnline.mySubmittedAnswer ? this.escapeHtml(HubOnline.mySubmittedAnswer) : "";
         card.innerHTML = `
           <div class="who-badge" style="background: var(--o); color: #fff;">❓ Sua Pergunta Secreta</div>
-          <div class="who" style="margin: 6px 0 10px;">${HubOnline.playerName}</div>
-          <div class="pergunta-box">${cardWord}</div>
+          ${metaStripHtml}
+          <div class="who" style="margin: 6px 0 10px;">${playerSafe}</div>
+          <div class="pergunta-box">${this.escapeHtml(cardWord)}</div>
 
           <div class="pergunta-input-wrap">
             <label for="input-online-resposta" class="pergunta-input-label">
@@ -799,7 +1002,7 @@ const HubGame = {
       if (HubOnline.isHost) {
         card.innerHTML += `
           <div style="margin-top: 14px; border-top: 2px dashed var(--ink); padding-top: 10px;">
-            <p style="font-size: 0.85rem; color: var(--mut); margin-bottom: 8px;">Começa comentando: <b>${HubOnline.startsPlayer || 'Anfitrião'}</b></p>
+            <p style="font-size: 0.85rem; color: var(--mut); margin-bottom: 8px;">Começa comentando: <b>${startsSafe}</b></p>
             <button class="btn-confirm" data-action="online-pergunta-mostrar-oficial">
               📢 Mostrar Pergunta Oficial
             </button>
@@ -809,12 +1012,18 @@ const HubGame = {
       return;
     }
 
+    const mimicaTipHtml = activeMode === "mimica"
+      ? `<div class="online-mode-tip">🤫 Faça mímica na câmera ou pessoalmente (em áudio, dê 1 pista curta). Alguém recebeu uma palavra diferente!</div>`
+      : "";
+
     if (!this.visivel) {
       card.style.background = "";
       card.innerHTML = `
         <div class="who-badge">Sua Carta Online</div>
-        <div class="who" style="margin: 8px 0 12px;">${HubOnline.playerName}</div>
+        ${metaStripHtml}
+        <div class="who" style="margin: 8px 0 12px;">${playerSafe}</div>
         <p style="margin: 8px 0 14px;">Toque no botão abaixo para ver sua palavra secreta.</p>
+        ${mimicaTipHtml}
         <button class="btn-confirm" data-action="online-toggle-word">👁️ Ver Minha Palavra</button>
       `;
     } else {
@@ -826,13 +1035,15 @@ const HubGame = {
 
       let hintHtml = "";
       if (isImp && hint) {
-        hintHtml = `<div class="impostor-hint-badge">💡 Dica secreta: <b>${hint}</b></div>`;
+        hintHtml = `<div class="impostor-hint-badge">💡 Dica secreta: <b>${this.escapeHtml(hint)}</b></div>`;
       }
 
       card.innerHTML = `
         <div class="who-badge">Sua Carta Online</div>
-        <div class="word ${isImp ? 'imp' : ''}">${cardWord}</div>
+        ${metaStripHtml}
+        <div class="word ${isImp ? 'imp' : ''}">${this.escapeHtml(cardWord)}</div>
         ${hintHtml}
+        ${mimicaTipHtml}
         <button class="sec" data-action="online-toggle-word" style="margin-top: 14px;">🙈 Esconder Palavra</button>
       `;
     }
@@ -853,13 +1064,25 @@ const HubGame = {
     const t = HubOnline.tableResults;
     if (!t) return;
 
+    const activeMode = this.normalizeOnlineMode(HubOnline.currentMode || (HubOnline.isPerguntaMode ? "pergunta" : this.modo));
+    const modeMeta = this.getOnlineModeMeta(activeMode);
+    const temaSafe = this.escapeHtml(HubOnline.currentTema || "Geral");
+    const metaStripHtml = `
+      <div class="online-round-meta">
+        <span class="online-meta-pill">${modeMeta.shortLabel}</span>
+        <span class="online-meta-sep" aria-hidden="true">|</span>
+        <span>Tema: <b>${temaSafe}</b></span>
+      </div>
+    `;
+
     if (HubOnline.isPerguntaMode) {
-      const imps = t.filter(r => r.isImp).map(r => r.name);
-      const qReal = HubOnline.officialQuestion || HubOnline.perguntaReal || (this.perguntaAtual && this.perguntaAtual.pergunta);
-      const qImp = (this.perguntaAtual && this.perguntaAtual.impostor) ? this.perguntaAtual.impostor : "(Pergunta Invertida do Infiltrado)";
+      const imps = t.filter(r => r.isImp).map(r => this.escapeHtml(r.name));
+      const qReal = this.escapeHtml(HubOnline.officialQuestion || HubOnline.perguntaReal || (this.perguntaAtual && this.perguntaAtual.pergunta) || "");
+      const qImp = this.escapeHtml((this.perguntaAtual && this.perguntaAtual.impostor) ? this.perguntaAtual.impostor : "(Pergunta Invertida do Infiltrado)");
 
       let html = `
-        <div class="who success-title" style="margin-bottom: 8px;">🎭 Revelação Final!</div>
+        <div class="who success-title" style="margin-bottom: 6px;">🎭 Revelação Final!</div>
+        ${metaStripHtml}
         <div class="impostor-badge-reveal">
           🕵️ O Impostor era: <b>${imps.length ? imps.join(' e ') : 'Infiltrado'}</b>
         </div>
@@ -880,7 +1103,7 @@ const HubGame = {
               const resp = (HubOnline.playerAnswers && HubOnline.playerAnswers[row.name]) ? this.escapeHtml(HubOnline.playerAnswers[row.name]) : '<i style="color:var(--mut); font-weight:normal;">(não digitou)</i>';
               return `
                 <div class="pergunta-resposta-item ${isImp ? 'is-impostor' : ''}">
-                  <span class="resp-autor">${isImp ? '🕵️' : '👤'} <b>${row.name}</b> ${isImp ? '<b style="color:var(--bad)">(Infiltrado)</b>' : ''}:</span>
+                  <span class="resp-autor">${isImp ? '🕵️' : '👤'} <b>${this.escapeHtml(row.name)}</b> ${isImp ? '<b style="color:var(--bad)">(Infiltrado)</b>' : ''}:</span>
                   <span class="resp-balao ${isImp ? 'balao-impostor' : ''}">"${resp}"</span>
                 </div>
               `;
@@ -904,21 +1127,34 @@ const HubGame = {
     }
 
     let html = `
-      <div class="who" style="margin-bottom: 10px">Partida Encerrada!</div>
-      <table>
-        <tr><th>Jogador</th><th>Carta</th></tr>
+      <div class="who" style="margin-bottom: 6px">Partida Encerrada!</div>
+      ${metaStripHtml}
+      <div class="online-reveal-table-wrap">
+        <table>
+          <tr><th>Jogador</th><th>Carta</th></tr>
     `;
 
     t.forEach(row => {
+      const isHighlight = !!(
+        row.isImp ||
+        row.isDif ||
+        row.card === "IMPOSTOR" ||
+        String(row.card).includes("(Diferente)")
+      );
       html += `
-        <tr class="${row.card === 'IMPOSTOR' ? 'imp' : ''}">
-          <td>${row.name}</td>
-          <td><b>${row.card}</b></td>
+        <tr class="${isHighlight ? 'imp' : ''}">
+          <td>${this.escapeHtml(row.name)}</td>
+          <td><b>${this.escapeHtml(row.card)}</b></td>
         </tr>
       `;
     });
 
-    html += `</table>`;
+    html += `</table></div>`;
+
+    const hintRows = t.filter(row => row.hint);
+    if (hintRows.length) {
+      html += `<div class="dicas-resultado">💡 Dica${hintRows.length > 1 ? 's' : ''} do impostor: ${hintRows.map(r => `<b>${this.escapeHtml(r.name)}</b>: ${this.escapeHtml(r.hint)}`).join(' | ')}</div>`;
+    }
 
     if (HubOnline.isHost) {
       html += `
@@ -941,6 +1177,16 @@ const HubGame = {
 
   // Callbacks disparados pelo HubOnline
   onOnlinePlayersUpdated(players) {
+    if (this.currentScreen === "online_lobby") {
+      this.renderOnlineLobby();
+    }
+  },
+
+  onOnlineModeUpdated(mode) {
+    const valid = ["duplas", "impostor", "mimica", "pergunta"];
+    if (!valid.includes(mode)) return;
+    this.modo = mode;
+    HubOnline.currentMode = mode;
     if (this.currentScreen === "online_lobby") {
       this.renderOnlineLobby();
     }
@@ -1816,7 +2062,7 @@ const HubGame = {
         });
       });
 
-      HubOnline.hostDistributeCards(assignedMap, starts, "Pergunta & Resposta", tableResults);
+      HubOnline.hostDistributeCards(assignedMap, starts, "Pergunta & Resposta", tableResults, this.modo);
       this.visivel = false;
       this.showScreen("online_jogo_client");
       return;
@@ -1843,14 +2089,15 @@ const HubGame = {
       players.forEach((p, idx) => {
         const card = shuffledCards[idx];
         const isDif = card === ab[1];
-        assignedMap[p.id] = { card: card, hint: null };
+        assignedMap[p.id] = { card: card, hint: null, isDif: isDif };
         tableResults.push({
           name: p.name,
-          card: isDif ? `${card} (Diferente)` : card
+          card: isDif ? `${card} (Diferente)` : card,
+          isDif: isDif
         });
       });
 
-      HubOnline.hostDistributeCards(assignedMap, starts, this.tema, tableResults);
+      HubOnline.hostDistributeCards(assignedMap, starts, this.tema, tableResults, this.modo);
       this.visivel = false;
       this.showScreen("online_jogo_client");
       return;
@@ -1899,10 +2146,15 @@ const HubGame = {
         impIndexOnline++;
       }
       assignedMap[p.id] = { card: card, hint: hint };
-      tableResults.push({ name: p.name, card: card });
+      tableResults.push({
+        name: p.name,
+        card: card,
+        hint: hint,
+        isImp: card === "IMPOSTOR"
+      });
     });
 
-    HubOnline.hostDistributeCards(assignedMap, starts, this.tema, tableResults);
+    HubOnline.hostDistributeCards(assignedMap, starts, this.tema, tableResults, this.modo);
     this.visivel = false;
     this.showScreen("online_jogo_client");
   },
@@ -2361,6 +2613,8 @@ const HubGame = {
           const env = target.getAttribute("data-val");
           this.gameEnvironment = env;
           if (env === "online") {
+            this.modo = this.normalizeOnlineMode(this.modo);
+            HubOnline.currentMode = this.modo;
             this.showScreen("online_menu");
           } else {
             this.showScreen("modo_offline");
@@ -2376,10 +2630,15 @@ const HubGame = {
           break;
 
         case "confirm-create-room":
+          this.gameEnvironment = "online";
+          this.modo = this.normalizeOnlineMode(this.modo);
+          HubOnline.currentMode = this.modo;
+          HubOnline.usaDica = this.usaDica;
+          HubOnline.hintType = this.hintType;
           const hostName = document.getElementById("online-host-name").value;
           HubOnline.createRoom(
             hostName,
-            (pin) => {
+            () => {
               this.showScreen("online_lobby");
             },
             (err) => alert(err)
@@ -2393,20 +2652,63 @@ const HubGame = {
             alert("Digite o PIN de 6 dígitos completo.");
             return;
           }
+          this.gameEnvironment = "online";
           HubOnline.joinRoom(
             pinVal,
             pNameVal,
-            () => {
+            (data) => {
+              if (data && data.mode) {
+                this.modo = this.normalizeOnlineMode(data.mode);
+              }
               this.showScreen("online_lobby");
             },
             (err) => alert(err)
           );
           break;
 
+        case "online-copy-pin":
+          this.copyOnlinePin(target);
+          break;
+
         case "online-change-mode":
           const modos = ["duplas", "impostor", "mimica", "pergunta"];
-          const nextModo = modos[(modos.indexOf(this.modo) + 1) % modos.length];
+          const currentIdx = modos.indexOf(this.normalizeOnlineMode(HubOnline.currentMode || this.modo));
+          const nextModo = modos[(currentIdx + 1) % modos.length];
           this.modo = nextModo;
+          HubOnline.hostUpdateMode(nextModo);
+          this.renderOnlineLobby();
+          break;
+
+        case "online-set-imp": {
+          const val = parseInt(target.getAttribute("data-val"), 10);
+          const N = (HubOnline.players || []).length;
+          if (!Number.isFinite(val)) break;
+          if (this.modo === "duplas") {
+            const minAllowed = (N % 2 === 0) ? 2 : 1;
+            const maxAllowed = N - 4;
+            if (N >= 6 && val >= minAllowed && val <= maxAllowed && (val % 2) === (N % 2)) {
+              this.numImpostoresCustom = val;
+            }
+          } else {
+            const maxImp = Math.max(1, Math.ceil(N / 2) - 1);
+            if (val >= 1 && val <= maxImp) {
+              this.numImpostoresOutros = val;
+            }
+          }
+          this.renderOnlineLobby();
+          break;
+        }
+
+        case "online-toggle-dica":
+          this.usaDica = target.getAttribute("data-val") === "1";
+          HubOnline.usaDica = this.usaDica;
+          this.renderOnlineLobby();
+          break;
+
+        case "online-set-hint-type":
+          this.hintType = target.getAttribute("data-val") === "phrase" ? "phrase" : "word";
+          HubOnline.hintType = this.hintType;
+          this.saveData();
           this.renderOnlineLobby();
           break;
 
@@ -2445,13 +2747,18 @@ const HubGame = {
           this.sortearPergunta();
           break;
 
-        case "online-host-choose-theme":
-          if (this.modo === "pergunta") {
+        case "online-host-choose-theme": {
+          const activeMode = this.normalizeOnlineMode(HubOnline.currentMode || this.modo);
+          const minPlayers = activeMode === "duplas" ? 6 : 3;
+          if ((HubOnline.players || []).length < minPlayers) return;
+          this.modo = activeMode;
+          if (activeMode === "pergunta") {
             this.iniciarPartida("Perguntas");
           } else {
             this.showScreen("temas");
           }
           break;
+        }
 
         case "online-toggle-word":
           this.visivel = !this.visivel;

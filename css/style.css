@@ -502,31 +502,220 @@ button.btn-remove {
 }
 
 /* Salas Virtuais Online */
+.online-tutorial-box {
+  margin-top: 14px;
+  background: #ffffff;
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  box-shadow: 3px 3px 0 var(--ink);
+  text-align: left;
+  overflow: hidden;
+}
+
+.online-tutorial-box summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 11px 14px;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--ink);
+  background: #ece8ff;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.online-tutorial-box summary::-webkit-details-marker {
+  display: none;
+}
+
+.online-tutorial-box[open] summary {
+  border-bottom: 2px solid var(--ink);
+}
+
+.online-tutorial-box .tutorial-chevron {
+  display: inline-block;
+  font-size: 1rem;
+  line-height: 1;
+  transition: transform 0.15s ease;
+}
+
+.online-tutorial-box[open] .tutorial-chevron {
+  transform: rotate(180deg);
+}
+
+.online-tutorial-steps {
+  margin: 0;
+  padding: 10px 14px 12px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 0.86rem;
+  line-height: 1.38;
+  color: var(--ink);
+  background: var(--card);
+}
+
+.online-tutorial-steps li b {
+  color: var(--accent);
+}
+
 .pin-display-box {
   background: var(--y);
   border: 3px solid var(--ink);
   border-radius: 16px;
   padding: 12px;
   box-shadow: 4px 4px 0 var(--ink);
-  margin-bottom: 12px;
+  margin-bottom: 10px;
+}
+
+.pin-display-label {
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .pin-digits {
-  font-size: 2.6rem;
+  font-size: 2.5rem;
   font-weight: 800;
   letter-spacing: 6px;
   color: var(--accent);
   text-shadow: 2px 2px 0 var(--ink);
-  margin: 4px 0;
+  margin: 4px 0 8px;
+}
+
+button.btn-copy-pin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  padding: 7px 14px;
+  margin: 0 auto 6px;
+  font-size: 0.86rem;
+  font-weight: 800;
+  background: var(--card);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+button.btn-copy-pin:hover {
+  background: #ffffff;
+}
+
+button.btn-copy-pin.copied {
+  background: var(--g);
+}
+
+.pin-display-sub {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  opacity: 0.85;
+}
+
+.online-mode-banner {
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  padding: 9px 12px;
+  box-shadow: 3px 3px 0 var(--ink);
+  text-align: left;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+.online-mode-banner-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  opacity: 0.9;
+}
+
+.online-mode-min {
+  background: rgba(255, 253, 247, 0.85);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 1px 7px;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.online-mode-banner-title {
+  font-size: 1.08rem;
+  font-weight: 800;
+  margin-top: 2px;
+}
+
+.online-mode-rule {
+  background: #ffffff;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  padding: 9px 11px;
+  box-shadow: 2px 2px 0 var(--ink);
+  font-size: 0.83rem;
+  font-weight: 600;
+  line-height: 1.38;
+  color: var(--ink);
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+.online-host-config {
+  background: #f5f2ff;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  padding: 6px 10px;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.online-host-config .opt {
+  margin: 6px 0;
+  font-size: 0.86rem;
+}
+
+.online-host-config .seg button {
+  padding: 5px 10px;
+  font-size: 0.82rem;
+  border: 2px solid var(--ink);
+  border-radius: 9px;
+}
+
+.online-imp-stepper {
+  align-items: center;
+}
+
+.online-imp-val {
+  min-width: 24px;
+  text-align: center;
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+.online-guest-wait {
+  margin: 10px 0 0;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--mut);
 }
 
 .online-players-list {
-  max-height: 180px;
+  max-height: 165px;
   overflow-y: auto;
   display: flex;
   flex-direction: column;
   gap: 6px;
-  margin: 8px 0;
+  margin: 6px 0 8px;
 }
 
 .online-player-badge {
@@ -538,6 +727,13 @@ button.btn-remove {
   border-radius: 10px;
   padding: 8px 12px;
   font-weight: 700;
+  gap: 8px;
+}
+
+.online-player-badge span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .online-status-dot {
@@ -546,7 +742,75 @@ button.btn-remove {
   background: var(--success);
   border-radius: 50%;
   border: 1.5px solid var(--ink);
+  flex-shrink: 0;
 }
+
+.online-round-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #ece8ff;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  padding: 6px 10px;
+  margin: 8px 0 6px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.online-meta-pill {
+  font-weight: 800;
+}
+
+.online-meta-sep {
+  opacity: 0.55;
+  font-weight: 800;
+}
+
+.online-starter-badge {
+  display: inline-block;
+  margin: 0 auto 8px;
+  background: var(--y);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.online-mode-tip {
+  background: #eafff2;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  padding: 9px 11px;
+  margin: 8px 0 6px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--ink);
+  text-align: left;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.online-reveal-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.online-reveal-table-wrap table {
+  table-layout: fixed;
+}
+
+.online-reveal-table-wrap td {
+  word-break: break-word;
+}
+
 
 /* Filtros de Categorias */
 .filter-options-box {
