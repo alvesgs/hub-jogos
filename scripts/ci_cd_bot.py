@@ -885,6 +885,18 @@ if (HubGame.getPlayers().join(",") !== "Bia,Arthur,Vitor") {
   if (samples.length) errors.push(`Exemplos Hints Quality Gate: ${samples.join(" | ")}`);
 }
 
+// 15) Teste funcional: zero alert() ou confirm() nativos em js/game.js e js/online.js (modais internos)
+for (const rel of ["js/game.js", "js/online.js"]) {
+  const src = fs.readFileSync(path.join(repoDir, rel), "utf8");
+  const stripped = src.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "");
+  if (/\b(?:alert|confirm)\s*\(/.test(stripped)) {
+    errors.push(`${rel} ainda contém chamada nativa de alert() ou confirm()`);
+  }
+}
+if (typeof HubGame.showAlert !== "function" || typeof HubGame.showConfirm !== "function" || typeof HubGame.closeModal !== "function") {
+  errors.push("HubGame não expõe showAlert/showConfirm/closeModal");
+}
+
 if (errors.length) {
   console.error(JSON.stringify(errors, null, 2));
   process.exit(1);

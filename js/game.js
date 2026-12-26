@@ -465,13 +465,125 @@ const HubGame = {
     this.saveSessionState();
   },
 
+  closeModal() {
+    if (this._modalKeyHandler && typeof window !== "undefined" && typeof window.removeEventListener === "function") {
+      window.removeEventListener("keydown", this._modalKeyHandler);
+      this._modalKeyHandler = null;
+    }
+    if (typeof document !== "undefined" && typeof document.getElementById === "function") {
+      const existing = document.getElementById("hub-modal-backdrop");
+      if (existing && typeof existing.remove === "function") {
+        existing.remove();
+      }
+    }
+  },
+
+  showAlert(message, options = {}) {
+    const title = options.title || "Aviso";
+    const okLabel = options.okLabel || "Entendi";
+
+    if (typeof document === "undefined" || typeof document.createElement !== "function" || !document.body) {
+      return;
+    }
+
+    this.closeModal();
+
+    const backdrop = document.createElement("div");
+    backdrop.id = "hub-modal-backdrop";
+    backdrop.className = "hub-modal-backdrop";
+    backdrop.setAttribute("role", "dialog");
+    backdrop.setAttribute("aria-modal", "true");
+    backdrop.setAttribute("aria-labelledby", "hub-modal-title");
+    backdrop.innerHTML = `
+      <div class="hub-modal">
+        <button type="button" class="hub-modal-close" data-modal-action="close" aria-label="Fechar">✕</button>
+        <div id="hub-modal-title" class="hub-modal-title">${this.escapeHtml(title)}</div>
+        <p class="hub-modal-msg">${this.escapeHtml(message)}</p>
+        <div class="hub-modal-actions single">
+          <button type="button" class="btn-confirm" data-modal-action="close">${this.escapeHtml(okLabel)}</button>
+        </div>
+      </div>
+    `;
+
+    backdrop.addEventListener("click", (e) => {
+      if (e.target === backdrop || (e.target.closest && e.target.closest('[data-modal-action="close"]'))) {
+        this.closeModal();
+      }
+    });
+
+    this._modalKeyHandler = (e) => {
+      if (e.key === "Escape") this.closeModal();
+    };
+    window.addEventListener("keydown", this._modalKeyHandler);
+    document.body.appendChild(backdrop);
+
+    const focusBtn = backdrop.querySelector('[data-modal-action="close"].btn-confirm');
+    if (focusBtn && typeof focusBtn.focus === "function") focusBtn.focus();
+  },
+
+  showConfirm(message, onConfirm, options = {}) {
+    const title = options.title || "Confirmar ação";
+    const confirmLabel = options.confirmLabel || "Confirmar";
+    const cancelLabel = options.cancelLabel || "Cancelar";
+    const danger = Boolean(options.danger);
+
+    if (typeof document === "undefined" || typeof document.createElement !== "function" || !document.body) {
+      if (typeof onConfirm === "function") onConfirm();
+      return;
+    }
+
+    this.closeModal();
+
+    const backdrop = document.createElement("div");
+    backdrop.id = "hub-modal-backdrop";
+    backdrop.className = "hub-modal-backdrop";
+    backdrop.setAttribute("role", "dialog");
+    backdrop.setAttribute("aria-modal", "true");
+    backdrop.setAttribute("aria-labelledby", "hub-modal-title");
+    backdrop.innerHTML = `
+      <div class="hub-modal">
+        <button type="button" class="hub-modal-close" data-modal-action="cancel" aria-label="Fechar">✕</button>
+        <div id="hub-modal-title" class="hub-modal-title">${this.escapeHtml(title)}</div>
+        <p class="hub-modal-msg">${this.escapeHtml(message)}</p>
+        <div class="hub-modal-actions">
+          <button type="button" class="sec" data-modal-action="cancel">${this.escapeHtml(cancelLabel)}</button>
+          <button type="button" class="hub-modal-confirm ${danger ? "is-danger" : "btn-confirm"}" data-modal-action="confirm">${this.escapeHtml(confirmLabel)}</button>
+        </div>
+      </div>
+    `;
+
+    backdrop.addEventListener("click", (e) => {
+      if (e.target === backdrop || (e.target.closest && e.target.closest('[data-modal-action="cancel"]'))) {
+        this.closeModal();
+        return;
+      }
+      if (e.target.closest && e.target.closest('[data-modal-action="confirm"]')) {
+        this.closeModal();
+        if (typeof onConfirm === "function") onConfirm();
+      }
+    });
+
+    this._modalKeyHandler = (e) => {
+      if (e.key === "Escape") this.closeModal();
+    };
+    window.addEventListener("keydown", this._modalKeyHandler);
+    document.body.appendChild(backdrop);
+
+    const cancelBtn = backdrop.querySelector('[data-modal-action="cancel"].sec');
+    if (cancelBtn && typeof cancelBtn.focus === "function") cancelBtn.focus();
+  },
+
   goBack() {
     // Se estiver em jogo online
     if (HubOnline.isOnline && (this.currentScreen === "online_lobby" || this.currentScreen === "online_jogo_client")) {
-      if (confirm("Deseja sair da sala online?")) {
-        HubOnline.leaveRoom();
-        this.showScreen("inicio", true);
-      }
+      this.showConfirm(
+        "Você será desconectado da sala atual.",
+        () => {
+          HubOnline.leaveRoom();
+          this.showScreen("inicio", true);
+        },
+        { title: "Sair da sala online?", confirmLabel: "Sair", cancelLabel: "Ficar", danger: true }
+      );
       return;
     }
 
@@ -479,12 +591,16 @@ const HubGame = {
     if (this.currentScreen === "jogo") {
       const targetScreen = this.modo === "pergunta" ? "jogadores" : "temas";
       const msg = this.modo === "pergunta"
-        ? "Partida em andamento! Deseja realmente interromper e voltar aos jogadores?"
-        : "Partida em andamento! Deseja realmente interromper e voltar aos temas?";
-      if (confirm(msg)) {
-        this.lastInterruptedRound = this.snapshotCurrentRound();
-        this.showScreen(targetScreen, true);
-      }
+        ? "Deseja pausar a partida e voltar aos jogadores?"
+        : "Deseja pausar a partida e voltar aos temas?";
+      this.showConfirm(
+        msg,
+        () => {
+          this.lastInterruptedRound = this.snapshotCurrentRound();
+          this.showScreen(targetScreen, true);
+        },
+        { title: "Interromper partida?", confirmLabel: "Interromper", cancelLabel: "Continuar", danger: true }
+      );
       return;
     }
 
@@ -503,17 +619,29 @@ const HubGame = {
     if (isAlreadyHome) return;
 
     if (HubOnline.isOnline && (this.currentScreen === "online_lobby" || this.currentScreen === "online_jogo_client")) {
-      if (!confirm("Deseja sair da sala online e voltar para a página inicial?")) {
-        return;
-      }
-      HubOnline.leaveRoom();
+      this.showConfirm(
+        "Você será desconectado da sala atual e voltará para o início.",
+        () => {
+          HubOnline.leaveRoom();
+          this.historyStack = [];
+          this.showScreen("inicio", true);
+        },
+        { title: "Sair da sala online?", confirmLabel: "Ir ao início", cancelLabel: "Ficar", danger: true }
+      );
+      return;
     } else if (this.currentScreen === "jogo") {
-      if (!confirm("Partida em andamento! Deseja voltar para a página inicial?")) {
-        return;
-      }
-      if (typeof this.snapshotCurrentRound === "function") {
-        this.lastInterruptedRound = this.snapshotCurrentRound();
-      }
+      this.showConfirm(
+        "A partida atual será pausada e poderá ser retomada depois.",
+        () => {
+          if (typeof this.snapshotCurrentRound === "function") {
+            this.lastInterruptedRound = this.snapshotCurrentRound();
+          }
+          this.historyStack = [];
+          this.showScreen("inicio", true);
+        },
+        { title: "Voltar ao início?", confirmLabel: "Ir ao início", cancelLabel: "Continuar", danger: true }
+      );
+      return;
     }
 
     this.historyStack = [];
@@ -2641,7 +2769,7 @@ const HubGame = {
             () => {
               this.showScreen("online_lobby");
             },
-            (err) => alert(err)
+            (err) => this.showAlert(err, { title: "Erro ao criar sala" })
           );
           break;
 
@@ -2649,7 +2777,7 @@ const HubGame = {
           const pinVal = document.getElementById("online-pin-input").value;
           const pNameVal = document.getElementById("online-player-name").value;
           if (!pinVal || pinVal.length < 6) {
-            alert("Digite o PIN de 6 dígitos completo.");
+            this.showAlert("Digite o PIN de 6 dígitos completo.", { title: "PIN incompleto" });
             return;
           }
           this.gameEnvironment = "online";
@@ -2662,7 +2790,7 @@ const HubGame = {
               }
               this.showScreen("online_lobby");
             },
-            (err) => alert(err)
+            (err) => this.showAlert(err, { title: "Não foi possível entrar" })
           );
           break;
 
@@ -2838,7 +2966,10 @@ const HubGame = {
           const pListConf = this.getPlayers();
           const minPConf = this.modo === "duplas" ? 6 : 3;
           if (pListConf.length < minPConf) {
-            alert(`O modo ${this.modo === "pergunta" ? "PERGUNTA & RESPOSTA" : this.modo.toUpperCase()} precisa de pelo menos ${minPConf} jogadores!`);
+            this.showAlert(
+              `O modo ${this.modo === "pergunta" ? "PERGUNTA & RESPOSTA" : this.modo.toUpperCase()} precisa de pelo menos ${minPConf} jogadores!`,
+              { title: "Jogadores insuficientes" }
+            );
             return;
           }
           if (this.modo === "pergunta") {

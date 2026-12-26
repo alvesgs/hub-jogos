@@ -252,9 +252,11 @@ const HubOnline = {
 
         this.hostConn.on("close", () => {
           if (!this.isOnline) return;
-          alert("A conexão com o anfitrião foi perdida.");
           this.leaveRoom();
           if (typeof HubGame !== "undefined" && HubGame.showScreen) HubGame.showScreen("inicio");
+          if (typeof HubGame !== "undefined" && typeof HubGame.showAlert === "function") {
+            HubGame.showAlert("A conexão com o anfitrião foi perdida.", { title: "Conexão Online" });
+          }
         });
 
         this.hostConn.on("error", () => {
@@ -283,7 +285,9 @@ const HubOnline = {
       const msg = data.message || "Não foi possível entrar na sala.";
       this.leaveRoom();
       if (onError) onError(msg);
-      else alert(msg);
+      else if (typeof HubGame !== "undefined" && typeof HubGame.showAlert === "function") {
+        HubGame.showAlert(msg, { title: "Conexão Online" });
+      }
     } else if (data.type === "MODE_UPDATE") {
       this.currentMode = data.mode || "impostor";
       if (typeof HubGame !== "undefined" && HubGame.onOnlineModeUpdated) {
