@@ -430,9 +430,37 @@ const GameFilters = {
     });
   },
 
-  // Retorna a contagem de palavras ativas para um tema
+  // Retorna a contagem de palavras ativas para um tema (funciona mesmo antes do fetch do JSON)
   getActiveWordsCount(themeName) {
-    return this.getWordsForTheme(themeName).length;
+    if (themeName === "Misto") {
+      if (typeof THEME_DATABASE === "undefined") return 0;
+      return Object.keys(THEME_DATABASE).reduce((acc, tName) => {
+        return acc + (this.isMistoThemeActive(tName) ? this.getActiveWordsCount(tName) : 0);
+      }, 0);
+    }
+
+    const themeObj = (typeof THEME_DATABASE !== "undefined") ? THEME_DATABASE[themeName] : null;
+    if (!themeObj) return 0;
+
+    if (themeObj._loaded && Array.isArray(themeObj.items) && themeObj.items.length) {
+      return this.getWordsForTheme(themeName).length;
+    }
+
+    if (this.getThemeFilterMode(themeName) === "books" && themeObj.bookCounts) {
+      const bookFilters = this.bookFiltersState[themeName] || {};
+      return Object.keys(themeObj.bookCounts).reduce((sum, bk) => {
+        return sum + (bookFilters[bk] !== false ? themeObj.bookCounts[bk] : 0);
+      }, 0);
+    }
+
+    if (themeObj.subCounts) {
+      const currentFilters = this.filtersState[themeName] || {};
+      return Object.keys(themeObj.subCounts).reduce((sum, sk) => {
+        return sum + (currentFilters[sk] !== false ? themeObj.subCounts[sk] : 0);
+      }, 0);
+    }
+
+    return themeObj.itemCount || 0;
   },
 
   // Retorna as subcategorias de um tema

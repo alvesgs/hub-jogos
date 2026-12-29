@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Hub de Jogos - Duplas, Impostor & Mímica</title>
-  <meta name="description" content="Jogue Impostor, Duplas, Mímica e Pergunta &amp; Resposta com amigos e família — offline no mesmo celular ou online com PIN de 6 dígitos.">
+  <meta name="description" content="Jogue Impostor, Duplas, Mímica e Pergunta &amp; Resposta com amigos e família — offline no mesmo celular ou online com PIN de 6 dígitos e QR Code.">
   <meta name="theme-color" content="#5b3df5">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -20,7 +20,7 @@
   <meta property="og:site_name" content="Hub de Jogos">
   <meta property="og:url" content="https://hub-jogos-iota.vercel.app/">
   <meta property="og:title" content="🎭 Hub de Jogos — Impostor, Duplas, Mímica &amp; Perguntas">
-  <meta property="og:description" content="Jogue em grupo com amigos e família! Offline no mesmo celular ou online em salas com PIN de 6 dígitos. Mais de 6.000 palavras e filtros por tema.">
+  <meta property="og:description" content="Jogue em grupo com amigos e família! Offline no mesmo celular ou online em salas com PIN e QR Code. Mais de 6.100 palavras e filtros por tema.">
   <meta property="og:image" content="https://hub-jogos-iota.vercel.app/og-preview.png">
   <meta property="og:image:secure_url" content="https://hub-jogos-iota.vercel.app/og-preview.png">
   <meta property="og:image:type" content="image/png">
@@ -31,19 +31,19 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="🎭 Hub de Jogos — Impostor, Duplas, Mímica &amp; Perguntas">
-  <meta name="twitter:description" content="Jogue em grupo com amigos e família! Offline no mesmo celular ou online em salas com PIN de 6 dígitos.">
+  <meta name="twitter:description" content="Jogue em grupo com amigos e família! Offline no mesmo celular ou online em salas com PIN e QR Code.">
   <meta name="twitter:image" content="https://hub-jogos-iota.vercel.app/og-preview.png">
-  
+
   <!-- Fontes Google -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&display=swap" rel="stylesheet">
-  
+
   <!-- Folhas de Estilo Modulares -->
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/tour.css">
-  <link rel="stylesheet" href="css/online.css">
+  <link rel="stylesheet" href="css/style.css?v=12">
+  <link rel="stylesheet" href="css/animations.css?v=12">
+  <link rel="stylesheet" href="css/tour.css?v=12">
+  <link rel="stylesheet" href="css/online.css?v=12">
 
   <!-- PeerJS para Salas Virtuais Online via PIN (defer para carregamento não bloqueante) -->
   <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js" defer></script>
@@ -55,7 +55,7 @@
       <button class="btn-voltar" id="btn-voltar" style="display: none;" title="Voltar à tela anterior">
         <span>←</span> Voltar
       </button>
-      <div class="brand-badge">Hub Games v2.2 | <span id="supabase-status" style="font-size: 0.88em; font-weight: 800; color: var(--mut);">⚡ Offline</span></div>
+      <div class="brand-badge">Hub Games v2.3 | <span id="supabase-status" style="font-size: 0.88em; font-weight: 800; color: var(--mut);">⚡ Offline</span></div>
     </header>
 
     <!-- Título Principal (atalho discreto para a página inicial) -->
@@ -64,7 +64,7 @@
     </h1>
     <p id="sub">Como vocês vão jogar hoje?</p>
 
-    <!-- Cartão Interativo com Flip 3D (pré-renderizado para evitar tela em branco) -->
+    <!-- Cartão Interativo (pré-renderizado para carregamento instantâneo) -->
     <main class="card" id="card" aria-live="polite">
       <div class="who" style="margin-bottom: 12px">Escolha como jogar</div>
       <div class="grid" style="grid-template-columns: 1fr; gap: 12px">
@@ -79,7 +79,7 @@
           <span class="em">🌐</span>
           <div>
             <b>Modo Online (Salas Virtuais)</b>
-            <small>Cada um no seu celular com PIN de 6 dígitos | Jogue com amigos de qualquer lugar!</small>
+            <small>Cada um no seu celular com PIN de 6 dígitos ou QR Code | Jogue de qualquer lugar!</small>
           </div>
         </button>
       </div>
@@ -100,17 +100,21 @@
     </section>
   </div>
 
-  <!-- Scripts Modulares -->
-  <script src="js/data.js"></script>
-  <script src="js/supabase.js"></script>
-  <script src="js/filters.js"></script>
-  <script src="js/animations.js"></script>
-  <script src="js/online.js"></script>
-  <script src="js/online-chat.js"></script>
-  <script src="js/online-timer.js"></script>
-  <script src="js/online-voting.js"></script>
-  <script src="js/tour.js"></script>
-  <script src="js/game.js"></script>
+  <!-- Scripts Modulares (v12) -->
+  <script src="js/data.js?v=12"></script>
+  <script src="js/qr.js?v=12"></script>
+  <script src="js/ui-modal.js?v=12"></script>
+  <script src="js/supabase.js?v=12"></script>
+  <script src="js/filters.js?v=12"></script>
+  <script src="js/animations.js?v=12"></script>
+  <script src="js/online.js?v=12"></script>
+  <script src="js/online-chat.js?v=12"></script>
+  <script src="js/online-timer.js?v=12"></script>
+  <script src="js/online-voting.js?v=12"></script>
+  <script src="js/game-online-ui.js?v=12"></script>
+  <script src="js/game-round.js?v=12"></script>
+  <script src="js/tour.js?v=12"></script>
+  <script src="js/game.js?v=12"></script>
   <script>
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
       window.addEventListener("load", () => {

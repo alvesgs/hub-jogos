@@ -14,18 +14,24 @@
   margin: 0 0 8px;
 }
 
+.pin-actions-row.pin-actions-row--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
 .pin-actions-row button.btn-copy-pin,
 .pin-actions-row button.btn-share-invite,
+.pin-actions-row button.btn-qr-pin,
 button.btn-share-invite {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
+  gap: 4px;
   width: 100%;
   min-width: 0;
   margin: 0;
-  padding: 8px 10px;
-  font-size: 0.84rem;
+  padding: 8px 6px;
+  font-size: 0.79rem;
   font-weight: 800;
   line-height: 1.2;
   background: var(--card);
@@ -43,8 +49,17 @@ button.btn-share-invite {
   background: var(--v);
 }
 
+.pin-actions-row button.btn-qr-pin {
+  background: var(--y);
+}
+
+.pin-actions-row button.btn-qr-pin.is-open {
+  background: var(--g);
+}
+
 .pin-actions-row button.btn-copy-pin:hover,
 .pin-actions-row button.btn-share-invite:hover,
+.pin-actions-row button.btn-qr-pin:hover,
 button.btn-share-invite:hover {
   background: #ffffff;
 }
@@ -54,6 +69,41 @@ button.btn-share-invite:hover {
 button.btn-share-invite.copied {
   background: var(--g);
   color: var(--ink);
+}
+
+.pin-qr-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0 10px;
+  padding: 12px;
+  background: #ffffff;
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.pin-qr-frame {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+  max-width: 100%;
+}
+
+.pin-qr-frame svg {
+  display: block;
+  width: min(184px, 56vw);
+  height: auto;
+}
+
+.pin-qr-caption {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--mut);
+  text-align: center;
+  line-height: 1.3;
 }
 
 /* 2. Botao discreto de remover jogador (kick) no lobby */

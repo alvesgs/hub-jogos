@@ -1,45 +1,67 @@
-# 🎭 Hub de Jogos - Duplas, Impostor & Mímica
+# 🎭 Hub de Jogos — Impostor, Duplas, Mímica & Perguntas
 
-Um aplicativo web interativo, vibrante e responsivo para jogar em grupo com amigos e família! Desenvolvido com design Neo-Brutalista pop moderno e suporte completo tanto para **jogar offline no mesmo celular** quanto **online com salas virtuais via PIN de 6 dígitos**.
+Um aplicativo web interativo, rápido e responsivo para jogar em grupo com amigos e família — **offline no mesmo celular** ou **online em salas virtuais com PIN de 6 dígitos e QR Code instantâneo**. Construído com estética Neo-Brutalista pop e arquitetura estática modular (zero build tool).
 
-🌐 **Acesse agora online (Vercel):** [https://hub-jogos-iota.vercel.app](https://hub-jogos-iota.vercel.app)  
-🔗 **Repositório GitHub:** [https://github.com/DevAsouzzlv/hub-jogos](https://github.com/DevAsouzzlv/hub-jogos)
-
----
-
-## 🌟 Recursos Principais (v2.2)
-
-1. **Filtro Universal em TODOS os Temas ⚙️**:
-   - Agora **qualquer tema** possui o botão **⚙️ Filtro**! Você pode personalizar as categorias em que deseja jogar:
-     - 🦸 **Super-herói**: Marvel, DC Comics, Animes & Shonen, Clássicos & Outros.
-     - ⭐ **Famosos**: Brasileiros, Internacionais, Atletas & Esportistas, Criadores & Internet.
-     - 🍕 **Comida**: Lanches & Fast Food, Comida Brasileira, Cozinha do Mundo, Doces & Sobremesas.
-     - 🔧 **Objeto**: Casa & Quarto, Tecnologia & Telas, Ferramentas & Reparos, Uso Pessoal & Bolsos.
-     - 📍 **Lugar**: Natureza & Ar Livre, Cidade & Rotina, Mundo & Monumentos, Fantasiosos & Extremos.
-     - 🐾 **Animal**: Selvagens & Gigantes, Domésticos & Fazenda, Aves & Penas, Mares, Répteis & Insetos.
-     - 💼 **Profissão**: Saúde & Cuidados, Educação & Ciência, Artes & Espetáculos, Serviços & Operações.
-     - 🎮 **Jogos & Games**: Aventura/Ação/RPG, Tiro/Competitivos, Retrô/Casuais, Esportes/Luta.
-     - 🎬 **Filmes & Séries**: Ficção & Fantasia, Animações & Família, Ação & Drama, Comédia & Clássicos.
-     - 📺 **Animes & Desenhos**: Shonen & Lutas, Desenhos Clássicos, Nostalgia Anos 90/2000, Desenhos Modernos.
-     - ⚽ **Esportes**: Coletivos & Bola, Lutas & Artes Marciais, Radicais & Velocidade, Precisão & Individuais.
-
-2. **Banco de Palavras Expandido (535+ Palavras)**:
-   - Centenas de novas palavras cadastradas e organizadas.
-   - Cada termo contém sua pista individual como **Palavra Única** (sutil e desafiadora) e **Frase Curta** (enigmática).
-
-3. **Modo Offline & Modo Online**:
-   - 📱 **Modo Offline (Passa-Celular)**: Todos jogam no mesmo aparelho passando de mão em mão.
-   - 🌐 **Modo Online (Salas Virtuais com PIN de 6 dígitos)**: Cada jogador usa o seu próprio celular em qualquer lugar do mundo com distribuição privada de cartas via WebRTC.
-
-4. **Dicas dos Impostores Configuráveis**:
-   - Dica padrão: **apenas 1 palavra sutil e difícil**.
-   - Opção configurável: alternar entre **Palavra Única** e **Frase Curta**.
-
-5. **Botão de Voltar Integrado**:
-   - Navegue facilmente entre todas as telas com o botão `← Voltar` no topo da tela.
+- 🌐 **Versão de produção (Vercel):** https://hub-jogos-iota.vercel.app
+- 🧪 **Versão de preview (Cloudflare Pages):** https://hub-jogos-preview.pages.dev
+- 🔗 **Repositório principal:** https://github.com/DevAsouzzlv/hub-jogos
 
 ---
 
-## 🚀 Deploy Automático na Vercel
+## ✨ Recursos Principais (`v2.3`)
 
-O projeto está configurado com `vercel.json` e integração direta com o GitHub. A cada novo `git push origin main`, a Vercel atualiza a versão online automaticamente!
+- **4 Modos de Jogo:** Impostor, Duplas, Mímica e Pergunta & Resposta (Invertida).
+- **16 Temas · `6.178` palavras com filtros granulares:**
+  - `Super-herói`, `Famosos`, `Comida`, `Objeto`, `Lugar`, `Animal`, `Profissão`, `Jogos & Games`, `Filmes & Séries`, `Animes & Desenhos`, `Esportes`, `Mitologia & Lendas`, `Música & Ritmos`, `Marcas & Empresas`, `Países & Culturas` e **`Personagens Bíblicos`** (Velho e Novo Testamento, alternável entre *Por Passagens* e *Por Livros* — 18 livros).
+  - Filtro também no modo **Misto** para escolher exatamente quais temas entram na mistura.
+- **Dicas equilibradas em 3 graus (`Difícil` | `Médio` | `Fácil`) e 2 estilos (`Palavra` | `Frase`):**
+  - Auditadas com `tools/hint_balance_analyzer.py` (coerência semântica, anti-spoiler e anti-duplicação) e indexadas por **chave composta de tema** para evitar colisões de homônimos.
+- **Modo "Segurar para Ver" (*Hold-to-Peek*):** no presencial, a carta só aparece enquanto o dedo pressiona o botão — soltou, escondeu na hora.
+- **QR Code instantâneo no Lobby Online:** gerado localmente em SVG (zero dependências externas) apontando direto para `?pin=<PIN>`.
+- **Modo Offline completo:** arraste e solte para reordenar jogadores, placar acumulado, apuração de rodada, histórico anti-repetição persistente e sessão salva contra F5 acidental.
+- **Modo Online (WebRTC / PeerJS):** salas privadas com PIN de 6 dígitos (CSPRNG), tolerância a queda de 90 s, reconexão automática do host, reenvio de carta privada, chat, cronômetro sincronizado e votação.
+- **PWA Offline-First (`v12`):** instalável no Android, iOS e Desktop, com pré-cache dos 16 temas e fallback rápido de 2,5 s em redes fracas.
+
+---
+
+## 🧱 Arquitetura Modular
+
+```text
+hub-jogos/
+├── index.html              # Shell leve + open graph + assets versionados (?v=12)
+├── manifest.webmanifest    # Configuração PWA
+├── sw.js                   # Service Worker (Network-First 2,5s + Cache-First data/)
+├── css/                    # style.css, online.css, tour.css, animations.css
+├── data/
+│   ├── modes.json          # Pares de mímica e perguntas invertidas (94 KB)
+│   └── themes/*.json       # 16 pacotes independentes carregados sob demanda
+├── icons/                  # Ícones PWA e maskable
+├── js/
+│   ├── data.js             # Manifest leve (~32 KB) + HubDataLoader + CSPRNG hints
+│   ├── qr.js               # Gerador local de QR Code SVG (versões 1-6, GF(256))
+│   ├── ui-modal.js         # escapeHtml() + modais acessíveis (focus trap)
+│   ├── game.js             # Estado, navegação, jogadores (drag-and-drop) e filtros
+│   ├── game-online-ui.js   # Interface e callbacks do modo Online (incl. QR Code)
+│   ├── game-round.js       # Sorteio assíncrono, Hold-to-Peek, placar e revelação
+│   ├── online*.js          # PeerJS, chat, timer e votação
+│   ├── filters.js          # Filtros persistentes por tema, livros e Misto
+│   ├── supabase.js         # Sincronização opcional em nuvem
+│   ├── tour.js             # Tour guiado e tutorial recolhível
+│   └── animations.js       # Feedback háptico sutil
+└── tools/                  # Ferramentas fora do deploy (.vercelignore)
+    ├── ci_cd_bot.py        # Pipeline CI/CD (validação, testes E2E e deploy CF Pages)
+    ├── hint_balance_analyzer.py
+    ├── split_data_by_theme.py
+    └── generators/         # Scripts geradores históricos por tema
+```
+
+> **Performance:** o carregamento inicial caiu de **`5,5 MB` (`js/data.js` monolítico)** para **`~32 KB`** no manifest leve, com cada tema carregado sob demanda e cacheado pela PWA para uso offline.
+
+---
+
+## 🧪 CI/CD e Qualidade
+
+```bash
+python3 tools/ci_cd_bot.py ci
+python3 tools/hint_balance_analyzer.py --dir data/themes
+```

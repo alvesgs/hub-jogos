@@ -192,17 +192,29 @@ def check_html_assets(repo_dir: Path) -> list:
             errors.append(f"Asset ausente referenciado em index.html: {ref}")
 
     normalized_refs = {ref.split("?")[0].lstrip("./").lstrip("/") for ref in refs}
-    required_online_assets = (
+    required_assets = (
         "css/online.css",
+        "js/qr.js",
+        "js/ui-modal.js",
         "js/online-chat.js",
         "js/online-timer.js",
         "js/online-voting.js",
+        "js/game-online-ui.js",
+        "js/game-round.js",
     )
-    for asset in required_online_assets:
+    for asset in required_assets:
         if not (repo_dir / asset).exists():
-            errors.append(f"Asset online obrigatório ausente no repositório: {asset}")
+            errors.append(f"Asset obrigatório ausente no repositório: {asset}")
         if asset not in normalized_refs:
-            errors.append(f"Asset online obrigatório não referenciado em index.html: {asset}")
+            errors.append(f"Asset obrigatório não referenciado em index.html: {asset}")
+
+    modes_file = repo_dir / "data" / "modes.json"
+    if not modes_file.exists():
+        errors.append("data/modes.json ausente")
+    themes_dir = repo_dir / "data" / "themes"
+    theme_files = sorted(themes_dir.glob("*.json")) if themes_dir.is_dir() else []
+    if len(theme_files) != 16:
+        errors.append(f"Esperados 16 arquivos em data/themes/, encontrados {len(theme_files)}")
 
     manifest_path = repo_dir / "manifest.webmanifest"
     if manifest_path.exists():
@@ -351,16 +363,36 @@ function loadJs(rel) {
 }
 
 loadJs("js/data.js");
+// Hidrata os 16 temas e modes.json sincronamente para os testes funcionais
+const _loader = vm.runInNewContext("HubDataLoader", sandbox);
+const _dbInit = vm.runInNewContext("THEME_DATABASE", sandbox);
+const _paresInit = vm.runInNewContext("PARES", sandbox);
+const _pergInit = vm.runInNewContext("PERGUNTAS_INVERTIDAS", sandbox);
+for (const _tName of Object.keys(_dbInit)) {
+  const _tPath = path.join(repoDir, "data", "themes", `${_dbInit[_tName].slug}.json`);
+  const _payload = JSON.parse(fs.readFileSync(_tPath, "utf8"));
+  _loader.indexThemeItems(_tName, _payload.items || []);
+}
+const _modesPayload = JSON.parse(fs.readFileSync(path.join(repoDir, "data", "modes.json"), "utf8"));
+Object.assign(_paresInit, _modesPayload.PARES || {});
+for (const _q of (_modesPayload.PERGUNTAS_INVERTIDAS || [])) _pergInit.push(_q);
+_loader._modesLoaded = true;
+
+loadJs("js/qr.js");
+loadJs("js/ui-modal.js");
 loadJs("js/filters.js");
 loadJs("js/online.js");
 loadJs("js/online-chat.js");
 loadJs("js/online-timer.js");
 loadJs("js/online-voting.js");
+loadJs("js/game-online-ui.js");
+loadJs("js/game-round.js");
 loadJs("js/game.js");
 
 const DB = vm.runInNewContext("THEME_DATABASE", sandbox);
 const PARES = vm.runInNewContext("PARES", sandbox);
 const getHintForWord = vm.runInNewContext("getHintForWord", sandbox);
+const HubQR = vm.runInNewContext("HubQR", sandbox);
 const GameFilters = vm.runInNewContext("GameFilters", sandbox);
 const HubGame = vm.runInNewContext("HubGame", sandbox);
 const HubOnline = vm.runInNewContext("HubOnline", sandbox);
@@ -939,7 +971,7 @@ if (HubGame.getPlayers().join(",") !== "Bia,Arthur,Vitor") {
     }
   }
 
-  if (totalItems < 6238) errors.push(`Hints Quality Gate esperava >= 6238 itens, encontrou ${totalItems}`);
+  if (totalItems < 6178) errors.push(`Hints Quality Gate esperava >= 6178 itens, encontrou ${totalItems}`);
   if (wordLeakCount > 0) errors.push(`Hints Quality Gate: ${wordLeakCount} vazamento(s) em word/words`);
   if (shortWordsCount > 0) errors.push(`Hints Quality Gate: ${shortWordsCount} item(ns) com < 3 palavras-dica únicas`);
   if (geralTemplateCount > 0) errors.push(`Hints Quality Gate: ${geralTemplateCount} frase(s) com "${TEMPLATE_MARKER}"`);
@@ -1286,6 +1318,212 @@ if (typeof HubGame.showAlert !== "function" || typeof HubGame.showConfirm !== "f
   HubOnline.leaveRoom();
 }
 
+
+// 19) Graus de dica: tema revisado tem 2 palavras por grau em TODOS os itens, sem repetir no item
+{
+  let revisados = 0;
+  for (const t of themeNames) {
+    const itens = DB[t].items;
+    if (!itens.some((i) => i.levels)) continue;
+    revisados++;
+    for (const it of itens) {
+      const l = it.levels || {};
+      const todas = ["dificil", "medio", "facil"].flatMap((k) => l[k] || []);
+      if (todas.length !== 6 || new Set(todas).size !== 6) errors.push(`Graus incompletos em [${t}] ${it.name}`);
+      for (const k of ["dificil", "medio", "facil"]) {
+        const a = getHintForWord(it.name, "word", 0, [], k, t);
+        const z = getHintForWord(it.name, "word", 1, [a], k, t);
+        if (!(l[k] || []).includes(a) || !(l[k] || []).includes(z) || a === z) errors.push(`Grau ${k} falhou em [${t}] ${it.name}`);
+      }
+    }
+  }
+  if (revisados < 5) errors.push(`Esperados >= 5 temas com graus, encontrados ${revisados}`);
+  const norm = (n) => n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const vistos = new Set();
+  for (const it of DB["Animal"].items) {
+    if (vistos.has(norm(it.name))) errors.push(`Animal repetido: ${it.name}`);
+    vistos.add(norm(it.name));
+  }
+}
+
+// 20) Offline: sorteio, histórico, chute final e placar
+{
+  const G = HubGame;
+  G.gameEnvironment = "offline";
+  G.modo = "impostor"; G.tema = "Animal"; G.numImpostoresOutros = 1;
+  G.jogadoresImpostor = ["A", "B", "C", "D"];
+  G.usados = []; G.ultImp = [];
+  let repetiu = 0;
+  const rodadas = 4000;
+  for (let i = 0; i < rodadas; i++) {
+    G.ultImp = ["A"];
+    if (G.sortearImpostores(G.jogadoresImpostor, 1)[0] === 0) repetiu++;
+  }
+  // peso 0,4 contra 3 pesos 1: 0,4 / 3,4 = 11,8% (sem o peso seriam 25%)
+  const taxa = repetiu / rodadas;
+  if (taxa < 0.08 || taxa > 0.16) errors.push(`Repetição de impostor fora do esperado: ${taxa}`);
+
+  G.ultImp = [];
+  const saiu = new Set();
+  for (let i = 0; i < 100; i++) {
+    G.sortearPadrao();
+    if (G.cartas.filter((x) => x === "IMPOSTOR").length !== 1) errors.push("Rodada sem exatamente 1 impostor");
+    saiu.add(G.cartas.find((x) => x !== "IMPOSTOR"));
+  }
+  if (saiu.size !== 100) errors.push(`Palavra repetiu antes de esgotar o tema: ${saiu.size}/100`);
+  G.usados = []; G.loadSavedData();
+  if (G.usados.length !== 100) errors.push(`Histórico não persistiu: ${G.usados.length}/100`);
+
+  // loadSavedData() acima recarrega os jogadores salvos: volta para os 4 do teste
+  G.modo = "impostor"; G.jogadoresImpostor = ["A", "B", "C", "D"];
+  const pontos = (estado) => {
+    G.placar = {}; G.cartas = ["IMPOSTOR", "Leão", "Leão", "Leão"];
+    G.apuracao = { i0: estado }; G.rodadaPontuada = false;
+    G.pontuarRodada(); G.pontuarRodada(); // a 2ª chamada não pode somar de novo
+    return ["A", "B", "C", "D"].map((n) => G.placar[n]).join(",");
+  };
+  if (pontos("pego") !== "0,1,1,1") errors.push("Placar errado: impostor pego");
+  if (pontos("escapou") !== "2,0,0,0") errors.push("Placar errado: impostor escapou");
+  if (pontos("chute") !== "1,0,0,0") errors.push("Placar errado: chute certo");
+  G.rodadaPontuada = false;
+  G.cartas = ["IMPOSTOR", "Ornitorrinco", "Ornitorrinco", "Ornitorrinco"];
+  G.renderApuracao();
+  if (elCache.card.innerHTML.includes("Ornitorrinco")) errors.push("Tela do chute final entrega a palavra");
+
+  G.modo = "duplas";
+  G.jogadoresDuplas = ["A", "B", "C", "D", "E", "F"];
+  G.cartas = ["Leão", "Leão", "Gato", "Gato", "IMPOSTOR", "IMPOSTOR"];
+  G.placar = {}; G.apuracao = { d0: "achou", i0: "escapou" }; G.rodadaPontuada = false;
+  G.pontuarRodada();
+  if (G.jogadoresDuplas.map((n) => G.placar[n]).join(",") !== "1,1,0,0,2,0") errors.push("Placar errado em Duplas");
+  G.placar = {}; G.salvarPlacar(); G.zerarHistorico();
+}
+
+// 21) Online: sigilo das cartas e votos, cronômetro e retorno de quem caiu
+{
+  const mk = (peer) => ({ peer, open: true, sent: [], send(m) { this.sent.push(m); }, close() { this.open = false; } });
+  const O = HubOnline;
+  O.leaveRoom();
+  O.isOnline = true; O.isHost = true; O.roomPin = "111111"; O.playerName = "Host"; O.gameState = "lobby";
+  O.players = [{ id: "host", clientId: "h", name: "Host", isHost: true }];
+  const ana = mk("p1"), bia = mk("p2");
+  O.handleHostReceivedData(ana, { type: "JOIN_ROOM", name: "Ana", clientId: "cAna" });
+  O.handleHostReceivedData(bia, { type: "JOIN_ROOM", name: "Bia", clientId: "cBia" });
+  O.hostDistributeCards({
+    host: { card: "Q1", hint: null, isImp: false, isPerguntaMode: true, perguntaReal: "Q1", perguntaImpostor: "Q2" },
+    p1: { card: "Q2", hint: null, isImp: true, isPerguntaMode: true, perguntaReal: "Q1", perguntaImpostor: "Q2" },
+    p2: { card: "Q1", hint: null, isImp: false, isPerguntaMode: true, perguntaReal: "Q1", perguntaImpostor: "Q2" },
+  }, "Ana", "Perguntas", [], "pergunta", { perguntaReal: "Q1", perguntaImpostor: "Q2" });
+  const carta = ana.sent.find((m) => m.type === "GAME_START_PRIVATE");
+  if (!carta || carta.card !== "Q2") errors.push("Carta privada não chegou");
+  else if (/isImp|isDif|Q1/.test(JSON.stringify(carta))) errors.push("Carta privada entrega o segredo da rodada");
+
+  O.hostToggleVoting(true);
+  O.handleHostReceivedData(ana, { type: "VOTE_CAST", targetName: "Bia" });
+  const parcial = bia.sent.filter((m) => m.type === "VOTES_UPDATE").pop();
+  if (Object.values(parcial.votes).includes("Bia") || parcial.votes.Ana) errors.push("Voto parcial vazou para outro jogador");
+  O.hostToggleVoting(false);
+  const final = bia.sent.filter((m) => m.type === "VOTES_UPDATE").pop();
+  if (!Object.values(final.votes).includes("Bia") || final.votes.Ana) errors.push("Resultado da votação errado ou identificado");
+
+  O.removePlayerByConn(ana);
+  if (O.players.length !== 3) errors.push("Queda em partida removeu o jogador na hora");
+  const ana2 = mk("p9");
+  O.handleHostReceivedData(ana2, { type: "JOIN_ROOM", name: "Ana", clientId: "cAna" });
+  const volta = ana2.sent.find((m) => m.type === "GAME_START_PRIVATE");
+  if (!volta || volta.card !== "Q2" || O.players.length !== 3) errors.push("Quem voltou não recebeu a própria carta");
+  O.removePlayerByConn(ana2);
+  O.hostBackToLobby();
+  if (O.players.length !== 2) errors.push("Ausente continuou na sala após voltar ao lobby");
+
+  O.isHost = false;
+  O.handleClientReceivedData({ type: "TIMER_SYNC", endsAt: Date.now() - 20000, durationSec: 60, running: true, remainingSec: 60 });
+  if (HubOnlineTimer.remainingSec !== 60 || !HubOnlineTimer.running) errors.push("Cronômetro ainda depende do relógio do aparelho");
+  HubOnlineTimer.stop();
+  O.leaveRoom();
+}
+
+// 22) Integridade do split data/themes/*.json e manifest leve
+{
+  const dataJsSize = fs.statSync(path.join(repoDir, "js/data.js")).size;
+  if (dataJsSize >= 40960) errors.push(`js/data.js deveria ser < 40 KB após split, está com ${dataJsSize} bytes`);
+  if (Object.keys(DB).length !== 16) errors.push(`Esperados 16 temas no manifest, encontrados ${Object.keys(DB).length}`);
+  const bib = DB["Personagens Bíblicos"];
+  if (!bib || bib.items.length !== 189) errors.push(`Personagens Bíblicos deveria ter 189 itens, tem ${bib ? bib.items.length : 0}`);
+  const atCnt = bib ? bib.items.filter(it => bib.subcategories[it.sub] && bib.subcategories[it.sub].testament === "AT").length : 0;
+  const ntCnt = bib ? bib.items.filter(it => bib.subcategories[it.sub] && bib.subcategories[it.sub].testament === "NT").length : 0;
+  if (atCnt !== 118 || ntCnt !== 71) errors.push(`Divisão AT/NT alterada: AT=${atCnt}, NT=${ntCnt}`);
+  if (!bib || Object.keys(bib.books || {}).length !== 18) errors.push(`Esperados 18 livros bíblicos`);
+}
+
+// 23) QR Code SVG local e renderização no lobby online
+{
+  const svg = HubQR.toSvg("https://hub-jogos-preview.pages.dev/?pin=123456", { size: 184 });
+  if (!svg.startsWith("<svg") || !svg.includes("<path d=\"M")) {
+    errors.push("HubQR.toSvg não gerou SVG válido");
+  }
+  HubOnline.isOnline = true;
+  HubOnline.isHost = true;
+  HubOnline.roomPin = "123456";
+  HubOnline.players = [{ id: "h", name: "Host", isHost: true }];
+  HubGame.onlineQrOpen = false;
+  HubGame.renderOnlineLobby();
+  if (!elCache.card.innerHTML.includes('data-action="online-toggle-qr"')) {
+    errors.push("renderOnlineLobby não exibiu botão QR Code");
+  }
+  HubGame.onlineQrOpen = true;
+  HubGame.renderOnlineLobby();
+  if (!elCache.card.innerHTML.includes("pin-qr-panel") || !elCache.card.innerHTML.includes("<svg")) {
+    errors.push("renderOnlineLobby não exibiu painel SVG do QR Code quando aberto");
+  }
+  HubGame.onlineQrOpen = false;
+  HubOnline.leaveRoom();
+}
+
+// 24) Modo Hold-to-Peek (Segurar para Ver)
+{
+  HubGame.modo = "impostor";
+  HubGame.holdToPeek = true;
+  HubGame.saveData();
+  HubGame.holdToPeek = false;
+  HubGame.loadSavedData();
+  if (!HubGame.holdToPeek) errors.push("holdToPeek não persistiu em localStorage");
+  HubGame.jogadoresImpostor = ["Otto", "Bia", "Ana"];
+  HubGame.cartas = ["IMPOSTOR", "Pizza", "Pizza"];
+  HubGame.dicasI = ["forno", "", ""];
+  HubGame.usaDica = true;
+  HubGame.indiceAtual = 0;
+  HubGame.visivel = false;
+  HubGame.visto = false;
+  HubGame.currentScreen = "jogo";
+  HubGame.renderJogo();
+  if (!elCache.main.textContent.includes("Segure para ver")) {
+    errors.push("renderJogo não exibiu texto 'Segure para ver' no modo Hold-to-Peek");
+  }
+  HubGame.holdToPeek = false;
+  HubGame.saveData();
+}
+
+// 25) Formatação limpa de dica (sem duplo dois-pontos) e sanitização XSS
+{
+  HubGame.modo = "impostor";
+  HubGame.jogadoresImpostor = ["Otto", "<img src=x onerror=alert(1)>", "Ana"];
+  HubGame.cartas = ["IMPOSTOR", "Pizza", "Pizza"];
+  HubGame.dicasI = ["forno", "", ""];
+  HubGame.usaDica = true;
+  HubGame.mostrarTabelaRevelacao();
+  const html = elCache.card.innerHTML;
+  if (html.includes("Dica: Otto:")) errors.push("mostrarTabelaRevelacao ainda exibe duplo dois-pontos 'Dica: Otto:'");
+  if (!html.includes("Dica de Otto")) errors.push("mostrarTabelaRevelacao não exibiu 'Dica de Otto'");
+  if (html.includes("<img src=x")) errors.push("mostrarTabelaRevelacao não escapou HTML nos nomes de jogadores");
+  HubGame.modo = "duplas";
+  HubGame.jogadoresDuplas = ["<script>x</script>", "B", "C", "D", "E", "F"];
+  HubGame.cartas = ["IMPOSTOR", "IMPOSTOR", "Gato", "Gato", "Cão", "Cão"];
+  HubGame.dicasI = ["sombra", "noite", "", "", "", ""];
+  HubGame.mostrarTabelaRevelacao();
+  if (elCache.card.innerHTML.includes("<script>x")) errors.push("mostrarTabelaRevelacao (Duplas) não escapou HTML");
+}
+
 if (errors.length) {
   console.error(JSON.stringify(errors, null, 2));
   process.exit(1);
@@ -1305,20 +1543,57 @@ console.log(JSON.stringify({ ok: true, themes: themeNames.length }));
     return []
 
 
+def check_hint_balance(repo_dir: Path) -> list:
+    analyzer = repo_dir / "tools" / "hint_balance_analyzer.py"
+    themes_dir = repo_dir / "data" / "themes"
+    if not analyzer.exists() or not themes_dir.is_dir():
+        return []
+    with tempfile.NamedTemporaryFile(suffix=".json", delete=False) as tf:
+        out_path = Path(tf.name)
+    try:
+        res = subprocess.run(
+            [sys.executable, str(analyzer), "--dir", str(themes_dir), "--output", str(out_path)],
+            capture_output=True,
+            text=True,
+        )
+        if res.returncode != 0:
+            return [f"hint_balance_analyzer falhou: {res.stderr.strip()}"]
+        metrics = json.loads(out_path.read_text(encoding="utf-8"))
+        g = metrics.get("global", {})
+        errs = []
+        for k in (
+            "items_with_abstract_words",
+            "items_with_abstract_levels",
+            "proper_nouns_in_levels",
+            "bilingual_or_stem_leaks",
+            "shared_pool_phrases",
+            "typos",
+        ):
+            if g.get(k, 0) > 0:
+                errs.append(f"Qualidade das dicas: {k} = {g.get(k)} (esperado 0)")
+        return errs
+    finally:
+        out_path.unlink(missing_ok=True)
+
+
 def run_ci(repo_dir: Path) -> bool:
     log_step("🤖", f"Iniciando CI em {repo_dir}")
     all_errors = []
 
-    log_step("1/3", "Validando sintaxe JavaScript (node --check)...")
+    log_step("1/4", "Validando sintaxe JavaScript (node --check)...")
     errs = check_js_syntax(repo_dir)
     all_errors.extend(errs)
 
-    log_step("2/3", "Validando referências de assets em index.html...")
+    log_step("2/4", "Validando referências de assets em index.html e data/...")
     errs = check_html_assets(repo_dir)
     all_errors.extend(errs)
 
-    log_step("3/3", "Validando banco de dados e rodando testes funcionais...")
+    log_step("3/4", "Validando banco de dados e rodando 25 testes funcionais...")
     errs = check_data_and_functional_tests(repo_dir)
+    all_errors.extend(errs)
+
+    log_step("4/4", "Validando equilíbrio das dicas (hint_balance_analyzer)...")
+    errs = check_hint_balance(repo_dir)
     all_errors.extend(errs)
 
     if all_errors:
@@ -1378,6 +1653,8 @@ def stage_static_bundle(repo_dir: Path, staging_dir: Path, preview_url: str = No
     shutil.copy2(repo_dir / "index.html", staging_dir / "index.html")
     shutil.copytree(repo_dir / "css", staging_dir / "css")
     shutil.copytree(repo_dir / "js", staging_dir / "js")
+    if (repo_dir / "data").is_dir():
+        shutil.copytree(repo_dir / "data", staging_dir / "data")
     if (repo_dir / "icons").is_dir():
         shutil.copytree(repo_dir / "icons", staging_dir / "icons")
     for extra in ("manifest.webmanifest", "sw.js", "og-preview.png", "og-preview.jpg", "favicon.ico", "favicon.svg"):

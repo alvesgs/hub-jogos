@@ -38,6 +38,8 @@ const HubOnline = {
   votes: {},         // { [voterName]: targetName }
   votingOpen: false,
   playerAnswers: {}, // { playerName: text }
+  _cartasPrivadas: {}, // host: { clientId: mensagem da carta }, para reenviar a quem voltar
+  TOLERANCIA_QUEDA_MS: 90000,
   mySubmittedAnswer: "",
 
   // Identidade persistente do aparelho/aba (fallback em memória se sessionStorage não existir)
@@ -76,8 +78,16 @@ const HubOnline = {
     return this.clientId;
   },
 
-  // Gera um PIN numérico aleatório de 6 dígitos
+  // Gera um PIN numérico aleatório de 6 dígitos usando CSPRNG
   generatePin() {
+    if (typeof _secureRandIndex === "function") {
+      return (100000 + _secureRandIndex(900000)).toString();
+    }
+    if (typeof crypto !== "undefined" && typeof crypto.getRandomValues === "function") {
+      const buf = new Uint32Array(1);
+      crypto.getRandomValues(buf);
+      return (100000 + (buf[0] % 900000)).toString();
+    }
     return Math.floor(100000 + Math.random() * 900000).toString();
   },
 
@@ -185,7 +195,15 @@ const HubOnline = {
         return;
       }
       const now = Date.now();
-      const stalePlayers = this.players.filter(p => !p.isHost && (now - (p.lastSeen || now)) > 25000);
+      // Em partida, quem parou de responder fica com a vaga guardada por um tempo
+      this.players.forEach(p => {
+        if (!p.isHost && !p.offlineSince && this.gameState !== "lobby" && (now - (p.lastSeen || now)) > 25000) {
+          this._marcarQueda(p);
+        }
+      });
+      const stalePlayers = this.players.filter(p => !p.isHost && (p.offlineSince
+        ? (now - p.offlineSince) > this.TOLERANCIA_QUEDA_MS
+        : (now - (p.lastSeen || now)) > 25000));
 
       if (stalePlayers.length > 0) {
         stalePlayers.forEach(p => {
@@ -314,6 +332,14 @@ const HubOnline = {
         this.handleHostIncomingConnection(conn);
       });
 
+      // Sem isto, uma oscilação de rede no anfitrião impede qualquer um de voltar
+      activePeer.on("disconnected", () => {
+        setTimeout(() => {
+          if (this.peer !== activePeer || activePeer.destroyed) return;
+          try { activePeer.reconnect(); } catch (e) {}
+        }, 2000);
+      });
+
       activePeer.on("error", (err) => {
         if (this.peer !== activePeer || settled) return;
         console.error("Erro no Peer Host:", err);
@@ -386,6 +412,20 @@ const HubOnline = {
     }
 
     if (data.type === "PONG") {
+      return;
+    }
+
+    if (data.type === "LEAVE_ROOM") { // saída de propósito: não guarda a vaga
+      if (senderPlayer && !senderPlayer.isHost) {
+        delete this.connections[senderPlayer.id];
+        delete this.seenMap[senderPlayer.id];
+        this.players = this.players.filter(p => p !== senderPlayer);
+        this.broadcastPlayersList();
+        this.broadcastSeenUpdate();
+        if (typeof HubGame !== "undefined" && typeof HubGame.onOnlinePlayersUpdated === "function") {
+          HubGame.onOnlinePlayersUpdated(this.players);
+        }
+      }
       return;
     }
 
@@ -479,6 +519,8 @@ const HubOnline = {
         existingPlayer.name = keptName;
         existingPlayer.conn = conn;
         existingPlayer.lastSeen = now;
+        const voltou = !!existingPlayer.offlineSince;
+        existingPlayer.offlineSince = null;
 
         if (oldId && oldId !== conn.peer) {
           delete this.connections[oldId];
@@ -505,6 +547,8 @@ const HubOnline = {
           hintType: this.hintType,
           playerName: keptName
         });
+        this._reenviarPartida(existingPlayer, conn);
+        if (voltou) this._emitSystemChat(`✅ ${keptName} voltou`);
 
         this.broadcastPlayersList();
         if (oldId && oldId !== conn.peer) {
@@ -600,10 +644,94 @@ const HubOnline = {
     return true;
   },
 
+  // ================= QUEDA E RECONEXÃO ================= //
+  _marcarQueda(p) {
+    if (p.offlineSince) return;
+    p.offlineSince = Date.now();
+    this._emitSystemChat(`📶 ${p.name} caiu. A vaga fica guardada por ${Math.round(this.TOLERANCIA_QUEDA_MS / 1000)} s`);
+  },
+
+  // Devolve a quem voltou a própria carta e o ponto em que a partida está
+  _reenviarPartida(p, conn) {
+    const carta = this._cartasPrivadas[p.clientId];
+    if (this.gameState === "lobby" || !carta) return;
+    conn.send(carta);
+    const timerMod = this._getTimerModule();
+    if (timerMod && timerMod.running && typeof timerMod._computeRemaining === "function") {
+      conn.send({ type: "TIMER_SYNC", durationSec: timerMod.durationSec, running: true, remainingSec: timerMod._computeRemaining() });
+    }
+    conn.send({ type: "ANSWERS_UPDATE", answers: this.playerAnswers });
+    if (this.officialQuestion) {
+      conn.send({ type: "SHOW_OFFICIAL_QUESTION", question: this.officialQuestion, answers: this.playerAnswers });
+    }
+    if (this.gameState === "revealed") {
+      conn.send({ type: "GAME_REVEAL", table: this.tableResults, perguntaImpostor: this.perguntaImpostor || "", perguntaReal: this.perguntaReal || "" });
+    }
+    conn.send(this._votosPara(p.name));
+  },
+
+  _removerAusentes() {
+    const antes = this.players.length;
+    this.players.filter(p => p.offlineSince).forEach(p => {
+      delete this.connections[p.id];
+      delete this.seenMap[p.id];
+    });
+    this.players = this.players.filter(p => !p.offlineSince);
+    if (this.players.length !== antes) this.broadcastPlayersList();
+  },
+
+  // Convidado: tenta voltar sozinho por cerca de 1 minuto
+  _reconectar(tentativa = 1, salvo = null) {
+    const campos = ["roomPin", "playerName", "myCard", "myHint", "isPerguntaMode", "gameState", "currentMode",
+      "currentTema", "startsPlayer", "players", "officialQuestion", "tableResults", "playerAnswers", "mySubmittedAnswer"];
+    if (!salvo) {
+      salvo = {};
+      campos.forEach(k => { salvo[k] = this[k]; });
+    }
+    const jogo = typeof HubGame !== "undefined" ? HubGame : null;
+    const naSala = () => !jogo || ["online_lobby", "online_jogo_client"].includes(jogo.currentScreen);
+    const manter = () => {
+      Object.assign(this, salvo);
+      this.isOnline = true;
+      this.isHost = false;
+      const badge = typeof document !== "undefined" && document.getElementById("supabase-status");
+      if (badge) {
+        badge.textContent = "🟡 Reconectando...";
+        badge.style.color = "#b9770e";
+      }
+    };
+    manter();
+    setTimeout(() => {
+      if (!naSala()) { // a pessoa saiu da sala enquanto esperava
+        if (this.roomPin === salvo.roomPin && !this.isHost) this.leaveRoom();
+        return;
+      }
+      this.joinRoom(salvo.roomPin, salvo.playerName, () => {
+        if (this.gameState === "lobby" && jogo) jogo.showScreen("online_lobby");
+      }, (msg) => {
+        if (tentativa < 6 && naSala() && !/andamento/.test(String(msg))) {
+          this._reconectar(tentativa + 1, salvo);
+          return;
+        }
+        this.leaveRoom();
+        if (jogo && naSala()) {
+          jogo.showScreen("inicio");
+          this._safeNotifyAlert("A conexão com o anfitrião foi perdida.");
+        }
+      });
+    }, tentativa === 1 ? 1000 : 3000);
+  },
+
   removePlayerByConn(conn) {
     if (!conn) return;
     const currentConn = this.connections[conn.peer];
     if (currentConn && currentConn !== conn) return;
+
+    const caiu = this.players.find(p => !p.isHost && p.id === conn.peer && (!p.conn || p.conn === conn));
+    if (caiu && this.gameState !== "lobby") {
+      this._marcarQueda(caiu);
+      return;
+    }
 
     const hadConn = currentConn === conn;
     const prevLen = this.players.length;
@@ -650,18 +778,28 @@ const HubOnline = {
     }
   },
 
+  // Cada convidado recebe só o próprio voto. Os alvos saem apenas no fim, e sem dizer quem votou.
+  _votosPara(nome) {
+    const votantes = Object.keys(this.votes);
+    const liberado = !this.votingOpen || votantes.length >= this.players.length;
+    const votos = {};
+    if (this.votes[nome]) votos[nome] = this.votes[nome];
+    const alvos = votantes.filter(v => v !== nome).map(v => (liberado ? this.votes[v] : "(secreto)")).sort();
+    alvos.forEach((alvo, i) => { votos[`(voto secreto ${i + 1})`] = alvo; });
+    return { type: "VOTES_UPDATE", votes: votos, open: !!this.votingOpen, totalPlayers: this.players.length };
+  },
+
   broadcastVotesUpdate() {
     if (!this.isHost) return;
-    const payload = {
-      type: "VOTES_UPDATE",
-      votes: { ...this.votes },
-      open: !!this.votingOpen,
-      totalPlayers: this.players.length
-    };
-    this.broadcast(payload);
+    this.players.forEach(p => {
+      const conn = this.connections[p.id];
+      if (!p.isHost && conn && conn.open) {
+        try { conn.send(this._votosPara(p.name)); } catch (e) {}
+      }
+    });
     const votingMod = this._getVotingModule();
     if (votingMod && typeof votingMod.onUpdate === "function") {
-      votingMod.onUpdate(payload);
+      votingMod.onUpdate(this._votosPara(this.playerName));
     }
   },
 
@@ -783,11 +921,7 @@ const HubOnline = {
             wrappedError("Não foi possível conectar à sala " + targetPin + ". Verifique o PIN.");
             return;
           }
-          this.leaveRoom();
-          if (typeof HubGame !== "undefined" && typeof HubGame.showScreen === "function") {
-            HubGame.showScreen("inicio");
-          }
-          this._safeNotifyAlert("A conexão com o anfitrião foi perdida.");
+          this._reconectar();
         });
 
         conn.on("error", () => {
@@ -889,7 +1023,7 @@ const HubOnline = {
       const timerMod = this._getTimerModule();
       if (timerMod && typeof timerMod.onSync === "function") {
         timerMod.onSync({
-          endsAt: data.endsAt != null ? data.endsAt : null,
+          endsAt: null, // usa só o tempo restante: o relógio deste aparelho pode estar errado
           durationSec: data.durationSec != null ? Number(data.durationSec) : this.timerDuration,
           running: !!data.running,
           remainingSec: data.remainingSec != null ? Number(data.remainingSec) : 0
@@ -1157,6 +1291,7 @@ const HubOnline = {
       }
     }
 
+    this._cartasPrivadas = {};
     this.players.forEach(p => {
       const cardInfo = assignedCardsMap[p.id];
       if (!cardInfo) return;
@@ -1168,21 +1303,20 @@ const HubOnline = {
         this.isPerguntaMode = !!cardInfo.isPerguntaMode;
         if (cardInfo.perguntaReal) this.perguntaReal = cardInfo.perguntaReal;
       } else {
+        // Só vai o que a pessoa já vê na tela: nada de isImp, isDif ou pergunta real
+        const msg = {
+          type: "GAME_START_PRIVATE",
+          card: cardInfo.card,
+          hint: cardInfo.hint,
+          isPerguntaMode: !!cardInfo.isPerguntaMode,
+          mode: this.currentMode,
+          startsPlayer: this.startsPlayer,
+          tema: this.currentTema,
+          timerDuration: this.timerDuration
+        };
+        this._cartasPrivadas[p.clientId] = msg;
         const conn = this.connections[p.id];
-        if (conn && conn.open) {
-          conn.send({
-            type: "GAME_START_PRIVATE",
-            card: cardInfo.card,
-            hint: cardInfo.hint,
-            cardData: cardInfo,
-            isPerguntaMode: !!cardInfo.isPerguntaMode,
-            perguntaReal: cardInfo.perguntaReal || "",
-            mode: this.currentMode,
-            startsPlayer: this.startsPlayer,
-            tema: this.currentTema,
-            timerDuration: this.timerDuration
-          });
-        }
+        if (conn && conn.open) conn.send(msg);
       }
     });
 
@@ -1239,6 +1373,8 @@ const HubOnline = {
 
   hostBackToLobby() {
     this.gameState = "lobby";
+    this._cartasPrivadas = {};
+    this._removerAusentes();
     this.myCard = null;
     this.myHint = null;
     this.myCardData = null;
@@ -1261,6 +1397,10 @@ const HubOnline = {
   leaveRoom() {
     this._clearConnectTimeout();
     this._clearHeartbeat();
+    if (!this.isHost && this.hostConn && this.hostConn.open) {
+      try { this.hostConn.send({ type: "LEAVE_ROOM" }); } catch (e) {}
+    }
+    this._cartasPrivadas = {};
     this.isConnecting = false;
     this.isOnline = false;
     this._destroyPeer();
