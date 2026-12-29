@@ -20,7 +20,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_VERSION = "12"
+DATA_VERSION = "13"
 
 
 def slugify(name: str) -> str:
@@ -345,7 +345,10 @@ def refresh_manifest(repo_root: Path) -> None:
         payload = json.loads(tf.read_text(encoding="utf-8"))
         items = payload["items"]
         total_items += len(items)
-        manifest[theme_name] = build_manifest_entry(theme_name, meta, items)
+        merged_meta = dict(meta)
+        if isinstance(payload.get("subcategories"), dict) and payload["subcategories"]:
+            merged_meta["subcategories"] = payload["subcategories"]
+        manifest[theme_name] = build_manifest_entry(theme_name, merged_meta, items)
     write_manifest(manifest, out_js)
     print(f"Manifest atualizado: {len(manifest)} temas, {total_items} itens ({out_js.stat().st_size} bytes)")
 

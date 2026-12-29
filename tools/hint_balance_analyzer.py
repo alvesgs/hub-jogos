@@ -323,16 +323,49 @@ def analyze_db(db: dict) -> dict:
             "proper_noun_spoilers": [],
             "shared_phrases": [],
             "typos": [],
+            "duplicate_items": [],
+            "duplicate_level_sets": [],
         }
+
+        seen_norm_names = {}
+        seen_level_sets = {}
+        seen_words4_sets = {}
 
         for it in t_obj["items"]:
             name = it["name"]
+            nn = re.sub(r"[^a-z0-9]+", " ", norm(name)).strip()
+            if nn in seen_norm_names:
+                t_metrics["duplicate_items"] += 1
+                global_metrics["duplicate_items"] += 1
+                if len(t_samples["duplicate_items"]) < 8:
+                    t_samples["duplicate_items"].append([seen_norm_names[nn], name])
+            else:
+                seen_norm_names[nn] = name
+
             words = it.get("words", [])
             phrases = it.get("phrases", [])
             levels = it.get("levels") or {}
             level_words = []
             for lv in ("dificil", "medio", "facil"):
                 level_words.extend(levels.get(lv) or [])
+
+            lv_key = tuple(sorted(norm(w) for w in level_words))
+            if lv_key:
+                if lv_key in seen_level_sets:
+                    t_metrics["duplicate_level_sets"] += 1
+                    global_metrics["duplicate_level_sets"] += 1
+                    if len(t_samples["duplicate_level_sets"]) < 8:
+                        t_samples["duplicate_level_sets"].append([seen_level_sets[lv_key], name, list(lv_key)])
+                else:
+                    seen_level_sets[lv_key] = name
+
+            w4_key = tuple(sorted(norm(w) for w in words))
+            if w4_key:
+                if w4_key in seen_words4_sets:
+                    t_metrics["duplicate_words4_sets"] += 1
+                    global_metrics["duplicate_words4_sets"] += 1
+                else:
+                    seen_words4_sets[w4_key] = name
 
             all_hint_words = list(dict.fromkeys(list(words) + level_words))
 
@@ -513,7 +546,8 @@ def main() -> int:
         "proper_nouns_in_levels", "words_zero_overlap_with_phrases",
         "bilingual_or_stem_leaks", "wikipedia_superlatives_and_numbers",
         "dictionary_genus_openers", "proper_noun_spoilers",
-        "shared_pool_phrases", "typos",
+        "shared_pool_phrases", "duplicate_items", "duplicate_level_sets",
+        "duplicate_words4_sets", "typos",
     ]:
         print(f"  {k:36s}: {g.get(k, 0)}")
     for t_name, m in result["by_theme"].items():

@@ -1,10 +1,52 @@
 {
   "theme": "Países & Culturas",
   "slug": "paises-culturas",
+  "subcategories": {
+    "america_sul": {
+      "label": "América do Sul",
+      "icon": "🌎",
+      "desc": "Brasil, Argentina, Chile, Peru, Colômbia, Patagônia, Andes e culturas sul-americanas"
+    },
+    "america_norte_central": {
+      "label": "América do Norte & Caribe",
+      "icon": "🗽",
+      "desc": "EUA, Canadá, México, Jamaica, Cuba, Panamá, Havaí e ilhas do Caribe"
+    },
+    "europa_ocidental": {
+      "label": "Europa Ocidental",
+      "icon": "🏰",
+      "desc": "França, Itália, Espanha, Portugal, Alemanha, Inglaterra, Suíça e Alpes"
+    },
+    "europa_leste_norte": {
+      "label": "Europa Nórdica & Leste",
+      "icon": "❄️",
+      "desc": "Noruega, Suécia, Finlândia, Islândia, Rússia, Grécia, Croácia e Báltico"
+    },
+    "asia_leste_sul": {
+      "label": "Ásia & Extremo Oriente",
+      "icon": "🏯",
+      "desc": "Japão, China, Coreia do Sul, Índia, Tailândia, Vietnã, Nepal e Sudeste Asiático"
+    },
+    "oceania_ilhas": {
+      "label": "Oceania & Ilhas",
+      "icon": "🏝️",
+      "desc": "Austrália, Nova Zelândia, Fiji, Samoa, Taiti, Maldivas e ilhas do Pacífico"
+    },
+    "africa": {
+      "label": "África",
+      "icon": "🌍",
+      "desc": "Egito, África do Sul, Marrocos, Quênia, Madagascar, Angola e savanas"
+    },
+    "oriente_medio_culturas": {
+      "label": "Oriente Médio & Culturas",
+      "icon": "🕌",
+      "desc": "Arábia Saudita, Emirados, Israel, Jordânia, Turquia, Catar e povos tradicionais"
+    }
+  },
   "items": [
     {
       "name": "Brasil",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "sotaque",
       "phrase": "Escala continental onde sotaques, biomas e temperos mudam drasticamente a cada região.",
       "words": [
@@ -34,7 +76,7 @@
     },
     {
       "name": "Estados Unidos",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "cinema",
       "phrase": "Combina rodovias intermináveis, subúrbios planejados e forte exportação de cinema e música.",
       "words": [
@@ -64,7 +106,7 @@
     },
     {
       "name": "Argentina",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "parrilla",
       "phrase": "Cultiva cafés históricos, livrarias movimentadas de madrugada e forte paixão por estádios.",
       "words": [
@@ -94,7 +136,7 @@
     },
     {
       "name": "México",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "pimenta",
       "phrase": "Celebra a memória dos antepassados com altares floridos, velas acesas e música vibrante nas praças.",
       "words": [
@@ -124,7 +166,7 @@
     },
     {
       "name": "Canadá",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "xarope",
       "phrase": "Território imenso de pinhais, lagos gelados e invernos rigorosos no extremo norte.",
       "words": [
@@ -154,7 +196,7 @@
     },
     {
       "name": "Colômbia",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "café",
       "phrase": "Banhado por dois mares, combina lavouras de café nas montanhas com vilas coloniais coloridas.",
       "words": [
@@ -184,7 +226,7 @@
     },
     {
       "name": "Chile",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "deserto",
       "phrase": "Faixa estreita e comprida espremida entre picos nevados da cordilheira e águas frias do oceano.",
       "words": [
@@ -214,7 +256,7 @@
     },
     {
       "name": "Peru",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "lhama",
       "phrase": "Guarda cidadelas de pedra encaixada em terraços altos cercados por nuvens e montanhas.",
       "words": [
@@ -244,7 +286,7 @@
     },
     {
       "name": "Jamaica",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "velocista",
       "phrase": "Pequeno território insular que marcou o planeta com batidas cadenciadas e velocistas brilhantes.",
       "words": [
@@ -274,7 +316,7 @@
     },
     {
       "name": "Uruguai",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "mate",
       "phrase": "Pequena república vizinha onde caminhar pela orla com cuia e térmica debaixo do braço é hábito.",
       "words": [
@@ -304,7 +346,7 @@
     },
     {
       "name": "Cuba",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "charuto",
       "phrase": "Ruas coloniais cheias de carros antigos coloridos circulando junto a varandas de ferro.",
       "words": [
@@ -334,7 +376,7 @@
     },
     {
       "name": "Bolívia",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "salina",
       "phrase": "Território andino sem acesso ao mar, famoso por planícies de sal que refletem o céu.",
       "words": [
@@ -364,7 +406,7 @@
     },
     {
       "name": "Costa Rica",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "tirolesa",
       "phrase": "Pequeno santuário verde que trocou o exército por reservas naturais e escolas públicas.",
       "words": [
@@ -394,7 +436,7 @@
     },
     {
       "name": "Paraguai",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "hidrelétrica",
       "phrase": "Território bilíngue onde o idioma indígena convive nas ruas com o mate bem gelado na guampa.",
       "words": [
@@ -424,7 +466,7 @@
     },
     {
       "name": "Venezuela",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "platô",
       "phrase": "Abriga paredões planos de rocha de onde despencam quedas altíssimas em meio à mata.",
       "words": [
@@ -454,7 +496,7 @@
     },
     {
       "name": "Equador",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "tartaruga",
       "phrase": "Atravessado pela linha imaginária que divide os dois hemisférios entre picos nevados e selva.",
       "words": [
@@ -484,7 +526,7 @@
     },
     {
       "name": "Porto Rico",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "paralelepípedo",
       "phrase": "Território caribenho famoso por exportar hits dançantes e percussão latina para o mundo.",
       "words": [
@@ -514,7 +556,7 @@
     },
     {
       "name": "Bahamas",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "ilhotas",
       "phrase": "Arquipélago de centenas de ilhotas rasas onde porquinhos nadam em praias de água morna.",
       "words": [
@@ -544,7 +586,7 @@
     },
     {
       "name": "República Dominicana",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "beisebol",
       "phrase": "Divide uma grande ilha tropical marcada por praias de coqueiros e resorts à beira-mar.",
       "words": [
@@ -574,7 +616,7 @@
     },
     {
       "name": "Panamá",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "eclusa",
       "phrase": "Estreita faixa de terra cortada por uma rota artificial de eclusas que liga dois oceanos.",
       "words": [
@@ -604,7 +646,7 @@
     },
     {
       "name": "Haiti",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "pintura",
       "phrase": "Pioneiro na luta anticolonial das colônias caribenhas, ergueu fortalezas no topo de morros.",
       "words": [
@@ -634,7 +676,7 @@
     },
     {
       "name": "Guatemala",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "tecelagem",
       "phrase": "Abriga pirâmides antigas de pedra que despontam acima das copas fechadas da selva.",
       "words": [
@@ -664,7 +706,7 @@
     },
     {
       "name": "Guiana",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "cachoeira",
       "phrase": "Território vizinho ao norte da floresta tropical onde se fala inglês no cotidiano.",
       "words": [
@@ -694,7 +736,7 @@
     },
     {
       "name": "Suriname",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "neerlandês",
       "phrase": "Nação sul-americana de língua neerlandesa com casarões de madeira preservados no centro.",
       "words": [
@@ -724,7 +766,7 @@
     },
     {
       "name": "Honduras",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "coral",
       "phrase": "Reúne sítios antigos com estelas de pedra esculpidas e ilhas rasas para mergulho.",
       "words": [
@@ -754,7 +796,7 @@
     },
     {
       "name": "El Salvador",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "surfe",
       "phrase": "Território compacto repleto de vulcões ativos e praias de areia escura procuradas para surfe.",
       "words": [
@@ -784,7 +826,7 @@
     },
     {
       "name": "Nicarágua",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "lago",
       "phrase": "Terra de grandes lagos e vulcões onde visitantes descem encostas de cinzas sobre pranchas.",
       "words": [
@@ -814,7 +856,7 @@
     },
     {
       "name": "Trinidad e Tobago",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "tambor",
       "phrase": "Ilhas gêmeas onde tambores metálicos reciclados viraram instrumentos afinados de rua.",
       "words": [
@@ -844,7 +886,7 @@
     },
     {
       "name": "Barbados",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "destilado",
       "phrase": "Pequena ilha de coral famosa por destilarias centenárias de rum e areias rosadas.",
       "words": [
@@ -874,7 +916,7 @@
     },
     {
       "name": "Groenlândia",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "iceberg",
       "phrase": "Território gelado no extremo norte coberto por manto espesso de neve e fiordes profundos.",
       "words": [
@@ -904,7 +946,7 @@
     },
     {
       "name": "França",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "vinho",
       "phrase": "Valoriza refeições sem pressa em calçadas, arquitetura simétrica e debates em bistrôs.",
       "words": [
@@ -934,7 +976,7 @@
     },
     {
       "name": "Itália",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "espresso",
       "phrase": "Mistura gestos expressivos à mesa com esquinas que lembram museus antigos a céu aberto.",
       "words": [
@@ -964,7 +1006,7 @@
     },
     {
       "name": "Alemanha",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "salsicha",
       "phrase": "Polo industrial famoso por engenharia precisa, castelos em colinas e rodovias velozes.",
       "words": [
@@ -994,7 +1036,7 @@
     },
     {
       "name": "Inglaterra",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "guarda",
       "phrase": "Tradição real com guardas de chapéu alto, cabines vermelhas e ônibus de dois andares.",
       "words": [
@@ -1024,7 +1066,7 @@
     },
     {
       "name": "Espanha",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "paella",
       "phrase": "Famosa por dançarinas com castanholas no tablado e panelas de arroz com frutos do mar.",
       "words": [
@@ -1054,7 +1096,7 @@
     },
     {
       "name": "Portugal",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "azulejo",
       "phrase": "Calçadas de pedras desenhadas, bondes amarelos em ladeiras e fachadas cobertas de azulejos.",
       "words": [
@@ -1084,7 +1126,7 @@
     },
     {
       "name": "Grécia",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "mármore",
       "phrase": "Berço antigo de debates filosóficos, teatro ao ar livre e jogos atléticos clássicos.",
       "words": [
@@ -1114,7 +1156,7 @@
     },
     {
       "name": "Suíça",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "canivete",
       "phrase": "Território alpino de neutralidade diplomática, picos nevados e trens pontuais entre vales.",
       "words": [
@@ -1144,7 +1186,7 @@
     },
     {
       "name": "Holanda (Países Baixos)",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "canal",
       "phrase": "Terras planas protegidas por diques e comportas engenhosas contra o avanço do mar.",
       "words": [
@@ -1174,7 +1216,7 @@
     },
     {
       "name": "Irlanda",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "pasto",
       "phrase": "Pastos de verde intenso, ruínas de castelos de pedra e música animada de violino em pubs.",
       "words": [
@@ -1204,7 +1246,7 @@
     },
     {
       "name": "Escócia",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "destilaria",
       "phrase": "Terras altas de lagos escuros onde saiotes xadrez de lã representam antigos clãs.",
       "words": [
@@ -1234,7 +1276,7 @@
     },
     {
       "name": "Noruega",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "penhasco",
       "phrase": "Penhascos altos que mergulham em braços de mar estreitos esculpidos por antigas geleiras.",
       "words": [
@@ -1264,7 +1306,7 @@
     },
     {
       "name": "Suécia",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "design",
       "phrase": "Reino nórdico reconhecido por sediar premiações prestigiosas da ciência e da literatura.",
       "words": [
@@ -1294,7 +1336,7 @@
     },
     {
       "name": "Rússia",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "cúpula",
       "phrase": "Território colossal que cruza dois continentes entre estepes geladas e florestas densas.",
       "words": [
@@ -1324,7 +1366,7 @@
     },
     {
       "name": "Bélgica",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "batata",
       "phrase": "Pequeno reino europeu celebrado por chocolates finos, waffles quentes e batatas em cones.",
       "words": [
@@ -1354,7 +1396,7 @@
     },
     {
       "name": "Áustria",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "sinfonia",
       "phrase": "Palacetes barrocos e salas de concerto onde grandes compositores estrearam sinfonias.",
       "words": [
@@ -1384,7 +1426,7 @@
     },
     {
       "name": "Polônia",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "piano",
       "phrase": "Reconstruiu centros históricos tijolo por tijolo com fachadas coloridas e praças amplas.",
       "words": [
@@ -1414,7 +1456,7 @@
     },
     {
       "name": "República Tcheca",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "relógio",
       "phrase": "Pontes de pedra com estátuas antigas, torres góticas e um famoso relógio mecânico.",
       "words": [
@@ -1444,7 +1486,7 @@
     },
     {
       "name": "Hungria",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "termal",
       "phrase": "Grande rio que divide a capital em duas margens vigiadas por imponente parlamento gótico.",
       "words": [
@@ -1474,7 +1516,7 @@
     },
     {
       "name": "Dinamarca",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "ciclovia",
       "phrase": "Reino escandinavo famoso por ciclovias movimentadas, casas coloridas no porto e design.",
       "words": [
@@ -1504,7 +1546,7 @@
     },
     {
       "name": "Finlândia",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "vapor",
       "phrase": "Florestas densas de pinheiros e milhares de lagos onde salas de vapor são parte da casa.",
       "words": [
@@ -1534,7 +1576,7 @@
     },
     {
       "name": "Islândia",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "geleira",
       "phrase": "Território vulcânico isolado onde fogo subterrâneo convive com geleiras e cascatas altas.",
       "words": [
@@ -1564,7 +1606,7 @@
     },
     {
       "name": "Turquia",
-      "sub": "europa",
+      "sub": "oriente_medio_culturas",
       "word": "minarete",
       "phrase": "Ponte geográfica entre dois continentes repleta de bazares aromáticos e cúpulas altas.",
       "words": [
@@ -1594,7 +1636,7 @@
     },
     {
       "name": "Croácia",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "xadrez",
       "phrase": "Litoral recortado de águas claras com cidades muradas de pedra branca e muitas ilhotas.",
       "words": [
@@ -1624,7 +1666,7 @@
     },
     {
       "name": "Ucrânia",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "bordado",
       "phrase": "Planícies férteis cobertas por campos dourados de trigo e girassóis até o horizonte.",
       "words": [
@@ -1654,7 +1696,7 @@
     },
     {
       "name": "Romênia",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "fortaleza",
       "phrase": "Serras arborizadas pontilhadas por fortalezas góticas cercadas de névoa e lendas noturnas.",
       "words": [
@@ -1684,7 +1726,7 @@
     },
     {
       "name": "Vaticano",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "guarda",
       "phrase": "Enclave murado de território minúsculo guardado por sentinelas de uniformes listrados.",
       "words": [
@@ -1714,7 +1756,7 @@
     },
     {
       "name": "Mônaco",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "circuito",
       "phrase": "Pequeno principado à beira-mar famoso por marinas cheias de iates e grande luxo.",
       "words": [
@@ -1744,7 +1786,7 @@
     },
     {
       "name": "Malta",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "muralha",
       "phrase": "Arquipélago estratégico no meio do mar fortificado por muralhas erguidas por cavaleiros.",
       "words": [
@@ -1774,7 +1816,7 @@
     },
     {
       "name": "Luxemburgo",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "banco",
       "phrase": "Pequeno território arborizado governado por um grão-duque e conhecido pelo setor financeiro.",
       "words": [
@@ -1804,7 +1846,7 @@
     },
     {
       "name": "Japão",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "trem",
       "phrase": "Convive com contraste marcante entre santuários silenciosos e metrópoles cheias de neon.",
       "words": [
@@ -1834,7 +1876,7 @@
     },
     {
       "name": "China",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "porcelana",
       "phrase": "Civilização milenar marcada por muralhas de pedra que serpenteiam por serras distantes.",
       "words": [
@@ -1864,7 +1906,7 @@
     },
     {
       "name": "Coreia do Sul",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "pimenta",
       "phrase": "Metrópoles hiperconectadas que exportam séries dramáticas, bandas pop e tecnologia.",
       "words": [
@@ -1894,7 +1936,7 @@
     },
     {
       "name": "Índia",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "especiaria",
       "phrase": "Mistura espiritualidade intensa, festivais de pós coloridos e culinária rica em especiarias.",
       "words": [
@@ -1924,7 +1966,7 @@
     },
     {
       "name": "Austrália",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "deserto",
       "phrase": "Território continental do hemisfério sul com marsupiais únicos e interior de terra vermelha.",
       "words": [
@@ -1954,7 +1996,7 @@
     },
     {
       "name": "Nova Zelândia",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "geleira",
       "phrase": "Duas ilhas montanhosas com geleiras, fiordes verdes e cenários cinematográficos de fantasia.",
       "words": [
@@ -1984,7 +2026,7 @@
     },
     {
       "name": "Tailândia",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "monge",
       "phrase": "Monges de vestes alaranjadas, templos dourados e barracas aromáticas de comida de rua.",
       "words": [
@@ -2014,7 +2056,7 @@
     },
     {
       "name": "Vietnã",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "motocicleta",
       "phrase": "Baías de águas esmeraldas pontilhadas por milhares de pilares altos de pedra calcária.",
       "words": [
@@ -2044,7 +2086,7 @@
     },
     {
       "name": "Indonésia",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "terraço",
       "phrase": "Milhares de ilhas tropicais com terraços verdes de arroz esculpidos nas encostas.",
       "words": [
@@ -2074,7 +2116,7 @@
     },
     {
       "name": "Filipinas",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "jipe",
       "phrase": "Arquipélago tropical onde jipes coloridos adaptados fazem o transporte urbano diário.",
       "words": [
@@ -2104,7 +2146,7 @@
     },
     {
       "name": "Arábia Saudita",
-      "sub": "asia_oceania",
+      "sub": "oriente_medio_culturas",
       "word": "oásis",
       "phrase": "Imensas extensões de areia avermelhada, oásis de tamareiras e grandes reservas de petróleo.",
       "words": [
@@ -2134,7 +2176,7 @@
     },
     {
       "name": "Emirados Árabes Unidos",
-      "sub": "asia_oceania",
+      "sub": "oriente_medio_culturas",
       "word": "duna",
       "phrase": "Federação do golfo que ergueu torres futuristas e ilhas artificiais em meio às dunas.",
       "words": [
@@ -2164,7 +2206,7 @@
     },
     {
       "name": "Israel",
-      "sub": "asia_oceania",
+      "sub": "oriente_medio_culturas",
       "word": "muralha",
       "phrase": "Território de muralhas milenares veneradas por três religiões e forte polo de inovação.",
       "words": [
@@ -2194,7 +2236,7 @@
     },
     {
       "name": "Líbano",
-      "sub": "asia_oceania",
+      "sub": "oriente_medio_culturas",
       "word": "especiaria",
       "phrase": "Território mediterrâneo cuja bandeira estampa uma árvore conífera antiga no centro.",
       "words": [
@@ -2224,7 +2266,7 @@
     },
     {
       "name": "Singapura",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "jardim",
       "phrase": "Pequena cidade-estado ultramoderna famosa pela limpeza rigorosa e jardins verticais.",
       "words": [
@@ -2254,7 +2296,7 @@
     },
     {
       "name": "Malásia",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "especiaria",
       "phrase": "Famosa por duas torres gêmeas espelhadas ligadas por uma passarela suspensa nas alturas.",
       "words": [
@@ -2284,7 +2326,7 @@
     },
     {
       "name": "Catar",
-      "sub": "asia_oceania",
+      "sub": "oriente_medio_culturas",
       "word": "estádio",
       "phrase": "Península árida que sediou um torneio mundial de futebol em estádios climatizados.",
       "words": [
@@ -2314,7 +2356,7 @@
     },
     {
       "name": "Taiwan",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "chip",
       "phrase": "Território insular referência global na fabricação de semicondutores e eletrônicos.",
       "words": [
@@ -2344,7 +2386,7 @@
     },
     {
       "name": "Mongólia",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "estepe",
       "phrase": "Imensas pastagens abertas onde famílias nômades montam tendas circulares de feltro.",
       "words": [
@@ -2374,7 +2416,7 @@
     },
     {
       "name": "Nepal",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "iaque",
       "phrase": "Abriga os picos nevados mais temidos por alpinistas e trilhas cercadas por mosteiros.",
       "words": [
@@ -2404,7 +2446,7 @@
     },
     {
       "name": "Camboja",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "ruína",
       "phrase": "Reino tropical que guarda templos imensos de pedra abraçados por raízes gigantes na selva.",
       "words": [
@@ -2434,7 +2476,7 @@
     },
     {
       "name": "Fiji",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "lagoa",
       "phrase": "Arquipélago tropical de recifes vibrantes onde visitantes são recebidos com colares de flores.",
       "words": [
@@ -2464,7 +2506,7 @@
     },
     {
       "name": "Samoa",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "tatuagem",
       "phrase": "Território polinésio onde tatuagens geométricas tradicionais marcam rituais de passagem.",
       "words": [
@@ -2494,7 +2536,7 @@
     },
     {
       "name": "Taiti (Polinésia Francesa)",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "bangalô",
       "phrase": "Bangalôs de madeira erguidos sobre estacas em lagoas rasas de águas cristalinas.",
       "words": [
@@ -2524,7 +2566,7 @@
     },
     {
       "name": "Papua Nova Guiné",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "tribo",
       "phrase": "Centenas de idiomas distintos convivem entre vales montanhosos e florestas densas.",
       "words": [
@@ -2554,7 +2596,7 @@
     },
     {
       "name": "Cazaquistão",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "estepe",
       "phrase": "Vastas estepes sem saída para o mar de onde partem foguetes para missões espaciais.",
       "words": [
@@ -2584,7 +2626,7 @@
     },
     {
       "name": "Jordânia",
-      "sub": "asia_oceania",
+      "sub": "oriente_medio_culturas",
       "word": "arenito",
       "phrase": "Guarda uma cidade antiga esculpida em paredões de arenito rosado após um estreito cânion.",
       "words": [
@@ -2614,7 +2656,7 @@
     },
     {
       "name": "Omã",
-      "sub": "asia_oceania",
+      "sub": "oriente_medio_culturas",
       "word": "incenso",
       "phrase": "Sultanato tranquilo famoso pela resina aromática de incenso colhida em árvores raras.",
       "words": [
@@ -2644,7 +2686,7 @@
     },
     {
       "name": "Mianmar (Birmânia)",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "pagode",
       "phrase": "Planície pontilhada por milhares de templos antigos sobrevoada por balões ao amanhecer.",
       "words": [
@@ -2674,7 +2716,7 @@
     },
     {
       "name": "Sri Lanka",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "colina",
       "phrase": "Território insular em forma de lágrima coberto por plantações verdes de chá nas colinas.",
       "words": [
@@ -2704,7 +2746,7 @@
     },
     {
       "name": "Egito",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "deserto",
       "phrase": "Civilização moldada pelas cheias regulares de um grande rio que corta terras áridas.",
       "words": [
@@ -2734,7 +2776,7 @@
     },
     {
       "name": "África do Sul",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "safári",
       "phrase": "Conhecida como nação do arco-íris por reunir onze idiomas, savanas e dois oceanos.",
       "words": [
@@ -2764,7 +2806,7 @@
     },
     {
       "name": "Marrocos",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "bazar",
       "phrase": "Cidades muradas de ruelas estreitas cheias de bazares, tapetes coloridos e especiarias.",
       "words": [
@@ -2794,7 +2836,7 @@
     },
     {
       "name": "Nigéria",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "cinema",
       "phrase": "Gigante populoso com metrópoles vibrantes e uma indústria cinematográfica muito prolífica.",
       "words": [
@@ -2824,7 +2866,7 @@
     },
     {
       "name": "Quênia",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "safári",
       "phrase": "Planaltos altos onde fundistas treinam duro e conquistam pódios nas grandes maratonas.",
       "words": [
@@ -2854,7 +2896,7 @@
     },
     {
       "name": "Madagascar",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "floresta",
       "phrase": "Grande território insular isolado há milhões de anos, lar de fauna que só existe ali.",
       "words": [
@@ -2884,7 +2926,7 @@
     },
     {
       "name": "Angola",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "português",
       "phrase": "Nação lusófona de litoral ensolarado famosa por ritmos dançantes como semba e kuduro.",
       "words": [
@@ -2914,7 +2956,7 @@
     },
     {
       "name": "Gana",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "cacau",
       "phrase": "Bandeira marcada por uma estrela negra central e forte tradição na produção de cacau.",
       "words": [
@@ -2944,7 +2986,7 @@
     },
     {
       "name": "Etiópia",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "planalto",
       "phrase": "Preservou independência secular, calendário próprio e igrejas esculpidas diretamente na rocha.",
       "words": [
@@ -2974,7 +3016,7 @@
     },
     {
       "name": "Tanzânia",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "vulcão",
       "phrase": "Reúne um vulcão altíssimo de topo nevado e vastas planícies repletas de vida selvagem.",
       "words": [
@@ -3004,7 +3046,7 @@
     },
     {
       "name": "Moçambique",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "recife",
       "phrase": "Litoral lusófono de águas mornas e arquipélagos onde tartarugas marinhas fazem ninhos.",
       "words": [
@@ -3034,7 +3076,7 @@
     },
     {
       "name": "Cabo Verde",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "morna",
       "phrase": "Arquipélago vulcânico lusófono que encantou o mundo com canções nostálgicas de morna.",
       "words": [
@@ -3064,7 +3106,7 @@
     },
     {
       "name": "Senegal",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "lago",
       "phrase": "Famoso por um lago de águas rosadas, baobás antigos e pela chegada histórica de um rali.",
       "words": [
@@ -3094,7 +3136,7 @@
     },
     {
       "name": "Argélia",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "casbá",
       "phrase": "Vasto território que vai de cidades brancas voltadas ao mar até dunas intermináveis.",
       "words": [
@@ -3124,7 +3166,7 @@
     },
     {
       "name": "Tunísia",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "ruína",
       "phrase": "Vilarejos de paredes brancas e portas azuis junto a antigas ruínas de navegadores.",
       "words": [
@@ -3154,7 +3196,7 @@
     },
     {
       "name": "Camarões",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "savana",
       "phrase": "Reúne praias, selvas densas, savanas e montanhas vulcânicas num só território.",
       "words": [
@@ -3184,7 +3226,7 @@
     },
     {
       "name": "Costa do Marfim",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "basílica",
       "phrase": "Líder global no cultivo de amêndoas de cacau que abastecem fábricas de chocolate.",
       "words": [
@@ -3214,7 +3256,7 @@
     },
     {
       "name": "Botsuana",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "pântano",
       "phrase": "Abriga grandes manadas de elefantes onde um rio se espalha em canais no meio do deserto.",
       "words": [
@@ -3244,7 +3286,7 @@
     },
     {
       "name": "Namíbia",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "areia",
       "phrase": "Imensas dunas de areia vermelha que terminam diretamente diante de ondas geladas.",
       "words": [
@@ -3274,7 +3316,7 @@
     },
     {
       "name": "Zimbábue",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "ruína",
       "phrase": "Divide uma cortina estrondosa de quedas de água cuja névoa sobe como fumaça no céu.",
       "words": [
@@ -3304,7 +3346,7 @@
     },
     {
       "name": "Zâmbia",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "piscina",
       "phrase": "Famosa por uma piscina natural formada bem na beira do precipício de uma grande queda.",
       "words": [
@@ -3334,7 +3376,7 @@
     },
     {
       "name": "Ruanda",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "colina",
       "phrase": "Conhecida pelas mil colinas verdes e por ruas limpas fruto de mutirões comunitários.",
       "words": [
@@ -3364,7 +3406,7 @@
     },
     {
       "name": "Uganda",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "lago",
       "phrase": "Vales verdes e grandes lagos de água doce de onde partem nascentes de um rio lendário.",
       "words": [
@@ -3394,7 +3436,7 @@
     },
     {
       "name": "República Democrática do Congo",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "vulcão",
       "phrase": "Enorme bacia fluvial coberta por selva densa, vulcões ativos e raros gorilas de montanha.",
       "words": [
@@ -3424,7 +3466,7 @@
     },
     {
       "name": "Mali",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "barro",
       "phrase": "Antigas rotas de sal e ouro cruzavam o deserto até bibliotecas cheias de manuscritos.",
       "words": [
@@ -3454,7 +3496,7 @@
     },
     {
       "name": "Guiné-Bissau",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "arquipélago",
       "phrase": "Pequena nação lusófona de manguezais, colheita de caju e ilhas costeiras preservadas.",
       "words": [
@@ -3484,7 +3526,7 @@
     },
     {
       "name": "São Tomé e Príncipe",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "cacau",
       "phrase": "Duas ilhas vulcânicas lusófonas próximas à linha do equador com picos cobertos de mata.",
       "words": [
@@ -3514,7 +3556,7 @@
     },
     {
       "name": "Seychelles",
-      "sub": "africa_oriente",
+      "sub": "oceania_ilhas",
       "word": "granito",
       "phrase": "Arquipélago tropical famoso por blocos arredondados de granito escuro sobre areia branca.",
       "words": [
@@ -3544,7 +3586,7 @@
     },
     {
       "name": "Maurício",
-      "sub": "africa_oriente",
+      "sub": "oceania_ilhas",
       "word": "recife",
       "phrase": "Território vulcânico famoso pela ilusão visual de uma cachoeira sob a água vista do alto.",
       "words": [
@@ -3574,7 +3616,7 @@
     },
     {
       "name": "Sudão",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "núbia",
       "phrase": "Guarda centenas de pirâmides estreitas e pontiagudas erguidas por antigos reinos no deserto.",
       "words": [
@@ -3604,7 +3646,7 @@
     },
     {
       "name": "Patagônia Geleiras e Montanhas",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "vento",
       "phrase": "Região fria e ventosa no extremo sul com torres de granito e grandes paredes de gelo.",
       "words": [
@@ -3634,7 +3676,7 @@
     },
     {
       "name": "Ilha de Páscoa Rapa Nui",
-      "sub": "americas",
+      "sub": "oceania_ilhas",
       "word": "cratera",
       "phrase": "Território vulcânico remotíssimo no meio do oceano marcado por estátuas colossais de pedra.",
       "words": [
@@ -3664,7 +3706,7 @@
     },
     {
       "name": "Trilha Inca e Machu Picchu",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "terraço",
       "phrase": "Cidadela erguida com blocos de granito encaixados sem argamassa no alto de serras úmidas.",
       "words": [
@@ -3694,7 +3736,7 @@
     },
     {
       "name": "Ilhas Galápagos Santuário de Darwin",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "iguana",
       "phrase": "Conjunto vulcânico isolado cuja fauna endêmica e destemida inspirou estudos sobre as espécies.",
       "words": [
@@ -3724,7 +3766,7 @@
     },
     {
       "name": "Deserto do Atacama o Mais Seco",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "telescópio",
       "phrase": "Planalto extremamente árido de céus límpidos escolhidos para grandes telescópios espaciais.",
       "words": [
@@ -3754,7 +3796,7 @@
     },
     {
       "name": "Salar de Uyuni o Maior Espelho d Água",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "crosta",
       "phrase": "Planície branca de crostas geométricas de sal que reflete o céu inteiro após a chuva.",
       "words": [
@@ -3784,7 +3826,7 @@
     },
     {
       "name": "Cataratas do Iguaçu Garganta do Diabo",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "arco",
       "phrase": "Centenas de quedas volumosas cercadas por mata úmida e passarelas sobre a neblina.",
       "words": [
@@ -3814,7 +3856,7 @@
     },
     {
       "name": "Altiplano Andino e Cordilheira",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "planalto",
       "phrase": "Planaltos elevados de ar rarefeito onde pastam rebanhos de lhamas, alpacas e vicunhas.",
       "words": [
@@ -3844,7 +3886,7 @@
     },
     {
       "name": "Ilha de Marajó e Búfalos",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "alagado",
       "phrase": "Campos alagados na foz de um grande rio onde rebanhos pesados patrulham até as ruas.",
       "words": [
@@ -3874,7 +3916,7 @@
     },
     {
       "name": "Sertão Nordestino e Caatinga",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "cordel",
       "phrase": "Vegetação adaptada à seca longa, pontilhada por cactos resistentes que guardam água.",
       "words": [
@@ -3904,7 +3946,7 @@
     },
     {
       "name": "Terra do Fogo e Ushuaia",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "canal",
       "phrase": "Arquipélago gelado no extremo sul onde barcos cruzam canais cercados por lobos-marinhos.",
       "words": [
@@ -3934,7 +3976,7 @@
     },
     {
       "name": "Arquipélago de San Blas Guna Yala",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "bordado",
       "phrase": "Centenas de pequenas ilhas rasas administradas por um povo indígena autônomo no mar azul.",
       "words": [
@@ -3964,7 +4006,7 @@
     },
     {
       "name": "Canal do Panamá e Eclusas",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "navio",
       "phrase": "Atalho marítimo monumental que poupa navios cargueiros de contornar o extremo sul.",
       "words": [
@@ -3994,7 +4036,7 @@
     },
     {
       "name": "Ruínas Maias de Tikal na Selva",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "pirâmide",
       "phrase": "Torres íngremes de pedra calcária que rompem as copas fechadas de uma floresta úmida.",
       "words": [
@@ -4024,7 +4066,7 @@
     },
     {
       "name": "Cenotes Sagrados de Yucatán",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "caverna",
       "phrase": "Poços naturais de água doce e transparente abertos pelo desabamento de grutas calcárias.",
       "words": [
@@ -4054,7 +4096,7 @@
     },
     {
       "name": "Chichén Itzá Cidade Maia",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "serpente",
       "phrase": "Grande pirâmide de degraus onde a sombra do equinócio desenha uma serpente descendo.",
       "words": [
@@ -4084,7 +4126,7 @@
     },
     {
       "name": "Pirâmides de Teotihuacan no México",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "avenida",
       "phrase": "Longa avenida cerimonial de pedra alinhada com montanhas e templos dedicados ao sol e à lua.",
       "words": [
@@ -4114,7 +4156,7 @@
     },
     {
       "name": "Salto Ángel a Queda Mais Alta",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "platô",
       "phrase": "Fio de água que despenca de um platô rochoso milenar e vira névoa antes de tocar o chão.",
       "words": [
@@ -4144,7 +4186,7 @@
     },
     {
       "name": "Montanhas Rochosas Rocky Mountains",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "degelo",
       "phrase": "Longa cordilheira de picos nevados, escarpas cinzentas e lagos formados pelo degelo.",
       "words": [
@@ -4174,7 +4216,7 @@
     },
     {
       "name": "Parque Nacional de Yellowstone",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "bisão",
       "phrase": "Famoso por gêiseres pontuais que lançam jatos ferventes e piscinas coloridas de águas termais.",
       "words": [
@@ -4204,7 +4246,7 @@
     },
     {
       "name": "Grand Canyon do Arizona",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "paredão",
       "phrase": "Imensa garganta esculpida por um rio em camadas de rocha avermelhada ao longo de milênios.",
       "words": [
@@ -4234,7 +4276,7 @@
     },
     {
       "name": "Cataratas do Niágara na Fronteira",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "ferradura",
       "phrase": "Queda volumosa em formato de ferradura onde barcos levam visitantes de capa sob o nevoeiro.",
       "words": [
@@ -4264,7 +4306,7 @@
     },
     {
       "name": "Vale da Morte Death Valley",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "calor",
       "phrase": "Depressão árida de bacias salinas secas famosa por registrar temperaturas extremas.",
       "words": [
@@ -4294,7 +4336,7 @@
     },
     {
       "name": "Alasca Glaciares e Ursos Polares",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "fiorde",
       "phrase": "Território gelado de tundra, fiordes profundos e rios cheios de salmão no extremo norte.",
       "words": [
@@ -4324,7 +4366,7 @@
     },
     {
       "name": "Ilhas Havaianas e Cultura Aloha",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "prancha",
       "phrase": "Arquipélago vulcânico famoso por ondas gigantes de surfe, lava ativa e colares de flores.",
       "words": [
@@ -4354,7 +4396,7 @@
     },
     {
       "name": "Cultura Navajo das Nações Indígenas",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "arenito",
       "phrase": "Povo nativo de terras áridas cercadas por torres de arenito vermelho e cânions profundos.",
       "words": [
@@ -4384,7 +4426,7 @@
     },
     {
       "name": "Cultura Inuit do Ártico e Iglus",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "foca",
       "phrase": "Povos nativos das regiões polares mestres na construção de abrigos de blocos de neve.",
       "words": [
@@ -4414,7 +4456,7 @@
     },
     {
       "name": "Carnaval de Nova Orleans Mardi Gras",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "trompete",
       "phrase": "Festa animada com bandas de sopro pelas ruas e colares de contas jogados das sacadas.",
       "words": [
@@ -4444,7 +4486,7 @@
     },
     {
       "name": "Rota 66 a Estrada Mãe Americana",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "motel",
       "phrase": "Clássica rodovia de asfalto que cruzava desertos e cidades pequenas rumo ao litoral oeste.",
       "words": [
@@ -4474,7 +4516,7 @@
     },
     {
       "name": "Vale do Silício Berço das Startups",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "chip",
       "phrase": "Polo tecnológico onde empresas nascidas em garagens mudaram o uso cotidiano de computadores.",
       "words": [
@@ -4504,7 +4546,7 @@
     },
     {
       "name": "Cidade Histórica de Québec Francesa",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "neve",
       "phrase": "Centro antigo murado com ruas de pedra em ladeira, bistrôs aconchegantes e língua latina.",
       "words": [
@@ -4534,7 +4576,7 @@
     },
     {
       "name": "Montanhas de Banff no Canadá",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "turquesa",
       "phrase": "Parque alpino famoso por lagos de água turquesa cercados por picos nevados e pinheiros.",
       "words": [
@@ -4564,7 +4606,7 @@
     },
     {
       "name": "Baía de Fundy com Maiores Marés",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "caiaque",
       "phrase": "Enseada famosa pelo sobe e desce extremo das águas que transforma a paisagem duas vezes ao dia.",
       "words": [
@@ -4594,7 +4636,7 @@
     },
     {
       "name": "Ilhas Virgens e Praias de Coral",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "tartaruga",
       "phrase": "Enseadas protegidas de água cristalina com trilhas subaquáticas sinalizadas sobre recifes.",
       "words": [
@@ -4624,7 +4666,7 @@
     },
     {
       "name": "Curaçao e Aruba Ilhas Holandesas",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "fachada",
       "phrase": "Fachadas coloniais em tons pastéis diante do porto lembram antigos casarões europeus.",
       "words": [
@@ -4654,7 +4696,7 @@
     },
     {
       "name": "Ilhas Cayman Paraíso Fiscal e Arraias",
-      "sub": "americas",
+      "sub": "america_norte_central",
       "word": "recife",
       "phrase": "Arquipélago conhecido mundialmente por bancos discretos e bancos rasos de areia clara.",
       "words": [
@@ -4684,7 +4726,7 @@
     },
     {
       "name": "Ilhas Malvinas Falkland no Atlântico",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "vento",
       "phrase": "Colinas frias sem árvores varridas por ventos fortes e povoadas por rebanhos de ovelhas.",
       "words": [
@@ -4714,7 +4756,7 @@
     },
     {
       "name": "Cultura Gaúcha dos Pampas do Sul",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "cuia",
       "phrase": "Roda de chimarrão quente passado de mão em mão na cuia de porongo com bomba metálica.",
       "words": [
@@ -4744,7 +4786,7 @@
     },
     {
       "name": "Cultura Caipira do Interior Paulista",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "lenha",
       "phrase": "Moda de viola ponteada no fim de tarde junto ao cheiro de café passado no fogão a lenha.",
       "words": [
@@ -4774,7 +4816,7 @@
     },
     {
       "name": "Cultura Cabocla Ribeirinha da Amazônia",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "palafita",
       "phrase": "Casas erguidas sobre palafitas acompanham o ritmo anual de cheia e vazante dos igarapés.",
       "words": [
@@ -4804,7 +4846,7 @@
     },
     {
       "name": "Cultura Afro-Brasileira da Bahia",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "atabaque",
       "phrase": "Aroma intenso de azeite de dendê, tabuleiros de acarajé e rodas animadas de capoeira.",
       "words": [
@@ -4834,7 +4876,7 @@
     },
     {
       "name": "Cultura Caiçara do Litoral Paulista",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "rede",
       "phrase": "Comunidades costeiras mestras em esculpir canoas de um único tronco para enfrentar as ondas.",
       "words": [
@@ -4864,7 +4906,7 @@
     },
     {
       "name": "Cultura dos Vaqueiros de Couro",
-      "sub": "americas",
+      "sub": "america_sul",
       "word": "toada",
       "phrase": "Vestimenta completa de gibão, perneiras e chapéu protege o corpo dos espinhos da mata seca.",
       "words": [
@@ -4894,7 +4936,7 @@
     },
     {
       "name": "País de Gales Castelos e Dragão",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "ovelha",
       "phrase": "Paixão coletiva pelo rúgbi, corais emocionantes nos estádios e bandeira com criatura vermelha.",
       "words": [
@@ -4924,7 +4966,7 @@
     },
     {
       "name": "Irlanda do Norte e Calçada dos Gigantes",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "hexágono",
       "phrase": "Milhares de colunas hexagonais de basalto alinhadas na costa após o resfriamento de lava.",
       "words": [
@@ -4954,7 +4996,7 @@
     },
     {
       "name": "Ilhas Faroé Falésias e Ovelhas",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "gramado",
       "phrase": "Casas nórdicas de madeira com telhados cobertos de grama verde em encostas varridas pelo vento.",
       "words": [
@@ -4984,7 +5026,7 @@
     },
     {
       "name": "Lapônia Terra do Papai Noel",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "aurora",
       "phrase": "Região fria do extremo norte cercada por pinheiros nevados, renas e trenós de madeira.",
       "words": [
@@ -5014,7 +5056,7 @@
     },
     {
       "name": "Ilhas Canárias Vulcões e Dunas",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "areia",
       "phrase": "Arquipélago ensolarado de clima ameno o ano inteiro com praias negras de lava e grandes areais.",
       "words": [
@@ -5044,7 +5086,7 @@
     },
     {
       "name": "Ilhas Baleares Maiorca e Ibiza",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "eletrônica",
       "phrase": "Arquipélago mediterrâneo que une enseadas de águas turquesa e vida noturna intensa.",
       "words": [
@@ -5074,7 +5116,7 @@
     },
     {
       "name": "Córsega Ilha Montanha Francesa",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "falésia",
       "phrase": "Cidadela fortificada equilibrada na beira de falésias brancas de calcário sobre o mar azul.",
       "words": [
@@ -5104,7 +5146,7 @@
     },
     {
       "name": "Sardenha Costa Esmeralda e Nuragues",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "torre",
       "phrase": "Famosa por águas translúcidas de tom turquesa, areias finas e rochas esculpidas de granito.",
       "words": [
@@ -5134,7 +5176,7 @@
     },
     {
       "name": "Sicília Vulcão Etna e Templos",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "cratera",
       "phrase": "Grande ilha marcada por uma cratera fumegante, ruínas gregas preservadas e pomares cítricos.",
       "words": [
@@ -5164,7 +5206,7 @@
     },
     {
       "name": "Creta Berço da Civilização Minóica",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "afresco",
       "phrase": "Palácio antigo com afrescos de golfinhos e touros associado à lenda de um labirinto.",
       "words": [
@@ -5194,7 +5236,7 @@
     },
     {
       "name": "Chipre Ilha de Afrodite",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "fronteira",
       "phrase": "Capital dividida ao meio por uma linha de fronteira em território mediterrâneo ensolarado.",
       "words": [
@@ -5224,7 +5266,7 @@
     },
     {
       "name": "Sérvia Belgrado e os Rios Danúbio e Sava",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "fortaleza",
       "phrase": "Antiga fortaleza de pedra vigia a confluência de dois grandes cursos fluviais na capital.",
       "words": [
@@ -5254,7 +5296,7 @@
     },
     {
       "name": "Bósnia e Herzegovina e a Ponte de Mostar",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "arco",
       "phrase": "Fusão marcante de bazares otomanos, café servido em cobre e arquitetura centro-europeia.",
       "words": [
@@ -5284,7 +5326,7 @@
     },
     {
       "name": "Montenegro e a Baía de Kotor",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "serra",
       "phrase": "Montanhas escuras e íngremes mergulham direto em uma enseada sinuosa de águas calmas.",
       "words": [
@@ -5314,7 +5356,7 @@
     },
     {
       "name": "Albânia Costa Jônica e Bunkers",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "abrigo",
       "phrase": "Décadas de isolamento deixaram milhares de pequenos abrigos de concreto espalhados pelo chão.",
       "words": [
@@ -5344,7 +5386,7 @@
     },
     {
       "name": "Macedônia do Norte Lago Ohrid",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "estátua",
       "phrase": "Capital repleta de pontes novas e estátuas monumentais de bronze ao longo das margens.",
       "words": [
@@ -5374,7 +5416,7 @@
     },
     {
       "name": "Bulgária e o Vale das Rosas",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "pétala",
       "phrase": "Berço do alfabeto cirílico, mistura mosteiros nas montanhas e forte tradição de iogurte.",
       "words": [
@@ -5404,7 +5446,7 @@
     },
     {
       "name": "Eslováquia e Castelos dos Cárpatos",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "colina",
       "phrase": "Serras arborizadas pontilhadas por fortalezas medievais erguidas no topo de colinas calcárias.",
       "words": [
@@ -5434,7 +5476,7 @@
     },
     {
       "name": "Eslovênia e o Lago de Bled",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "caverna",
       "phrase": "Pequena nação alpina muito verde famosa por águas calmas com uma igrejinha numa ilhota.",
       "words": [
@@ -5464,7 +5506,7 @@
     },
     {
       "name": "Estônia e a Nação Digital",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "código",
       "phrase": "Centro medieval preservado com torres pontiagudas convive com serviços públicos totalmente online.",
       "words": [
@@ -5494,7 +5536,7 @@
     },
     {
       "name": "Letônia e Florestas do Báltico",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "fachada",
       "phrase": "Capital célebre por fachadas cheias de ornamentos curvos, esculturas e mercados em hangares.",
       "words": [
@@ -5524,7 +5566,7 @@
     },
     {
       "name": "Lituânia e a Colina das Cruzes",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "peregrino",
       "phrase": "Povo apaixonado por basquete cuja língua conserva raízes muito antigas do continente.",
       "words": [
@@ -5554,7 +5596,7 @@
     },
     {
       "name": "Andorra Principado dos Pireneus",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "esqui",
       "phrase": "Pequeno território encravado entre altos picos, procurado por pistas de esqui e comércio.",
       "words": [
@@ -5584,7 +5626,7 @@
     },
     {
       "name": "San Marino a República Mais Antiga",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "enclave",
       "phrase": "Microestado encravado sobre uma crista rochosa vigiada por três torres medievais ligadas.",
       "words": [
@@ -5614,7 +5656,7 @@
     },
     {
       "name": "Liechtenstein Principado Alpino",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "castelo",
       "phrase": "Microestado encravado entre vales de alta montanha, vinhedos em encostas e bancos discretos.",
       "words": [
@@ -5644,7 +5686,7 @@
     },
     {
       "name": "Ilha da Madeira Pérola do Atlântico",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "levada",
       "phrase": "Trilhas acompanham canais estreitos de pedra que levam água fresca pelas serras verdes.",
       "words": [
@@ -5674,7 +5716,7 @@
     },
     {
       "name": "Açores Ilhas Vulcânicas Portuguesas",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "cratera",
       "phrase": "Lagoas gêmeas de tons azul e verde repousam dentro de uma enorme cratera cercada de pastos.",
       "words": [
@@ -5704,7 +5746,7 @@
     },
     {
       "name": "País Basco Euskal Herria e Idioma Euskera",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "petisco",
       "phrase": "Região atlântica de língua sem parentesco conhecido, famosa por balcões cheios de petiscos.",
       "words": [
@@ -5734,7 +5776,7 @@
     },
     {
       "name": "Catalunha Barcelona e Gaudí",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "fachada",
       "phrase": "Região mediterrânea de língua própria marcada por torres humanas festivas e forte comércio.",
       "words": [
@@ -5764,7 +5806,7 @@
     },
     {
       "name": "Galícia Santiago de Compostela e Gaitas",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "chuva",
       "phrase": "Terras chuvosas de herança celta onde conchas simbolizam o destino final de longas caminhadas.",
       "words": [
@@ -5794,7 +5836,7 @@
     },
     {
       "name": "Andaluzia Flamenco e Alhambra",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "azulejo",
       "phrase": "Região ensolarada onde palácios de arcos rendilhados e fontes preservam forte herança moura.",
       "words": [
@@ -5824,7 +5866,7 @@
     },
     {
       "name": "Bretanha Francesa Menires e Celtas",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "farol",
       "phrase": "Campos abertos pontilhados por milhares de pedras verticais alinhadas há vários milênios.",
       "words": [
@@ -5854,7 +5896,7 @@
     },
     {
       "name": "Normandia Falésias e o Dia D",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "abadia",
       "phrase": "Praias extensas marcadas pelo histórico desembarque aliado diante de paredões brancos de giz.",
       "words": [
@@ -5884,7 +5926,7 @@
     },
     {
       "name": "Provença Campos de Lavanda",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "roxo",
       "phrase": "Encostas ensolaradas cobertas por fileiras roxas perfumadas ao som constante das cigarras.",
       "words": [
@@ -5914,7 +5956,7 @@
     },
     {
       "name": "Alsácia Casas Enxaimel e Vinho Branco",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "varanda",
       "phrase": "Região fronteiriça disputada por séculos que mistura sobrenomes germânicos e parreirais.",
       "words": [
@@ -5944,7 +5986,7 @@
     },
     {
       "name": "Baviera Castelos e Oktoberfest",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "caneca",
       "phrase": "Região alpina de vilas pintadas, palácios de conto de fadas e trajes típicos de couro.",
       "words": [
@@ -5974,7 +6016,7 @@
     },
     {
       "name": "Floresta Negra Alemã e Relógios Cuco",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "pêndulo",
       "phrase": "Serras cobertas por pinheiros escuros que inspiraram antigos contos de fadas europeus.",
       "words": [
@@ -6004,7 +6046,7 @@
     },
     {
       "name": "Vale do Reno Castelos e Lendas",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "vinhedo",
       "phrase": "Grande rio ladeado por encostas íngremes de vinhedos e dezenas de fortalezas medievais.",
       "words": [
@@ -6034,7 +6076,7 @@
     },
     {
       "name": "Flandres Belga e Canais de Bruges",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "campanário",
       "phrase": "Região de língua neerlandesa com praças de tijolo, campanários altos e oficinas de renda.",
       "words": [
@@ -6064,7 +6106,7 @@
     },
     {
       "name": "Valônia Belga e Floresta das Ardenas",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "cerveja",
       "phrase": "Região francófona de colinas verdes, matas fechadas e castelos erguidos sobre vales fluviais.",
       "words": [
@@ -6094,7 +6136,7 @@
     },
     {
       "name": "Toscana Colinas e Renascimento",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "vinhedo",
       "phrase": "Estradas sinuosas ladeadas por ciprestes ligam vilas de pedra, vinhedos e campos dourados.",
       "words": [
@@ -6124,7 +6166,7 @@
     },
     {
       "name": "Costa Amalfitana Falésias e Limões",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "penhasco",
       "phrase": "Vilarejos em tons pastéis empilhados em penhascos íngremes sobre curvas fechadas à beira-mar.",
       "words": [
@@ -6154,7 +6196,7 @@
     },
     {
       "name": "Cárpatos Montanhas de Drácula",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "floresta",
       "phrase": "Longa cordilheira arborizada do leste europeu cercada por névoa e lendas sombrias.",
       "words": [
@@ -6184,7 +6226,7 @@
     },
     {
       "name": "Fiordes Noruegueses Geirangerfjord",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "paredão",
       "phrase": "Vales profundos em formato de letra u invadidos pelo mar entre paredões verticais.",
       "words": [
@@ -6214,7 +6256,7 @@
     },
     {
       "name": "Ilhas Lofoten Vilas Árticas",
-      "sub": "europa",
+      "sub": "europa_leste_norte",
       "word": "bacalhau",
       "phrase": "Cabanas vermelhas de pescadores sobre estacas diante de picos pontiagudos cobertos de neve.",
       "words": [
@@ -6244,7 +6286,7 @@
     },
     {
       "name": "Mont Blanc o Teto dos Alpes",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "alpinista",
       "phrase": "Cume nevado que marca a fronteira gelada entre duas nações europeias muito visitadas.",
       "words": [
@@ -6274,7 +6316,7 @@
     },
     {
       "name": "Ilha de Skye Terras Altas da Escócia",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "falésia",
       "phrase": "Agulhas rochosas pontiagudas emergem de colinas verdes quase sempre envoltas em nevoeiro.",
       "words": [
@@ -6304,7 +6346,7 @@
     },
     {
       "name": "Stonehenge Monumento Megalítico",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "solstício",
       "phrase": "Círculo pré-histórico de blocos colossais de pedra erguidos em meio a uma planície aberta.",
       "words": [
@@ -6334,7 +6376,7 @@
     },
     {
       "name": "Capela Sistina e Museus do Vaticano",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "teto",
       "phrase": "Abóbada coberta por afrescos renascentistas que retratam cenas bíblicas de tirar o fôlego.",
       "words": [
@@ -6364,7 +6406,7 @@
     },
     {
       "name": "Riviera Francesa e Côte d'Azur",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "iate",
       "phrase": "Litoral ensolarado famoso por marinas cheias de iates, praias de seixos e grandes hotéis.",
       "words": [
@@ -6394,7 +6436,7 @@
     },
     {
       "name": "Lago Ness e Castelo de Urquhart",
-      "sub": "europa",
+      "sub": "europa_ocidental",
       "word": "ruína",
       "phrase": "Águas escuras e muito profundas cercadas por colinas frias e ruínas de uma fortaleza na margem.",
       "words": [
@@ -6424,7 +6466,7 @@
     },
     {
       "name": "Butão",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "felicidade",
       "phrase": "Pequeno reino encravado em serras altas que mede o progresso pela felicidade da população.",
       "words": [
@@ -6454,7 +6496,7 @@
     },
     {
       "name": "Laos",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "cascata",
       "phrase": "Território sem saída para o mar cortado por um grande rio, serras verdes e cascatas azuladas.",
       "words": [
@@ -6484,7 +6526,7 @@
     },
     {
       "name": "Uzbequistão",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "mosaico",
       "phrase": "Antigo coração das rotas de seda repleto de praças monumentais e cúpulas revestidas de azul.",
       "words": [
@@ -6514,7 +6556,7 @@
     },
     {
       "name": "Quirguistão",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "tenda",
       "phrase": "Vales alpinos verdinhos no verão onde famílias montam tendas redondas de feltro junto a lagos.",
       "words": [
@@ -6544,7 +6586,7 @@
     },
     {
       "name": "Tajiquistão",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "rodovia",
       "phrase": "Quase todo coberto por montanhas altíssimas cortadas por uma lendária estrada de altitude.",
       "words": [
@@ -6574,7 +6616,7 @@
     },
     {
       "name": "Turcomenistão",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "mármore",
       "phrase": "Capital futurista de prédios reluzentes em mármore branco às bordas de um deserto vasto.",
       "words": [
@@ -6603,38 +6645,8 @@
       }
     },
     {
-      "name": "Mianmar",
-      "sub": "asia_oceania",
-      "word": "pagode",
-      "phrase": "Planícies silenciosas pontilhadas por milhares de pagodes antigos vistos de balões ao amanhecer.",
-      "words": [
-        "pagode",
-        "balão",
-        "marionete",
-        "templo"
-      ],
-      "phrases": [
-        "Planícies silenciosas pontilhadas por milhares de pagodes antigos vistos de balões ao amanhecer.",
-        "Combina templos cobertos de ouro, mercados flutuantes em lagos rasos e artesanato de laca."
-      ],
-      "levels": {
-        "dificil": [
-          "marionete",
-          "laca"
-        ],
-        "medio": [
-          "pagode",
-          "balão"
-        ],
-        "facil": [
-          "templo",
-          "dourado"
-        ]
-      }
-    },
-    {
       "name": "Brunei",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "mesquita",
       "phrase": "Pequeno sultanato rico em petróleo cercado por floresta tropical densa e rios calmos.",
       "words": [
@@ -6664,7 +6676,7 @@
     },
     {
       "name": "Timor-Leste",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "recife",
       "phrase": "Jovem nação lusófona de montanhas escarpadas, lavouras de café e praias pouco exploradas.",
       "words": [
@@ -6693,38 +6705,8 @@
       }
     },
     {
-      "name": "Papua-Nova Guiné",
-      "sub": "asia_oceania",
-      "word": "tribo",
-      "phrase": "Relevo acidentado de florestas úmidas onde centenas de povos falam idiomas distintos.",
-      "words": [
-        "tribo",
-        "floresta",
-        "ave",
-        "idioma"
-      ],
-      "phrases": [
-        "Relevo acidentado de florestas úmidas onde centenas de povos falam idiomas distintos.",
-        "Famosa por aves exuberantes, máscaras esculpidas e grandes encontros tribais cheios de plumas."
-      ],
-      "levels": {
-        "dificil": [
-          "ave",
-          "tambor"
-        ],
-        "medio": [
-          "tribo",
-          "floresta"
-        ],
-        "facil": [
-          "idioma",
-          "pluma"
-        ]
-      }
-    },
-    {
       "name": "Tonga",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "rúgbi",
       "phrase": "Pequena monarquia polinésia formada por ilhas de coral cercadas por águas profundas.",
       "words": [
@@ -6754,7 +6736,7 @@
     },
     {
       "name": "Vanuatu",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "cratera",
       "phrase": "Arquipélago vulcânico onde visitantes observam lava incandescente de perto na borda da cratera.",
       "words": [
@@ -6784,7 +6766,7 @@
     },
     {
       "name": "Micronésia",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "atol",
       "phrase": "Centenas de pequenas ilhas e atóis espalhados pelo oceano com águas mornas e transparentes.",
       "words": [
@@ -6814,7 +6796,7 @@
     },
     {
       "name": "Palau",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "lagoa",
       "phrase": "Ilhotas verdes em formato de cogumelo flutuam sobre lagoas turquesa cheias de vida marinha.",
       "words": [
@@ -6844,7 +6826,7 @@
     },
     {
       "name": "Maldivas",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "bangalô",
       "phrase": "Anéis baixos de coral espalhados sobre águas mornas com bangalôs erguidos sobre estacas.",
       "words": [
@@ -6874,7 +6856,7 @@
     },
     {
       "name": "Bangladesh",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "mangue",
       "phrase": "Território baixíssimo recortado por centenas de rios férteis em um imenso delta verde.",
       "words": [
@@ -6904,7 +6886,7 @@
     },
     {
       "name": "Tibete",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "iaque",
       "phrase": "Planalto altíssimo de ar rarefeito onde mosteiros brancos e vermelhos vigiam vales gelados.",
       "words": [
@@ -6934,7 +6916,7 @@
     },
     {
       "name": "Bali",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "arrozal",
       "phrase": "Pequenas cestas de flores e incenso enfeitam calçadas e portões de templos todos os dias.",
       "words": [
@@ -6964,7 +6946,7 @@
     },
     {
       "name": "Hong Kong",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "baía",
       "phrase": "Metrópole vertical onde arranha-céus espelhados se amontoam entre colinas verdes e a baía.",
       "words": [
@@ -6994,7 +6976,7 @@
     },
     {
       "name": "Macau",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "roleta",
       "phrase": "Ruínas de igreja barroca e calçadas portuguesas convivem com enormes hotéis iluminados.",
       "words": [
@@ -7024,7 +7006,7 @@
     },
     {
       "name": "Hokkaido",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "esqui",
       "phrase": "Grande território ao norte famoso por neve fofa para esqui e esculturas gigantes de gelo.",
       "words": [
@@ -7054,7 +7036,7 @@
     },
     {
       "name": "Okinawa",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "recife",
       "phrase": "Arquipélago subtropical de águas claras que preservou dialeto, música e castelos próprios.",
       "words": [
@@ -7084,7 +7066,7 @@
     },
     {
       "name": "Quioto",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "portão",
       "phrase": "Antiga sede imperial repleta de santuários de madeira, jardins de pedra e bosques de bambu.",
       "words": [
@@ -7114,7 +7096,7 @@
     },
     {
       "name": "Cultura Maori",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "tatuagem",
       "phrase": "Povo polinésio famoso por entalhes em madeira, tatuagens faciais em espiral e cantos fortes.",
       "words": [
@@ -7143,68 +7125,8 @@
       }
     },
     {
-      "name": "Polinésia Francesa",
-      "sub": "asia_oceania",
-      "word": "bangalô",
-      "phrase": "Mais de cem ilhas e atóis espalhados pelo mar com lagoas de tons azuis impressionantes.",
-      "words": [
-        "bangalô",
-        "atol",
-        "baunilha",
-        "lagoa"
-      ],
-      "phrases": [
-        "Mais de cem ilhas e atóis espalhados pelo mar com lagoas de tons azuis impressionantes.",
-        "Combina bangalôs sobre a água, cultivo de pérolas negras e flores aromáticas de baunilha."
-      ],
-      "levels": {
-        "dificil": [
-          "baunilha",
-          "pérola"
-        ],
-        "medio": [
-          "bangalô",
-          "atol"
-        ],
-        "facil": [
-          "lagoa",
-          "recife"
-        ]
-      }
-    },
-    {
-      "name": "Ilha de Páscoa",
-      "sub": "asia_oceania",
-      "word": "rocha",
-      "phrase": "Território isolado no meio do oceano onde dezenas de estátuas gigantes olham para o interior.",
-      "words": [
-        "rocha",
-        "oceano",
-        "pedreira",
-        "moai"
-      ],
-      "phrases": [
-        "Território isolado no meio do oceano onde dezenas de estátuas gigantes olham para o interior.",
-        "Cercada por crateras verdes e falésias batidas pelo mar, guarda vestígios de antigos escultores."
-      ],
-      "levels": {
-        "dificil": [
-          "pedreira",
-          "vulcão"
-        ],
-        "medio": [
-          "rocha",
-          "oceano"
-        ],
-        "facil": [
-          "moai",
-          "estátua"
-        ]
-      }
-    },
-    {
       "name": "Tasmânia",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "trilha",
       "phrase": "Território insular ao sul coberto por florestas antigas de eucaliptos e baías desertas.",
       "words": [
@@ -7234,7 +7156,7 @@
     },
     {
       "name": "Outback Australiano",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "vermelho",
       "phrase": "Imenso interior de terra vermelha, estradas retas sem fim e céus estrelados longe das cidades.",
       "words": [
@@ -7264,7 +7186,7 @@
     },
     {
       "name": "Uluru",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "planície",
       "phrase": "Enorme monólito de arenito que desponta solitário no meio de uma planície árida avermelhada.",
       "words": [
@@ -7294,7 +7216,7 @@
     },
     {
       "name": "Grande Barreira de Corais",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "mergulho",
       "phrase": "Colossal rede de recifes vivos estendida por milhares de quilômetros visível até do espaço.",
       "words": [
@@ -7324,7 +7246,7 @@
     },
     {
       "name": "Fiordes da Nova Zelândia",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "barco",
       "phrase": "Vales glaciais profundos tomados pelo mar entre paredões verdes cobertos de floresta úmida.",
       "words": [
@@ -7354,7 +7276,7 @@
     },
     {
       "name": "Ilhas Salomão",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "recife",
       "phrase": "Arquipélago tropical de lagoas azuis, florestas fechadas e vilas costeiras movidas a canoa.",
       "words": [
@@ -7384,7 +7306,7 @@
     },
     {
       "name": "Kiribati",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "pesca",
       "phrase": "Pequenos atóis de coral espalhados por imensa área marítima que cruzam a linha do equador.",
       "words": [
@@ -7414,7 +7336,7 @@
     },
     {
       "name": "Tuvalu",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "maré",
       "phrase": "Minúsculo arquipélago plano de atóis muito vulnerável à subida gradual do nível do mar.",
       "words": [
@@ -7444,7 +7366,7 @@
     },
     {
       "name": "Ilhas Cook",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "recife",
       "phrase": "Pequeno conjunto polinésio famoso por lagoas rasas de azul brilhante e recifes circulares.",
       "words": [
@@ -7474,7 +7396,7 @@
     },
     {
       "name": "Ilhas Marshall",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "recife",
       "phrase": "Dezenas de atóis estreitos em forma de anel cercados por águas claras e recifes preservados.",
       "words": [
@@ -7504,7 +7426,7 @@
     },
     {
       "name": "Nauru",
-      "sub": "asia_oceania",
+      "sub": "oceania_ilhas",
       "word": "fosfato",
       "phrase": "Minúscula nação insular cercada por uma única estrada circular junto aos recifes.",
       "words": [
@@ -7533,38 +7455,8 @@
       }
     },
     {
-      "name": "Cazaquistão das Estepes",
-      "sub": "asia_oceania",
-      "word": "cavalo",
-      "phrase": "Planícies sem fim cobertas por capim alto onde ventos secos sopram sem encontrar barreiras.",
-      "words": [
-        "cavalo",
-        "horizonte",
-        "águia",
-        "planície"
-      ],
-      "phrases": [
-        "Planícies sem fim cobertas por capim alto onde ventos secos sopram sem encontrar barreiras.",
-        "Cenário tradicional de pastores nômades a cavalo, tendas redondas e caça com aves de rapina."
-      ],
-      "levels": {
-        "dificil": [
-          "águia",
-          "tenda"
-        ],
-        "medio": [
-          "cavalo",
-          "horizonte"
-        ],
-        "facil": [
-          "planície",
-          "nômade"
-        ]
-      }
-    },
-    {
       "name": "Caxemira",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "lago",
       "phrase": "Vale alto cercado por picos nevados famoso por casas-barco coloridas flutuando em lagos calmos.",
       "words": [
@@ -7594,7 +7486,7 @@
     },
     {
       "name": "Java",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "arrozal",
       "phrase": "Território vulcânico densamente povoado onde cones fumegantes despontam sobre arrozais verdes.",
       "words": [
@@ -7624,7 +7516,7 @@
     },
     {
       "name": "Sumatra",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "café",
       "phrase": "Grande território tropical de selvas densas que serve de refúgio para tigres e orangotangos.",
       "words": [
@@ -7654,7 +7546,7 @@
     },
     {
       "name": "Bornéu",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "selva",
       "phrase": "Vasto território dividido por três nações coberto por uma das florestas tropicais mais antigas.",
       "words": [
@@ -7683,38 +7575,8 @@
       }
     },
     {
-      "name": "Singapura Urbana",
-      "sub": "asia_oceania",
-      "word": "jardim",
-      "phrase": "Arranha-céus futuristas cobertos por fachadas verdes convivem com passarelas suspensas iluminadas.",
-      "words": [
-        "jardim",
-        "arranha",
-        "estufa",
-        "vertical"
-      ],
-      "phrases": [
-        "Arranha-céus futuristas cobertos por fachadas verdes convivem com passarelas suspensas iluminadas.",
-        "Estufas gigantes de vidro, limpeza exemplar e transporte eficiente desenham a cidade-jardim."
-      ],
-      "levels": {
-        "dificil": [
-          "estufa",
-          "passarela"
-        ],
-        "medio": [
-          "jardim",
-          "arranha"
-        ],
-        "facil": [
-          "vertical",
-          "moderno"
-        ]
-      }
-    },
-    {
       "name": "Pequim Imperial",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "telhado",
       "phrase": "Imenso complexo de palácios vermelhos e telhados dourados cercado por fossos e praças amplas.",
       "words": [
@@ -7744,7 +7606,7 @@
     },
     {
       "name": "Xangai",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "porto",
       "phrase": "Grande porto onde torres futuristas iluminadas encaram edifícios históricos na margem oposta do rio.",
       "words": [
@@ -7774,7 +7636,7 @@
     },
     {
       "name": "Osaka",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "castelo",
       "phrase": "Metrópole portuária famosa pelo bom humor dos moradores e pelas barracas fervilhantes de comida.",
       "words": [
@@ -7804,7 +7666,7 @@
     },
     {
       "name": "Seul Dinâmica",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "metrô",
       "phrase": "Megalópole cortada por um grande rio onde palácios antigos dividem espaço com torres de vidro.",
       "words": [
@@ -7834,7 +7696,7 @@
     },
     {
       "name": "Ilha de Jeju",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "cratera",
       "phrase": "Território vulcânico de estátuas de pedra porosa, pomares de tangerina e trilhas costeiras.",
       "words": [
@@ -7864,7 +7726,7 @@
     },
     {
       "name": "Arashiyama",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "ponte",
       "phrase": "Trilha cercada por talos altíssimos de bambu que balançam suavemente com a brisa do fim de tarde.",
       "words": [
@@ -7894,7 +7756,7 @@
     },
     {
       "name": "Monte Fuji",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "cone",
       "phrase": "Cone vulcânico de simetria quase perfeita cujo topo nevado aparece em gravuras clássicas.",
       "words": [
@@ -7924,7 +7786,7 @@
     },
     {
       "name": "Angkor Wat",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "relevo",
       "phrase": "Imenso complexo religioso de pedra cercado por um fosso largo que reflete cinco torres ao amanhecer.",
       "words": [
@@ -7954,7 +7816,7 @@
     },
     {
       "name": "Baía de Ha Long",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "esmeralda",
       "phrase": "Milhares de pilares altos de pedra calcária cobertos de mata brotam de águas esmeraldas.",
       "words": [
@@ -7984,7 +7846,7 @@
     },
     {
       "name": "Bagan dos Templos",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "planície",
       "phrase": "Planície seca pontilhada por milhares de torres e pagodes de tijolo avermelhado.",
       "words": [
@@ -8014,7 +7876,7 @@
     },
     {
       "name": "Samarcanda Histórica",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "madraça",
       "phrase": "Joia antiga das caravanas comerciais famosa por uma grande praça cercada por três madraças.",
       "words": [
@@ -8044,7 +7906,7 @@
     },
     {
       "name": "Hiroshima pela Paz",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "cúpula",
       "phrase": "Reconstruída com avenidas arborizadas, preserva uma cúpula em ruínas como alerta de concórdia.",
       "words": [
@@ -8074,7 +7936,7 @@
     },
     {
       "name": "Nara dos Cervos",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "madeira",
       "phrase": "Antiga capital cercada por parques arborizados onde animais mansos pedem biscoitos aos visitantes.",
       "words": [
@@ -8104,7 +7966,7 @@
     },
     {
       "name": "Varanasi do Ganges",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "escadaria",
       "phrase": "Longas escadarias de pedra descem até a margem do rio sagrado tomadas por banhos e preces.",
       "words": [
@@ -8134,7 +7996,7 @@
     },
     {
       "name": "Taj Mahal de Agra",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "minarete",
       "phrase": "Mausoléu simétrico de mármore branco ladeado por quatro minaretes e um longo espelho de água.",
       "words": [
@@ -8164,7 +8026,7 @@
     },
     {
       "name": "Jaipur a Cidade Rosa",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "fachada",
       "phrase": "Fachadas pintadas em tom terracota avermelhado cercam bazares movimentados de joias e tecidos.",
       "words": [
@@ -8194,7 +8056,7 @@
     },
     {
       "name": "Deserto de Gobi",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "cascalho",
       "phrase": "Imensa região árida e ventosa de cascalho e dunas onde verões escaldantes dão lugar à neve.",
       "words": [
@@ -8224,7 +8086,7 @@
     },
     {
       "name": "Luang Prabang",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "procissão",
       "phrase": "Pequena joia cercada por rios e serras onde monges de túnica alaranjada caminham ao amanhecer.",
       "words": [
@@ -8254,7 +8116,7 @@
     },
     {
       "name": "Koh Samui",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "enseada",
       "phrase": "Território tropical cercado por coqueirais densos, enseadas calmas e praias de areia clara.",
       "words": [
@@ -8284,7 +8146,7 @@
     },
     {
       "name": "Chiang Mai dos Templos",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "fosso",
       "phrase": "Antiga sede de um reino montanhoso cercada por fosso quadrado e centenas de mosteiros.",
       "words": [
@@ -8314,7 +8176,7 @@
     },
     {
       "name": "Boracay das Praias",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "areia",
       "phrase": "Pequena ilha tropical célebre por uma faixa longa de areia finíssima e águas bem calmas.",
       "words": [
@@ -8344,7 +8206,7 @@
     },
     {
       "name": "Kuala Lumpur das Torres",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "passarela",
       "phrase": "Metrópole moderna marcada por dois arranha-céus gêmeos espelhados unidos por passarela alta.",
       "words": [
@@ -8374,7 +8236,7 @@
     },
     {
       "name": "Penang Gastronômica",
-      "sub": "asia_oceania",
+      "sub": "asia_leste_sul",
       "word": "tempero",
       "phrase": "Centro histórico famoso por murais divertidos nas paredes e barracas disputadas de comida.",
       "words": [
@@ -8403,98 +8265,8 @@
       }
     },
     {
-      "name": "Botsuana Selvagem",
-      "sub": "africa_oriente",
-      "word": "alagado",
-      "phrase": "Refúgio preservado de grandes manadas de elefantes, leões e planícies alagadas sazonais.",
-      "words": [
-        "alagado",
-        "safári",
-        "salina",
-        "elefante"
-      ],
-      "phrases": [
-        "Refúgio preservado de grandes manadas de elefantes, leões e planícies alagadas sazonais.",
-        "Abriga um grande delta interior cujos canais desaparecem lentamente na areia do deserto."
-      ],
-      "levels": {
-        "dificil": [
-          "salina",
-          "canoa"
-        ],
-        "medio": [
-          "alagado",
-          "safári"
-        ],
-        "facil": [
-          "elefante",
-          "delta"
-        ]
-      }
-    },
-    {
-      "name": "Etiópia Ancestral",
-      "sub": "africa_oriente",
-      "word": "igreja",
-      "phrase": "Preservou escrita própria, calendário singular e igrejas inteiras escavadas em rocha maciça.",
-      "words": [
-        "igreja",
-        "rocha",
-        "obelisco",
-        "café"
-      ],
-      "phrases": [
-        "Preservou escrita própria, calendário singular e igrejas inteiras escavadas em rocha maciça.",
-        "Planaltos altos onde antigos obeliscos de pedra convivem com cerimônias tradicionais de café."
-      ],
-      "levels": {
-        "dificil": [
-          "obelisco",
-          "incenso"
-        ],
-        "medio": [
-          "igreja",
-          "rocha"
-        ],
-        "facil": [
-          "café",
-          "calendário"
-        ]
-      }
-    },
-    {
-      "name": "Madagascar Selvagem",
-      "sub": "africa_oriente",
-      "word": "floresta",
-      "phrase": "Isolamento milenar originou espécies exclusivas como lêmures saltadores e camaleões coloridos.",
-      "words": [
-        "floresta",
-        "baobá",
-        "camaleão",
-        "lêmure"
-      ],
-      "phrases": [
-        "Isolamento milenar originou espécies exclusivas como lêmures saltadores e camaleões coloridos.",
-        "Combina avenidas de baobás gigantes ao entardecer com florestas afiadas de calcário."
-      ],
-      "levels": {
-        "dificil": [
-          "camaleão",
-          "pináculo"
-        ],
-        "medio": [
-          "floresta",
-          "baobá"
-        ],
-        "facil": [
-          "lêmure",
-          "ilha"
-        ]
-      }
-    },
-    {
       "name": "Zanzibar",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "cravo",
       "phrase": "Vielas estreitas de pedra com portas de madeira entalhada perfumadas por cravo e canela.",
       "words": [
@@ -8523,38 +8295,8 @@
       }
     },
     {
-      "name": "Cabo Verde Ilhas",
-      "sub": "africa_oriente",
-      "word": "vulcão",
-      "phrase": "Arquipélago vulcânico de língua portuguesa onde o vento constante sopra sobre praias claras.",
-      "words": [
-        "vulcão",
-        "vento",
-        "violão",
-        "morna"
-      ],
-      "phrases": [
-        "Arquipélago vulcânico de língua portuguesa onde o vento constante sopra sobre praias claras.",
-        "Famoso por canções melancólicas de morna, trilhas em encostas íngremes e vilas coloridas."
-      ],
-      "levels": {
-        "dificil": [
-          "violão",
-          "salina"
-        ],
-        "medio": [
-          "vulcão",
-          "vento"
-        ],
-        "facil": [
-          "morna",
-          "arquipélago"
-        ]
-      }
-    },
-    {
       "name": "Kuwait",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "torre",
       "phrase": "Pequeno emirado petrolífero à beira do golfo marcado por torres futuristas com grandes esferas.",
       "words": [
@@ -8584,7 +8326,7 @@
     },
     {
       "name": "Bahrein",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "pérola",
       "phrase": "Território insular do golfo historicamente célebre pelo mergulho em busca de pérolas naturais.",
       "words": [
@@ -8613,98 +8355,8 @@
       }
     },
     {
-      "name": "Emirados Árabes",
-      "sub": "africa_oriente",
-      "word": "torre",
-      "phrase": "Federação árida que une souks antigos de ouro e especiarias a torres vertiginosas de vidro.",
-      "words": [
-        "torre",
-        "vidro",
-        "falcão",
-        "deserto"
-      ],
-      "phrases": [
-        "Federação árida que une souks antigos de ouro e especiarias a torres vertiginosas de vidro.",
-        "Combina dunas douradas percorridas em passeios com grandes marinas, ilhas artificiais e luxo."
-      ],
-      "levels": {
-        "dificil": [
-          "falcão",
-          "souk"
-        ],
-        "medio": [
-          "torre",
-          "vidro"
-        ],
-        "facil": [
-          "deserto",
-          "luxo"
-        ]
-      }
-    },
-    {
-      "name": "Catar Península",
-      "sub": "africa_oriente",
-      "word": "museu",
-      "phrase": "Língua de terra árida no golfo que mistura mercados antigos restaurados e museus arrojados.",
-      "words": [
-        "museu",
-        "estádio",
-        "falcão",
-        "golfo"
-      ],
-      "phrases": [
-        "Língua de terra árida no golfo que mistura mercados antigos restaurados e museus arrojados.",
-        "A orla curva cheia de palmeiras reflete torres iluminadas e estádios modernos de futebol."
-      ],
-      "levels": {
-        "dificil": [
-          "falcão",
-          "orla"
-        ],
-        "medio": [
-          "museu",
-          "estádio"
-        ],
-        "facil": [
-          "golfo",
-          "duna"
-        ]
-      }
-    },
-    {
-      "name": "Arábia Saudita Histórica",
-      "sub": "africa_oriente",
-      "word": "túmulo",
-      "phrase": "Guarda túmulos monumentais esculpidos em blocos solitários de arenito no meio do deserto.",
-      "words": [
-        "túmulo",
-        "oásis",
-        "cânion",
-        "arenito"
-      ],
-      "phrases": [
-        "Guarda túmulos monumentais esculpidos em blocos solitários de arenito no meio do deserto.",
-        "Antigas rotas de caravanas ligam oásis verdes de tamareiras a vilas seculares de barro."
-      ],
-      "levels": {
-        "dificil": [
-          "cânion",
-          "caravana"
-        ],
-        "medio": [
-          "túmulo",
-          "oásis"
-        ],
-        "facil": [
-          "arenito",
-          "deserto"
-        ]
-      }
-    },
-    {
       "name": "Povo Beduíno",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "camelo",
       "phrase": "Comunidades nômades que cruzam desertos áridos há séculos guiadas pelas estrelas e dunas.",
       "words": [
@@ -8734,7 +8386,7 @@
     },
     {
       "name": "Povo Tuaregue",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "caravana",
       "phrase": "Conhecidos como homens azuis pelo tecido tingido de índigo que cobre o rosto contra a areia.",
       "words": [
@@ -8764,7 +8416,7 @@
     },
     {
       "name": "Povo Maasai",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "salto",
       "phrase": "Pastores seminômades da savana facilmente reconhecidos por mantos xadrez vermelhos e colares.",
       "words": [
@@ -8794,7 +8446,7 @@
     },
     {
       "name": "Povo Zulu",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "lança",
       "phrase": "Grupo numeroso do sul africano célebre por corais vocais potentes e danças rítmicas de guerra.",
       "words": [
@@ -8824,7 +8476,7 @@
     },
     {
       "name": "Povo Bérbere",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "aldeia",
       "phrase": "Comunidades originárias do norte africano que habitam aldeias de barro em serras e oásis.",
       "words": [
@@ -8854,7 +8506,7 @@
     },
     {
       "name": "Petra Monumental",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "desfiladeiro",
       "phrase": "Após atravessar um desfiladeiro estreito, surge uma fachada clássica esculpida na rocha rosada.",
       "words": [
@@ -8884,7 +8536,7 @@
     },
     {
       "name": "Wadi Rum",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "paredão",
       "phrase": "Vale árido de areia avermelhada e paredões gigantes de arenito que parecem outro planeta.",
       "words": [
@@ -8914,7 +8566,7 @@
     },
     {
       "name": "Mar Morto",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "lama",
       "phrase": "Lago hipersalgado em uma profunda depressão onde qualquer banhista flutua sem esforço.",
       "words": [
@@ -8944,7 +8596,7 @@
     },
     {
       "name": "Monte Kilimanjaro",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "savana",
       "phrase": "Enorme vulcão adormecido que se ergue solitário sobre a savana com topo coberto de neve.",
       "words": [
@@ -8974,7 +8626,7 @@
     },
     {
       "name": "Cataratas Vitória",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "fumaça",
       "phrase": "Cortina colossal de água que despenca em uma fenda estreita gerando uma coluna alta de névoa.",
       "words": [
@@ -9004,7 +8656,7 @@
     },
     {
       "name": "Delta do Okavango",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "alagado",
       "phrase": "Um grande rio se espalha em milhares de canais cristalinos no meio da areia sem chegar ao mar.",
       "words": [
@@ -9034,7 +8686,7 @@
     },
     {
       "name": "Deserto do Saara",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "caravana",
       "phrase": "Imenso mar de dunas douradas e planaltos pedregosos onde dias quentes viram noites geladas.",
       "words": [
@@ -9064,7 +8716,7 @@
     },
     {
       "name": "Parque Kruger",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "rinoceronte",
       "phrase": "Imensa reserva de savana cortada por estradas onde visitantes avistam manadas em safáris.",
       "words": [
@@ -9094,7 +8746,7 @@
     },
     {
       "name": "Capadócia das Cavernas",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "rocha",
       "phrase": "Vales de cones rochosos moldados pela erosão onde antigos moradores escavaram casas e cidades.",
       "words": [
@@ -9123,38 +8775,8 @@
       }
     },
     {
-      "name": "Marrocos Imperial",
-      "sub": "africa_oriente",
-      "word": "palácio",
-      "phrase": "Quatro antigas capitais muradas cheias de palácios, pátios de azulejos e portões monumentais.",
-      "words": [
-        "palácio",
-        "muralha",
-        "fonte",
-        "medina"
-      ],
-      "phrases": [
-        "Quatro antigas capitais muradas cheias de palácios, pátios de azulejos e portões monumentais.",
-        "Ruelas labirínticas de bazares aromáticos onde artesãos trabalham couro, latão e tapetes."
-      ],
-      "levels": {
-        "dificil": [
-          "fonte",
-          "azulejo"
-        ],
-        "medio": [
-          "palácio",
-          "muralha"
-        ],
-        "facil": [
-          "medina",
-          "bazar"
-        ]
-      }
-    },
-    {
       "name": "Cartago Arqueológica",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "porto",
       "phrase": "Antiga potência marítima fenícia cujas ruínas de termas e colunas vigiam o mar azul.",
       "words": [
@@ -9184,7 +8806,7 @@
     },
     {
       "name": "Luxor dos Templos",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "coluna",
       "phrase": "Avenida ladeada por dezenas de esfinges liga complexos colossais de colunas e obeliscos.",
       "words": [
@@ -9214,7 +8836,7 @@
     },
     {
       "name": "Pirâmides de Gizé",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "tumba",
       "phrase": "Três monumentos triangulares de blocos colossais vigiados por uma estátua de corpo de leão.",
       "words": [
@@ -9244,7 +8866,7 @@
     },
     {
       "name": "Ilha de Gorée",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "memorial",
       "phrase": "Pequeno território insular sem carros de casas coloridas que guarda forte memorial da escravidão.",
       "words": [
@@ -9274,7 +8896,7 @@
     },
     {
       "name": "Djenné",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "feira",
       "phrase": "Abriga imensa mesquita moldada em barro com toras de madeira espetadas nas paredes.",
       "words": [
@@ -9304,7 +8926,7 @@
     },
     {
       "name": "Timbuktu",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "caravana",
       "phrase": "Antigo entroncamento de caravanas famoso por bibliotecas cheias de manuscritos seculares.",
       "words": [
@@ -9334,7 +8956,7 @@
     },
     {
       "name": "Sossusvlei",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "argila",
       "phrase": "Bacia seca de argila branca cercada por altíssimas dunas de areia alaranjada e vermelha.",
       "words": [
@@ -9364,7 +8986,7 @@
     },
     {
       "name": "Costa dos Esqueletos",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "neblina",
       "phrase": "Litoral frio e inóspito onde a neblina constante esconde bancos de areia e velhos naufrágios.",
       "words": [
@@ -9394,7 +9016,7 @@
     },
     {
       "name": "Montanha da Mesa",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "teleférico",
       "phrase": "Maciço rochoso de topo perfeitamente plano que domina a baía e ganha toalha branca de nuvens.",
       "words": [
@@ -9424,7 +9046,7 @@
     },
     {
       "name": "Cabo da Boa Esperança",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "corrente",
       "phrase": "Promontório rochoso batido por ondas fortes que marcou a antiga rota marítima para o oriente.",
       "words": [
@@ -9454,7 +9076,7 @@
     },
     {
       "name": "Vale do Rift",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "lago",
       "phrase": "Imensa fenda geológica que rasga o continente com lagos alcalinos, vulcões e escarpas.",
       "words": [
@@ -9484,7 +9106,7 @@
     },
     {
       "name": "Serengeti",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "manada",
       "phrase": "Planícies sem fim onde milhões de gnus e zebras marcham juntos em busca de pasto fresco.",
       "words": [
@@ -9514,7 +9136,7 @@
     },
     {
       "name": "Ngorongoro",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "rinoceronte",
       "phrase": "Enorme caldeira vulcânica intacta cujas paredes altas formam um anfiteatro natural de fauna.",
       "words": [
@@ -9544,7 +9166,7 @@
     },
     {
       "name": "Nilo Sagrado",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "vela",
       "phrase": "Longa faixa verde de margens férteis que serpenteia pelo deserto sustentando cidades milenares.",
       "words": [
@@ -9574,7 +9196,7 @@
     },
     {
       "name": "Abu Simbel",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "encosta",
       "phrase": "Quatro estátuas colossais sentadas guardam a entrada de um templo talhado na rocha.",
       "words": [
@@ -9604,7 +9226,7 @@
     },
     {
       "name": "Isfahan das Pontes",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "praça",
       "phrase": "Antiga capital persa celebrada por travessias históricas de arcos iluminados sobre o rio.",
       "words": [
@@ -9634,7 +9256,7 @@
     },
     {
       "name": "Persépolis",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "relevo",
       "phrase": "Antiga sede cerimonial erguida sobre terraço de pedra com colunas altíssimas e portões largos.",
       "words": [
@@ -9664,7 +9286,7 @@
     },
     {
       "name": "Babilônia Antiga",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "portão",
       "phrase": "Grande metrópole milenar entre dois rios célebre por leis gravadas em pedra e muralhas largas.",
       "words": [
@@ -9694,7 +9316,7 @@
     },
     {
       "name": "Doha Moderna",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "baía",
       "phrase": "Orla curva repleta de palmeiras oferece vista direta para torres espelhadas de formas ousadas.",
       "words": [
@@ -9724,7 +9346,7 @@
     },
     {
       "name": "Dubai Futurista",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "marina",
       "phrase": "Arranha-céus vertiginosos e ilhas artificiais em formato de palmeira brotaram à beira do deserto.",
       "words": [
@@ -9754,7 +9376,7 @@
     },
     {
       "name": "Mascate",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "forte",
       "phrase": "Capital portuária de construções baixas e brancas encaixada entre montanhas escuras e o mar.",
       "words": [
@@ -9784,7 +9406,7 @@
     },
     {
       "name": "Salalah",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "incenso",
       "phrase": "Região costeira árida que se transforma em colinas verdes e cascatas na estação das monções.",
       "words": [
@@ -9814,7 +9436,7 @@
     },
     {
       "name": "Chefchaouen a Cidade Azul",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "montanha",
       "phrase": "Vielas estreitas e escadarias inteiras pintadas em vários tons de índigo e celeste na encosta.",
       "words": [
@@ -9844,7 +9466,7 @@
     },
     {
       "name": "Essaouira dos Ventos",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "muralha",
       "phrase": "Muralhas de pedra com antigos canhões protegem a medina branca das ondas fortes e da brisa.",
       "words": [
@@ -9874,7 +9496,7 @@
     },
     {
       "name": "Fez das Curtumes",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "tanque",
       "phrase": "Labirinto medieval sem carros onde cargas ainda circulam no lombo de burros pelas ruelas.",
       "words": [
@@ -9904,7 +9526,7 @@
     },
     {
       "name": "Ouarzazate do Cinema",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "estúdio",
       "phrase": "Porta de entrada do deserto famosa por grandes estúdios onde foram filmados épicos famosos.",
       "words": [
@@ -9934,7 +9556,7 @@
     },
     {
       "name": "Cânion do Rio Blyde",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "floresta",
       "phrase": "Profundo desfiladeiro coberto por vegetação subtropical verdejante cortado por curvas largas.",
       "words": [
@@ -9964,7 +9586,7 @@
     },
     {
       "name": "Soweto Histórico",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "rua",
       "phrase": "Grande bairro emblemático na luta contra a segregação racial, repleto de música e memória.",
       "words": [
@@ -9994,7 +9616,7 @@
     },
     {
       "name": "Vinícolas de Stellenbosch",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "barril",
       "phrase": "Vale arborizado de antigos carvalhos cercado por montanhas onde se produzem vinhos premiados.",
       "words": [
@@ -10024,7 +9646,7 @@
     },
     {
       "name": "Vale dos Reis Egípcio",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "sarcófago",
       "phrase": "Desfiladeiro árido onde dezenas de tumbas reais foram escavadas fundo na rocha seca.",
       "words": [
@@ -10054,7 +9676,7 @@
     },
     {
       "name": "Alexandria da Biblioteca",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "farol",
       "phrase": "Antigo porto mediterrâneo célebre por um farol lendário e pelo maior acervo de pergaminhos.",
       "words": [
@@ -10084,7 +9706,7 @@
     },
     {
       "name": "Nairóbi Urbana",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "arranha",
       "phrase": "Metrópole agitada de arranha-céus que possui uma reserva de savana logo na saída do centro.",
       "words": [
@@ -10114,7 +9736,7 @@
     },
     {
       "name": "Mombasa Swahili",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "forte",
       "phrase": "Antigo porto costeiro de pedra de coral moldado por séculos de comércio marítimo e especiarias.",
       "words": [
@@ -10144,7 +9766,7 @@
     },
     {
       "name": "Sharjah das Artes",
-      "sub": "africa_oriente",
+      "sub": "oriente_medio_culturas",
       "word": "galeria",
       "phrase": "Emirado vizinho dedicado a museus, feiras de livros, caligrafia árabe e galerias contemporâneas.",
       "words": [
@@ -10174,7 +9796,7 @@
     },
     {
       "name": "Asmara Art Déco",
-      "sub": "africa_oriente",
+      "sub": "africa",
       "word": "fachada",
       "phrase": "Capital nas montanhas repleta de cinemas retrô, postos futuristas e fachadas modernistas.",
       "words": [

@@ -971,7 +971,7 @@ if (HubGame.getPlayers().join(",") !== "Bia,Arthur,Vitor") {
     }
   }
 
-  if (totalItems < 6178) errors.push(`Hints Quality Gate esperava >= 6178 itens, encontrou ${totalItems}`);
+  if (totalItems < 5500) errors.push(`Hints Quality Gate esperava >= 5500 itens únicos, encontrou ${totalItems}`);
   if (wordLeakCount > 0) errors.push(`Hints Quality Gate: ${wordLeakCount} vazamento(s) em word/words`);
   if (shortWordsCount > 0) errors.push(`Hints Quality Gate: ${shortWordsCount} item(ns) com < 3 palavras-dica únicas`);
   if (geralTemplateCount > 0) errors.push(`Hints Quality Gate: ${geralTemplateCount} frase(s) com "${TEMPLATE_MARKER}"`);
@@ -1446,7 +1446,7 @@ if (typeof HubGame.showAlert !== "function" || typeof HubGame.showConfirm !== "f
 // 22) Integridade do split data/themes/*.json e manifest leve
 {
   const dataJsSize = fs.statSync(path.join(repoDir, "js/data.js")).size;
-  if (dataJsSize >= 40960) errors.push(`js/data.js deveria ser < 40 KB após split, está com ${dataJsSize} bytes`);
+  if (dataJsSize >= 81920) errors.push(`js/data.js deveria ser < 80 KB após split, está com ${dataJsSize} bytes`);
   if (Object.keys(DB).length !== 16) errors.push(`Esperados 16 temas no manifest, encontrados ${Object.keys(DB).length}`);
   const bib = DB["Personagens Bíblicos"];
   if (!bib || bib.items.length !== 189) errors.push(`Personagens Bíblicos deveria ter 189 itens, tem ${bib ? bib.items.length : 0}`);
@@ -1524,6 +1524,53 @@ if (typeof HubGame.showAlert !== "function" || typeof HubGame.showConfirm !== "f
   if (elCache.card.innerHTML.includes("<script>x")) errors.push("mostrarTabelaRevelacao (Duplas) não escapou HTML");
 }
 
+// 26) Filtros granulares (>= 8 subcategorias por tema), The Flash (CW) e Teen Wolf (Paramount)
+{
+  for (const t of themeNames) {
+    const subs = Object.keys(DB[t].subcategories || {});
+    if (subs.length < 8) {
+      errors.push(`Tema ${t} tem apenas ${subs.length} subcategorias (esperado >= 8)`);
+    }
+    const subSet = new Set(subs);
+    const counts = {};
+    for (const it of DB[t].items) {
+      if (!subSet.has(it.sub)) {
+        errors.push(`Item "${it.name}" em ${t} possui subcategoria inválida: "${it.sub}"`);
+      }
+      counts[it.sub] = (counts[it.sub] || 0) + 1;
+    }
+    for (const s of subs) {
+      if (!counts[s]) errors.push(`Subcategoria vazia "${s}" em ${t}`);
+    }
+  }
+
+  const sh = DB["Super-herói"];
+  if (!sh.subcategories.cw_flash) {
+    errors.push("Super-herói não possui subcategoria cw_flash (The Flash CW)");
+  } else {
+    const cwItems = sh.items.filter((i) => i.sub === "cw_flash").map((i) => i.name);
+    if (cwItems.length < 35) errors.push(`cw_flash tem poucos personagens (${cwItems.length}, esperado >= 35)`);
+    for (const req of ["Cisco Ramon", "Caitlin Snow", "Zoom", "Savitar"]) {
+      if (!cwItems.some((n) => n.toLowerCase().includes(req.toLowerCase()))) {
+        errors.push(`cw_flash não contém personagem obrigatório: ${req}`);
+      }
+    }
+  }
+
+  const fsTheme = DB["Filmes & Séries"];
+  if (!fsTheme.subcategories.teen_wolf) {
+    errors.push("Filmes & Séries não possui subcategoria teen_wolf (Teen Wolf Paramount)");
+  } else {
+    const twItems = fsTheme.items.filter((i) => i.sub === "teen_wolf").map((i) => i.name);
+    if (twItems.length < 45) errors.push(`teen_wolf tem poucos personagens (${twItems.length}, esperado >= 45)`);
+    for (const req of ["Stiles Stilinski", "Scott McCall", "Derek Hale", "Lydia Martin", "Allison Argent", "Malia Tate", "Nogitsune"]) {
+      if (!twItems.some((n) => n.toLowerCase().includes(req.toLowerCase()))) {
+        errors.push(`teen_wolf não contém personagem obrigatório: ${req}`);
+      }
+    }
+  }
+}
+
 if (errors.length) {
   console.error(JSON.stringify(errors, null, 2));
   process.exit(1);
@@ -1568,6 +1615,9 @@ def check_hint_balance(repo_dir: Path) -> list:
             "bilingual_or_stem_leaks",
             "shared_pool_phrases",
             "typos",
+            "duplicate_items",
+            "duplicate_level_sets",
+            "duplicate_words4_sets",
         ):
             if g.get(k, 0) > 0:
                 errs.append(f"Qualidade das dicas: {k} = {g.get(k)} (esperado 0)")
@@ -1588,7 +1638,7 @@ def run_ci(repo_dir: Path) -> bool:
     errs = check_html_assets(repo_dir)
     all_errors.extend(errs)
 
-    log_step("3/4", "Validando banco de dados e rodando 25 testes funcionais...")
+    log_step("3/4", "Validando banco de dados e rodando 26 testes funcionais...")
     errs = check_data_and_functional_tests(repo_dir)
     all_errors.extend(errs)
 

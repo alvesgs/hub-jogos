@@ -1,10 +1,52 @@
 {
   "theme": "Animes & Desenhos",
   "slug": "animes-desenhos",
+  "subcategories": {
+    "shonen_lutas": {
+      "label": "Shonen & Batalhas",
+      "icon": "🔥",
+      "desc": "Dragon Ball, Naruto, One Piece, Bleach, Demon Slayer e lutas épicas"
+    },
+    "animes_seinen_scifi": {
+      "label": "Seinen, Sci-Fi & Mecha",
+      "icon": "🤖",
+      "desc": "Death Note, Evangelion, Akira, Cowboy Bebop, Gundam e suspense"
+    },
+    "animes_aventura_fantasia": {
+      "label": "Animes Fantasia & Isekai",
+      "icon": "✨",
+      "desc": "Frieren, Re:Zero, Overlord, Sword Art Online, Pokémon e mundos mágicos"
+    },
+    "animes_esporte_cotidiano": {
+      "label": "Esporte, Romance & Cotidiano",
+      "icon": "🏐",
+      "desc": "Haikyuu, Blue Lock, Slam Dunk, Your Name, Bocchi e slice of life"
+    },
+    "desenhos_classicos": {
+      "label": "Clássicos Hanna-Barbera & TV",
+      "icon": "📺",
+      "desc": "Tom e Jerry, Looney Tunes, Scooby-Doo, Pica-Pau, Flintstones e retrôs"
+    },
+    "cartoon_90_2000": {
+      "label": "Nostalgia Anos 90/2000",
+      "icon": "📼",
+      "desc": "Ben 10, Dexter, Meninas Superpoderosas, Super Choque e clássicos da TV"
+    },
+    "desenhos_modernos": {
+      "label": "Desenhos Modernos",
+      "icon": "🎨",
+      "desc": "Hora de Aventura, Gumball, Gravity Falls, Steven Universo e animações"
+    },
+    "animacao_adulta": {
+      "label": "Animação Adulta & Sátira",
+      "icon": "🛋️",
+      "desc": "Os Simpsons, Rick e Morty, Bojack Horseman, Arcane e Invencível"
+    }
+  },
   "items": [
     {
       "name": "Dragon Ball Z",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "esferas",
       "phrase": "Guerreiros treinam em gravidade aumentada para defender o planeta de ameaças galácticas.",
       "words": [
@@ -34,7 +76,7 @@
     },
     {
       "name": "Naruto Shippuden",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "aldeia",
       "phrase": "Um órfão barulhento treina técnicas ocultas para ganhar respeito na própria aldeia.",
       "words": [
@@ -64,7 +106,7 @@
     },
     {
       "name": "One Piece",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "tripulação",
       "phrase": "Uma tripulação excêntrica navega por mares traiçoeiros atrás de um tesouro lendário.",
       "words": [
@@ -94,7 +136,7 @@
     },
     {
       "name": "Attack on Titan",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "muralhas",
       "phrase": "Recrutas usam ganchos a gás para sobrevoar telhados e deter gigantes devoradores.",
       "words": [
@@ -124,7 +166,7 @@
     },
     {
       "name": "Demon Slayer",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "respiração",
       "phrase": "Um jovem carvoeiro carrega a irmã num caixote de madeira buscando cura para uma maldição.",
       "words": [
@@ -154,7 +196,7 @@
     },
     {
       "name": "Jujutsu Kaisen",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "maldição",
       "phrase": "Um estudante engole um dedo amaldiçoado e passa a dividir o corpo com um rei sombrio.",
       "words": [
@@ -184,7 +226,7 @@
     },
     {
       "name": "Death Note",
-      "sub": "shonen",
+      "sub": "animes_seinen_scifi",
       "word": "caderno",
       "phrase": "Basta conhecer um rosto e anotar o nome nas páginas certas para selar um fim súbito.",
       "words": [
@@ -214,7 +256,7 @@
     },
     {
       "name": "Bleach",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "espíritos",
       "phrase": "Um adolescente ruivo herda poderes de ceifador e empunha uma katana enorme contra espíritos.",
       "words": [
@@ -244,7 +286,7 @@
     },
     {
       "name": "Hunter x Hunter",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "exame",
       "phrase": "Jovens enfrentam provas mortais em busca de uma cobiçada licença de caçadores profissionais.",
       "words": [
@@ -274,7 +316,7 @@
     },
     {
       "name": "Bob Esponja",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "abacaxi",
       "phrase": "Mora num abacaxi no fundo do mar e frita hambúrguer com sua espátula fiel todo dia.",
       "words": [
@@ -304,7 +346,7 @@
     },
     {
       "name": "Pica-Pau",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "topete",
       "phrase": "Uma ave de topete vermelho apronta peças em vizinhos com uma risada inconfundível.",
       "words": [
@@ -334,7 +376,7 @@
     },
     {
       "name": "Tom e Jerry",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "perseguição",
       "phrase": "Um felino doméstico arma ratoeiras mirabolantes que quase sempre estouram na própria cara.",
       "words": [
@@ -364,7 +406,7 @@
     },
     {
       "name": "Scooby-Doo",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "furgão",
       "phrase": "Quatro jovens e um cão medroso viajam num furgão colorido desmascarando monstros falsos.",
       "words": [
@@ -394,7 +436,7 @@
     },
     {
       "name": "Os Cavaleiros do Zodíaco",
-      "sub": "nostalgia",
+      "sub": "shonen_lutas",
       "word": "armaduras",
       "phrase": "Jovens vestem armaduras de bronze ligadas a constelações para proteger uma deusa jovem.",
       "words": [
@@ -424,7 +466,7 @@
     },
     {
       "name": "Pokémon (Anime)",
-      "sub": "nostalgia",
+      "sub": "animes_aventura_fantasia",
       "word": "treinador",
       "phrase": "Um treinador de boné percorre estradas e ginásios coletando insígnias ao lado de criaturas.",
       "words": [
@@ -453,38 +495,8 @@
       }
     },
     {
-      "name": "Ben 10 (Desenho)",
-      "sub": "nostalgia",
-      "word": "relógio",
-      "phrase": "Um garoto encontra um relógio alienígena no acampamento que altera seu próprio corpo.",
-      "words": [
-        "relógio",
-        "alienígena",
-        "trailer",
-        "pulso"
-      ],
-      "phrases": [
-        "Um garoto encontra um relógio alienígena no acampamento que altera seu próprio corpo.",
-        "Passa as férias rodando o país num trailer com o avô e a prima enfrentando invasores."
-      ],
-      "levels": {
-        "dificil": [
-          "trailer",
-          "acampamento"
-        ],
-        "medio": [
-          "relógio",
-          "alienígena"
-        ],
-        "facil": [
-          "pulso",
-          "mutação"
-        ]
-      }
-    },
-    {
       "name": "As Meninas Superpoderosas",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "açúcar",
       "phrase": "Três irmãs criadas num laboratório com açúcar e temperos defendem a cidade de vilões.",
       "words": [
@@ -514,7 +526,7 @@
     },
     {
       "name": "Avatar: A Lenda de Aang",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "monge",
       "phrase": "Um jovem monge de seta azul na testa desperta após décadas para dominar quatro elementos.",
       "words": [
@@ -544,7 +556,7 @@
     },
     {
       "name": "Os Simpsons",
-      "sub": "modernos",
+      "sub": "animacao_adulta",
       "word": "sofá",
       "phrase": "Uma trupe de pele amarela se reúne no sofá da sala após confusões na usina nuclear.",
       "words": [
@@ -574,7 +586,7 @@
     },
     {
       "name": "Rick e Morty",
-      "sub": "modernos",
+      "sub": "animacao_adulta",
       "word": "portal",
       "phrase": "Um cientista alcoólatra abre um portal verde na garagem e arrasta o neto por dimensões.",
       "words": [
@@ -604,7 +616,7 @@
     },
     {
       "name": "Hora de Aventura",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "gorro",
       "phrase": "Um garoto de gorro branco e mochila verde explora reinos doces com seu cachorro elástico.",
       "words": [
@@ -634,7 +646,7 @@
     },
     {
       "name": "O Incrível Mundo de Gumball",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "subúrbio",
       "phrase": "Um gato azul e seu irmão peixe com pernas causam caos num subúrbio de colagem visual.",
       "words": [
@@ -664,7 +676,7 @@
     },
     {
       "name": "Fullmetal Alchemist",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "alquimia",
       "phrase": "Dois irmãos pagam um preço terrível ao quebrar o tabu da alquimia tentando reviver a mãe.",
       "words": [
@@ -694,7 +706,7 @@
     },
     {
       "name": "Black Clover",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "grimório",
       "phrase": "Cresceu sem nenhuma magia num reino onde todos usam grimório para lançar feitiços.",
       "words": [
@@ -724,7 +736,7 @@
     },
     {
       "name": "JoJo's Bizarre Adventure",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "gerações",
       "phrase": "Gerações de uma linhagem marcada por uma estrela no ombro enfrentam ameaças bizarras.",
       "words": [
@@ -754,7 +766,7 @@
     },
     {
       "name": "Chainsaw Man",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "cordinha",
       "phrase": "Um jovem endividado puxa uma cordinha no peito e transforma cabeça e braços em serra.",
       "words": [
@@ -784,7 +796,7 @@
     },
     {
       "name": "Looney Tunes",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "caçador",
       "phrase": "Curtas acelerados reúnem um coelho malandro, um pato egocêntrico e um caçador atrapalhado.",
       "words": [
@@ -814,7 +826,7 @@
     },
     {
       "name": "A Pantera Cor-de-Rosa",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "saxofone",
       "phrase": "Um felino rosado esguio desliza em passos silenciosos ao som de saxofone marcante.",
       "words": [
@@ -844,7 +856,7 @@
     },
     {
       "name": "Coragem, o Cão Covarde",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "deserto",
       "phrase": "Um cãozinho rosado e assustado salva seus donos idosos numa fazenda isolada no deserto.",
       "words": [
@@ -874,7 +886,7 @@
     },
     {
       "name": "O Laboratório de Dexter",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "estante",
       "phrase": "Um garoto de jaleco e óculos esconde máquinas gigantes atrás de uma estante secreta.",
       "words": [
@@ -904,7 +916,7 @@
     },
     {
       "name": "A Vaca e o Frango",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "cintura",
       "phrase": "Dois irmãos bichos moram com pais humanos vistos apenas da cintura para baixo.",
       "words": [
@@ -934,7 +946,7 @@
     },
     {
       "name": "Du, Dudu e Edu",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "golpes",
       "phrase": "Um trio de vizinhos monta golpes de papelão no beco para faturar moedas da garotada.",
       "words": [
@@ -964,7 +976,7 @@
     },
     {
       "name": "Arcane",
-      "sub": "modernos",
+      "sub": "animacao_adulta",
       "word": "submundo",
       "phrase": "Duas irmãs crescem em lados opostos de uma ponte que separa luxo tecnológico e submundo.",
       "words": [
@@ -994,7 +1006,7 @@
     },
     {
       "name": "Spy x Family",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "espião",
       "phrase": "Um espião, uma assassina e uma garotinha telepata fingem viver como lar tradicional.",
       "words": [
@@ -1024,7 +1036,7 @@
     },
     {
       "name": "Apenas um Show",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "parque",
       "phrase": "Um pássaro azul e um guaxinim preguiçoso transformam tarefas de parque em caos cósmico.",
       "words": [
@@ -1054,7 +1066,7 @@
     },
     {
       "name": "Gravity Falls",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "cabana",
       "phrase": "Gêmeos passam as férias numa cabana turística cheia de anomalias na floresta.",
       "words": [
@@ -1084,7 +1096,7 @@
     },
     {
       "name": "Yu Yu Hakusho",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "detetive",
       "phrase": "Um delinquente juvenil morre salvando um menino e ganha emprego como detetive espiritual.",
       "words": [
@@ -1114,7 +1126,7 @@
     },
     {
       "name": "InuYasha",
-      "sub": "shonen",
+      "sub": "animes_aventura_fantasia",
       "word": "feudal",
       "phrase": "Uma colegial cai num poço antigo e encontra um meio-yokai de orelhas caninas preso a uma árvore.",
       "words": [
@@ -1143,38 +1155,8 @@
       }
     },
     {
-      "name": "Saint Seiya / Cavaleiros do Zodíaco",
-      "sub": "shonen",
-      "word": "cosmo",
-      "phrase": "Guerreiros órfãos vestem armaduras ligadas a constelações para defender um santuário antigo.",
-      "words": [
-        "cosmo",
-        "constelações",
-        "templo",
-        "armaduras"
-      ],
-      "phrases": [
-        "Guerreiros órfãos vestem armaduras ligadas a constelações para defender um santuário antigo.",
-        "Elevam o cosmo ao extremo em batalhas dramáticas contra guardiões de ouro."
-      ],
-      "levels": {
-        "dificil": [
-          "templo",
-          "escudo"
-        ],
-        "medio": [
-          "cosmo",
-          "constelações"
-        ],
-        "facil": [
-          "armaduras",
-          "santuário"
-        ]
-      }
-    },
-    {
       "name": "Mob Psycho 100",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "psíquico",
       "phrase": "Um garoto discreto esconde poderes psíquicos que transbordam quando seu medidor lota.",
       "words": [
@@ -1204,7 +1186,7 @@
     },
     {
       "name": "Os Flintstones",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "pedreira",
       "phrase": "Moradores da idade da pedra dirigem carros de madeira tocados com os pés descalços.",
       "words": [
@@ -1234,7 +1216,7 @@
     },
     {
       "name": "Os Jetsons",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "nuvens",
       "phrase": "Uma casa suspensa nas nuvens funciona com esteiras automáticas e uma empregada robô.",
       "words": [
@@ -1264,7 +1246,7 @@
     },
     {
       "name": "Popeye",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "lata",
       "phrase": "Um marinheiro de cachimbo esmaga uma lata de espinafre para ficar imbatível na hora.",
       "words": [
@@ -1294,7 +1276,7 @@
     },
     {
       "name": "Corrida Maluca",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "pilotos",
       "phrase": "Pilotos excêntricos aceleram em carros malucos disputando troféus por estradas insanas.",
       "words": [
@@ -1324,7 +1306,7 @@
     },
     {
       "name": "X-Men Evolution",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "mutantes",
       "phrase": "Mutantes adolescentes escondem seus dons entre provas de colégio e treinos na mansão.",
       "words": [
@@ -1354,7 +1336,7 @@
     },
     {
       "name": "As Aventuras de Jackie Chan",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "talismãs",
       "phrase": "Um arqueólogo ágil e sua sobrinha curiosa caçam talismãs mágicos ligados ao zodíaco.",
       "words": [
@@ -1383,38 +1365,8 @@
       }
     },
     {
-      "name": "Três Espiãs Demais",
-      "sub": "nostalgia",
-      "word": "agentes",
-      "phrase": "Um trio de colegiais antenadas no shopping atua secretamente como agentes internacionais.",
-      "words": [
-        "agentes",
-        "apetrechos",
-        "shopping",
-        "cosméticos"
-      ],
-      "phrases": [
-        "Um trio de colegiais antenadas no shopping atua secretamente como agentes internacionais.",
-        "Usam apetrechos escondidos em cosméticos, secadores e mochilas para deter vilões excêntricos."
-      ],
-      "levels": {
-        "dificil": [
-          "shopping",
-          "batom"
-        ],
-        "medio": [
-          "agentes",
-          "apetrechos"
-        ],
-        "facil": [
-          "cosméticos",
-          "colegiais"
-        ]
-      }
-    },
-    {
       "name": "Super Choque",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "tampa",
       "phrase": "Um adolescente ganha dons eletromagnéticos após um incidente com gás nas docas.",
       "words": [
@@ -1443,38 +1395,8 @@
       }
     },
     {
-      "name": "Demon Slayer / Kimetsu no Yaiba",
-      "sub": "modernos",
-      "word": "espadachins",
-      "phrase": "Espadachins de quimono quadriculado treinam respiração para vencer criaturas noturnas.",
-      "words": [
-        "espadachins",
-        "respiração",
-        "glicínia",
-        "lâminas"
-      ],
-      "phrases": [
-        "Espadachins de quimono quadriculado treinam respiração para vencer criaturas noturnas.",
-        "Usam lâminas que mudam de cor e evitam flores de glicínia como proteção contra monstros."
-      ],
-      "levels": {
-        "dificil": [
-          "glicínia",
-          "haori"
-        ],
-        "medio": [
-          "espadachins",
-          "respiração"
-        ],
-        "facil": [
-          "lâminas",
-          "noturnas"
-        ]
-      }
-    },
-    {
       "name": "Cyberpunk: Edgerunners",
-      "sub": "modernos",
+      "sub": "animacao_adulta",
       "word": "espinha",
       "phrase": "Um garoto da periferia instala um implante militar na espinha numa metrópole de néon.",
       "words": [
@@ -1503,38 +1425,8 @@
       }
     },
     {
-      "name": "One Punch Man (Anime)",
-      "sub": "shonen",
-      "word": "careca",
-      "phrase": "Derrota monstros colossais com um único soco e só se preocupa com promoções de mercado.",
-      "words": [
-        "careca",
-        "soco",
-        "cupom",
-        "mercado"
-      ],
-      "phrases": [
-        "Derrota monstros colossais com um único soco e só se preocupa com promoções de mercado.",
-        "Um herói careca de capa amarela vive entediado sem ganhar fama na associação oficial."
-      ],
-      "levels": {
-        "dificil": [
-          "cupom",
-          "capa"
-        ],
-        "medio": [
-          "careca",
-          "soco"
-        ],
-        "facil": [
-          "mercado",
-          "associação"
-        ]
-      }
-    },
-    {
       "name": "Dr. Stone",
-      "sub": "shonen",
+      "sub": "animes_seinen_scifi",
       "word": "petrificação",
       "phrase": "Um brilho misterioso causa petrificação global e um gênio reconstrói a civilização.",
       "words": [
@@ -1564,7 +1456,7 @@
     },
     {
       "name": "Tokyo Ghoul",
-      "sub": "shonen",
+      "sub": "animes_seinen_scifi",
       "word": "transplante",
       "phrase": "Um universitário tímido sofre um transplante suspeito e passa a rejeitar comida comum.",
       "words": [
@@ -1594,7 +1486,7 @@
     },
     {
       "name": "Vinland Saga",
-      "sub": "shonen",
+      "sub": "animes_seinen_scifi",
       "word": "nórdicos",
       "phrase": "Um garoto serve no bando que matou seu pai esperando conquistar um duelo justo.",
       "words": [
@@ -1623,68 +1515,8 @@
       }
     },
     {
-      "name": "Corrida Maluca (Wacky Races)",
-      "sub": "classicos",
-      "word": "trapaceiro",
-      "phrase": "Um piloto de cartola arma armadilhas em carrinhos malucos que sempre voltam contra ele.",
-      "words": [
-        "trapaceiro",
-        "armadilhas",
-        "medalha",
-        "carrinhos"
-      ],
-      "phrases": [
-        "Um piloto de cartola arma armadilhas em carrinhos malucos que sempre voltam contra ele.",
-        "Seu cachorro de risada asmática debocha de cada plano furado esperando uma medalha."
-      ],
-      "levels": {
-        "dificil": [
-          "medalha",
-          "cartola"
-        ],
-        "medio": [
-          "trapaceiro",
-          "armadilhas"
-        ],
-        "facil": [
-          "carrinhos",
-          "cachorro"
-        ]
-      }
-    },
-    {
-      "name": "Os Flinstones",
-      "sub": "classicos",
-      "word": "pedreira",
-      "phrase": "Trabalhadores de pedreira usam dinossauros e mamutes no lugar de eletrodomésticos modernos.",
-      "words": [
-        "pedreira",
-        "caverna",
-        "mamute",
-        "dinossauros"
-      ],
-      "phrases": [
-        "Trabalhadores de pedreira usam dinossauros e mamutes no lugar de eletrodomésticos modernos.",
-        "Após o expediente, o marido trancado fora da caverna grita alto pela esposa."
-      ],
-      "levels": {
-        "dificil": [
-          "mamute",
-          "costela"
-        ],
-        "medio": [
-          "pedreira",
-          "caverna"
-        ],
-        "facil": [
-          "dinossauros",
-          "esposa"
-        ]
-      }
-    },
-    {
       "name": "Zé Colmeia",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "parque",
       "phrase": "Um urso falante de chapéu verde bola planos para roubar cestas de piquenique no parque.",
       "words": [
@@ -1714,7 +1546,7 @@
     },
     {
       "name": "Manda-Chuva (Top Cat)",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "beco",
       "phrase": "Um felino malandro de chapéu roxo mora num beco e usa o telefone público da polícia.",
       "words": [
@@ -1743,38 +1575,8 @@
       }
     },
     {
-      "name": "Super Choque (Static Shock)",
-      "sub": "nostalgia",
-      "word": "tampa",
-      "phrase": "Ganhou dons elétricos num incidente com gás mutagênico e plana sobre uma tampa metálica.",
-      "words": [
-        "tampa",
-        "mutagênico",
-        "quadrinhos",
-        "raios"
-      ],
-      "phrases": [
-        "Ganhou dons elétricos num incidente com gás mutagênico e plana sobre uma tampa metálica.",
-        "Protege sua cidade com ajuda do melhor amigo inventor entre aulas e histórias em quadrinhos."
-      ],
-      "levels": {
-        "dificil": [
-          "quadrinhos",
-          "oficina"
-        ],
-        "medio": [
-          "tampa",
-          "mutagênico"
-        ],
-        "facil": [
-          "raios",
-          "inventor"
-        ]
-      }
-    },
-    {
       "name": "Projeto Zeta",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "hologramas",
       "phrase": "Um robô infiltrador desenvolve consciência própria e se recusa a cumprir ordens letais.",
       "words": [
@@ -1804,7 +1606,7 @@
     },
     {
       "name": "DuckTales: Os Caçadores de Aventuras",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "moedas",
       "phrase": "Mergulha numa piscina de moedas dentro de um cofre gigante usando cartola e polainas.",
       "words": [
@@ -1834,7 +1636,7 @@
     },
     {
       "name": "Frieren: Além do Fim da Jornada",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "elfa",
       "phrase": "Uma elfa quase imortal refaz antigos caminhos tentando compreender a brevidade humana.",
       "words": [
@@ -1864,7 +1666,7 @@
     },
     {
       "name": "Oshi no Ko",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "gêmeos",
       "phrase": "Dois irmãos reencarnam como gêmeos de uma estrela pop adorada nos palcos japoneses.",
       "words": [
@@ -1894,7 +1696,7 @@
     },
     {
       "name": "Bocchi the Rock!",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "guitarra",
       "phrase": "Uma estudante com fobia social extrema toca guitarra escondida dentro de uma caixa de papelão.",
       "words": [
@@ -1923,98 +1725,8 @@
       }
     },
     {
-      "name": "Attack on Titan (Shingeki no Kyojin)",
-      "sub": "shonen",
-      "word": "muralhas",
-      "phrase": "Soldados voam entre telhados com ganchos a gás mirando a nuca de gigantes famintos.",
-      "words": [
-        "muralhas",
-        "ganchos",
-        "capa",
-        "nuca"
-      ],
-      "phrases": [
-        "Soldados voam entre telhados com ganchos a gás mirando a nuca de gigantes famintos.",
-        "A população sobrevive isolada atrás de muralhas colossais sob constante risco de invasão."
-      ],
-      "levels": {
-        "dificil": [
-          "capa",
-          "catapulta"
-        ],
-        "medio": [
-          "muralhas",
-          "ganchos"
-        ],
-        "facil": [
-          "nuca",
-          "gigantes"
-        ]
-      }
-    },
-    {
-      "name": "Demon Slayer (Kimetsu no Yaiba)",
-      "sub": "shonen",
-      "word": "respiração",
-      "phrase": "Um jovem de cicatriz na testa leva a irmã amaldiçoada numa caixa de madeira pelas costas.",
-      "words": [
-        "respiração",
-        "espadachins",
-        "caixa",
-        "katana"
-      ],
-      "phrases": [
-        "Um jovem de cicatriz na testa leva a irmã amaldiçoada numa caixa de madeira pelas costas.",
-        "Espadachins treinam técnicas de respiração com katana para enfrentar feras noturnas."
-      ],
-      "levels": {
-        "dificil": [
-          "caixa",
-          "cicatriz"
-        ],
-        "medio": [
-          "respiração",
-          "espadachins"
-        ],
-        "facil": [
-          "katana",
-          "irmã"
-        ]
-      }
-    },
-    {
-      "name": "My Hero Academia (Boku no Hero)",
-      "sub": "shonen",
-      "word": "escola",
-      "phrase": "Um estudante sem dons herda o poder de seu ídolo e ingressa numa escola de aspirantes.",
-      "words": [
-        "escola",
-        "dons",
-        "caderno",
-        "aspirantes"
-      ],
-      "phrases": [
-        "Um estudante sem dons herda o poder de seu ídolo e ingressa numa escola de aspirantes.",
-        "Anota estratégias num caderno enquanto aprende a controlar o poder sem quebrar os ossos."
-      ],
-      "levels": {
-        "dificil": [
-          "caderno",
-          "cabelo"
-        ],
-        "medio": [
-          "escola",
-          "dons"
-        ],
-        "facil": [
-          "aspirantes",
-          "aluno"
-        ]
-      }
-    },
-    {
       "name": "Fullmetal Alchemist: Brotherhood",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "alquimia",
       "phrase": "Dois irmãos quebram um tabu da alquimia tentando reviver a mãe e pagam com o próprio corpo.",
       "words": [
@@ -2044,7 +1756,7 @@
     },
     {
       "name": "Fairy Tail",
-      "sub": "shonen",
+      "sub": "animes_aventura_fantasia",
       "word": "guilda",
       "phrase": "Um mago de cachecol que devora chamas passa mal em qualquer transporte ao viajar pela guilda.",
       "words": [
@@ -2074,7 +1786,7 @@
     },
     {
       "name": "Soul Eater",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "foices",
       "phrase": "Estudantes de uma academia excêntrica treinam com parceiros que viram foices e pistolas.",
       "words": [
@@ -2104,7 +1816,7 @@
     },
     {
       "name": "Fire Force (Enen no Shouboutai)",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "bombeiros",
       "phrase": "Uma brigada de bombeiros especiais combate vítimas de combustão espontânea pelas ruas.",
       "words": [
@@ -2134,7 +1846,7 @@
     },
     {
       "name": "Seven Deadly Sins (Nanatsu no Taizai)",
-      "sub": "shonen",
+      "sub": "animes_aventura_fantasia",
       "word": "taberna",
       "phrase": "Cavaleiros banidos do reino se reúnem numa taberna ambulante carregada por um porco gigante.",
       "words": [
@@ -2164,7 +1876,7 @@
     },
     {
       "name": "One Punch Man",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "careca",
       "phrase": "Um herói careca treina tanto que resolve qualquer crise colossal com um só soco.",
       "words": [
@@ -2194,7 +1906,7 @@
     },
     {
       "name": "Blue Exorcist (Ao no Exorcist)",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "gêmeos",
       "phrase": "Um adolescente criado num mosteiro descobre uma herança sombria ligada às suas chamas.",
       "words": [
@@ -2224,7 +1936,7 @@
     },
     {
       "name": "The Promised Neverland",
-      "sub": "shonen",
+      "sub": "animes_seinen_scifi",
       "word": "orfanato",
       "phrase": "Crianças brilhantes descobrem que seu orfanato acolhedor esconde uma fazenda sinistra.",
       "words": [
@@ -2254,7 +1966,7 @@
     },
     {
       "name": "Haikyuu!!",
-      "sub": "shonen",
+      "sub": "animes_esporte_cotidiano",
       "word": "vôlei",
       "phrase": "Um garoto baixinho compensa a estatura com impulsão incrível no time de vôlei dos corvos.",
       "words": [
@@ -2283,38 +1995,8 @@
       }
     },
     {
-      "name": "Cavaleiros do Zodíaco (Saint Seiya)",
-      "sub": "classicos",
-      "word": "armaduras",
-      "phrase": "Guerreiros jovens vestem armaduras de bronze inspiradas em constelações para proteger uma deusa.",
-      "words": [
-        "armaduras",
-        "cosmo",
-        "corrente",
-        "constelações"
-      ],
-      "phrases": [
-        "Guerreiros jovens vestem armaduras de bronze inspiradas em constelações para proteger uma deusa.",
-        "Escalam degraus de templos antigos elevando o cosmo para superar guardiões de ouro."
-      ],
-      "levels": {
-        "dificil": [
-          "corrente",
-          "templos"
-        ],
-        "medio": [
-          "armaduras",
-          "cosmo"
-        ],
-        "facil": [
-          "constelações",
-          "bronze"
-        ]
-      }
-    },
-    {
       "name": "Sailor Moon",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "uniforme",
       "phrase": "Uma estudante desastrada descobre ser a reencarnação de uma princesa com broche encantado.",
       "words": [
@@ -2343,38 +2025,8 @@
       }
     },
     {
-      "name": "Pokémon (Série Original)",
-      "sub": "classicos",
-      "word": "roedor",
-      "phrase": "Um garoto sai em viagem com um roedor elétrico amarelo que se recusa a ficar na pokébola.",
-      "words": [
-        "roedor",
-        "cápsula",
-        "mochila",
-        "treinador"
-      ],
-      "phrases": [
-        "Um garoto sai em viagem com um roedor elétrico amarelo que se recusa a ficar na pokébola.",
-        "Vilões atrapalhados sempre decolam pelos ares após fracassarem em seu balão de felino."
-      ],
-      "levels": {
-        "dificil": [
-          "mochila",
-          "balão"
-        ],
-        "medio": [
-          "roedor",
-          "cápsula"
-        ],
-        "facil": [
-          "treinador",
-          "ginásios"
-        ]
-      }
-    },
-    {
       "name": "Digimon Adventure",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "acampamento",
       "phrase": "Crianças num acampamento de férias são sugadas para um plano digital cheio de criaturas.",
       "words": [
@@ -2404,7 +2056,7 @@
     },
     {
       "name": "Dragon Ball Clássico",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "cauda",
       "phrase": "Um menino selvagem com cauda de macaco e bastão mágico viaja atrás de esferas brilhantes.",
       "words": [
@@ -2434,7 +2086,7 @@
     },
     {
       "name": "Yu-Gi-Oh!",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "faraó",
       "phrase": "Um estudante monta um pingente egípcio antigo e divide o corpo com o espírito de um faraó.",
       "words": [
@@ -2464,7 +2116,7 @@
     },
     {
       "name": "Sakura Card Captors",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "báculo",
       "phrase": "Uma menina liberta sem querer cartas mágicas de um livro antigo e sai de patins para selá-las.",
       "words": [
@@ -2494,7 +2146,7 @@
     },
     {
       "name": "Ranma ½",
-      "sub": "classicos",
+      "sub": "animes_esporte_cotidiano",
       "word": "fonte",
       "phrase": "Um lutador de trança cai numa fonte amaldiçoada e muda de corpo sempre que leva água fria.",
       "words": [
@@ -2524,7 +2176,7 @@
     },
     {
       "name": "Astro Boy",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "propulsores",
       "phrase": "Um menino robô construído por um cientista enlutado defende a convivência entre humanos e máquinas.",
       "words": [
@@ -2554,7 +2206,7 @@
     },
     {
       "name": "Speed Racer",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "volante",
       "phrase": "Um piloto prodígio acelera em pistas mortais usando botões secretos no volante do carro branco.",
       "words": [
@@ -2584,7 +2236,7 @@
     },
     {
       "name": "Gundam (Mobile Suit)",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "cockpit",
       "phrase": "Um jovem entra no cockpit de um robô gigante branco para defender sua colônia espacial.",
       "words": [
@@ -2614,7 +2266,7 @@
     },
     {
       "name": "Neon Genesis Evangelion",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "bateria",
       "phrase": "Adolescentes abalados pilotam gigantes biomecânicos em sincronia mental contra invasores.",
       "words": [
@@ -2644,7 +2296,7 @@
     },
     {
       "name": "Cowboy Bebop",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "nave",
       "phrase": "Caçadores de recompensas quebrados vagam pelo sistema solar numa nave velha ouvindo jazz.",
       "words": [
@@ -2674,7 +2326,7 @@
     },
     {
       "name": "Trigun",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "deserto",
       "phrase": "Um pistoleiro pacifista de sobretudo vermelho carrega uma recompensa absurda pela cabeça.",
       "words": [
@@ -2704,7 +2356,7 @@
     },
     {
       "name": "Rurouni Kenshin (Samurai X)",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "cicatriz",
       "phrase": "Um ex-retalhador errante empunha uma lâmina de fio invertido para nunca mais tirar vidas.",
       "words": [
@@ -2734,7 +2386,7 @@
     },
     {
       "name": "Captain Tsubasa (Super Campeões)",
-      "sub": "classicos",
+      "sub": "animes_esporte_cotidiano",
       "word": "gramado",
       "phrase": "Um prodígio do futebol corre por um gramado interminável disparando um chute que deforma a bola.",
       "words": [
@@ -2764,7 +2416,7 @@
     },
     {
       "name": "Slam Dunk",
-      "sub": "classicos",
+      "sub": "animes_esporte_cotidiano",
       "word": "basquete",
       "phrase": "Um brigão de cabelo ruivo entra no time de basquete escolar para impressionar uma colega.",
       "words": [
@@ -2794,7 +2446,7 @@
     },
     {
       "name": "Berserk (1997)",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "mercenários",
       "phrase": "Um espadachim solitário carrega um espadão colossal de ferro enfrentando horrores noturnos.",
       "words": [
@@ -2824,7 +2476,7 @@
     },
     {
       "name": "Ghost in the Shell (1995)",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "ciborgue",
       "phrase": "Uma agente ciborgue persegue um hacker misterioso capaz de invadir memórias pela rede.",
       "words": [
@@ -2854,7 +2506,7 @@
     },
     {
       "name": "Akira (1988)",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "motoqueiros",
       "phrase": "Um membro de gangue de motoqueiros desperta dons psíquicos fora de controle após um acidente.",
       "words": [
@@ -2884,7 +2536,7 @@
     },
     {
       "name": "Medabots",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "chapas",
       "phrase": "Garotos disputam torneios em arenas usando pequenos robôs ativados por chapas inteligentes.",
       "words": [
@@ -2914,7 +2566,7 @@
     },
     {
       "name": "Zatch Bell!",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "feitiços",
       "phrase": "Pequenos visitantes místicos chegam com livros de feitiços que só parceiros humanos podem ler.",
       "words": [
@@ -2944,7 +2596,7 @@
     },
     {
       "name": "Shaman King",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "espíritos",
       "phrase": "Um jovem calmo de fones de ouvido funde o espírito de um guerreiro antigo à sua espada.",
       "words": [
@@ -2974,7 +2626,7 @@
     },
     {
       "name": "Beyblade",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "piões",
       "phrase": "Competidores puxam o lançador com força para arremessar piões turbinados em arenas côncavas.",
       "words": [
@@ -3004,7 +2656,7 @@
     },
     {
       "name": "Monster Rancher",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "console",
       "phrase": "Um garoto puxado para dentro de um disco encontra criaturas nascidas de mídias antigas.",
       "words": [
@@ -3034,7 +2686,7 @@
     },
     {
       "name": "Tenchi Muyo!",
-      "sub": "classicos",
+      "sub": "animes_esporte_cotidiano",
       "word": "templo",
       "phrase": "Um jovem criado num templo rural liberta sem querer uma pirata espacial presa há séculos.",
       "words": [
@@ -3064,7 +2716,7 @@
     },
     {
       "name": "GTO (Great Teacher Onizuka)",
-      "sub": "classicos",
+      "sub": "animes_esporte_cotidiano",
       "word": "professor",
       "phrase": "Um ex-líder de gangue motoqueira vira professor e assume a turma mais rebelde da escola.",
       "words": [
@@ -3094,7 +2746,7 @@
     },
     {
       "name": "Hajime no Ippo",
-      "sub": "classicos",
+      "sub": "animes_esporte_cotidiano",
       "word": "boxe",
       "phrase": "Um garoto tímido que ajuda no porto aprende a socar folhas no ar e descobre o boxe.",
       "words": [
@@ -3124,7 +2776,7 @@
     },
     {
       "name": "Ben 10",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "relógio",
       "phrase": "Durante férias na estrada com o avô e a prima, um menino acha um relógio caído do céu.",
       "words": [
@@ -3154,7 +2806,7 @@
     },
     {
       "name": "As Três Espiãs Demais",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "passagens",
       "phrase": "Um trio de amigas entra por passagens secretas para receber missões de um chefe calvo.",
       "words": [
@@ -3184,7 +2836,7 @@
     },
     {
       "name": "Os Padrinhos Mágicos",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "varinha",
       "phrase": "Dois seres flutuantes disfarçados de peixes no aquário realizam desejos malucos de um menino.",
       "words": [
@@ -3214,7 +2866,7 @@
     },
     {
       "name": "Johnny Bravo",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "topete",
       "phrase": "Um sujeito musculoso de topete e óculos escuros se acha irresistível em frente ao espelho.",
       "words": [
@@ -3244,7 +2896,7 @@
     },
     {
       "name": "KND: A Turma do Bairro",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "árvore",
       "phrase": "Uma rede secreta de crianças opera em casas na árvore contra a tirania dos adultos.",
       "words": [
@@ -3274,7 +2926,7 @@
     },
     {
       "name": "Jovens Titãs (Clássico)",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "ciborgue",
       "phrase": "Cinco heróis adolescentes moram numa torre em formato de letra dividindo pizza entre batalhas.",
       "words": [
@@ -3304,7 +2956,7 @@
     },
     {
       "name": "Danny Phantom",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "ectoplasma",
       "phrase": "Filho de caçadores de espíritos sofre um acidente no laboratório e passa a atravessar paredes.",
       "words": [
@@ -3334,7 +2986,7 @@
     },
     {
       "name": "Mansão Foster para Amigos Imaginários",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "casarão",
       "phrase": "Um casarão colorido abriga companheiros inventados que cresceram demais junto às crianças.",
       "words": [
@@ -3364,7 +3016,7 @@
     },
     {
       "name": "Kim Possible",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "torcida",
       "phrase": "Uma líder de torcida encara vilões globais com acrobacias entre as tarefas do colégio.",
       "words": [
@@ -3394,7 +3046,7 @@
     },
     {
       "name": "Phineas e Ferb",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "quintal",
       "phrase": "Dois meio-irmãos constroem invenções colossais no quintal durante cada dia das férias.",
       "words": [
@@ -3423,68 +3075,8 @@
       }
     },
     {
-      "name": "Hora de Aventura (Adventure Time)",
-      "sub": "nostalgia",
-      "word": "coroa",
-      "phrase": "Um garoto e seu cão elástico exploram terras doces e ruínas antigas saindo da casa na árvore.",
-      "words": [
-        "coroa",
-        "elástico",
-        "flauta",
-        "princesas"
-      ],
-      "phrases": [
-        "Um garoto e seu cão elástico exploram terras doces e ruínas antigas saindo da casa na árvore.",
-        "Enfrentam um monarca barbudo de coroa gelada que insiste em sequestrar princesas."
-      ],
-      "levels": {
-        "dificil": [
-          "flauta",
-          "árvore"
-        ],
-        "medio": [
-          "coroa",
-          "elástico"
-        ],
-        "facil": [
-          "princesas",
-          "monarca"
-        ]
-      }
-    },
-    {
-      "name": "Apenas um Show (Regular Show)",
-      "sub": "nostalgia",
-      "word": "zeladores",
-      "phrase": "Dois zeladores preguiçosos transformam cortar a grama do parque num desastre interdimensional.",
-      "words": [
-        "zeladores",
-        "parque",
-        "teclado",
-        "demissão"
-      ],
-      "phrases": [
-        "Dois zeladores preguiçosos transformam cortar a grama do parque num desastre interdimensional.",
-        "Vivem sob ameaça de demissão do chefe com cabeça de máquina de chiclete e muita música retrô."
-      ],
-      "levels": {
-        "dificil": [
-          "teclado",
-          "fita"
-        ],
-        "medio": [
-          "zeladores",
-          "parque"
-        ],
-        "facil": [
-          "demissão",
-          "chiclete"
-        ]
-      }
-    },
-    {
       "name": "Tartarugas Ninja (2003)",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "cascos",
       "phrase": "Quatro répteis de cascos duros treinados por um roedor sábio patrulham telhados à noite.",
       "words": [
@@ -3514,7 +3106,7 @@
     },
     {
       "name": "Liga da Justiça Sem Limites",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "órbita",
       "phrase": "Uma aliança gigantesca de heróis opera de um satélite em órbita monitorando crises no planeta.",
       "words": [
@@ -3544,7 +3136,7 @@
     },
     {
       "name": "Samurai Jack",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "túnica",
       "phrase": "Um guerreiro de túnica branca é lançado num futuro hostil por um tirano metamorfo.",
       "words": [
@@ -3574,7 +3166,7 @@
     },
     {
       "name": "W.I.T.C.H.",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "muralha",
       "phrase": "Cinco garotas ganham asas luminosas ao girar um pingente para defender a muralha entre dimensões.",
       "words": [
@@ -3604,7 +3196,7 @@
     },
     {
       "name": "Gárgulas",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "estátuas",
       "phrase": "Guerreiros alados que dormem como estátuas de pedra despertam ao cair da noite no alto da cidade.",
       "words": [
@@ -3633,38 +3225,8 @@
       }
     },
     {
-      "name": "Frieren: E a Jornada Para o Além",
-      "sub": "modernos",
-      "word": "elfa",
-      "phrase": "Uma elfa de longa vida percorre aldeias relembrando velhos companheiros que já partiram.",
-      "words": [
-        "elfa",
-        "aldeias",
-        "cajado",
-        "feitiços"
-      ],
-      "phrases": [
-        "Uma elfa de longa vida percorre aldeias relembrando velhos companheiros que já partiram.",
-        "Mesmo poderosa com seu cajado, sempre cai em armadilhas de baú buscando feitiços simples."
-      ],
-      "levels": {
-        "dificil": [
-          "cajado",
-          "flores"
-        ],
-        "medio": [
-          "elfa",
-          "aldeias"
-        ],
-        "facil": [
-          "feitiços",
-          "baú"
-        ]
-      }
-    },
-    {
       "name": "Solo Leveling",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "masmorra",
       "phrase": "Um caçador subestimado sobrevive a uma masmorra dupla e passa a subir de nível sozinho.",
       "words": [
@@ -3694,7 +3256,7 @@
     },
     {
       "name": "Blue Lock",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "atacantes",
       "phrase": "Jovens atacantes ficam confinados numa instalação fechada disputando uma vaga na seleção.",
       "words": [
@@ -3724,7 +3286,7 @@
     },
     {
       "name": "Dungeon Meshi (Delicious in Dungeon)",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "labirinto",
       "phrase": "Aventureiros sem moedas decidem cozinhar os próprios monstros que abatem no labirinto.",
       "words": [
@@ -3754,7 +3316,7 @@
     },
     {
       "name": "The Apothecary Diaries (Kusuriya no Hitorigoto)",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "palácio",
       "phrase": "Uma jovem boticária fascinada por ervas é levada ao palácio imperial e desvenda intrigas.",
       "words": [
@@ -3784,7 +3346,7 @@
     },
     {
       "name": "Kaiju No. 8",
-      "sub": "modernos",
+      "sub": "shonen_lutas",
       "word": "carcaças",
       "phrase": "Um faxineiro que limpa carcaças de monstros gigantes engole um parasita e ganha forma colossal.",
       "words": [
@@ -3814,7 +3376,7 @@
     },
     {
       "name": "Tokyo Revengers",
-      "sub": "modernos",
+      "sub": "shonen_lutas",
       "word": "gangues",
       "phrase": "Um jovem salta no passado ao apertar a mão de um aliado para impedir uma tragédia futura.",
       "words": [
@@ -3844,7 +3406,7 @@
     },
     {
       "name": "Mashle: Magic and Muscles",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "bruxos",
       "phrase": "Um garoto sem nenhum talento arcano entra numa academia de bruxos resolvendo tudo nos músculos.",
       "words": [
@@ -3874,7 +3436,7 @@
     },
     {
       "name": "Kaguya-sama: Love is War",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "bolo",
       "phrase": "Dois alunos brilhantes do conselho estudantil bolam planos absurdos para arrancar uma confissão.",
       "words": [
@@ -3904,7 +3466,7 @@
     },
     {
       "name": "Ranking of Kings (Ousama Ranking)",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "príncipe",
       "phrase": "Um pequeno príncipe surdo e subestimado treina esgrima baseada em esquiva e agilidade.",
       "words": [
@@ -3934,7 +3496,7 @@
     },
     {
       "name": "Made in Abyss",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "cratera",
       "phrase": "Uma órfã de óculos desce uma cratera abissal atrás de relíquias ao lado de um menino androide.",
       "words": [
@@ -3964,7 +3526,7 @@
     },
     {
       "name": "Re:Zero - Começando uma Nova Vida em Outro Mundo",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "retorno",
       "phrase": "Um jovem transportado para um reino medieval volta no relógio sempre que tomba em combate.",
       "words": [
@@ -3994,7 +3556,7 @@
     },
     {
       "name": "That Time I Got Reincarnated as a Slime",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "gosma",
       "phrase": "Um trabalhador comum renasce numa caverna como uma gosma azul capaz de absorver habilidades.",
       "words": [
@@ -4024,7 +3586,7 @@
     },
     {
       "name": "Mushoku Tensei: Jobless Reincarnation",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "reencarnação",
       "phrase": "Um homem recluso renasce como bebê num reino feudal e estuda feitiços desde o berço.",
       "words": [
@@ -4054,7 +3616,7 @@
     },
     {
       "name": "Komi Can't Communicate",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "lousa",
       "phrase": "Uma estudante admirada por todos sofre de ansiedade extrema e trava ao tentar falar em público.",
       "words": [
@@ -4084,7 +3646,7 @@
     },
     {
       "name": "Hell's Paradise (Jigokuraku)",
-      "sub": "modernos",
+      "sub": "shonen_lutas",
       "word": "ilha",
       "phrase": "Condenados e carrascos partem de barco para uma ilha bela e mortal em busca de um elixir.",
       "words": [
@@ -4114,7 +3676,7 @@
     },
     {
       "name": "Pluto",
-      "sub": "modernos",
+      "sub": "animes_seinen_scifi",
       "word": "detetive",
       "phrase": "Um detetive mecânico investiga o assassinato em série de robôs ilustres defensores da paz.",
       "words": [
@@ -4144,7 +3706,7 @@
     },
     {
       "name": "Dandadan",
-      "sub": "modernos",
+      "sub": "shonen_lutas",
       "word": "alienígenas",
       "phrase": "Uma colegial que crê em fantasmas e um colega fascinado por alienígenas provam ambos num dia.",
       "words": [
@@ -4174,7 +3736,7 @@
     },
     {
       "name": "Overlord",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "esqueleto",
       "phrase": "Um jogador fica preso no corpo de seu avatar esquelético quando o servidor online é desligado.",
       "words": [
@@ -4204,7 +3766,7 @@
     },
     {
       "name": "Sword Art Online",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "virtual",
       "phrase": "Milhares de jogadores ficam presos num capacete virtual onde perder na tela custa a vida real.",
       "words": [
@@ -4234,7 +3796,7 @@
     },
     {
       "name": "Odd Taxi",
-      "sub": "modernos",
+      "sub": "animes_seinen_scifi",
       "word": "corrida",
       "phrase": "Um taxista morsa de olhar cansado se envolve no sumiço de uma garota enquanto dirige à noite.",
       "words": [
@@ -4264,7 +3826,7 @@
     },
     {
       "name": "Dorohedoro",
-      "sub": "modernos",
+      "sub": "animes_seinen_scifi",
       "word": "réptil",
       "phrase": "Um sujeito com cabeça de réptil e sem memórias caça feiticeiros numa cidade coberta de fumaça.",
       "words": [
@@ -4293,38 +3855,8 @@
       }
     },
     {
-      "name": "Vinland Saga (Segunda Temporada)",
-      "sub": "modernos",
-      "word": "fazenda",
-      "phrase": "Um ex-guerreiro arrasado trabalha como escravo derrubando árvores numa fazenda nórdica.",
-      "words": [
-        "fazenda",
-        "escravo",
-        "machado",
-        "perdão"
-      ],
-      "phrases": [
-        "Um ex-guerreiro arrasado trabalha como escravo derrubando árvores numa fazenda nórdica.",
-        "Em meio a colheitas de trigo e velhas feridas, busca o perdão e jura não erguer lâminas."
-      ],
-      "levels": {
-        "dificil": [
-          "machado",
-          "trigo"
-        ],
-        "medio": [
-          "fazenda",
-          "escravo"
-        ],
-        "facil": [
-          "perdão",
-          "árvores"
-        ]
-      }
-    },
-    {
       "name": "Steins;Gate",
-      "sub": "shonen",
+      "sub": "animes_seinen_scifi",
       "word": "mensagens",
       "phrase": "Um estudante de jaleco adapta um microondas capaz de enviar mensagens de texto para o passado.",
       "words": [
@@ -4354,7 +3886,7 @@
     },
     {
       "name": "Fate/Zero",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "magos",
       "phrase": "Magos rivais invocam figuras lendárias como servos armados para disputar um cálice místico.",
       "words": [
@@ -4384,7 +3916,7 @@
     },
     {
       "name": "Code Geass: Lelouch of the Rebellion",
-      "sub": "shonen",
+      "sub": "animes_seinen_scifi",
       "word": "olho",
       "phrase": "Um príncipe exilado ganha o poder no olho de dar uma ordem absoluta a quem o encara.",
       "words": [
@@ -4414,7 +3946,7 @@
     },
     {
       "name": "Noragami",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "moeda",
       "phrase": "Uma divindade sem templo aceita qualquer bico por uma pequena moeda sonhando com seu santuário.",
       "words": [
@@ -4443,38 +3975,8 @@
       }
     },
     {
-      "name": "Mob Psycho 100 II",
-      "sub": "shonen",
-      "word": "psíquico",
-      "phrase": "Um garoto psíquico prefere fazer amigos na escola e se exercitar em vez de exibir poderes.",
-      "words": [
-        "psíquico",
-        "mestre",
-        "brócolis",
-        "escola"
-      ],
-      "phrases": [
-        "Um garoto psíquico prefere fazer amigos na escola e se exercitar em vez de exibir poderes.",
-        "Sua confiança no mestre charlatão é testada enquanto enfrenta espíritos e rivais perigosos."
-      ],
-      "levels": {
-        "dificil": [
-          "brócolis",
-          "terno"
-        ],
-        "medio": [
-          "psíquico",
-          "mestre"
-        ],
-        "facil": [
-          "escola",
-          "exorcismo"
-        ]
-      }
-    },
-    {
       "name": "Assassination Classroom",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "turma",
       "phrase": "Uma turma desacreditada ganha um prazo letivo para deter um professor amarelo de tentáculos.",
       "words": [
@@ -4504,7 +4006,7 @@
     },
     {
       "name": "Toradora!",
-      "sub": "classicos",
+      "sub": "animes_esporte_cotidiano",
       "word": "colégio",
       "phrase": "Uma garota baixinha de temperamento feroz faz aliança com um colega de cara de delinquente.",
       "words": [
@@ -4534,7 +4036,7 @@
     },
     {
       "name": "Erased (Boku dake ga Inai Machi)",
-      "sub": "shonen",
+      "sub": "animes_seinen_scifi",
       "word": "neve",
       "phrase": "Um entregador de pizza volta anos no passado e acorda novamente na sala de aula da infância.",
       "words": [
@@ -4564,7 +4066,7 @@
     },
     {
       "name": "Parasyte (Kiseki)",
-      "sub": "shonen",
+      "sub": "animes_seinen_scifi",
       "word": "hospedeiro",
       "phrase": "Um invasor alienígena falha em tomar o cérebro de um jovem e fica preso em sua mão direita.",
       "words": [
@@ -4594,7 +4096,7 @@
     },
     {
       "name": "Great Pretender",
-      "sub": "modernos",
+      "sub": "animes_seinen_scifi",
       "word": "vigarista",
       "phrase": "Um vigarista confiante cai numa armadilha e entra para uma quadrilha internacional de golpes.",
       "words": [
@@ -4624,7 +4126,7 @@
     },
     {
       "name": "Castlevania (Animação)",
-      "sub": "modernos",
+      "sub": "animacao_adulta",
       "word": "chicote",
       "phrase": "Um caçador desiludido de antiga linhagem se une a uma maga e a um nobre noturno.",
       "words": [
@@ -4654,7 +4156,7 @@
     },
     {
       "name": "Hellsing Ultimate",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "pistolas",
       "phrase": "Um vampiro antigo de chapéu vermelho serve a uma ordem secreta caçando monstros rivais.",
       "words": [
@@ -4684,7 +4186,7 @@
     },
     {
       "name": "Kill la Kill",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "tesoura",
       "phrase": "Uma estudante chega a uma academia autoritária carregando metade de uma tesoura gigante.",
       "words": [
@@ -4714,7 +4216,7 @@
     },
     {
       "name": "Gurren Lagann",
-      "sub": "shonen",
+      "sub": "animes_seinen_scifi",
       "word": "subterrânea",
       "phrase": "Dois jovens escapam de uma vila subterrânea pilotando um mecha movido por uma broca gigante.",
       "words": [
@@ -4744,7 +4246,7 @@
     },
     {
       "name": "Psycho-Pass",
-      "sub": "shonen",
+      "sub": "animes_seinen_scifi",
       "word": "scanners",
       "phrase": "Uma polícia futurista usa armas inteligentes que julgam a mente dos cidadãos na hora.",
       "words": [
@@ -4774,7 +4276,7 @@
     },
     {
       "name": "Monster",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "hospital",
       "phrase": "Um cirurgião salva um garoto no hospital em vez do prefeito e vê sua carreira ruir.",
       "words": [
@@ -4803,38 +4305,8 @@
       }
     },
     {
-      "name": "Vinland Saga (Temporada 1)",
-      "sub": "classicos",
-      "word": "adagas",
-      "phrase": "Um menino dorme ao relento segurando duas adagas enquanto acompanha invasores nórdicos.",
-      "words": [
-        "adagas",
-        "nórdicos",
-        "navio",
-        "duelo"
-      ],
-      "phrases": [
-        "Um menino dorme ao relento segurando duas adagas enquanto acompanha invasores nórdicos.",
-        "Cumpre missões arriscadas em campos de neve apenas para ganhar o direito a um duelo justo."
-      ],
-      "levels": {
-        "dificil": [
-          "navio",
-          "neve"
-        ],
-        "medio": [
-          "adagas",
-          "nórdicos"
-        ],
-        "facil": [
-          "duelo",
-          "vingança"
-        ]
-      }
-    },
-    {
       "name": "Samurai Champloo",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "hiphop",
       "phrase": "Dois espadachins rivais escoltam uma garçonete pela estrada atrás de um guerreiro com cheiro de girassol.",
       "words": [
@@ -4864,7 +4336,7 @@
     },
     {
       "name": "Black Lagoon",
-      "sub": "shonen",
+      "sub": "animes_seinen_scifi",
       "word": "lanchas",
       "phrase": "Um executivo sequestrado abandona o terno para trabalhar com mercenários num porto caótico.",
       "words": [
@@ -4894,7 +4366,7 @@
     },
     {
       "name": "Baki the Grappler",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "subsolo",
       "phrase": "Lutadores de músculos extremos disputam torneios clandestinos sem luvas num subsolo secreto.",
       "words": [
@@ -4924,7 +4396,7 @@
     },
     {
       "name": "Record of Ragnarok (Shuumatsu no Valkyrie)",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "valquírias",
       "phrase": "Figuras históricas humanas enfrentam divindades numa arena celestial pela sobrevivência coletiva.",
       "words": [
@@ -4954,7 +4426,7 @@
     },
     {
       "name": "Os Jovens Titãs em Ação!",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "torre",
       "phrase": "Cinco heróis adolescentes moram numa torre fazendo paródia absurda em vez de combater o crime.",
       "words": [
@@ -4984,7 +4456,7 @@
     },
     {
       "name": "Star Wars: The Clone Wars (Animação)",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "soldados",
       "phrase": "Soldados clonados criam laços profundos sob o comando de generais com sabre luminoso.",
       "words": [
@@ -5013,38 +4485,8 @@
       }
     },
     {
-      "name": "O Incrível Mundo de Gumball (Mais Aventuras)",
-      "sub": "modernos",
-      "word": "subúrbio",
-      "phrase": "Outras trapalhadas num subúrbio maluco com uma coelha genial e um pai alérgico a emprego.",
-      "words": [
-        "subúrbio",
-        "coelha",
-        "jogos",
-        "paródias"
-      ],
-      "phrases": [
-        "Outras trapalhadas num subúrbio maluco com uma coelha genial e um pai alérgico a emprego.",
-        "Mistura técnicas visuais e paródias de jogos e filmes nas confusões de cada dia na escola."
-      ],
-      "levels": {
-        "dificil": [
-          "jogos",
-          "sofá"
-        ],
-        "medio": [
-          "subúrbio",
-          "coelha"
-        ],
-        "facil": [
-          "paródias",
-          "escola"
-        ]
-      }
-    },
-    {
       "name": "Invencível (Animação)",
-      "sub": "modernos",
+      "sub": "animacao_adulta",
       "word": "extraterrestre",
       "phrase": "Um adolescente herda dons do pai célebre e descobre um plano sombrio de sua raça extraterrestre.",
       "words": [
@@ -5074,7 +4516,7 @@
     },
     {
       "name": "Castlevania: Nocturne",
-      "sub": "modernos",
+      "sub": "animacao_adulta",
       "word": "chicote",
       "phrase": "Descendentes de caçadores enfrentam uma aristocracia de vampiros em meio a uma revolução europeia.",
       "words": [
@@ -5103,98 +4545,8 @@
       }
     },
     {
-      "name": "Haikyuu!! (Vôlei)",
-      "sub": "shonen",
-      "word": "levantador",
-      "phrase": "Um baixinho veloz e um levantador exigente inventam ataques rápidos de quadra quase impossíveis.",
-      "words": [
-        "levantador",
-        "ataques",
-        "rede",
-        "saque"
-      ],
-      "phrases": [
-        "Um baixinho veloz e um levantador exigente inventam ataques rápidos de quadra quase impossíveis.",
-        "Treinam saques e bloqueio na rede escolar sonhando em disputar o torneio nacional."
-      ],
-      "levels": {
-        "dificil": [
-          "rede",
-          "quadra"
-        ],
-        "medio": [
-          "levantador",
-          "ataques"
-        ],
-        "facil": [
-          "saque",
-          "bloqueio"
-        ]
-      }
-    },
-    {
-      "name": "Dungeon Meshi (Delícias da Masmorra)",
-      "sub": "modernos",
-      "word": "labirinto",
-      "phrase": "Um grupo faminto acende fogueira no labirinto para preparar receitas com monstros derrotados.",
-      "words": [
-        "labirinto",
-        "culinária",
-        "fogueira",
-        "monstros"
-      ],
-      "phrases": [
-        "Um grupo faminto acende fogueira no labirinto para preparar receitas com monstros derrotados.",
-        "Um anão cozinheiro ensina cortes e temperos de caldeirão usando ingredientes fantásticos."
-      ],
-      "levels": {
-        "dificil": [
-          "fogueira",
-          "caldeirão"
-        ],
-        "medio": [
-          "labirinto",
-          "culinária"
-        ],
-        "facil": [
-          "monstros",
-          "receitas"
-        ]
-      }
-    },
-    {
-      "name": "Solo Leveling (Anime)",
-      "sub": "shonen",
-      "word": "videogame",
-      "phrase": "Um caçador quase derrotado por estátuas gigantes passa a enxergar telas de videogame no ar.",
-      "words": [
-        "videogame",
-        "caçador",
-        "estátua",
-        "telas"
-      ],
-      "phrases": [
-        "Um caçador quase derrotado por estátuas gigantes passa a enxergar telas de videogame no ar.",
-        "Cumpre missões diárias secretas para subir de nível e comandar soldados sombrios."
-      ],
-      "levels": {
-        "dificil": [
-          "estátua",
-          "portal"
-        ],
-        "medio": [
-          "videogame",
-          "caçador"
-        ],
-        "facil": [
-          "telas",
-          "pontos"
-        ]
-      }
-    },
-    {
       "name": "My Hero Academia",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "aspirantes",
       "phrase": "Uma escola rigorosa treina aspirantes com dons únicos para atuar em resgates e combates.",
       "words": [
@@ -5223,38 +4575,8 @@
       }
     },
     {
-      "name": "Hunter x Hunter 2011",
-      "sub": "shonen",
-      "word": "exame",
-      "phrase": "O que começa num exame de aventura evolui para arcos sombrios contra criaturas insetoides.",
-      "words": [
-        "exame",
-        "restrições",
-        "carta",
-        "habilidades"
-      ],
-      "phrases": [
-        "O que começa num exame de aventura evolui para arcos sombrios contra criaturas insetoides.",
-        "Um sistema de habilidades premia tática e restrições rígidas muito mais que força bruta."
-      ],
-      "levels": {
-        "dificil": [
-          "carta",
-          "mochila"
-        ],
-        "medio": [
-          "exame",
-          "restrições"
-        ],
-        "facil": [
-          "habilidades",
-          "formigas"
-        ]
-      }
-    },
-    {
       "name": "Bleach Thousand Year Blood War",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "invasão",
       "phrase": "Antigos arqueiros espirituais de manto branco lançam uma invasão devastadora contra ceifadores.",
       "words": [
@@ -5284,7 +4606,7 @@
     },
     {
       "name": "One Piece Arco de Wano",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "ilha",
       "phrase": "Num país fechado de estética feudal, uma aliança de piratas desafia um ditador tirânico.",
       "words": [
@@ -5314,7 +4636,7 @@
     },
     {
       "name": "Dragon Ball Super",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "universos",
       "phrase": "Guerreiros de cabelo brilhante disputam um torneio entre universos diante de divindades excêntricas.",
       "words": [
@@ -5343,38 +4665,8 @@
       }
     },
     {
-      "name": "Mashle Magia e Músculos",
-      "sub": "shonen",
-      "word": "profiteroles",
-      "phrase": "Um estudante obcecado por profiteroles de creme encara duelos de bruxos usando só braços fortes.",
-      "words": [
-        "profiteroles",
-        "bruxos",
-        "capa",
-        "forçudo"
-      ],
-      "phrases": [
-        "Um estudante obcecado por profiteroles de creme encara duelos de bruxos usando só braços fortes.",
-        "Comédia pastelão em que quebrar paredes e correr no ar substituem qualquer feitiço."
-      ],
-      "levels": {
-        "dificil": [
-          "capa",
-          "varinha"
-        ],
-        "medio": [
-          "profiteroles",
-          "bruxos"
-        ],
-        "facil": [
-          "forçudo",
-          "comédia"
-        ]
-      }
-    },
-    {
       "name": "Wind Breaker",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "heterocromia",
       "phrase": "Um jovem de heterocromia chega a uma escola famosa por brigas querendo alcançar o topo.",
       "words": [
@@ -5404,7 +4696,7 @@
     },
     {
       "name": "Tower of God",
-      "sub": "shonen",
+      "sub": "animes_aventura_fantasia",
       "word": "andares",
       "phrase": "Um garoto que vivia no escuro entra numa torre imensa de andares atrás de sua amiga.",
       "words": [
@@ -5434,7 +4726,7 @@
     },
     {
       "name": "God of High School",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "taekwondo",
       "phrase": "Colegiais disputam um torneio de taekwondo e outras artes marciais valendo qualquer desejo.",
       "words": [
@@ -5464,7 +4756,7 @@
     },
     {
       "name": "Baki Hanma",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "inseto",
       "phrase": "Lutadores extremos sobrevivem a venenos e treinam no quarto contra um inseto imaginário.",
       "words": [
@@ -5494,7 +4786,7 @@
     },
     {
       "name": "Kengan Ashura",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "rinhas",
       "phrase": "Grandes corporações decidem disputas de negócios em rinhas secretas com lutadores contratados.",
       "words": [
@@ -5524,7 +4816,7 @@
     },
     {
       "name": "World Trigger",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "portais",
       "phrase": "Invasores cruzam portais dimensionais sobre a cidade e são contidos por uma agência de defesa.",
       "words": [
@@ -5554,7 +4846,7 @@
     },
     {
       "name": "Katekyo Hitman Reborn",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "bebê",
       "phrase": "Um bebê de terno e chapéu chega para treinar um colegial medroso como futuro chefe da máfia.",
       "words": [
@@ -5584,7 +4876,7 @@
     },
     {
       "name": "D.Gray-man",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "exorcistas",
       "phrase": "Exorcistas de uma ordem sombria enfrentam armas vivas criadas a partir do luto humano.",
       "words": [
@@ -5613,38 +4905,8 @@
       }
     },
     {
-      "name": "Fire Force Segunda Temporada",
-      "sub": "shonen",
-      "word": "calor",
-      "phrase": "O bombeiro de pegadas incandescentes encara o irmão capaz de manipular o calor ao redor.",
-      "words": [
-        "calor",
-        "irmãos",
-        "capacete",
-        "chamas"
-      ],
-      "phrases": [
-        "O bombeiro de pegadas incandescentes encara o irmão capaz de manipular o calor ao redor.",
-        "Visões de uma dimensão ardente revelam uma conspiração ligada às chamas espontâneas."
-      ],
-      "levels": {
-        "dificil": [
-          "capacete",
-          "sirene"
-        ],
-        "medio": [
-          "calor",
-          "irmãos"
-        ],
-        "facil": [
-          "chamas",
-          "bombeiros"
-        ]
-      }
-    },
-    {
       "name": "Magi O Labirinto da Magia",
-      "sub": "shonen",
+      "sub": "animes_aventura_fantasia",
       "word": "desertos",
       "phrase": "Um pequeno mago de flauta viaja por desertos e impérios explorando masmorras misteriosas.",
       "words": [
@@ -5673,38 +4935,8 @@
       }
     },
     {
-      "name": "Fate Zero",
-      "sub": "shonen",
-      "word": "cálice",
-      "phrase": "Magos convocam heróis lendários do passado como servos para disputar um cálice poderoso.",
-      "words": [
-        "cálice",
-        "magos",
-        "explosivos",
-        "servos"
-      ],
-      "phrases": [
-        "Magos convocam heróis lendários do passado como servos para disputar um cálice poderoso.",
-        "Um mercenário usa armas modernas e explosivos contra rivais apegados a códigos de cavalaria."
-      ],
-      "levels": {
-        "dificil": [
-          "explosivos",
-          "trono"
-        ],
-        "medio": [
-          "cálice",
-          "magos"
-        ],
-        "facil": [
-          "servos",
-          "heróis"
-        ]
-      }
-    },
-    {
       "name": "Fate Stay Night Unlimited Blade Works",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "lâminas",
       "phrase": "Um estudante de poucos recursos arcanos entra numa disputa mortal ao lado de uma guerreira.",
       "words": [
@@ -5734,7 +4966,7 @@
     },
     {
       "name": "Kuroko no Basket",
-      "sub": "shonen",
+      "sub": "animes_esporte_cotidiano",
       "word": "passes",
       "phrase": "Um jogador discreto de basquete usa sua baixa presença para fazer passes quase invisíveis.",
       "words": [
@@ -5763,38 +4995,8 @@
       }
     },
     {
-      "name": "Haikyuu Os Ases do Vôlei",
-      "sub": "shonen",
-      "word": "quadra",
-      "phrase": "Um atacante veloz e seu antigo rival levantador criam um ataque de quadra quase telepático.",
-      "words": [
-        "quadra",
-        "colégio",
-        "saque",
-        "ataque"
-      ],
-      "phrases": [
-        "Um atacante veloz e seu antigo rival levantador criam um ataque de quadra quase telepático.",
-        "O time de um colégio desacreditado renasce na rede para disputar o campeonato nacional."
-      ],
-      "levels": {
-        "dificil": [
-          "saque",
-          "corvos"
-        ],
-        "medio": [
-          "quadra",
-          "colégio"
-        ],
-        "facil": [
-          "ataque",
-          "campeonato"
-        ]
-      }
-    },
-    {
       "name": "Eyeshield 21",
-      "sub": "shonen",
+      "sub": "animes_esporte_cotidiano",
       "word": "corredor",
       "phrase": "Um garoto franzino acostumado a fugir de valentões desenvolve velocidade absurda correndo.",
       "words": [
@@ -5824,7 +5026,7 @@
     },
     {
       "name": "Inazuma Eleven Super Onze",
-      "sub": "shonen",
+      "sub": "animes_esporte_cotidiano",
       "word": "goleiro",
       "phrase": "O neto de um goleiro lendário treina com um pneu de trator para reerguer o time da escola.",
       "words": [
@@ -5853,38 +5055,8 @@
       }
     },
     {
-      "name": "Super Campeões Capitão Tsubasa",
-      "sub": "shonen",
-      "word": "futebol",
-      "phrase": "Campos de futebol tão longos que a linha do horizonte se curva durante uma arrancada.",
-      "words": [
-        "futebol",
-        "gramados",
-        "horizonte",
-        "chutes"
-      ],
-      "phrases": [
-        "Campos de futebol tão longos que a linha do horizonte se curva durante uma arrancada.",
-        "Chutes potentes rasgam a rede e racham muros de concreto em campeonatos juvenis."
-      ],
-      "levels": {
-        "dificil": [
-          "horizonte",
-          "concreto"
-        ],
-        "medio": [
-          "futebol",
-          "gramados"
-        ],
-        "facil": [
-          "chutes",
-          "rede"
-        ]
-      }
-    },
-    {
       "name": "Yowamushi Pedal",
-      "sub": "shonen",
+      "sub": "animes_esporte_cotidiano",
       "word": "bicicleta",
       "phrase": "Um estudante fã de quadrinhos pedala longas distâncias de bicicleta e descobre o ciclismo.",
       "words": [
@@ -5914,7 +5086,7 @@
     },
     {
       "name": "Food Wars Shokugeki no Soma",
-      "sub": "shonen",
+      "sub": "animes_esporte_cotidiano",
       "word": "culinária",
       "phrase": "O filho de um pequeno restaurante entra numa escola rígida de culinária cheia de duelos.",
       "words": [
@@ -5944,7 +5116,7 @@
     },
     {
       "name": "Yakitate Japan",
-      "sub": "shonen",
+      "sub": "animes_esporte_cotidiano",
       "word": "pães",
       "phrase": "Um jovem padeiro de mãos quentes cria pães criativos buscando uma receita nacional.",
       "words": [
@@ -5974,7 +5146,7 @@
     },
     {
       "name": "Toriko",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "banquetes",
       "phrase": "Caçadores exploram biomas perigosos atrás de ingredientes raros e feras gigantes.",
       "words": [
@@ -6004,7 +5176,7 @@
     },
     {
       "name": "Beelzebub",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "bebê",
       "phrase": "Um delinquente escolar encontra um bebê verde que se recusa a sair de suas costas.",
       "words": [
@@ -6034,7 +5206,7 @@
     },
     {
       "name": "Gintama",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "agência",
       "phrase": "Numa capital feudal tomada por alienígenas, um preguiçoso de cabelo prateado abre uma agência.",
       "words": [
@@ -6064,7 +5236,7 @@
     },
     {
       "name": "Sket Dance",
-      "sub": "shonen",
+      "sub": "animes_esporte_cotidiano",
       "word": "clube",
       "phrase": "Um trio forma um clube no colégio para resolver qualquer pedido maluco dos estudantes.",
       "words": [
@@ -6094,7 +5266,7 @@
     },
     {
       "name": "Edens Zero",
-      "sub": "shonen",
+      "sub": "animes_aventura_fantasia",
       "word": "gravidade",
       "phrase": "Um garoto educado por robôs num parque espacial descobre o poder de alterar a gravidade.",
       "words": [
@@ -6124,7 +5296,7 @@
     },
     {
       "name": "Rave Master",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "espada",
       "phrase": "Um jovem parte atrás de pedras mágicas empunhando uma espada que muda em várias lâminas.",
       "words": [
@@ -6153,128 +5325,8 @@
       }
     },
     {
-      "name": "Saint Seiya Os Cavaleiros do Zodíaco",
-      "sub": "shonen",
-      "word": "órfãos",
-      "phrase": "Órfãos treinam em locais inóspitos para conquistar armaduras ligadas ao céu estrelado.",
-      "words": [
-        "órfãos",
-        "armaduras",
-        "templo",
-        "santuário"
-      ],
-      "phrases": [
-        "Órfãos treinam em locais inóspitos para conquistar armaduras ligadas ao céu estrelado.",
-        "Defendem um santuário antigo elevando o cosmo em batalhas que marcaram a TV brasileira."
-      ],
-      "levels": {
-        "dificil": [
-          "templo",
-          "escada"
-        ],
-        "medio": [
-          "órfãos",
-          "armaduras"
-        ],
-        "facil": [
-          "santuário",
-          "cosmo"
-        ]
-      }
-    },
-    {
-      "name": "Sailor Moon Clássica",
-      "sub": "classicos",
-      "word": "marinheiro",
-      "phrase": "Uma estudante chorona ganha um broche mágico de uma gata falante com marca na testa.",
-      "words": [
-        "marinheiro",
-        "guerreiras",
-        "gata",
-        "tiara"
-      ],
-      "phrases": [
-        "Uma estudante chorona ganha um broche mágico de uma gata falante com marca na testa.",
-        "Lidera guerreiras de uniforme marinheiro inspiradas em planetas contra vilões das sombras."
-      ],
-      "levels": {
-        "dificil": [
-          "gata",
-          "broche"
-        ],
-        "medio": [
-          "marinheiro",
-          "guerreiras"
-        ],
-        "facil": [
-          "tiara",
-          "estudante"
-        ]
-      }
-    },
-    {
-      "name": "Cardcaptor Sakura",
-      "sub": "classicos",
-      "word": "guardião",
-      "phrase": "Com ajuda de um pequeno guardião alado e comilão, uma menina recolhe cartas mágicas soltas.",
-      "words": [
-        "guardião",
-        "cartas",
-        "patins",
-        "báculo"
-      ],
-      "phrases": [
-        "Com ajuda de um pequeno guardião alado e comilão, uma menina recolhe cartas mágicas soltas.",
-        "Sua melhor amiga costura vestidos novos e registra cada captura em vídeo pela cidade."
-      ],
-      "levels": {
-        "dificil": [
-          "patins",
-          "vestidos"
-        ],
-        "medio": [
-          "guardião",
-          "cartas"
-        ],
-        "facil": [
-          "báculo",
-          "vídeo"
-        ]
-      }
-    },
-    {
-      "name": "Digimon Adventure 1999",
-      "sub": "classicos",
-      "word": "acampamento",
-      "phrase": "Crianças num acampamento de verão vão parar numa ilha digital ao lado de parceiros falantes.",
-      "words": [
-        "acampamento",
-        "ilha",
-        "chapéus",
-        "parceiros"
-      ],
-      "phrases": [
-        "Crianças num acampamento de verão vão parar numa ilha digital ao lado de parceiros falantes.",
-        "Seus companheiros evoluem em combate até a despedida emocionante num trem sobre trilhos."
-      ],
-      "levels": {
-        "dificil": [
-          "chapéus",
-          "trilhos"
-        ],
-        "medio": [
-          "acampamento",
-          "ilha"
-        ],
-        "facil": [
-          "parceiros",
-          "monstrinhos"
-        ]
-      }
-    },
-    {
       "name": "Digimon Tamers",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "baralho",
       "phrase": "Um garoto cria seu próprio monstrinho num caderno e o vê ganhar vida no bairro.",
       "words": [
@@ -6303,38 +5355,8 @@
       }
     },
     {
-      "name": "Pokémon Primeira Geração",
-      "sub": "classicos",
-      "word": "insígnias",
-      "phrase": "Um jovem atrasado recebe um roedor elétrico teimoso e parte coletando insígnias de ginásio.",
-      "words": [
-        "insígnias",
-        "ginásio",
-        "atraso",
-        "roedor"
-      ],
-      "phrases": [
-        "Um jovem atrasado recebe um roedor elétrico teimoso e parte coletando insígnias de ginásio.",
-        "Um trio atrapalhado persegue o grupo num balão tentando capturar seu parceiro amarelo."
-      ],
-      "levels": {
-        "dificil": [
-          "atraso",
-          "balão"
-        ],
-        "medio": [
-          "insígnias",
-          "ginásio"
-        ],
-        "facil": [
-          "roedor",
-          "treinador"
-        ]
-      }
-    },
-    {
       "name": "Pokémon Jornadas Finais",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "veteranos",
       "phrase": "Encerra décadas de viagens televisivas reunindo veteranos de várias regiões num torneio.",
       "words": [
@@ -6364,7 +5386,7 @@
     },
     {
       "name": "The End of Evangelion",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "filme",
       "phrase": "Um desfecho de filme inquietante troca vitórias simples por imagens psicológicas intensas.",
       "words": [
@@ -6393,218 +5415,8 @@
       }
     },
     {
-      "name": "Tengen Toppa Gurren Lagann",
-      "sub": "classicos",
-      "word": "subsolo",
-      "phrase": "Habitantes oprimidos do subsolo descobrem uma broca brilhante que desperta robôs antigos.",
-      "words": [
-        "subsolo",
-        "mechas",
-        "broca",
-        "óculos"
-      ],
-      "phrases": [
-        "Habitantes oprimidos do subsolo descobrem uma broca brilhante que desperta robôs antigos.",
-        "Um líder carismático de óculos inspira o amigo a pilotar mechas maiores que galáxias."
-      ],
-      "levels": {
-        "dificil": [
-          "broca",
-          "capa"
-        ],
-        "medio": [
-          "subsolo",
-          "mechas"
-        ],
-        "facil": [
-          "óculos",
-          "galáxias"
-        ]
-      }
-    },
-    {
-      "name": "Trigun 1998",
-      "sub": "classicos",
-      "word": "pistoleiro",
-      "phrase": "Um pistoleiro de casaco vermelho cruza um deserto árido fugindo de caçadores de recompensa.",
-      "words": [
-        "pistoleiro",
-        "deserto",
-        "rosquinhas",
-        "casaco"
-      ],
-      "phrases": [
-        "Um pistoleiro de casaco vermelho cruza um deserto árido fugindo de caçadores de recompensa.",
-        "Apesar da fama temida, é um pacifista que adora rosquinhas e evita matar com seu revólver."
-      ],
-      "levels": {
-        "dificil": [
-          "rosquinhas",
-          "revólver"
-        ],
-        "medio": [
-          "pistoleiro",
-          "deserto"
-        ],
-        "facil": [
-          "casaco",
-          "pacifista"
-        ]
-      }
-    },
-    {
-      "name": "Fullmetal Alchemist 2003",
-      "sub": "classicos",
-      "word": "alquimistas",
-      "phrase": "Dois irmãos alquimistas quebram um tabu tentando reviver a mãe e sofrem perdas graves.",
-      "words": [
-        "alquimistas",
-        "armadura",
-        "círculo",
-        "pedra"
-      ],
-      "phrases": [
-        "Dois irmãos alquimistas quebram um tabu tentando reviver a mãe e sofrem perdas graves.",
-        "Procuram uma pedra lendária enquanto um veste armadura oca e o outro usa próteses metálicas."
-      ],
-      "levels": {
-        "dificil": [
-          "círculo",
-          "luvas"
-        ],
-        "medio": [
-          "alquimistas",
-          "armadura"
-        ],
-        "facil": [
-          "pedra",
-          "irmãos"
-        ]
-      }
-    },
-    {
-      "name": "Yu-Gi-Oh Duelo de Monstros",
-      "sub": "classicos",
-      "word": "faraó",
-      "phrase": "Um garoto monta um artefato egípcio dourado e libera o espírito de um faraó sem memória.",
-      "words": [
-        "faraó",
-        "cartas",
-        "pirâmide",
-        "quebra"
-      ],
-      "phrases": [
-        "Um garoto monta um artefato egípcio dourado e libera o espírito de um faraó sem memória.",
-        "Batalha em mesas holográficas confiando no baralho para virar a partida no último turno."
-      ],
-      "levels": {
-        "dificil": [
-          "pirâmide",
-          "mesa"
-        ],
-        "medio": [
-          "faraó",
-          "cartas"
-        ],
-        "facil": [
-          "quebra",
-          "baralho"
-        ]
-      }
-    },
-    {
-      "name": "Beyblade Primeira Geração",
-      "sub": "classicos",
-      "word": "piões",
-      "phrase": "Competidores disparam piões de combate com lançadores em torneios pelo globo.",
-      "words": [
-        "piões",
-        "lançadores",
-        "bacia",
-        "discos"
-      ],
-      "phrases": [
-        "Competidores disparam piões de combate com lançadores em torneios pelo globo.",
-        "Feras místicas despertam dentro dos discos, inspirando crianças a duelar em bacias plásticas."
-      ],
-      "levels": {
-        "dificil": [
-          "bacia",
-          "corda"
-        ],
-        "medio": [
-          "piões",
-          "lançadores"
-        ],
-        "facil": [
-          "discos",
-          "torneios"
-        ]
-      }
-    },
-    {
-      "name": "Shaman King 2001",
-      "sub": "classicos",
-      "word": "vilarejos",
-      "phrase": "Um jovem tranquilo convoca o espírito de um guerreiro antigo para lutar em torneios místicos.",
-      "words": [
-        "vilarejos",
-        "espíritos",
-        "cemitério",
-        "torneio"
-      ],
-      "phrases": [
-        "Um jovem tranquilo convoca o espírito de um guerreiro antigo para lutar em torneios místicos.",
-        "Enfrenta rivais de outros vilarejos numa versão televisiva famosa pela abertura marcante."
-      ],
-      "levels": {
-        "dificil": [
-          "cemitério",
-          "fones"
-        ],
-        "medio": [
-          "vilarejos",
-          "espíritos"
-        ],
-        "facil": [
-          "torneio",
-          "lâmina"
-        ]
-      }
-    },
-    {
-      "name": "Zatch Bell Konjiki no Gash Bell",
-      "sub": "classicos",
-      "word": "livros",
-      "phrase": "Pequenos visitantes chegam com livros de feitiços que só parceiros humanos conseguem ler.",
-      "words": [
-        "livros",
-        "feitiços",
-        "capa",
-        "trono"
-      ],
-      "phrases": [
-        "Pequenos visitantes chegam com livros de feitiços que só parceiros humanos conseguem ler.",
-        "Se o livro for queimado na batalha pelo trono, o guerreiro volta imediatamente ao seu plano."
-      ],
-      "levels": {
-        "dificil": [
-          "capa",
-          "raios"
-        ],
-        "medio": [
-          "livros",
-          "feitiços"
-        ],
-        "facil": [
-          "trono",
-          "queimado"
-        ]
-      }
-    },
-    {
       "name": "Guerreiras Mágicas de Rayearth",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "estudantes",
       "phrase": "Três estudantes em excursão escolar são convocadas para salvar um reino mágico em crise.",
       "words": [
@@ -6634,7 +5446,7 @@
     },
     {
       "name": "Fly o Pequeno Guerreiro Dai no Daibouken",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "testa",
       "phrase": "Um garoto educado por monstros gentis numa ilha descobre um brasão brilhante em sua testa.",
       "words": [
@@ -6664,7 +5476,7 @@
     },
     {
       "name": "Cavaleiros do Zodíaco Saga de Hades",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "submundo",
       "phrase": "Guerreiros de bronze atravessam rios e prisões do submundo encarando espectros sombrios.",
       "words": [
@@ -6694,7 +5506,7 @@
     },
     {
       "name": "Cavaleiros do Zodíaco Asgard",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "norte",
       "phrase": "Numa terra gelada do norte, guerreiros leais lutam sob influência de um anel amaldiçoado.",
       "words": [
@@ -6724,7 +5536,7 @@
     },
     {
       "name": "Cavaleiros do Zodíaco Poseidon",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "escamas",
       "phrase": "Os defensores precisam derrubar pilares submersos protegidos por generais de escamas douradas.",
       "words": [
@@ -6754,7 +5566,7 @@
     },
     {
       "name": "El Hazard O Mundo Alternativo",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "insetos",
       "phrase": "Um estudante transportado para terras desérticas descobre conseguir ativar relíquias antigas.",
       "words": [
@@ -6784,7 +5596,7 @@
     },
     {
       "name": "Slayers Os Justiceiros",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "feiticeira",
       "phrase": "Uma feiticeira baixinha e gananciosa explode bandidos e montanhas ao lado de um espadachim distraído.",
       "words": [
@@ -6814,7 +5626,7 @@
     },
     {
       "name": "Street Fighter II Victory",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "lutadores",
       "phrase": "Dois amigos viajam por vários países treinando artes marciais após perderem uma briga de bar.",
       "words": [
@@ -6844,7 +5656,7 @@
     },
     {
       "name": "Fatal Fury O Filme",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "boné",
       "phrase": "Um lutador de boné vermelho e cabelos longos encara um tirano atrás de uma armadura antiga.",
       "words": [
@@ -6874,7 +5686,7 @@
     },
     {
       "name": "Art of Fighting Anime",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "caratê",
       "phrase": "Dois mestres de caratê vasculham bares e armazéns do porto para resgatar uma irmã sequestrada.",
       "words": [
@@ -6904,7 +5716,7 @@
     },
     {
       "name": "Afro Samurai",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "vingança",
       "phrase": "Guerreiros duelam ferozmente por bandanas numeradas que definem quem pode desafiar o topo.",
       "words": [
@@ -6934,7 +5746,7 @@
     },
     {
       "name": "Gungrave",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "máfia",
       "phrase": "Dois amigos sobem juntos num sindicato da máfia até a ambição terminar em traição fatal.",
       "words": [
@@ -6963,38 +5775,8 @@
       }
     },
     {
-      "name": "Speed Racer Clássico",
-      "sub": "classicos",
-      "word": "volante",
-      "phrase": "Um carro branco de corridas esconde botões no volante que acionam serras e saltos hidráulicos.",
-      "words": [
-        "volante",
-        "corridas",
-        "serras",
-        "mascarado"
-      ],
-      "phrases": [
-        "Um carro branco de corridas esconde botões no volante que acionam serras e saltos hidráulicos.",
-        "Um piloto mascarado acompanha cada prova de perto para proteger o jovem corredor em segredo."
-      ],
-      "levels": {
-        "dificil": [
-          "serras",
-          "pista"
-        ],
-        "medio": [
-          "volante",
-          "corridas"
-        ],
-        "facil": [
-          "mascarado",
-          "botões"
-        ]
-      }
-    },
-    {
       "name": "Gatchaman Batalha dos Planetas",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "pássaros",
       "phrase": "Cinco jovens de trajes com asas de pássaros defendem o planeta de uma ameaça invasora.",
       "words": [
@@ -7024,7 +5806,7 @@
     },
     {
       "name": "Robotech Macross",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "jatos",
       "phrase": "Humanos reconstroem uma nave colossal caída do espaço enquanto jatos viram robôs mechas.",
       "words": [
@@ -7054,7 +5836,7 @@
     },
     {
       "name": "Lupin III O Castelo de Cagliostro",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "ladrão",
       "phrase": "Um ladrão cavalheiro investiga notas falsas num pequeno principado cercado por montanhas.",
       "words": [
@@ -7083,38 +5865,8 @@
       }
     },
     {
-      "name": "Astro Boy 1980",
-      "sub": "classicos",
-      "word": "cientista",
-      "phrase": "Construído por um cientista enlutado e abandonado num circo, um menino robô ganha nova chance.",
-      "words": [
-        "cientista",
-        "robô",
-        "circo",
-        "lasers"
-      ],
-      "phrases": [
-        "Construído por um cientista enlutado e abandonado num circo, um menino robô ganha nova chance.",
-        "Voa com foguetes nos pés e defende a convivência pacífica entre humanos e máquinas."
-      ],
-      "levels": {
-        "dificil": [
-          "circo",
-          "foguetes"
-        ],
-        "medio": [
-          "cientista",
-          "robô"
-        ],
-        "facil": [
-          "lasers",
-          "máquinas"
-        ]
-      }
-    },
-    {
       "name": "Kimba o Leão Branco",
-      "sub": "classicos",
+      "sub": "desenhos_classicos",
       "word": "filhote",
       "phrase": "Um filhote felino de pelagem alva tenta unir carnívoros e herbívoros numa savana pacífica.",
       "words": [
@@ -7144,7 +5896,7 @@
     },
     {
       "name": "Cyborg 009",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "ciborgues",
       "phrase": "Nove pessoas de vários continentes viram ciborgues numa fábrica clandestina e se rebelam.",
       "words": [
@@ -7174,7 +5926,7 @@
     },
     {
       "name": "Devilman Crybaby",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "fusão",
       "phrase": "Um jovem empático que chora pelas dores alheias funde seu corpo a uma fera ancestral.",
       "words": [
@@ -7204,7 +5956,7 @@
     },
     {
       "name": "Mazinger Z",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "robô",
       "phrase": "Um piloto acopla sua nave planadora no alto do crânio metálico de um robô colossal.",
       "words": [
@@ -7233,38 +5985,8 @@
       }
     },
     {
-      "name": "Gundam O Primeiro Mobile Suit 1979",
-      "sub": "classicos",
-      "word": "colônias",
-      "phrase": "Um jovem civil entra no protótipo de um robô militar durante um ataque a colônias espaciais.",
-      "words": [
-        "colônias",
-        "mecha",
-        "protótipo",
-        "piloto"
-      ],
-      "phrases": [
-        "Um jovem civil entra no protótipo de um robô militar durante um ataque a colônias espaciais.",
-        "Retrata um conflito político realista diante de um piloto mascarado em máquina vermelha."
-      ],
-      "levels": {
-        "dificil": [
-          "protótipo",
-          "máscara"
-        ],
-        "medio": [
-          "colônias",
-          "mecha"
-        ],
-        "facil": [
-          "piloto",
-          "espaço"
-        ]
-      }
-    },
-    {
       "name": "Space Battleship Yamato Patrulha Estelar",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "radiação",
       "phrase": "Um antigo couraçado naval recebe motor espacial para cruzar galáxias numa missão urgente.",
       "words": [
@@ -7294,7 +6016,7 @@
     },
     {
       "name": "Macross Do You Remember Love",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "mísseis",
       "phrase": "Longa cinematográfico de robôs transformáveis famoso pelos rastros acrobáticos de mísseis.",
       "words": [
@@ -7324,7 +6046,7 @@
     },
     {
       "name": "Vampire Hunter D Bloodlust",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "caçador",
       "phrase": "Um caçador solitário de chapéu largo cruza terras desertas atrás de uma jovem sequestrada.",
       "words": [
@@ -7354,7 +6076,7 @@
     },
     {
       "name": "Ninja Scroll",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "espadachim",
       "phrase": "Um espadachim errante encara um clã de guerreiros monstruosos em plena era feudal sombria.",
       "words": [
@@ -7384,7 +6106,7 @@
     },
     {
       "name": "Paprika",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "sonhos",
       "phrase": "Psiquiatras testam um aparelho que entra nos sonhos de pacientes até o protótipo ser roubado.",
       "words": [
@@ -7414,7 +6136,7 @@
     },
     {
       "name": "Perfect Blue",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "cantora",
       "phrase": "Uma cantora pop larga o grupo para virar atriz e passa a ser perseguida por um fã obsessivo.",
       "words": [
@@ -7444,7 +6166,7 @@
     },
     {
       "name": "Tokyo Godfathers",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "bebê",
       "phrase": "Três moradores de rua encontram um bebê numa lixeira durante uma noite fria de Natal.",
       "words": [
@@ -7474,7 +6196,7 @@
     },
     {
       "name": "O Fantástico Mundo de Bobby",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "triciclo",
       "phrase": "Um garotinho de quatro anos leva expressões dos adultos ao pé da letra com fértil fantasia.",
       "words": [
@@ -7504,7 +6226,7 @@
     },
     {
       "name": "As Aventuras de Tintim Desenho",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "repórter",
       "phrase": "Um jovem repórter de topete viaja pelo globo investigando contrabandistas e falsificadores.",
       "words": [
@@ -7534,7 +6256,7 @@
     },
     {
       "name": "Tico e Teco Os Defensores da Lei",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "esquilos",
       "phrase": "Dois esquilos de jaqueta e camisa havaiana abrem uma agência de detetives para casos miúdos.",
       "words": [
@@ -7564,7 +6286,7 @@
     },
     {
       "name": "Ursinhos Gummi",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "suco",
       "phrase": "Ursos escondidos na floresta medieval guardam a receita secreta de um suco de frutas vermelhas.",
       "words": [
@@ -7594,7 +6316,7 @@
     },
     {
       "name": "Darkwing Duck",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "capa",
       "phrase": "Um pato mascarado de capa roxa e chapéu surge na fumaça fazendo discursos exagerados.",
       "words": [
@@ -7624,7 +6346,7 @@
     },
     {
       "name": "Esquadrilha Parafuso",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "hidroavião",
       "phrase": "Um urso piloto comanda um hidroavião amarelo remendado fazendo entregas por ilhas tropicais.",
       "words": [
@@ -7654,7 +6376,7 @@
     },
     {
       "name": "A Turma do Pateta Goof Troop",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "vizinho",
       "phrase": "Um pai atrapalhado cria o filho pré-adolescente num subúrbio calmo cheio de situações cômicas.",
       "words": [
@@ -7683,38 +6405,8 @@
       }
     },
     {
-      "name": "Gargoyles Os Guardiões da Noite",
-      "sub": "nostalgia",
-      "word": "estátuas",
-      "phrase": "Guerreiros alados que viram estátuas de dia despertam de um feitiço no topo de um prédio.",
-      "words": [
-        "estátuas",
-        "asas",
-        "torre",
-        "feitiço"
-      ],
-      "phrases": [
-        "Guerreiros alados que viram estátuas de dia despertam de um feitiço no topo de um prédio.",
-        "O líder nobre protege a metrópole no escuro ao lado de uma policial corajosa e determinada."
-      ],
-      "levels": {
-        "dificil": [
-          "torre",
-          "escuro"
-        ],
-        "medio": [
-          "estátuas",
-          "asas"
-        ],
-        "facil": [
-          "feitiço",
-          "policial"
-        ]
-      }
-    },
-    {
       "name": "Capitão Planeta",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "anéis",
       "phrase": "Cinco jovens de diferentes continentes unem anéis elementais para chamar um herói ecológico.",
       "words": [
@@ -7744,7 +6436,7 @@
     },
     {
       "name": "SWAT Kats Os Felinos do Asfalto",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "caça",
       "phrase": "Dois mecânicos de ferro-velho constroem em segredo um jato supersônico armado com mísseis.",
       "words": [
@@ -7774,7 +6466,7 @@
     },
     {
       "name": "Os Camundongos Motoqueiros de Marte",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "estrada",
       "phrase": "Três ratos humanoides fogem de seu planeta e pousam com motos equipadas numa grande cidade.",
       "words": [
@@ -7804,7 +6496,7 @@
     },
     {
       "name": "O Fantástico Mundo de Carmen Sandiego",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "detetives",
       "phrase": "Dois jovens detetives cruzam museus e capitais atrás de uma ladra elegante de sobretudo vermelho.",
       "words": [
@@ -7834,7 +6526,7 @@
     },
     {
       "name": "Cavalo de Fogo",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "princesa",
       "phrase": "Uma garota criada numa fazenda descobre ser princesa de um reino ameaçado por uma bruxa.",
       "words": [
@@ -7864,7 +6556,7 @@
     },
     {
       "name": "Ursinhos Carinhosos",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "nuvens",
       "phrase": "Ursos coloridos moram acima das nuvens vigiando crianças tristes lá embaixo.",
       "words": [
@@ -7894,7 +6586,7 @@
     },
     {
       "name": "Inspetor Bugiganga",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "ciborgue",
       "phrase": "Um detetive ciborgue desastrado saca molas e uma hélice do chapéu enquanto a sobrinha resolve o caso.",
       "words": [
@@ -7923,38 +6615,8 @@
       }
     },
     {
-      "name": "Zé Colmeia Show",
-      "sub": "nostalgia",
-      "word": "parque",
-      "phrase": "Um urso de chapéu verde e colarinho bola truques para surrupiar cestas de turistas no parque.",
-      "words": [
-        "parque",
-        "urso",
-        "gravata",
-        "turistas"
-      ],
-      "phrases": [
-        "Um urso de chapéu verde e colarinho bola truques para surrupiar cestas de turistas no parque.",
-        "Seu amigo baixinho e prudente tenta evitar broncas do guarda florestal a cada episódio."
-      ],
-      "levels": {
-        "dificil": [
-          "gravata",
-          "lanche"
-        ],
-        "medio": [
-          "parque",
-          "urso"
-        ],
-        "facil": [
-          "turistas",
-          "cestas"
-        ]
-      }
-    },
-    {
       "name": "Penélope Charmosa",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "maquiagem",
       "phrase": "Uma herdeira elegante mantém a maquiagem intacta mesmo amarrada em trilhos de trem.",
       "words": [
@@ -7983,218 +6645,8 @@
       }
     },
     {
-      "name": "Manda Chuva",
-      "sub": "nostalgia",
-      "word": "beco",
-      "phrase": "Uma turma de gatos espertos mora num beco transformando uma lixeira em poltrona luxuosa.",
-      "words": [
-        "beco",
-        "telefone",
-        "poste",
-        "gatos"
-      ],
-      "phrases": [
-        "Uma turma de gatos espertos mora num beco transformando uma lixeira em poltrona luxuosa.",
-        "Usam o telefone da polícia no poste para golpes enquanto enrolam o guarda do bairro."
-      ],
-      "levels": {
-        "dificil": [
-          "poste",
-          "lixeira"
-        ],
-        "medio": [
-          "beco",
-          "telefone"
-        ],
-        "facil": [
-          "gatos",
-          "guarda"
-        ]
-      }
-    },
-    {
-      "name": "Scooby Doo Cadê Você",
-      "sub": "nostalgia",
-      "word": "mansões",
-      "phrase": "Quatro jovens e um cão medroso vasculham mansões abandonadas desmascarando fantasmas falsos.",
-      "words": [
-        "mansões",
-        "máscara",
-        "borracha",
-        "zelador"
-      ],
-      "phrases": [
-        "Quatro jovens e um cão medroso vasculham mansões abandonadas desmascarando fantasmas falsos.",
-        "No fim, puxam a máscara de borracha e revelam quase sempre o zelador rabugento do parque."
-      ],
-      "levels": {
-        "dificil": [
-          "borracha",
-          "lanches"
-        ],
-        "medio": [
-          "mansões",
-          "máscara"
-        ],
-        "facil": [
-          "zelador",
-          "cão"
-        ]
-      }
-    },
-    {
-      "name": "Tom e Jerry Clássico",
-      "sub": "nostalgia",
-      "word": "orquestra",
-      "phrase": "Um gato obstinado e um ratinho astuto travam perseguições mudas dentro de casa.",
-      "words": [
-        "orquestra",
-        "gato",
-        "frigideira",
-        "ratinho"
-      ],
-      "phrases": [
-        "Um gato obstinado e um ratinho astuto travam perseguições mudas dentro de casa.",
-        "Cada tombo de frigideira e armadilha ganha ritmo com trilha sinfônica tocada por orquestra."
-      ],
-      "levels": {
-        "dificil": [
-          "frigideira",
-          "tapete"
-        ],
-        "medio": [
-          "orquestra",
-          "gato"
-        ],
-        "facil": [
-          "ratinho",
-          "armadilhas"
-        ]
-      }
-    },
-    {
-      "name": "Looney Tunes Clássico",
-      "sub": "nostalgia",
-      "word": "coelho",
-      "phrase": "Um coelho tranquilo mastiga cenoura desarmando caçadores enquanto um pato vaidoso se dá mal.",
-      "words": [
-        "coelho",
-        "pato",
-        "espingarda",
-        "caçador"
-      ],
-      "phrases": [
-        "Um coelho tranquilo mastiga cenoura desarmando caçadores enquanto um pato vaidoso se dá mal.",
-        "Gags aceleradas de espingarda e bigornas terminam num gago saindo de círculos vermelhos."
-      ],
-      "levels": {
-        "dificil": [
-          "espingarda",
-          "cenoura"
-        ],
-        "medio": [
-          "coelho",
-          "pato"
-        ],
-        "facil": [
-          "caçador",
-          "círculos"
-        ]
-      }
-    },
-    {
-      "name": "Popeye o Marinheiro",
-      "sub": "nostalgia",
-      "word": "braços",
-      "phrase": "Um marujo infla os braços desenhando âncoras após engolir verduras de uma lata.",
-      "words": [
-        "braços",
-        "lata",
-        "âncora",
-        "cachimbo"
-      ],
-      "phrases": [
-        "Um marujo infla os braços desenhando âncoras após engolir verduras de uma lata.",
-        "Defende sua namorada esguia das garras de um brutamontes barbudo com socos exagerados."
-      ],
-      "levels": {
-        "dificil": [
-          "âncora",
-          "verduras"
-        ],
-        "medio": [
-          "braços",
-          "lata"
-        ],
-        "facil": [
-          "cachimbo",
-          "brutamontes"
-        ]
-      }
-    },
-    {
-      "name": "Pica Pau Clássico",
-      "sub": "nostalgia",
-      "word": "topete",
-      "phrase": "Uma ave travessa de topete e risada inconfundível transforma vizinhos sérios em alvos.",
-      "words": [
-        "topete",
-        "risada",
-        "árvore",
-        "vizinhos"
-      ],
-      "phrases": [
-        "Uma ave travessa de topete e risada inconfundível transforma vizinhos sérios em alvos.",
-        "Brinca com exageros físicos e peças sem fim em curtas que marcaram tardes na TV."
-      ],
-      "levels": {
-        "dificil": [
-          "árvore",
-          "bico"
-        ],
-        "medio": [
-          "topete",
-          "risada"
-        ],
-        "facil": [
-          "vizinhos",
-          "peças"
-        ]
-      }
-    },
-    {
-      "name": "A Pantera Cor de Rosa Clássica",
-      "sub": "nostalgia",
-      "word": "saxofone",
-      "phrase": "Uma melodia inconfundível de saxofone de jazz acompanha os passos de um felino elegante.",
-      "words": [
-        "saxofone",
-        "jazz",
-        "pincel",
-        "felino"
-      ],
-      "phrases": [
-        "Uma melodia inconfundível de saxofone de jazz acompanha os passos de um felino elegante.",
-        "Sem dizer palavra, une humor visual minimalista, pincéis e tinta em situações surreais."
-      ],
-      "levels": {
-        "dificil": [
-          "pincel",
-          "pegadas"
-        ],
-        "medio": [
-          "saxofone",
-          "jazz"
-        ],
-        "facil": [
-          "felino",
-          "elegância"
-        ]
-      }
-    },
-    {
       "name": "He-Man e os Mestres do Universo",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "príncipe",
       "phrase": "Um príncipe ergue sua espada mística e ganha músculos enquanto seu tigre medroso vira fera blindada.",
       "words": [
@@ -8224,7 +6676,7 @@
     },
     {
       "name": "She-Ra A Princesa do Poder",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "espada",
       "phrase": "Uma heroína liberta de hipnose empunha uma espada brilhante e transforma seu cavalo em alado.",
       "words": [
@@ -8254,7 +6706,7 @@
     },
     {
       "name": "Thundercats",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "adaga",
       "phrase": "Felinos humanoides fogem de um planeta destruído e enfrentam uma múmia saída de seu sarcófago.",
       "words": [
@@ -8284,7 +6736,7 @@
     },
     {
       "name": "SilverHawks Os Falcões de Prata",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "asas",
       "phrase": "Heróis cibernéticos de corpos metálicos abrem asas sob os braços para patrulhar o vácuo espacial.",
       "words": [
@@ -8314,7 +6766,7 @@
     },
     {
       "name": "Comandos em Ação G.I. Joe",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "esquadrão",
       "phrase": "Um esquadrão militar de elite usa veículos futuristas contra os planos de uma organização secreta.",
       "words": [
@@ -8344,7 +6796,7 @@
     },
     {
       "name": "Transformers G1 Clássico",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "engrenagens",
       "phrase": "Robôs alienígenas mudam de forma com som metálico de engrenagens virando veículos terrestres.",
       "words": [
@@ -8374,7 +6826,7 @@
     },
     {
       "name": "Tartarugas Ninja Clássica 1987",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "esgotos",
       "phrase": "Quatro irmãos quelônios treinados por um rato sábio vivem nos esgotos devorando pizza.",
       "words": [
@@ -8404,7 +6856,7 @@
     },
     {
       "name": "Muppet Babies",
-      "sub": "nostalgia",
+      "sub": "desenhos_classicos",
       "word": "fantoches",
       "phrase": "Versões em miniatura de fantoches famosos brincam num berçário sob o olhar de uma cuidadora.",
       "words": [
@@ -8434,7 +6886,7 @@
     },
     {
       "name": "Tiny Toon Adventures",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "coelhinhos",
       "phrase": "Jovens aprendizes de comédia frequentam um campus onde veteranos famosos dão aulas de humor.",
       "words": [
@@ -8464,7 +6916,7 @@
     },
     {
       "name": "Animaniacs Clássico",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "torre",
       "phrase": "Três irmãos bagunceiros fogem da torre de água de um estúdio para aprontar sátira sem freio.",
       "words": [
@@ -8494,7 +6946,7 @@
     },
     {
       "name": "Pinky e o Cérebro",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "gaiola",
       "phrase": "Dois ratos de laboratório vivem numa gaiola tramando dominar o planeta todas as noites.",
       "words": [
@@ -8524,7 +6976,7 @@
     },
     {
       "name": "Freakazoid",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "código",
       "phrase": "Um adolescente nerd cai numa falha de código no computador e vira um herói hiperativo azul.",
       "words": [
@@ -8553,68 +7005,8 @@
       }
     },
     {
-      "name": "Du Dudu e Edu Ed Edd n Eddy",
-      "sub": "nostalgia",
-      "word": "quebra",
-      "phrase": "Três garotos de nomes parecidos inventam golpes malucos para arrancar moedas no bairro.",
-      "words": [
-        "quebra",
-        "bairro",
-        "tábua",
-        "balas"
-      ],
-      "phrases": [
-        "Três garotos de nomes parecidos inventam golpes malucos para arrancar moedas no bairro.",
-        "Tudo para comprar balas gigantes enquanto um vizinho quieto conversa com uma tábua desenhada."
-      ],
-      "levels": {
-        "dificil": [
-          "tábua",
-          "moedas"
-        ],
-        "medio": [
-          "quebra",
-          "bairro"
-        ],
-        "facil": [
-          "balas",
-          "golpes"
-        ]
-      }
-    },
-    {
-      "name": "Ben 10 Clássico 2005",
-      "sub": "nostalgia",
-      "word": "relógio",
-      "phrase": "Um menino acha um relógio caído numa cápsula na floresta que gruda em seu pulso.",
-      "words": [
-        "relógio",
-        "trailer",
-        "floresta",
-        "pulso"
-      ],
-      "phrases": [
-        "Um menino acha um relógio caído numa cápsula na floresta que gruda em seu pulso.",
-        "Durante férias de trailer com o avô e a prima, assume formas de alienígenas para deter vilões."
-      ],
-      "levels": {
-        "dificil": [
-          "floresta",
-          "cápsula"
-        ],
-        "medio": [
-          "relógio",
-          "trailer"
-        ],
-        "facil": [
-          "pulso",
-          "alienígenas"
-        ]
-      }
-    },
-    {
       "name": "Mutante Rex",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "monstros",
       "phrase": "Máquinas microscópicas causam mutações em monstros pelo globo, mas um jovem consegue curá-las.",
       "words": [
@@ -8644,7 +7036,7 @@
     },
     {
       "name": "As Terríveis Aventuras de Billy e Mandy",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "aposta",
       "phrase": "O ceifador perde uma aposta no jogo de limbo para duas crianças e vira seu servo eterno.",
       "words": [
@@ -8673,128 +7065,8 @@
       }
     },
     {
-      "name": "Arcane League of Legends",
-      "sub": "modernos",
-      "word": "submundo",
-      "phrase": "Duas irmãs órfãs ficam em lados opostos entre uma metrópole rica e o submundo poluído.",
-      "words": [
-        "submundo",
-        "irmãs",
-        "manoplas",
-        "pintura"
-      ],
-      "phrases": [
-        "Duas irmãs órfãs ficam em lados opostos entre uma metrópole rica e o submundo poluído.",
-        "Visual que parece pintura reúne manoplas mecânicas, grafites caóticos e cristais instáveis."
-      ],
-      "levels": {
-        "dificil": [
-          "manoplas",
-          "grafites"
-        ],
-        "medio": [
-          "submundo",
-          "irmãs"
-        ],
-        "facil": [
-          "pintura",
-          "cidades"
-        ]
-      }
-    },
-    {
-      "name": "Cyberpunk Mercenários Edgerunners",
-      "sub": "modernos",
-      "word": "coluna",
-      "phrase": "Um jovem da sarjeta instala um implante militar na coluna capaz de acelerar seus reflexos.",
-      "words": [
-        "coluna",
-        "implante",
-        "jaqueta",
-        "cibernética"
-      ],
-      "phrases": [
-        "Um jovem da sarjeta instala um implante militar na coluna capaz de acelerar seus reflexos.",
-        "O excesso de metal no corpo empurra o bando rumo à loucura cibernética numa metrópole brilhante."
-      ],
-      "levels": {
-        "dificil": [
-          "jaqueta",
-          "sarjeta"
-        ],
-        "medio": [
-          "coluna",
-          "implante"
-        ],
-        "facil": [
-          "cibernética",
-          "metal"
-        ]
-      }
-    },
-    {
-      "name": "Castlevania Série Netflix",
-      "sub": "modernos",
-      "word": "chicote",
-      "phrase": "Um conde imortal declara vingança após sua esposa ser queimada injustamente na fogueira.",
-      "words": [
-        "chicote",
-        "vampiro",
-        "fogueira",
-        "maga"
-      ],
-      "phrases": [
-        "Um conde imortal declara vingança após sua esposa ser queimada injustamente na fogueira.",
-        "O herdeiro de um clã caçador une seu chicote a uma maga e ao próprio filho do vampiro."
-      ],
-      "levels": {
-        "dificil": [
-          "fogueira",
-          "mansão"
-        ],
-        "medio": [
-          "chicote",
-          "vampiro"
-        ],
-        "facil": [
-          "maga",
-          "conde"
-        ]
-      }
-    },
-    {
-      "name": "Invencível Série Animada",
-      "sub": "modernos",
-      "word": "alienígenas",
-      "phrase": "Um adolescente desperta poderes alienígenas e descobre a face brutal do pai célebre.",
-      "words": [
-        "alienígenas",
-        "sangue",
-        "metrô",
-        "herói"
-      ],
-      "phrases": [
-        "Um adolescente desperta poderes alienígenas e descobre a face brutal do pai célebre.",
-        "Um confronto devastador no metrô expõe o preço sangrento de proteger civis comuns."
-      ],
-      "levels": {
-        "dificil": [
-          "metrô",
-          "uniforme"
-        ],
-        "medio": [
-          "alienígenas",
-          "sangue"
-        ],
-        "facil": [
-          "herói",
-          "pai"
-        ]
-      }
-    },
-    {
       "name": "Steven Universo",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "gema",
       "phrase": "Um menino com uma gema brilhante na barriga mora na praia com três guerreiras alienígenas.",
       "words": [
@@ -8823,38 +7095,8 @@
       }
     },
     {
-      "name": "Gravity Falls Um Verão de Mistérios",
-      "sub": "modernos",
-      "word": "cabana",
-      "phrase": "Irmãos gêmeos passam férias numa cabana de armadilhas turísticas cercada por gnomos na floresta.",
-      "words": [
-        "cabana",
-        "diário",
-        "floresta",
-        "triângulo"
-      ],
-      "phrases": [
-        "Irmãos gêmeos passam férias numa cabana de armadilhas turísticas cercada por gnomos na floresta.",
-        "Um diário misterioso revela códigos secretos e um triângulo amarelo capaz de invadir mentes."
-      ],
-      "levels": {
-        "dificil": [
-          "floresta",
-          "gnomos"
-        ],
-        "medio": [
-          "cabana",
-          "diário"
-        ],
-        "facil": [
-          "triângulo",
-          "gêmeos"
-        ]
-      }
-    },
-    {
       "name": "Over the Garden Wall O Segredo Além do Jardim",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "outono",
       "phrase": "Dois meio-irmãos perdidos numa floresta de outono tentam voltar para casa carregando um sapo.",
       "words": [
@@ -8884,7 +7126,7 @@
     },
     {
       "name": "Bojack Horseman",
-      "sub": "modernos",
+      "sub": "animacao_adulta",
       "word": "cavalo",
       "phrase": "Um cavalo famoso de uma antiga sitcom vive amargurado em sua mansão tentando escrever sua autobiografia.",
       "words": [
@@ -8913,38 +7155,8 @@
       }
     },
     {
-      "name": "Rick and Morty",
-      "sub": "modernos",
-      "word": "portal",
-      "phrase": "Um cientista excêntrico arrasta o neto inseguro pelo multiverso com uma arma de portal verde.",
-      "words": [
-        "portal",
-        "cientista",
-        "picles",
-        "neto"
-      ],
-      "phrases": [
-        "Um cientista excêntrico arrasta o neto inseguro pelo multiverso com uma arma de portal verde.",
-        "Passam por realidades absurdas onde o avô até se transforma em um picles para fugir de terapia."
-      ],
-      "levels": {
-        "dificil": [
-          "picles",
-          "arma"
-        ],
-        "medio": [
-          "portal",
-          "cientista"
-        ],
-        "facil": [
-          "neto",
-          "multiverso"
-        ]
-      }
-    },
-    {
       "name": "Primal",
-      "sub": "modernos",
+      "sub": "animacao_adulta",
       "word": "tiranossauro",
       "phrase": "Um guerreiro primitivo de lança e uma fêmea tiranossauro unem forças após perderem tudo.",
       "words": [
@@ -8974,7 +7186,7 @@
     },
     {
       "name": "Scavengers Reign Planeta dos Coletores",
-      "sub": "modernos",
+      "sub": "animacao_adulta",
       "word": "fauna",
       "phrase": "Náufragos de uma nave cargueira tentam sobreviver num ecossistema de fauna e flora alienígenas.",
       "words": [
@@ -9004,7 +7216,7 @@
     },
     {
       "name": "Pantheon Série Animada",
-      "sub": "modernos",
+      "sub": "animacao_adulta",
       "word": "corporação",
       "phrase": "Uma adolescente recebe mensagens estranhas com emoticons no computador e investiga sua origem.",
       "words": [
@@ -9034,7 +7246,7 @@
     },
     {
       "name": "Blue Eye Samurai",
-      "sub": "modernos",
+      "sub": "animacao_adulta",
       "word": "meteorito",
       "phrase": "Uma guerreira mestiça disfarçada de homem esconde o olhar sob óculos âmbar em busca de vingança.",
       "words": [
@@ -9063,98 +7275,8 @@
       }
     },
     {
-      "name": "Sousou no Frieren",
-      "sub": "modernos",
-      "word": "elfa",
-      "phrase": "Uma elfa maga quase imortal sente o peso do luto após a partida de seu antigo grupo heróico.",
-      "words": [
-        "elfa",
-        "aprendiz",
-        "flores",
-        "feitiços"
-      ],
-      "phrases": [
-        "Uma elfa maga quase imortal sente o peso do luto após a partida de seu antigo grupo heróico.",
-        "Viaja com uma jovem aprendiz ensinando feitiços singelos como limpar estátuas de bronze e criar flores."
-      ],
-      "levels": {
-        "dificil": [
-          "flores",
-          "bronze"
-        ],
-        "medio": [
-          "elfa",
-          "aprendiz"
-        ],
-        "facil": [
-          "feitiços",
-          "luto"
-        ]
-      }
-    },
-    {
-      "name": "Chainsaw Man Segunda Temporada",
-      "sub": "modernos",
-      "word": "pacto",
-      "phrase": "Uma estudante solitária divide o cérebro após um pacto capaz de transformar objetos em armas.",
-      "words": [
-        "pacto",
-        "armas",
-        "apartamento",
-        "cérebro"
-      ],
-      "phrases": [
-        "Uma estudante solitária divide o cérebro após um pacto capaz de transformar objetos em armas.",
-        "Enquanto isso, o antigo caçador tenta conciliar o colégio com a criação de uma menina no apartamento."
-      ],
-      "levels": {
-        "dificil": [
-          "apartamento",
-          "colégio"
-        ],
-        "medio": [
-          "pacto",
-          "armas"
-        ],
-        "facil": [
-          "cérebro",
-          "estudante"
-        ]
-      }
-    },
-    {
-      "name": "Pluto Anime",
-      "sub": "modernos",
-      "word": "detetive",
-      "phrase": "Um detetive mecânico investiga o assassinato em série de robôs célebres num futuro tenso.",
-      "words": [
-        "detetive",
-        "robôs",
-        "lágrimas",
-        "assassinato"
-      ],
-      "phrases": [
-        "Um detetive mecânico investiga o assassinato em série de robôs célebres num futuro tenso.",
-        "Explora o peso da culpa, o luto e a possibilidade de máquinas desenvolverem empatia real."
-      ],
-      "levels": {
-        "dificil": [
-          "lágrimas",
-          "flores"
-        ],
-        "medio": [
-          "detetive",
-          "robôs"
-        ],
-        "facil": [
-          "assassinato",
-          "memórias"
-        ]
-      }
-    },
-    {
       "name": "Summer Time Rendering",
-      "sub": "modernos",
+      "sub": "animes_seinen_scifi",
       "word": "ilha",
       "phrase": "Um jovem volta de barco à ilha natal para o funeral de uma amiga suspeitando de crime.",
       "words": [
@@ -9183,68 +7305,8 @@
       }
     },
     {
-      "name": "Re Zero Começando uma Vida em Outro Mundo",
-      "sub": "modernos",
-      "word": "salvamento",
-      "phrase": "Cada vez que morre de forma brutal, um rapaz volta a um ponto de salvamento no passado.",
-      "words": [
-        "salvamento",
-        "retorno",
-        "mansão",
-        "elfa"
-      ],
-      "phrases": [
-        "Cada vez que morre de forma brutal, um rapaz volta a um ponto de salvamento no passado.",
-        "Guarda o segredo doloroso enquanto protege uma meio-elfa de cabelos prateados e uma empregada fiel."
-      ],
-      "levels": {
-        "dificil": [
-          "mansão",
-          "prata"
-        ],
-        "medio": [
-          "salvamento",
-          "retorno"
-        ],
-        "facil": [
-          "elfa",
-          "empregada"
-        ]
-      }
-    },
-    {
-      "name": "Mushoku Tensei Isekai Ittara Honki Dasu",
-      "sub": "modernos",
-      "word": "feitiços",
-      "phrase": "Um homem reencarnado como bebê aprende a lançar feitiços sem palavras lendo livros antigos.",
-      "words": [
-        "feitiços",
-        "continente",
-        "livros",
-        "elfa"
-      ],
-      "phrases": [
-        "Um homem reencarnado como bebê aprende a lançar feitiços sem palavras lendo livros antigos.",
-        "Um desastre mágico espalha moradores do continente por terras hostis longe de sua amiga elfa."
-      ],
-      "levels": {
-        "dificil": [
-          "livros",
-          "varinha"
-        ],
-        "medio": [
-          "feitiços",
-          "continente"
-        ],
-        "facil": [
-          "elfa",
-          "desastre"
-        ]
-      }
-    },
-    {
       "name": "Konosuba Uma Bênção Divina Neste Mundo Maravilhoso",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "deusa",
       "phrase": "Um rapaz leva uma deusa chorona e endividada para começar do zero num reino de fantasia.",
       "words": [
@@ -9274,7 +7336,7 @@
     },
     {
       "name": "The Eminence in Shadow",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "seita",
       "phrase": "Um jovem obcecado em parecer misterioso inventa uma seita secreta que acaba sendo real.",
       "words": [
@@ -9304,7 +7366,7 @@
     },
     {
       "name": "Golden Kamuy",
-      "sub": "modernos",
+      "sub": "animes_seinen_scifi",
       "word": "tatuagens",
       "phrase": "Um veterano de guerra busca ouro escondido nas montanhas geladas usando um mapa incomum.",
       "words": [
@@ -9333,68 +7395,8 @@
       }
     },
     {
-      "name": "Delicious in Dungeon Segunda Fase",
-      "sub": "modernos",
-      "word": "andares",
-      "phrase": "Após resgatar a irmã corrompida, o grupo desce aos andares fundos do calabouço perigoso.",
-      "words": [
-        "andares",
-        "irmã",
-        "hipogrifos",
-        "culinária"
-      ],
-      "phrases": [
-        "Após resgatar a irmã corrompida, o grupo desce aos andares fundos do calabouço perigoso.",
-        "O cozinheiro anão revela traumas antigos com hipogrifos mantendo sua fé na culinária."
-      ],
-      "levels": {
-        "dificil": [
-          "hipogrifos",
-          "calabouço"
-        ],
-        "medio": [
-          "andares",
-          "irmã"
-        ],
-        "facil": [
-          "culinária",
-          "masmorra"
-        ]
-      }
-    },
-    {
-      "name": "Tower of God Segunda Temporada",
-      "sub": "modernos",
-      "word": "traição",
-      "phrase": "Anos após uma traição, o herói ressurge de cabelo longo forçado a agir sob nova identidade.",
-      "words": [
-        "traição",
-        "torre",
-        "cabelo",
-        "excluídos"
-      ],
-      "phrases": [
-        "Anos após uma traição, o herói ressurge de cabelo longo forçado a agir sob nova identidade.",
-        "Conhece um grupo de excluídos tentando vencer provas difíceis nos andares altos da torre."
-      ],
-      "levels": {
-        "dificil": [
-          "cabelo",
-          "anel"
-        ],
-        "medio": [
-          "traição",
-          "torre"
-        ],
-        "facil": [
-          "excluídos",
-          "andares"
-        ]
-      }
-    },
-    {
       "name": "Blue Period",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "pintura",
       "phrase": "Um estudante popular sem rumo se apaixona pela pintura ao ver uma tela marcante na escola.",
       "words": [
@@ -9424,7 +7426,7 @@
     },
     {
       "name": "Horimiya",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "tatuagens",
       "phrase": "Uma aluna exemplar que cuida do irmãozinho em casa descobre piercings e tatuagens no colega quieto.",
       "words": [
@@ -9454,7 +7456,7 @@
     },
     {
       "name": "My Dress-Up Darling Sono Bisque Doll",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "cosplay",
       "phrase": "Um garoto reservado que faz bonecas tradicionais esconde seu talento na máquina de costura.",
       "words": [
@@ -9484,7 +7486,7 @@
     },
     {
       "name": "O Menino e o Monstro Bakemono no Ko",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "urso",
       "phrase": "Um órfão fugitivo cruza um beco até um reino de feras e vira aprendiz de um urso briguento.",
       "words": [
@@ -9514,7 +7516,7 @@
     },
     {
       "name": "Belle Ryu to Sobakasu no Hime",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "avatar",
       "phrase": "Uma jovem tímida incapaz de cantar em público vira estrela com seu avatar numa rede virtual.",
       "words": [
@@ -9544,7 +7546,7 @@
     },
     {
       "name": "Your Name Kimi no Na wa",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "cometa",
       "phrase": "Dois adolescentes desconhecidos passam a trocar de corpos ao dormir e deixam recados nos celulares.",
       "words": [
@@ -9574,7 +7576,7 @@
     },
     {
       "name": "O Tempo com Você Weathering With You",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "chuva",
       "phrase": "Um fugitivo conhece uma jovem capaz de afastar a chuva incessante e abrir o sol com uma oração.",
       "words": [
@@ -9603,38 +7605,8 @@
       }
     },
     {
-      "name": "Suzume no Tojimar",
-      "sub": "modernos",
-      "word": "cadeira",
-      "phrase": "Uma jovem fecha portas misteriosas em ruínas para conter criaturas que provocam terremotos.",
-      "words": [
-        "cadeira",
-        "portas",
-        "chave",
-        "terremotos"
-      ],
-      "phrases": [
-        "Uma jovem fecha portas misteriosas em ruínas para conter criaturas que provocam terremotos.",
-        "Viaja acompanhada de um rapaz enfeitiçado numa pequena cadeira amarela de três pernas."
-      ],
-      "levels": {
-        "dificil": [
-          "chave",
-          "ruínas"
-        ],
-        "medio": [
-          "cadeira",
-          "portas"
-        ],
-        "facil": [
-          "terremotos",
-          "gato"
-        ]
-      }
-    },
-    {
       "name": "A Voz do Silêncio Koe no Katachi",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "sinais",
       "phrase": "Atormentado pela culpa do bullying contra uma colega surda, um jovem aprende língua de sinais.",
       "words": [
@@ -9664,7 +7636,7 @@
     },
     {
       "name": "Quero Comer Seu Pâncreas",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "diário",
       "phrase": "Um estudante solitário acha no hospital o diário secreto de uma colega extrovertida com doença grave.",
       "words": [
@@ -9693,38 +7665,8 @@
       }
     },
     {
-      "name": "Eu Quero Comer Seu Pâncreas Anime",
-      "sub": "modernos",
-      "word": "diário",
-      "phrase": "Um filme delicado acompanha um rapaz reservado que aprende a se abrir pelo sorriso de uma colega.",
-      "words": [
-        "diário",
-        "sorriso",
-        "cerejeira",
-        "despedida"
-      ],
-      "phrases": [
-        "Um filme delicado acompanha um rapaz reservado que aprende a se abrir pelo sorriso de uma colega.",
-        "Sob cerejeiras e trilha de piano, um diário hospitalar transforma seus últimos dias juntos."
-      ],
-      "levels": {
-        "dificil": [
-          "cerejeira",
-          "piano"
-        ],
-        "medio": [
-          "diário",
-          "sorriso"
-        ],
-        "facil": [
-          "despedida",
-          "filme"
-        ]
-      }
-    },
-    {
       "name": "Josee o Tigre e o Peixe",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "desenhos",
       "phrase": "Uma jovem cadeirante que desenha fundos do mar contrata um estudante de biologia como cuidador.",
       "words": [
@@ -9754,7 +7696,7 @@
     },
     {
       "name": "Words Bubble Up Like Soda Pop",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "vinil",
       "phrase": "Um garoto tímido que se expressa por poemas haiku conhece uma jovem influenciadora de máscara.",
       "words": [
@@ -9784,7 +7726,7 @@
     },
     {
       "name": "Penguin Highway",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "aves",
       "phrase": "Aves antárticas surgem misteriosamente numa cidadezinha distante do mar intrigando um prodígio.",
       "words": [
@@ -9814,7 +7756,7 @@
     },
     {
       "name": "Amor de Gata Nakitai Watashi wa Neko o Kaburu",
-      "sub": "modernos",
+      "sub": "animes_esporte_cotidiano",
       "word": "felina",
       "phrase": "Uma jovem usa uma máscara mágica de festival para virar felina branca e ganhar o colo do colega.",
       "words": [
@@ -9844,7 +7786,7 @@
     },
     {
       "name": "Kagurabachi",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "katana",
       "phrase": "Um jovem empunha uma katana forjada pelo pai ferreiro que conjura peixes luminosos no ar.",
       "words": [
@@ -9874,7 +7816,7 @@
     },
     {
       "name": "Sakamoto Days",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "mercadinho",
       "phrase": "Um assassino aposentado ganha peso e abre um mercadinho tranquilo após constituir família.",
       "words": [
@@ -9904,7 +7846,7 @@
     },
     {
       "name": "Undead Unluck",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "imortal",
       "phrase": "Um guerreiro imortal e uma jovem cujo toque atrai desastres formam dupla improvável.",
       "words": [
@@ -9934,7 +7876,7 @@
     },
     {
       "name": "Shangri-La Frontier",
-      "sub": "shonen",
+      "sub": "animes_aventura_fantasia",
       "word": "máscara",
       "phrase": "Um viciado em jogos quebrados entra num grande universo online só de bermuda e máscara de pássaro.",
       "words": [
@@ -9964,7 +7906,7 @@
     },
     {
       "name": "Akane-banashi",
-      "sub": "shonen",
+      "sub": "animes_esporte_cotidiano",
       "word": "almofada",
       "phrase": "Uma jovem se dedica ao teatro tradicional sentado sobre almofada para limpar o nome do pai.",
       "words": [
@@ -9994,7 +7936,7 @@
     },
     {
       "name": "Kinnikuman",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "ringues",
       "phrase": "Um herói comilão viciado em tigelas de carne descobre ser príncipe de um planeta guerreiro.",
       "words": [
@@ -10024,7 +7966,7 @@
     },
     {
       "name": "Dr. Slump",
-      "sub": "shonen",
+      "sub": "animes_esporte_cotidiano",
       "word": "menina",
       "phrase": "Um cientista excêntrico constrói uma menina robô míope de óculos com força capaz de rachar o chão.",
       "words": [
@@ -10053,38 +7995,8 @@
       }
     },
     {
-      "name": "Toriko Gourmet World",
-      "sub": "shonen",
-      "word": "cardápio",
-      "phrase": "Caçadores exploram regiões extremas enfrentando feras colossais para montar um cardápio raro.",
-      "words": [
-        "cardápio",
-        "banquete",
-        "montanhas",
-        "caçadores"
-      ],
-      "phrases": [
-        "Caçadores exploram regiões extremas enfrentando feras colossais para montar um cardápio raro.",
-        "Golpes que abalam montanhas definem quem conquista ingredientes lendários para o banquete."
-      ],
-      "levels": {
-        "dificil": [
-          "montanhas",
-          "feras"
-        ],
-        "medio": [
-          "cardápio",
-          "banquete"
-        ],
-        "facil": [
-          "caçadores",
-          "ingredientes"
-        ]
-      }
-    },
-    {
       "name": "Initial D",
-      "sub": "classicos",
+      "sub": "animes_esporte_cotidiano",
       "word": "tofu",
       "phrase": "Um entregador de tofu desce a serra de madrugada com um copo de água equilibrado no painel.",
       "words": [
@@ -10113,38 +8025,8 @@
       }
     },
     {
-      "name": "Great Teacher Onizuka GTO",
-      "sub": "classicos",
-      "word": "professor",
-      "phrase": "Um ex-motoqueiro assume a sala mais difícil do colégio onde alunos tentam expulsar docentes.",
-      "words": [
-        "professor",
-        "sala",
-        "moto",
-        "alunos"
-      ],
-      "phrases": [
-        "Um ex-motoqueiro assume a sala mais difícil do colégio onde alunos tentam expulsar docentes.",
-        "Encara crises reais dos estudantes rebeldes com métodos pouco ortodoxos e enorme empatia."
-      ],
-      "levels": {
-        "dificil": [
-          "moto",
-          "giz"
-        ],
-        "medio": [
-          "professor",
-          "sala"
-        ],
-        "facil": [
-          "alunos",
-          "rebeldes"
-        ]
-      }
-    },
-    {
       "name": "City Hunter",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "atirador",
       "phrase": "Um atirador infalível aceita casos perigosos deixados em código secreto na lousa da estação.",
       "words": [
@@ -10174,7 +8056,7 @@
     },
     {
       "name": "Cat's Eye",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "cartão",
       "phrase": "Três irmãs administram um café de dia e recuperam quadros raros do próprio pai à noite.",
       "words": [
@@ -10204,7 +8086,7 @@
     },
     {
       "name": "Fist of the North Star Hokuto no Ken",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "pontos",
       "phrase": "Num deserto devastado, um guerreiro com cicatrizes no peito defende aldeões de saqueadores.",
       "words": [
@@ -10234,7 +8116,7 @@
     },
     {
       "name": "Galaxy Express 999",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "locomotiva",
       "phrase": "Um menino pobre embarca numa locomotiva a vapor pelo cosmos rumo a um planeta de corpos metálicos.",
       "words": [
@@ -10264,7 +8146,7 @@
     },
     {
       "name": "Captain Harlock Pirata do Espaço",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "nave",
       "phrase": "Um corsário silencioso de cicatriz no rosto cruza as estrelas sob sua própria bandeira negra.",
       "words": [
@@ -10294,7 +8176,7 @@
     },
     {
       "name": "Cobra Space Adventure",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "psíquica",
       "phrase": "Um pirata sarcástico esconde uma arma psíquica no braço esquerdo em aventuras interplanetárias.",
       "words": [
@@ -10324,7 +8206,7 @@
     },
     {
       "name": "Saint Seiya The Lost Canvas",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "guerreiros",
       "phrase": "Dois amigos de infância ficam em lados opostos numa antiga batalha mística envolvendo pintura.",
       "words": [
@@ -10354,7 +8236,7 @@
     },
     {
       "name": "Mobile Suit Gundam Wing",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "pilotos",
       "phrase": "Cinco jovens pilotos descem da órbita em robôs avançados para sabotar bases militares.",
       "words": [
@@ -10384,7 +8266,7 @@
     },
     {
       "name": "Gundam Iron-Blooded Orphans",
-      "sub": "classicos",
+      "sub": "animes_seinen_scifi",
       "word": "companhia",
       "phrase": "Jovens explorados numa companhia de segurança se rebelam e assumem o comando da própria base.",
       "words": [
@@ -10413,98 +8295,8 @@
       }
     },
     {
-      "name": "As Aventuras de Jackie Chan Desenho",
-      "sub": "nostalgia",
-      "word": "talismãs",
-      "phrase": "Um especialista em antiguidades busca talismãs mágicos enquanto sua sobrinha foge para ajudar.",
-      "words": [
-        "talismãs",
-        "sobrinha",
-        "antiguidades",
-        "feitiço"
-      ],
-      "phrases": [
-        "Um especialista em antiguidades busca talismãs mágicos enquanto sua sobrinha foge para ajudar.",
-        "Seu tio rabugento repete que só um feitiço vence outro durante combates ágeis de artes marciais."
-      ],
-      "levels": {
-        "dificil": [
-          "antiguidades",
-          "tio"
-        ],
-        "medio": [
-          "talismãs",
-          "sobrinha"
-        ],
-        "facil": [
-          "feitiço",
-          "artes"
-        ]
-      }
-    },
-    {
-      "name": "Static Shock Super Choque",
-      "sub": "nostalgia",
-      "word": "tampa",
-      "phrase": "Um jovem ganha dons eletromagnéticos após respirar gás estranho durante uma briga nas docas.",
-      "words": [
-        "tampa",
-        "bueiro",
-        "docas",
-        "gangues"
-      ],
-      "phrases": [
-        "Um jovem ganha dons eletromagnéticos após respirar gás estranho durante uma briga nas docas.",
-        "Desliza no ar sobre uma tampa de bueiro enfrentando gangues e dilemas reais do bairro."
-      ],
-      "levels": {
-        "dificil": [
-          "docas",
-          "raios"
-        ],
-        "medio": [
-          "tampa",
-          "bueiro"
-        ],
-        "facil": [
-          "gangues",
-          "eletromagnético"
-        ]
-      }
-    },
-    {
-      "name": "Gargoyles Despertar dos Heróis",
-      "sub": "nostalgia",
-      "word": "metrópole",
-      "phrase": "Um clã alado que petrifica ao amanhecer protege cidadãos de uma metrópole durante a noite.",
-      "words": [
-        "metrópole",
-        "estátuas",
-        "castelo",
-        "noite"
-      ],
-      "phrases": [
-        "Um clã alado que petrifica ao amanhecer protege cidadãos de uma metrópole durante a noite.",
-        "Enfrenta um bilionário ambicioso com robôs e uma antiga aliada consumida por vingança."
-      ],
-      "levels": {
-        "dificil": [
-          "castelo",
-          "bilionário"
-        ],
-        "medio": [
-          "metrópole",
-          "estátuas"
-        ],
-        "facil": [
-          "noite",
-          "clã"
-        ]
-      }
-    },
-    {
       "name": "Homem Aranha A Série Animada 1994",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "teias",
       "phrase": "Um fotógrafo universitário balança em teias pelos telhados encarando um simbionte e vilões.",
       "words": [
@@ -10534,7 +8326,7 @@
     },
     {
       "name": "X-Men A Série Animada 1992",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "mutantes",
       "phrase": "Uma abertura inesquecível de sintetizador anuncia aventuras de mutantes adaptadas dos quadrinhos.",
       "words": [
@@ -10564,7 +8356,7 @@
     },
     {
       "name": "Homem de Ferro Série Animada 1994",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "armaduras",
       "phrase": "Um bilionário inventor cria armaduras metálicas com repulsores nas palmas para enfrentar um vilão de anéis.",
       "words": [
@@ -10594,7 +8386,7 @@
     },
     {
       "name": "O Incrível Hulk Série Animada 1996",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "radiação",
       "phrase": "Um cientista percorre desertos fugindo do exército enquanto busca cura para a radiação gama.",
       "words": [
@@ -10624,7 +8416,7 @@
     },
     {
       "name": "Capitão Simão e os Macacos Espaciais",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "chimpanzé",
       "phrase": "Um chimpanzé lançado em órbita ganha intelecto avançado e lidera uma tripulação pela galáxia.",
       "words": [
@@ -10654,7 +8446,7 @@
     },
     {
       "name": "Múmias Vivas Mummies Alive",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "armaduras",
       "phrase": "Guardiões antigos de temática egípcia transformam suas faixas em armaduras reluzentes no combate.",
       "words": [
@@ -10684,7 +8476,7 @@
     },
     {
       "name": "Extreme Dinosaurs",
-      "sub": "nostalgia",
+      "sub": "cartoon_90_2000",
       "word": "tricerátopo",
       "phrase": "Quatro répteis pré-históricos ganham forma humanoide após experimentos de um cientista espacial.",
       "words": [
@@ -10713,38 +8505,8 @@
       }
     },
     {
-      "name": "Gárgulas Guerreiros de Pedra",
-      "sub": "nostalgia",
-      "word": "feiticeira",
-      "phrase": "Explora o passado antigo entre um líder alado e uma feiticeira tomada por traição e mágoa.",
-      "words": [
-        "feiticeira",
-        "estátuas",
-        "torre",
-        "noite"
-      ],
-      "phrases": [
-        "Explora o passado antigo entre um líder alado e uma feiticeira tomada por traição e mágoa.",
-        "Guardiões que dormem como estátuas sob a luz do sol protegem a cidade ao cair da noite."
-      ],
-      "levels": {
-        "dificil": [
-          "torre",
-          "asas"
-        ],
-        "medio": [
-          "feiticeira",
-          "estátuas"
-        ],
-        "facil": [
-          "noite",
-          "traição"
-        ]
-      }
-    },
-    {
       "name": "Klaus",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "carteiro",
       "phrase": "Um carteiro mimado enviado a uma ilha gelada e hostil faz parceria com um velho marceneiro.",
       "words": [
@@ -10774,7 +8536,7 @@
     },
     {
       "name": "Guillermo del Toro Pinóquio",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "carpinteiro",
       "phrase": "Um carpinteiro enlutado esculpe um boneco de madeira em plena ascensão do fascismo europeu.",
       "words": [
@@ -10804,7 +8566,7 @@
     },
     {
       "name": "O Menino, a Toupeira, a Raposa e o Cavalo",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "aquarela",
       "phrase": "Quatro viajantes improváveis cruzam campos de neve conversando sobre bondade, medo e pedir ajuda.",
       "words": [
@@ -10834,7 +8596,7 @@
     },
     {
       "name": "Gato de Botas O Filme Original",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "felino",
       "phrase": "Um felino espadachim fora da lei busca limpar seu nome após uma antiga traição de infância.",
       "words": [
@@ -10864,7 +8626,7 @@
     },
     {
       "name": "Minions O Filme",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "óculos",
       "phrase": "Pequenas criaturas amarelas de óculos redondos atravessam eras procurando um chefe malvado.",
       "words": [
@@ -10894,7 +8656,7 @@
     },
     {
       "name": "Meu Malvado Favorito 2",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "vírus",
       "phrase": "Um ex-vilão tenta viver de fabricar geleias cuidando das filhas até ser chamado por uma agência.",
       "words": [
@@ -10924,7 +8686,7 @@
     },
     {
       "name": "Sing Quem Canta Seus Males Espanta",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "coala",
       "phrase": "Um coala otimista cria um concurso musical de palco para salvar seu velho teatro da falência.",
       "words": [
@@ -10954,7 +8716,7 @@
     },
     {
       "name": "Pets A Vida Secreta dos Bichos",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "cãozinho",
       "phrase": "Revela o que animais de estimação aprontam no apartamento assim que seus donos saem para trabalhar.",
       "words": [
@@ -10984,7 +8746,7 @@
     },
     {
       "name": "A Família Mitchell e a Revolta das Máquinas",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "celular",
       "phrase": "Uma viagem de carro até a faculdade é interrompida quando um celular lança uma invasão de robôs.",
       "words": [
@@ -11014,7 +8776,7 @@
     },
     {
       "name": "Nimona",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "cavaleiro",
       "phrase": "Um cavaleiro acusado injustamente pela morte da rainha foge com uma jovem transmorfa caótica.",
       "words": [
@@ -11044,7 +8806,7 @@
     },
     {
       "name": "Suzume",
-      "sub": "modernos",
+      "sub": "animes_aventura_fantasia",
       "word": "cadeira",
       "phrase": "Uma estudante se junta a um guardião para trancar portas em ruínas que soltam tremores.",
       "words": [
@@ -11074,7 +8836,7 @@
     },
     {
       "name": "O Menino e o Mundo",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "giz",
       "phrase": "Um garoto sai do campo atrás do pai que partiu para a metrópole em busca de sustento.",
       "words": [
@@ -11104,7 +8866,7 @@
     },
     {
       "name": "Tito e os Pássaros",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "pintura",
       "phrase": "Um garoto investiga uma epidemia estranha que petrifica quem se deixa dominar pelo pavor.",
       "words": [
@@ -11134,7 +8896,7 @@
     },
     {
       "name": "Irmão do Jorel Desenho",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "vovó",
       "phrase": "Um garoto caçula vive à sombra do primogênito famoso numa casa caótica cheia de manias.",
       "words": [
@@ -11164,7 +8926,7 @@
     },
     {
       "name": "Tromba Trem",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "cupins",
       "phrase": "Um elefante sem memória viaja sobre trilhos acompanhado de uma tamanduá hiperativa e cupins.",
       "words": [
@@ -11194,7 +8956,7 @@
     },
     {
       "name": "Historietas Assombradas para Crianças Malcriadas",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "avó",
       "phrase": "Um garoto malandro ajuda sua avó bruxa a fazer entregas de poções numa cidadezinha bizarra.",
       "words": [
@@ -11224,7 +8986,7 @@
     },
     {
       "name": "Snoopy e Charlie Brown Peanuts O Filme",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "vizinhança",
       "phrase": "Um menino azarado tenta impressionar a nova colega ruiva enquanto seu cãozinho sonha ser aviador.",
       "words": [
@@ -11254,7 +9016,7 @@
     },
     {
       "name": "Shaun o Carneiro O Filme",
-      "sub": "modernos",
+      "sub": "desenhos_modernos",
       "word": "fazendeiro",
       "phrase": "O trailer com o fazendeiro dormindo desce a ladeira até a metrópole e ele perde a memória.",
       "words": [
@@ -11284,7 +9046,7 @@
     },
     {
       "name": "Jujutsu Kaisen Zero Filme",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "maldição",
       "phrase": "Um estudante tímido carrega o anel e a maldição feroz de sua amiga falecida na infância.",
       "words": [
@@ -11314,7 +9076,7 @@
     },
     {
       "name": "Demon Slayer Trem Infinito",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "vagões",
       "phrase": "Numa viagem noturna sobre trilhos, caçadores caem em armadilhas ligadas a sonhos profundos.",
       "words": [
@@ -11344,7 +9106,7 @@
     },
     {
       "name": "One Piece Filme Red",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "musical",
       "phrase": "Um festival musical aproxima tripulações piratas rivais em torno de uma cantora famosa.",
       "words": [
@@ -11374,7 +9136,7 @@
     },
     {
       "name": "Dragon Ball Super Super Hero",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "androides",
       "phrase": "Mestre verde e seu antigo aluno enfrentam novos androides criados por um exército ressurgido.",
       "words": [
@@ -11404,7 +9166,7 @@
     },
     {
       "name": "Naruto O Último Filme The Last",
-      "sub": "shonen",
+      "sub": "shonen_lutas",
       "word": "colisão",
       "phrase": "Anos após um grande conflito, um herói precisa impedir a colisão do satélite lunar com o planeta.",
       "words": [
@@ -11434,7 +9196,7 @@
     },
     {
       "name": "Cavaleiros do Zodíaco Prólogo do Céu",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "cosmo",
       "phrase": "Abalado após batalhas anteriores, um guerreiro em cadeira de rodas tenta reacender seu cosmo.",
       "words": [
@@ -11464,7 +9226,7 @@
     },
     {
       "name": "Bleach Memórias de Ninguém",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "dimensões",
       "phrase": "Dois ceifeiros conhecem uma garota enérgica que perdeu o passado e surge entre dimensões.",
       "words": [
@@ -11494,7 +9256,7 @@
     },
     {
       "name": "Digimon Adventure O Nosso Jogo de Guerra",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "vírus",
       "phrase": "Um ser digital viral devora dados pela rede e ameaça disparar mísseis através de servidores.",
       "words": [
@@ -11524,7 +9286,7 @@
     },
     {
       "name": "Pokémon O Filme Mewtwo Contra Ataca",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "clone",
       "phrase": "Cientistas criam em laboratório um clone psíquico poderoso a partir de fósseis raros.",
       "words": [
@@ -11554,7 +9316,7 @@
     },
     {
       "name": "Pokémon 2000 O Poder de Um",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "melodia",
       "phrase": "Um colecionador voador captura aves lendárias e desequilibra o clima sobre arquipélagos.",
       "words": [
@@ -11584,7 +9346,7 @@
     },
     {
       "name": "Pokémon 3 O Feitiço dos Unown",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "alfabeto",
       "phrase": "Uma menina em luto encontra peças com letras misteriosas que transformam sua mansão em cristal.",
       "words": [
@@ -11614,7 +9376,7 @@
     },
     {
       "name": "Yu-Gi-Oh O Filme Pirâmide da Luz",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "faraó",
       "phrase": "Uma relíquia dourada desperta um antigo deus egípcio sedento de vingança contra o faraó.",
       "words": [
@@ -11644,7 +9406,7 @@
     },
     {
       "name": "Cavaleiros do Zodíaco A Batalha de Abel",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "coroa",
       "phrase": "Um deus solar ressuscita antigos guerreiros dourados e atrai a deusa protetora ao seu templo.",
       "words": [
@@ -11674,7 +9436,7 @@
     },
     {
       "name": "Os Cavaleiros do Zodíaco Os Guerreiros do Armagedon",
-      "sub": "classicos",
+      "sub": "shonen_lutas",
       "word": "anjo",
       "phrase": "Um anjo caído desperta velhos inimigos para cobrir o planeta com cataclismos e trevas.",
       "words": [
@@ -11704,7 +9466,7 @@
     },
     {
       "name": "Inuyasha O Castelo das Ilusões no Outro Lado do Espelho",
-      "sub": "classicos",
+      "sub": "animes_aventura_fantasia",
       "word": "maldição",
       "phrase": "Após derrotarem um velho rival, um reflexo misterioso ameaça a era feudal com noite eterna.",
       "words": [

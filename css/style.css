@@ -321,6 +321,11 @@ button.modo small {
   border-radius: 8px;
 }
 
+.btn-filter-shortcut.customized {
+  background: var(--accent);
+  color: #fff;
+}
+
 .menu-bottom-actions {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -860,6 +865,29 @@ button.btn-copy-pin.copied {
 
 .filter-group-heading:first-child {
   margin-top: 0;
+}
+
+.filter-search-wrap {
+  margin-bottom: 8px;
+}
+
+.filter-search-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  font-family: inherit;
+  color: var(--ink);
+  background: #ffffff;
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.filter-search-input:focus {
+  outline: none;
+  background: #fff9db;
 }
 
 .filter-options-box {

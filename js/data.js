@@ -1,5 +1,5 @@
 /**
- * HUB DE JOGOS - MANIFEST LEVE + CARREGADOR ASSÍNCRONO DE TEMAS (v12)
+ * HUB DE JOGOS - MANIFEST LEVE + CARREGADOR ASSÍNCRONO DE TEMAS (v13)
  * Os itens de cada tema vivem em ./data/themes/<slug>.json e os modos
  * Duplas/Perguntas em ./data/modes.json (pré-aquecidos em idle e cacheados pela PWA).
  */
@@ -23,12 +23,17 @@ const THEME_DATABASE = {
       "dc_herois": {
         "label": "Heróis DC Comics",
         "icon": "🔵",
-        "desc": "Batman, Superman, Mulher-Maravilha, Flash, Asa Noturna, Titãs..."
+        "desc": "Batman, Superman, Mulher-Maravilha, Asa Noturna, Titãs..."
       },
       "dc_viloes": {
         "label": "Vilões DC Comics",
         "icon": "🃏",
-        "desc": "Coringa, Darkseid, Charada, Bane, Lex Luthor, Arlequina, Flash Reverso..."
+        "desc": "Coringa, Darkseid, Charada, Bane, Lex Luthor, Arlequina..."
+      },
+      "cw_flash": {
+        "label": "The Flash (CW)",
+        "icon": "⚡",
+        "desc": "Velocistas, Laboratórios S.T.A.R., aliados e vilões da série da CW"
       },
       "anime_herois": {
         "label": "Heróis de Anime / Shonen",
@@ -61,18 +66,19 @@ const THEME_DATABASE = {
         "desc": "Darth Vader, Lord Voldemort, Sauron, Shredder, Esqueleto, Megatron..."
       }
     },
-    "itemCount": 642,
+    "itemCount": 579,
     "subCounts": {
-      "marvel_herois": 106,
-      "anti_herois": 44,
-      "marvel_viloes": 76,
-      "dc_herois": 93,
-      "dc_viloes": 53,
-      "anime_herois": 69,
-      "anime_viloes": 59,
-      "classicos_tv": 48,
-      "viloes_pop": 44,
-      "the_boys_invincible": 50
+      "marvel_herois": 97,
+      "anti_herois": 33,
+      "marvel_viloes": 62,
+      "dc_herois": 62,
+      "dc_viloes": 38,
+      "anime_herois": 64,
+      "anime_viloes": 53,
+      "classicos_tv": 45,
+      "the_boys_invincible": 37,
+      "cw_flash": 51,
+      "viloes_pop": 37
     },
     "_loaded": false,
     "items": []
@@ -82,33 +88,57 @@ const THEME_DATABASE = {
     "color": "var(--y)",
     "slug": "famosos",
     "subcategories": {
-      "brasileiros": {
-        "label": "Brasileiros",
-        "icon": "🇧🇷",
-        "desc": "Apresentadores, atores e ícones da cultura nacional"
+      "atores_br": {
+        "label": "Atores Brasileiros",
+        "icon": "🎭",
+        "desc": "Atores, atrizes e nomes marcantes das novelas e cinema nacional"
       },
-      "internacionais": {
-        "label": "Internacionais",
-        "icon": "🌍",
-        "desc": "Astros de Hollywood e popstars mundiais"
+      "atores_int": {
+        "label": "Cinema Internacional",
+        "icon": "🎬",
+        "desc": "Astros, atrizes e diretores do cinema mundial"
       },
-      "atletas": {
-        "label": "Atletas & Esportistas",
+      "tv_humor": {
+        "label": "TV, Jornalismo & Humor",
+        "icon": "📺",
+        "desc": "Apresentadores, jornalistas, comediantes e ícones da TV"
+      },
+      "musica_br": {
+        "label": "Música Brasileira",
+        "icon": "🎤",
+        "desc": "Cantores, compositores e lendas da música nacional"
+      },
+      "musica_int": {
+        "label": "Música Internacional",
+        "icon": "🎧",
+        "desc": "Popstars, bandas, rappers e astros globais da música"
+      },
+      "futebol": {
+        "label": "Craques do Futebol",
         "icon": "⚽",
-        "desc": "Lendas do futebol, lutas e automobilismo"
+        "desc": "Lendas, ídolos e estrelas do futebol e futsal"
       },
-      "internet": {
-        "label": "Criadores & Internet",
-        "icon": "💻",
-        "desc": "YouTubers, streamers, influencers e podcasters"
+      "outros_esportes": {
+        "label": "Outros Esportes",
+        "icon": "🏅",
+        "desc": "Campeões olímpicos, lutadores, automobilismo, basquete e tênis"
+      },
+      "internet_cultura": {
+        "label": "Internet, Ciência & Cultura",
+        "icon": "📱",
+        "desc": "Criadores, streamers, ex-BBBs, divulgadores e empreendedores"
       }
     },
-    "itemCount": 421,
+    "itemCount": 400,
     "subCounts": {
-      "brasileiros": 153,
-      "internacionais": 122,
-      "atletas": 87,
-      "internet": 59
+      "tv_humor": 36,
+      "musica_br": 85,
+      "atores_br": 34,
+      "internet_cultura": 43,
+      "musica_int": 25,
+      "atores_int": 75,
+      "futebol": 32,
+      "outros_esportes": 70
     },
     "_loaded": false,
     "items": []
@@ -118,33 +148,57 @@ const THEME_DATABASE = {
     "color": "var(--o)",
     "slug": "comida",
     "subcategories": {
-      "lanches": {
-        "label": "Lanches & Fast Food",
+      "lanches_burgers": {
+        "label": "Hambúrgueres & Lanches",
         "icon": "🍔",
-        "desc": "Pizzas, hambúrgueres, salgados e comidas rápidas"
+        "desc": "Hambúrgueres, sanduíches, cachorros-quentes e pães recheados"
       },
-      "brasileira": {
-        "label": "Comida Brasileira",
-        "icon": "🇧🇷",
-        "desc": "Feijoada, baião de dois, acarajé e clássicos do Brasil"
+      "salgados_petiscos": {
+        "label": "Salgados & Petiscos",
+        "icon": "🥟",
+        "desc": "Coxinhas, pastéis, esfihas, tortas salgadas e porções"
       },
-      "mundo": {
-        "label": "Cozinha do Mundo",
+      "churrasco_carnes": {
+        "label": "Carnes & Churrasco",
+        "icon": "🥩",
+        "desc": "Cortes na brasa, assados, espetos e clássicos carnívoros"
+      },
+      "brasileira_regional": {
+        "label": "Cozinha Brasileira",
+        "icon": "🍲",
+        "desc": "Pratos típicos, caldos e receitas regionais do Brasil"
+      },
+      "massas_italiana": {
+        "label": "Massas & Italiana",
         "icon": "🍝",
-        "desc": "Sushi, massas, tacos, risotos e pratos globais"
+        "desc": "Pizzas, massas, risotos, focaccias e sabores da Itália"
       },
-      "doces": {
+      "mundo_oriental": {
+        "label": "Cozinha do Mundo",
+        "icon": "🍣",
+        "desc": "Pratos orientais, mexicanos, árabes e clássicos globais"
+      },
+      "doces_sobremesas": {
         "label": "Doces & Sobremesas",
         "icon": "🍰",
-        "desc": "Brigadeiro, pudim, açaí, bolos e sorvetes"
+        "desc": "Bolos, tortas, brigadeiros, sorvetes e sobremesas"
+      },
+      "bebidas_cafe": {
+        "label": "Bebidas & Café da Manhã",
+        "icon": "☕",
+        "desc": "Bebidas, pães de padaria, tapiocas, cuscuz e itens matinais"
       }
     },
-    "itemCount": 428,
+    "itemCount": 331,
     "subCounts": {
-      "lanches": 133,
-      "brasileira": 102,
-      "mundo": 95,
-      "doces": 98
+      "massas_italiana": 22,
+      "lanches_burgers": 46,
+      "salgados_petiscos": 64,
+      "bebidas_cafe": 19,
+      "brasileira_regional": 54,
+      "churrasco_carnes": 23,
+      "mundo_oriental": 40,
+      "doces_sobremesas": 63
     },
     "_loaded": false,
     "items": []
@@ -154,33 +208,57 @@ const THEME_DATABASE = {
     "color": "var(--g)",
     "slug": "objeto",
     "subcategories": {
-      "casa": {
-        "label": "Casa & Quarto",
-        "icon": "🏠",
-        "desc": "Móveis, cama, banho e utilidades domésticas"
+      "cozinha_mesa": {
+        "label": "Cozinha & Mesa",
+        "icon": "🍳",
+        "desc": "Panelas, eletroportáteis, talheres e utensílios culinários"
       },
-      "tecnologia": {
-        "label": "Tecnologia & Telas",
-        "icon": "📱",
-        "desc": "Eletrônicos, computadores, celulares e periféricos"
+      "quarto_banheiro": {
+        "label": "Quarto & Banheiro",
+        "icon": "🛏️",
+        "desc": "Cama, banho, higiene, limpeza e cuidados domésticos"
       },
-      "ferramentas": {
-        "label": "Ferramentas & Reparos",
-        "icon": "🔨",
-        "desc": "Equipamentos manuais e instrumentos de corte"
+      "sala_decoracao": {
+        "label": "Sala & Decoração",
+        "icon": "🛋️",
+        "desc": "Móveis, luminárias, cortinas, vasos e itens de ambiente"
       },
-      "pessoal": {
-        "label": "Uso Pessoal & Bolsos",
+      "eletronicos_tech": {
+        "label": "Eletrônicos & Tech",
+        "icon": "💻",
+        "desc": "Celulares, PCs, periféricos, áudio, câmeras e casa inteligente"
+      },
+      "ferramentas_oficina": {
+        "label": "Ferramentas & Oficina",
+        "icon": "🔧",
+        "desc": "Chaves, alicates, máquinas e equipamentos de reparo e obra"
+      },
+      "escritorio_escola": {
+        "label": "Escritório & Escola",
+        "icon": "📎",
+        "desc": "Papelaria, leitura, organização e materiais de estudo"
+      },
+      "moda_pessoal": {
+        "label": "Moda & Uso Pessoal",
+        "icon": "🕶️",
+        "desc": "Acessórios, joias, relógios, calçados e itens de bolso"
+      },
+      "lazer_viagem": {
+        "label": "Lazer & Viagem",
         "icon": "🎒",
-        "desc": "Acessórios, roupas, higiene e transporte diário"
+        "desc": "Malas, mochilas, praia, natação, camping e ar livre"
       }
     },
-    "itemCount": 427,
+    "itemCount": 315,
     "subCounts": {
-      "casa": 144,
-      "tecnologia": 108,
-      "ferramentas": 81,
-      "pessoal": 94
+      "quarto_banheiro": 49,
+      "sala_decoracao": 28,
+      "cozinha_mesa": 52,
+      "eletronicos_tech": 55,
+      "lazer_viagem": 25,
+      "escritorio_escola": 15,
+      "ferramentas_oficina": 57,
+      "moda_pessoal": 34
     },
     "_loaded": false,
     "items": []
@@ -190,33 +268,57 @@ const THEME_DATABASE = {
     "color": "var(--p)",
     "slug": "lugar",
     "subcategories": {
-      "natureza": {
-        "label": "Natureza & Ar Livre",
+      "praias_ilhas": {
+        "label": "Praias, Ilhas & Águas",
         "icon": "🏖️",
-        "desc": "Praias, montanhas, florestas e cachoeiras"
+        "desc": "Praias, ilhas, cataratas, lagos, rios e recifes"
       },
-      "cidade": {
-        "label": "Cidade & Rotina",
-        "icon": "🏙️",
-        "desc": "Escolas, hospitais, shoppings e padarias"
+      "montanhas_florestas": {
+        "label": "Montanhas, Matas & Desertos",
+        "icon": "🌲",
+        "desc": "Montanhas, florestas, desertos, cânions, cavernas e vulcões"
       },
-      "turismo": {
-        "label": "Mundo & Monumentos",
-        "icon": "🗺️",
-        "desc": "Torre Eiffel, Coliseu, Disney e pontos turísticos"
+      "rotina_servicos": {
+        "label": "Rotina & Serviços",
+        "icon": "🏥",
+        "desc": "Escolas, hospitais, igrejas, aeroportos e espaços do cotidiano"
       },
-      "misterio": {
-        "label": "Fantasiosos & Extremos",
+      "comercio_lazer": {
+        "label": "Comércio, Festas & Lazer",
+        "icon": "🎡",
+        "desc": "Mercados, feiras, estádios, parques, cinemas e teatros"
+      },
+      "monumentos_mundo": {
+        "label": "Monumentos Famosos",
+        "icon": "🗼",
+        "desc": "Torres, palácios, museus, pontes e cartões-postais célebres"
+      },
+      "cidades_regioes": {
+        "label": "Cidades & Regiões",
+        "icon": "🌆",
+        "desc": "Metrópoles, bairros, avenidas e vilas icônicas"
+      },
+      "historicos_ruinas": {
+        "label": "Ruínas & Locais Históricos",
+        "icon": "🏛️",
+        "desc": "Sítios antigos, castelos, templos históricos e ruínas"
+      },
+      "extremos_fantasia": {
+        "label": "Extremos & Fantasia",
         "icon": "🌌",
-        "desc": "Espaço, cavernas, vulcões e fortalezas antigas"
+        "desc": "Lugares misteriosos, isolados, extremos ou lendários"
       }
     },
-    "itemCount": 408,
+    "itemCount": 334,
     "subCounts": {
-      "natureza": 132,
-      "cidade": 121,
-      "turismo": 87,
-      "misterio": 68
+      "praias_ilhas": 58,
+      "montanhas_florestas": 60,
+      "rotina_servicos": 32,
+      "comercio_lazer": 35,
+      "monumentos_mundo": 34,
+      "extremos_fantasia": 28,
+      "historicos_ruinas": 40,
+      "cidades_regioes": 47
     },
     "_loaded": false,
     "items": []
@@ -226,33 +328,57 @@ const THEME_DATABASE = {
     "color": "var(--l)",
     "slug": "animal",
     "subcategories": {
-      "selvagens": {
-        "label": "Selvagens & Gigantes",
+      "felinos_predadores": {
+        "label": "Felinos & Grandes Predadores",
         "icon": "🦁",
-        "desc": "Leões, elefantes, ursos, lobos e grandes predadores"
+        "desc": "Leões, tigres, onças, lobos, ursos, raposas e grandes caçadores"
       },
-      "domesticos": {
+      "savana_floresta": {
+        "label": "Mamíferos Selvagens",
+        "icon": "🐘",
+        "desc": "Elefantes, girafas, primatas, marsupiais e mamíferos da natureza"
+      },
+      "domesticos_fazenda": {
         "label": "Domésticos & Fazenda",
         "icon": "🐶",
-        "desc": "Cachorros, gatos, cavalos, vacas e animais rurais"
+        "desc": "Cachorros, gatos, cavalos, vacas, aves rurais e pets"
       },
       "aves": {
-        "label": "Aves & Penas",
-        "icon": "🦅",
-        "desc": "Águias, corujas, pinguins, flamingos e tucanos"
+        "label": "Aves & Pássaros",
+        "icon": "🦜",
+        "desc": "Águias, corujas, araras, tucanos, pinguins e aves silvestres"
       },
-      "aquaticos": {
-        "label": "Mares, Répteis & Insetos",
+      "peixes_tubaroes": {
+        "label": "Peixes & Tubarões",
         "icon": "🦈",
-        "desc": "Tubarões, polvos, cobras, sapos e aracnídeos"
+        "desc": "Tubarões, arraias, peixes de rio e de recifes de coral"
+      },
+      "marinhos_invertebrados": {
+        "label": "Baleias, Golfinhos & Marinhos",
+        "icon": "🐙",
+        "desc": "Cetáceos, pinípedes, polvos, lulas, crustáceos e águas-vivas"
+      },
+      "repteis_anfibios": {
+        "label": "Répteis & Anfíbios",
+        "icon": "🦎",
+        "desc": "Cobras, jacarés, tartarugas, lagartos, sapos e salamandras"
+      },
+      "insetos_aracnideos": {
+        "label": "Insetos & Aracnídeos",
+        "icon": "🦋",
+        "desc": "Borboletas, abelhas, formigas, besouros, aranhas e escorpiões"
       }
     },
-    "itemCount": 355,
+    "itemCount": 354,
     "subCounts": {
-      "selvagens": 107,
-      "domesticos": 79,
-      "aves": 86,
-      "aquaticos": 83
+      "felinos_predadores": 32,
+      "savana_floresta": 51,
+      "domesticos_fazenda": 80,
+      "aves": 82,
+      "peixes_tubaroes": 25,
+      "marinhos_invertebrados": 30,
+      "repteis_anfibios": 29,
+      "insetos_aracnideos": 25
     },
     "_loaded": false,
     "items": []
@@ -262,33 +388,57 @@ const THEME_DATABASE = {
     "color": "var(--v)",
     "slug": "profissao",
     "subcategories": {
-      "saude": {
-        "label": "Saúde & Cuidados",
+      "medicina_saude": {
+        "label": "Medicina & Clínica",
         "icon": "🩺",
-        "desc": "Médicos, enfermeiros, dentistas, psicólogos e terapeutas"
+        "desc": "Médicos, cirurgiões, dentistas, enfermeiros e especialidades clínicas"
       },
-      "ciencias": {
-        "label": "Educação & Ciência",
-        "icon": "🎓",
-        "desc": "Professores, cientistas, astrônomos, arqueólogos e biólogos"
+      "terapia_cuidados": {
+        "label": "Terapias & Bem-Estar",
+        "icon": "💚",
+        "desc": "Psicólogos, fisioterapeutas, nutricionistas, terapeutas e socorristas"
       },
-      "artes": {
-        "label": "Artes & Espetáculos",
+      "tech_engenharia": {
+        "label": "Tecnologia & Engenharia",
+        "icon": "💻",
+        "desc": "Programadores, engenheiros, cientistas de dados, IA e segurança digital"
+      },
+      "ciencia_educacao": {
+        "label": "Ciência & Educação",
+        "icon": "🔬",
+        "desc": "Professores, pesquisadores, biólogos, físicos, historiadores e peritos"
+      },
+      "artes_midia": {
+        "label": "Artes, Música & Mídia",
         "icon": "🎨",
-        "desc": "Atores, cantores, pintores, mágicos, dubladores e músicos"
+        "desc": "Atores, músicos, designers, fotógrafos, cineastas e artesãos"
       },
-      "servicos": {
-        "label": "Serviços & Operações",
+      "direito_negocios": {
+        "label": "Direito, Finanças & Gestão",
+        "icon": "⚖️",
+        "desc": "Advogados, juízes, contadores, arquitetos, jornalistas e publicidade"
+      },
+      "oficios_campo": {
+        "label": "Ofícios, Obras & Campo",
         "icon": "🛠️",
-        "desc": "Bombeiros, policiais, pilotos, cozinheiros e técnicos"
+        "desc": "Eletricistas, mecânicos, marceneiros, pilotos, bombeiros e operários"
+      },
+      "gastronomia_servicos": {
+        "label": "Gastronomia & Serviços",
+        "icon": "👨‍🍳",
+        "desc": "Chefs, padeiros, baristas, sommeliers, atendimento e cuidados pet"
       }
     },
-    "itemCount": 400,
+    "itemCount": 377,
     "subCounts": {
-      "saude": 85,
-      "ciencias": 101,
-      "artes": 100,
-      "servicos": 114
+      "medicina_saude": 52,
+      "terapia_cuidados": 24,
+      "ciencia_educacao": 58,
+      "tech_engenharia": 39,
+      "direito_negocios": 23,
+      "artes_midia": 74,
+      "oficios_campo": 78,
+      "gastronomia_servicos": 29
     },
     "_loaded": false,
     "items": []
@@ -298,33 +448,57 @@ const THEME_DATABASE = {
     "color": "#FF69B4",
     "slug": "jogos-games",
     "subcategories": {
-      "rpg": {
-        "label": "Aventura, Ação & RPG",
+      "rpg_fantasia": {
+        "label": "RPG & Fantasia",
         "icon": "⚔️",
-        "desc": "God of War, Zelda, GTA, The Witcher e grandes histórias"
+        "desc": "RPGs épicos, JRPGs, soulslikes, MMOs e mundos fantásticos"
       },
-      "tiro": {
-        "label": "Tiro & Competitivos",
+      "acao_aventura": {
+        "label": "Ação & Aventura",
+        "icon": "🧭",
+        "desc": "Mundos abertos, exploração, furtividade e grandes jornadas"
+      },
+      "tiro_fps": {
+        "label": "Tiro, FPS & Battle Royale",
         "icon": "🎯",
-        "desc": "Counter-Strike, Valorant, Free Fire, Fortnite e disputas online"
+        "desc": "Shooters táticos, arenas competitivas, co-op e battle royales"
       },
-      "retro": {
-        "label": "Casuais, Retrô & Família",
+      "estrategia_sim": {
+        "label": "Estratégia & Simulação",
+        "icon": "♟️",
+        "desc": "Estratégia em tempo real, turnos, MOBAs, cartas e construção"
+      },
+      "retro_classicos": {
+        "label": "Retrô & Arcade",
         "icon": "🕹️",
-        "desc": "Mario, Sonic, Minecraft, Tetris, Pac-Man e clássicos"
+        "desc": "Clássicos de fliperama, 8/16/64 bits e beat 'em ups marcantes"
       },
-      "esporteluta": {
-        "label": "Esportes & Luta",
+      "plataforma_indie": {
+        "label": "Plataforma & Indies",
+        "icon": "🍄",
+        "desc": "Plataformas, metroidvanias, roguelikes e sucessos independentes"
+      },
+      "esportes_corrida": {
+        "label": "Esportes & Corrida",
+        "icon": "🏎️",
+        "desc": "Futebol, basquete, simuladores de corrida e esportes radicais"
+      },
+      "luta_terror": {
+        "label": "Luta & Terror",
         "icon": "🥊",
-        "desc": "FIFA, Mortal Kombat, Street Fighter e disputas de arena"
+        "desc": "Jogos de luta, survival horror e terror cooperativo"
       }
     },
-    "itemCount": 400,
+    "itemCount": 372,
     "subCounts": {
-      "rpg": 131,
-      "tiro": 104,
-      "retro": 98,
-      "esporteluta": 67
+      "acao_aventura": 26,
+      "rpg_fantasia": 92,
+      "luta_terror": 43,
+      "tiro_fps": 89,
+      "estrategia_sim": 22,
+      "plataforma_indie": 23,
+      "retro_classicos": 42,
+      "esportes_corrida": 35
     },
     "_loaded": false,
     "items": []
@@ -334,33 +508,69 @@ const THEME_DATABASE = {
     "color": "#FF6B6B",
     "slug": "filmes-series",
     "subcategories": {
-      "ficcao": {
-        "label": "Ficção & Fantasia",
-        "icon": "🧙",
-        "desc": "Harry Potter, Star Wars, Senhor dos Anéis e Matrix"
+      "teen_wolf": {
+        "label": "Teen Wolf (Paramount)",
+        "icon": "🐺",
+        "desc": "Alcateia de Beacon Hills, caçadores e secundários"
+      },
+      "series_fantasia": {
+        "label": "Séries Fantasia & Sci-Fi",
+        "icon": "🐉",
+        "desc": "Mundos fantásticos, sobrenatural e ficção na TV"
+      },
+      "series_drama": {
+        "label": "Séries Drama & Crime",
+        "icon": "🔍",
+        "desc": "Investigações, suspenses e dramas de TV"
+      },
+      "series_comedia": {
+        "label": "Séries de Comédia",
+        "icon": "😂",
+        "desc": "Sitcoms e séries de humor"
+      },
+      "filmes_ficcao": {
+        "label": "Filmes Sci-Fi & Fantasia",
+        "icon": "🚀",
+        "desc": "Sagas espaciais, distopias e mundos mágicos"
+      },
+      "filmes_acao": {
+        "label": "Filmes Ação & Aventura",
+        "icon": "💥",
+        "desc": "Adrenalina, espionagem e jornadas épicas"
+      },
+      "filmes_drama": {
+        "label": "Filmes Drama & Clássicos",
+        "icon": "🎬",
+        "desc": "Dramas marcantes, biografias e vencedores"
+      },
+      "filmes_terror": {
+        "label": "Terror & Suspense",
+        "icon": "👻",
+        "desc": "Clássicos do medo, mistério e tensão"
+      },
+      "filmes_comedia": {
+        "label": "Filmes Comédia & Romance",
+        "icon": "🍿",
+        "desc": "Comédias populares, sátiras e romances"
       },
       "animacoes": {
         "label": "Animações & Família",
-        "icon": "🍿",
-        "desc": "Toy Story, Shrek, Rei Leão e clássicos animados"
-      },
-      "drama": {
-        "label": "Ação & Drama",
-        "icon": "🎭",
-        "desc": "Breaking Bad, Peaky Blinders, Coringa, Titanic e suspense"
-      },
-      "comedia": {
-        "label": "Comédia & Clássicos",
-        "icon": "😂",
-        "desc": "Chaves, Friends, The Office e Todo Mundo Odeia o Chris"
+        "icon": "✨",
+        "desc": "Longas animados para todas as idades"
       }
     },
-    "itemCount": 387,
+    "itemCount": 415,
     "subCounts": {
-      "ficcao": 104,
-      "animacoes": 82,
-      "drama": 127,
-      "comedia": 74
+      "filmes_ficcao": 61,
+      "series_fantasia": 15,
+      "animacoes": 84,
+      "series_drama": 16,
+      "filmes_drama": 61,
+      "filmes_acao": 30,
+      "series_comedia": 15,
+      "filmes_terror": 19,
+      "filmes_comedia": 58,
+      "teen_wolf": 56
     },
     "_loaded": false,
     "items": []
@@ -370,33 +580,57 @@ const THEME_DATABASE = {
     "color": "#4ECDC4",
     "slug": "animes-desenhos",
     "subcategories": {
-      "shonen": {
-        "label": "Shonen & Lutas",
-        "icon": "💥",
-        "desc": "Dragon Ball, Naruto, One Piece, Attack on Titan e Jujutsu"
+      "shonen_lutas": {
+        "label": "Shonen & Batalhas",
+        "icon": "🔥",
+        "desc": "Dragon Ball, Naruto, One Piece, Bleach, Demon Slayer e lutas épicas"
       },
-      "classicos": {
-        "label": "Desenhos Clássicos",
+      "animes_seinen_scifi": {
+        "label": "Seinen, Sci-Fi & Mecha",
+        "icon": "🤖",
+        "desc": "Death Note, Evangelion, Akira, Cowboy Bebop, Gundam e suspense"
+      },
+      "animes_aventura_fantasia": {
+        "label": "Animes Fantasia & Isekai",
+        "icon": "✨",
+        "desc": "Frieren, Re:Zero, Overlord, Sword Art Online, Pokémon e mundos mágicos"
+      },
+      "animes_esporte_cotidiano": {
+        "label": "Esporte, Romance & Cotidiano",
+        "icon": "🏐",
+        "desc": "Haikyuu, Blue Lock, Slam Dunk, Your Name, Bocchi e slice of life"
+      },
+      "desenhos_classicos": {
+        "label": "Clássicos Hanna-Barbera & TV",
         "icon": "📺",
-        "desc": "Bob Esponja, Tom e Jerry, Pica-Pau e Scooby-Doo"
+        "desc": "Tom e Jerry, Looney Tunes, Scooby-Doo, Pica-Pau, Flintstones e retrôs"
       },
-      "nostalgia": {
+      "cartoon_90_2000": {
         "label": "Nostalgia Anos 90/2000",
-        "icon": "🌟",
-        "desc": "Cavaleiros do Zodíaco, Pokémon, Ben 10 e Digimon"
+        "icon": "📼",
+        "desc": "Ben 10, Dexter, Meninas Superpoderosas, Super Choque e clássicos da TV"
       },
-      "modernos": {
-        "label": "Desenhos Modernos & Humor",
-        "icon": "🤪",
-        "desc": "Os Simpsons, Rick e Morty, Hora de Aventura e Gumball"
+      "desenhos_modernos": {
+        "label": "Desenhos Modernos",
+        "icon": "🎨",
+        "desc": "Hora de Aventura, Gumball, Gravity Falls, Steven Universo e animações"
+      },
+      "animacao_adulta": {
+        "label": "Animação Adulta & Sátira",
+        "icon": "🛋️",
+        "desc": "Os Simpsons, Rick e Morty, Bojack Horseman, Arcane e Invencível"
       }
     },
-    "itemCount": 391,
+    "itemCount": 315,
     "subCounts": {
-      "shonen": 95,
-      "classicos": 111,
-      "nostalgia": 84,
-      "modernos": 101
+      "shonen_lutas": 71,
+      "animes_seinen_scifi": 52,
+      "desenhos_classicos": 27,
+      "animes_aventura_fantasia": 45,
+      "cartoon_90_2000": 48,
+      "animacao_adulta": 12,
+      "desenhos_modernos": 25,
+      "animes_esporte_cotidiano": 35
     },
     "_loaded": false,
     "items": []
@@ -406,33 +640,57 @@ const THEME_DATABASE = {
     "color": "#45B7D1",
     "slug": "esportes",
     "subcategories": {
-      "coletivos": {
-        "label": "Esportes Coletivos & Bola",
+      "futebol_bola": {
+        "label": "Futebol & Quadra",
         "icon": "⚽",
-        "desc": "Futebol, basquete, vôlei, handebol e rugby"
+        "desc": "Futebol, futsal, basquete, handebol, rugby, beisebol e jogos coletivos"
       },
-      "lutas": {
-        "label": "Lutas & Artes Marciais",
+      "rede_raquete": {
+        "label": "Rede & Raquete",
+        "icon": "🎾",
+        "desc": "Vôlei, tênis, badminton, padel, ping-pong, peteca e frescobol"
+      },
+      "artes_marciais": {
+        "label": "Artes Marciais & Tatame",
+        "icon": "🥋",
+        "desc": "Judô, jiu-jitsu, karatê, taekwondo, kung fu, esgrima e capoeira"
+      },
+      "combate_ringue": {
+        "label": "Boxe, MMA & Luta Livre",
         "icon": "🥊",
-        "desc": "Boxe, judô, jiu-jitsu, karatê, MMA e capoeira"
+        "desc": "Boxe, MMA, muay thai, kickboxing, sumô e lutas de ringue"
       },
-      "radicais": {
-        "label": "Radicais & Velocidade",
-        "icon": "🏄",
-        "desc": "Skate, surfe, automobilismo, ciclismo e velocidade"
+      "aquaticos_gelo": {
+        "label": "Aquáticos & Neve/Gelo",
+        "icon": "🏊",
+        "desc": "Natação, surfe, remo, mergulho, esqui, snowboard e hóquei no gelo"
       },
-      "precisao": {
-        "label": "Precisão & Individuais",
+      "radicais_rodas": {
+        "label": "Radicais, Rodas & Motor",
+        "icon": "🛹",
+        "desc": "Skate, ciclismo, escalada, voo livre, motocross e automobilismo"
+      },
+      "atletismo_forca": {
+        "label": "Atletismo, Ginástica & Força",
+        "icon": "🏃",
+        "desc": "Corridas, saltos, arremessos, ginástica, hipismo e triatlo"
+      },
+      "precisao_mente": {
+        "label": "Precisão, Alvo & Mente",
         "icon": "🎯",
-        "desc": "Tênis, natação, atletismo, golfe e sinuca"
+        "desc": "Golfe, sinuca, tiro, arco e flecha, boliche, xadrez e damas"
       }
     },
-    "itemCount": 376,
+    "itemCount": 279,
     "subCounts": {
-      "coletivos": 87,
-      "lutas": 88,
-      "radicais": 100,
-      "precisao": 101
+      "futebol_bola": 41,
+      "rede_raquete": 19,
+      "combate_ringue": 29,
+      "artes_marciais": 39,
+      "radicais_rodas": 47,
+      "aquaticos_gelo": 49,
+      "atletismo_forca": 21,
+      "precisao_mente": 34
     },
     "_loaded": false,
     "items": []
@@ -442,33 +700,57 @@ const THEME_DATABASE = {
     "color": "#9b59b6",
     "slug": "mitologia-lendas",
     "subcategories": {
-      "grega_romana": {
-        "label": "Grega & Romana",
+      "deuses_gregos_romanos": {
+        "label": "Deuses Gregos & Romanos",
+        "icon": "⚡",
+        "desc": "Zeus, Poseidon, Hades, Atena, Afrodite, Ares, Apolo e divindades olímpicas"
+      },
+      "herois_monstros_gregos": {
+        "label": "Heróis & Monstros Clássicos",
         "icon": "🏛️",
-        "desc": "Zeus, Poseidon, Hades, Hércules, Medusa, Atena, Minotauro e deuses do Olimpo"
+        "desc": "Hércules, Aquiles, Medusa, Minotauro, Cérbero, Pégaso e feitos épicos"
       },
       "nordica": {
-        "label": "Nórdica & Vikings",
-        "icon": "⚔️",
-        "desc": "Odin, Thor, Loki, Freya, Valquírias, Fenrir, Asgard e o fim do mundo Ragnarök"
+        "label": "Mitologia Nórdica",
+        "icon": "🪓",
+        "desc": "Odin, Thor, Loki, Freya, Fenrir, Valquírias, Asgard e o Ragnarök"
       },
-      "folclore_br": {
+      "folclore_brasileiro": {
         "label": "Folclore Brasileiro",
-        "icon": "🇧🇷",
-        "desc": "Saci, Curupira, Mula sem Cabeça, Boitatá, Boto Rosa, Iara e lendas da mata"
+        "icon": "🌿",
+        "desc": "Saci, Curupira, Boitatá, Iara, Cuca, Mula sem Cabeça e seres da mata"
       },
-      "egipcia_oriental": {
-        "label": "Egípcia & Oriental",
+      "egipcia": {
+        "label": "Mitologia Egípcia",
         "icon": "🏺",
-        "desc": "Rá, Anúbis, Osíris, Esfinge, Dragões Orientais, Fênix, Kitsune e divindades místicas"
+        "desc": "Rá, Anúbis, Osíris, Ísis, Hórus, Bastet, Esfinge e deuses do Nilo"
+      },
+      "oriental_asiatica": {
+        "label": "Mitologia Oriental",
+        "icon": "🐉",
+        "desc": "Dragões, Kitsune, Tengu, Shiva, Ganesha, Sun Wukong e deuses antigos"
+      },
+      "celta_europeia": {
+        "label": "Celta & Folclore Europeu",
+        "icon": "🍀",
+        "desc": "Banshee, Golem de Praga, Fênix, Ouroboros e criaturas lendárias"
+      },
+      "amerindias_urbanas": {
+        "label": "Ameríndias & Lendas Urbanas",
+        "icon": "🌙",
+        "desc": "Lendas indígenas, Loira do Banheiro, Chupa-Cabra, Yeti e assombrações"
       }
     },
-    "itemCount": 339,
+    "itemCount": 336,
     "subCounts": {
-      "grega_romana": 85,
+      "deuses_gregos_romanos": 29,
+      "herois_monstros_gregos": 54,
       "nordica": 85,
-      "folclore_br": 84,
-      "egipcia_oriental": 85
+      "folclore_brasileiro": 55,
+      "amerindias_urbanas": 29,
+      "egipcia": 37,
+      "oriental_asiatica": 43,
+      "celta_europeia": 4
     },
     "_loaded": false,
     "items": []
@@ -478,33 +760,57 @@ const THEME_DATABASE = {
     "color": "#e056fd",
     "slug": "musica-ritmos",
     "subcategories": {
-      "rock_metal": {
-        "label": "Rock, Punk & Metal",
+      "rock_classico": {
+        "label": "Rock Clássico & Alternativo",
         "icon": "🎸",
-        "desc": "Queen, Guns N' Roses, Metallica, Nirvana, AC/DC, Charlie Brown Jr e solos de guitarra"
+        "desc": "Beatles, Queen, Pink Floyd, Legião Urbana, Arctic Monkeys e guitarras"
       },
-      "pop_funk": {
-        "label": "Pop, Funk & Eletrônica",
-        "icon": "✨",
-        "desc": "Michael Jackson, Madonna, Taylor Swift, Anitta, Alok, batidas eletrônicas e hits dançantes"
+      "metal_punk": {
+        "label": "Heavy Metal & Punk",
+        "icon": "🤘",
+        "desc": "Metallica, Iron Maiden, Sepultura, Ramones, Slipknot e mosh pit"
       },
-      "sertanejo_pagode": {
-        "label": "Sertanejo, Pagode & Samba",
-        "icon": "🪕",
-        "desc": "Jorge & Mateus, Thiaguinho, Zeca Pagodinho, Raça Negra, viola caipira e roda de samba"
+      "pop_internacional": {
+        "label": "Pop & R&B Internacional",
+        "icon": "🌟",
+        "desc": "Michael Jackson, Madonna, Taylor Swift, Beyoncé, Bruno Mars e DJs"
       },
-      "rap_trap_mpb": {
-        "label": "Rap, Trap, MPB & Reggae",
+      "funk_pop_br": {
+        "label": "Funk & Pop Brasileiro",
+        "icon": "🔥",
+        "desc": "Anitta, Ludmilla, Pabllo Vittar, MC Kevin, Pedro Sampaio e Alok"
+      },
+      "sertanejo_forro": {
+        "label": "Sertanejo, Forró & Axé",
+        "icon": "🤠",
+        "desc": "Jorge & Mateus, Marília Mendonça, Gusttavo Lima, Chitãozinho e viola"
+      },
+      "samba_pagode": {
+        "label": "Samba & Pagode",
+        "icon": "🥁",
+        "desc": "Zeca Pagodinho, Cartola, Alcione, Thiaguinho, Raça Negra e cavaquinho"
+      },
+      "rap_hiphop_trap": {
+        "label": "Rap, Hip-Hop & Trap",
         "icon": "🎤",
-        "desc": "Racionais MC's, Emicida, Matuê, Bob Marley, Tim Maia, Caetano, rimas e poesia musical"
+        "desc": "Racionais MC's, Emicida, Matuê, Eminem, Kendrick Lamar e 2Pac"
+      },
+      "mpb_instrumentos": {
+        "label": "MPB, Clássica & Instrumentos",
+        "icon": "🎹",
+        "desc": "Elis Regina, Tim Maia, Caetano, Tom Jobim, Bob Marley e instrumentos"
       }
     },
     "itemCount": 340,
     "subCounts": {
-      "rock_metal": 85,
-      "pop_funk": 85,
-      "sertanejo_pagode": 85,
-      "rap_trap_mpb": 85
+      "mpb_instrumentos": 47,
+      "rock_classico": 50,
+      "metal_punk": 31,
+      "pop_internacional": 44,
+      "funk_pop_br": 33,
+      "samba_pagode": 47,
+      "sertanejo_forro": 37,
+      "rap_hiphop_trap": 51
     },
     "_loaded": false,
     "items": []
@@ -514,33 +820,57 @@ const THEME_DATABASE = {
     "color": "#10ac84",
     "slug": "marcas-empresas",
     "subcategories": {
-      "tecnologia_redes": {
-        "label": "Tecnologia & Redes",
-        "icon": "💻",
-        "desc": "Apple, Google, Microsoft, PlayStation, Nintendo, Instagram, WhatsApp e gigantes digitais"
+      "big_tech_apps": {
+        "label": "Big Tech, Apps & Redes",
+        "icon": "📱",
+        "desc": "Google, Microsoft, Instagram, WhatsApp, TikTok, Spotify e software"
       },
-      "alimentacao_bebidas": {
-        "label": "Alimentos & Bebidas",
+      "hardware_games": {
+        "label": "Hardware, Chips & Games",
+        "icon": "🖥️",
+        "desc": "Apple, PlayStation, Nintendo, Nvidia, Intel, Samsung e estúdios de jogos"
+      },
+      "alimentos_fastfood": {
+        "label": "Fast Food & Alimentos",
         "icon": "🍔",
-        "desc": "McDonald's, Coca-Cola, Burger King, Nutella, Starbucks, Doritos, Nestlé e lanches"
+        "desc": "McDonald's, Burger King, Nestlé, Doritos, Sadia, Danone e biscoitos"
       },
-      "moda_esporte": {
-        "label": "Moda & Calçados",
+      "bebidas_doces": {
+        "label": "Bebidas, Cafés & Doces",
+        "icon": "🥤",
+        "desc": "Coca-Cola, Starbucks, Red Bull, Heineken, Nutella, Lacta e destilados"
+      },
+      "moda_luxo": {
+        "label": "Moda, Streetwear & Luxo",
+        "icon": "👗",
+        "desc": "Gucci, Louis Vuitton, Zara, Rolex, Supreme, Farm Rio e grifes"
+      },
+      "esportes_calcados": {
+        "label": "Esportes & Calçados",
         "icon": "👟",
-        "desc": "Nike, Adidas, Puma, Jordan, Vans, Gucci, Havaianas, Louis Vuitton e roupas de grife"
+        "desc": "Nike, Adidas, Puma, Jordan, Vans, Havaianas, Asics e marcas esportivas"
       },
-      "automoveis_varejo": {
-        "label": "Carros & Varejo",
+      "carros_mobilidade": {
+        "label": "Carros, Motos & Aviação",
         "icon": "🚗",
-        "desc": "Ferrari, Porsche, BMW, Mercedes, Tesla, Mercado Livre, Amazon, Disney e Lego"
+        "desc": "Ferrari, Porsche, BMW, Tesla, Toyota, Yamaha, Embraer e Boeing"
+      },
+      "varejo_servicos": {
+        "label": "Varejo, Bancos & Mídia",
+        "icon": "🛒",
+        "desc": "Amazon, Mercado Livre, Nubank, Casas Bahia, Disney, Lego e varejistas"
       }
     },
     "itemCount": 335,
     "subCounts": {
-      "tecnologia_redes": 82,
-      "alimentacao_bebidas": 85,
-      "moda_esporte": 85,
-      "automoveis_varejo": 83
+      "hardware_games": 33,
+      "big_tech_apps": 44,
+      "varejo_servicos": 31,
+      "alimentos_fastfood": 34,
+      "bebidas_doces": 52,
+      "esportes_calcados": 48,
+      "moda_luxo": 37,
+      "carros_mobilidade": 56
     },
     "_loaded": false,
     "items": []
@@ -550,33 +880,57 @@ const THEME_DATABASE = {
     "color": "#f39c12",
     "slug": "paises-culturas",
     "subcategories": {
-      "americas": {
-        "label": "Américas & Caribe",
+      "america_sul": {
+        "label": "América do Sul",
         "icon": "🌎",
-        "desc": "Brasil, EUA, Argentina, Canadá, México, Colômbia, Chile, Peru, Jamaica e povos do continente"
+        "desc": "Brasil, Argentina, Chile, Peru, Colômbia, Patagônia, Andes e culturas sul-americanas"
       },
-      "europa": {
-        "label": "Europa & Tradições",
+      "america_norte_central": {
+        "label": "América do Norte & Caribe",
+        "icon": "🗽",
+        "desc": "EUA, Canadá, México, Jamaica, Cuba, Panamá, Havaí e ilhas do Caribe"
+      },
+      "europa_ocidental": {
+        "label": "Europa Ocidental",
         "icon": "🏰",
-        "desc": "França, Itália, Alemanha, Inglaterra, Espanha, Portugal, Grécia, Suíça, Holanda e reinos europeus"
+        "desc": "França, Itália, Espanha, Portugal, Alemanha, Inglaterra, Suíça e Alpes"
       },
-      "asia_oceania": {
-        "label": "Ásia & Oceania",
-        "icon": "⛩️",
-        "desc": "Japão, China, Coreia do Sul, Índia, Austrália, Nova Zelândia, Tailândia e terras do oriente"
+      "europa_leste_norte": {
+        "label": "Europa Nórdica & Leste",
+        "icon": "❄️",
+        "desc": "Noruega, Suécia, Finlândia, Islândia, Rússia, Grécia, Croácia e Báltico"
       },
-      "africa_oriente": {
-        "label": "África & Oriente Médio",
-        "icon": "🐪",
-        "desc": "Egito, África do Sul, Marrocos, Nigéria, Israel, Emirados Árabes, deserto e culturas milenares"
+      "asia_leste_sul": {
+        "label": "Ásia & Extremo Oriente",
+        "icon": "🏯",
+        "desc": "Japão, China, Coreia do Sul, Índia, Tailândia, Vietnã, Nepal e Sudeste Asiático"
+      },
+      "oceania_ilhas": {
+        "label": "Oceania & Ilhas",
+        "icon": "🏝️",
+        "desc": "Austrália, Nova Zelândia, Fiji, Samoa, Taiti, Maldivas e ilhas do Pacífico"
+      },
+      "africa": {
+        "label": "África",
+        "icon": "🌍",
+        "desc": "Egito, África do Sul, Marrocos, Quênia, Madagascar, Angola e savanas"
+      },
+      "oriente_medio_culturas": {
+        "label": "Oriente Médio & Culturas",
+        "icon": "🕌",
+        "desc": "Arábia Saudita, Emirados, Israel, Jordânia, Turquia, Catar e povos tradicionais"
       }
     },
-    "itemCount": 340,
+    "itemCount": 326,
     "subCounts": {
-      "americas": 73,
-      "europa": 81,
-      "asia_oceania": 96,
-      "africa_oriente": 90
+      "america_sul": 30,
+      "america_norte_central": 42,
+      "europa_ocidental": 49,
+      "europa_leste_norte": 31,
+      "oriente_medio_culturas": 27,
+      "asia_leste_sul": 60,
+      "oceania_ilhas": 26,
+      "africa": 61
     },
     "_loaded": false,
     "items": []
@@ -873,7 +1227,7 @@ function _secureRandIndex(max) {
 }
 
 const HubDataLoader = {
-  DATA_VERSION: "12",
+  DATA_VERSION: "13",
   _themePromises: {},
   _modesPromise: null,
   _modesLoaded: false,

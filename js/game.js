@@ -974,6 +974,12 @@ const HubGame = {
     Object.keys(THEME_DATABASE).forEach(t => {
       const themeObj = THEME_DATABASE[t];
       const count = GameFilters.getActiveWordsCount(t);
+      const isBooksMode = typeof GameFilters.hasBooks === "function" && GameFilters.hasBooks(t) && GameFilters.getThemeFilterMode(t) === "books";
+      const catState = isBooksMode ? GameFilters.bookFiltersState[t] : GameFilters.filtersState[t];
+      const totalCats = catState ? Object.keys(catState).length : 0;
+      const activeCats = catState ? Object.values(catState).filter(Boolean).length : 0;
+      const isCustomized = totalCats > 0 && activeCats < totalCats;
+      const filterBtnLabel = isCustomized ? `⚙️ ${activeCats}/${totalCats}` : "⚙️ Filtro";
       html += `
         <div class="theme-btn-wrapper">
           <button class="tema" data-action="select-tema" data-tema="${t}" style="border-left: 8px solid ${themeObj.color};">
@@ -981,14 +987,15 @@ const HubGame = {
             <span class="theme-name">${t}</span>
             <small style="font-size: 0.72rem; opacity: 0.7; font-weight: 700;">${count} palavras</small>
           </button>
-          <button class="btn-filter-shortcut" data-action="open-theme-filter" data-theme="${t}" title="Filtrar categorias de ${t}">⚙️ Filtro</button>
+          <button class="btn-filter-shortcut${isCustomized ? ' customized' : ''}" data-action="open-theme-filter" data-theme="${t}" title="Filtrar categorias de ${t}">${filterBtnLabel}</button>
         </div>
       `;
     });
 
     const totalThemes = Object.keys(THEME_DATABASE).length;
     const activeMistoThemes = GameFilters.getActiveMistoThemesCount();
-    const mistoSubtitle = activeMistoThemes === totalThemes
+    const mistoCustomized = totalThemes > 0 && activeMistoThemes < totalThemes;
+    const mistoSubtitle = !mistoCustomized
       ? "Todos os temas ativos"
       : `${activeMistoThemes} de ${totalThemes} temas`;
 
@@ -999,7 +1006,7 @@ const HubGame = {
           <span class="theme-name">Misto</span>
           <small style="font-size: 0.72rem; opacity: 0.85; font-weight: 700;">${mistoSubtitle}</small>
         </button>
-        <button class="btn-filter-shortcut" data-action="open-misto-filter" title="Escolher quais temas entram no Misto">⚙️ Filtro</button>
+        <button class="btn-filter-shortcut${mistoCustomized ? ' customized' : ''}" data-action="open-misto-filter" title="Escolher quais temas entram no Misto">${mistoCustomized ? `⚙️ ${activeMistoThemes}/${totalThemes}` : "⚙️ Filtro"}</button>
       </div>
     `;
 
@@ -1202,6 +1209,13 @@ const HubGame = {
           : "Marque as passagens ou alterne Velho/Novo Testamento:")
       : "Escolha quais grupos você deseja no sorteio:";
 
+    const categoryCount = hasBooks
+      ? Object.keys(filterMode === "books" ? (themeObj.books || {}) : (themeObj.subcategories || {})).length
+      : Object.keys(themeObj.subcategories || {}).length;
+    const searchHtml = categoryCount >= 8
+      ? `<div class="filter-search-wrap"><input type="search" class="filter-search-input" data-action="filter-search" placeholder="🔎 Buscar categoria..." autocomplete="off" aria-label="Buscar categoria do filtro"></div>`
+      : "";
+
     const html = `
       <div class="who" style="margin-bottom: 6px">${themeObj.icon || "🎯"} Filtro: ${tema}</div>
       <p style="margin-bottom: 10px; font-size: 0.9rem;">${subtitle}</p>
@@ -1212,6 +1226,7 @@ const HubGame = {
         <button class="sec" data-action="filter-all-theme">✓ Marcar Todas</button>
         <button class="sec" data-action="filter-clear-theme">✕ Limpar</button>
       </div>
+      ${searchHtml}
 
       <div class="filter-options-box">
         ${chipsHtml}
@@ -2005,6 +2020,34 @@ const HubGame = {
         const uni = e.target.getAttribute("data-universe");
         GameFilters.toggleFilter("Super-herói", uni);
         this.syncFiltroTemaUI("Super-herói");
+      }
+    });
+
+    this.elements.card.addEventListener("input", (e) => {
+      if (e.target && e.target.matches('[data-action="filter-search"]')) {
+        const q = (e.target.value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+        const box = this.elements.card.querySelector(".filter-options-box");
+        if (!box) return;
+        box.querySelectorAll(".filter-chip").forEach((chip) => {
+          const txt = (chip.textContent || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+          chip.style.display = (!q || txt.includes(q)) ? "" : "none";
+        });
+        box.querySelectorAll(".filter-group-heading").forEach((h) => {
+          if (!q) {
+            h.style.display = "";
+            return;
+          }
+          let next = h.nextElementSibling;
+          let anyVis = false;
+          while (next && !next.classList.contains("filter-group-heading")) {
+            if (next.classList.contains("filter-chip") && next.style.display !== "none") {
+              anyVis = true;
+              break;
+            }
+            next = next.nextElementSibling;
+          }
+          h.style.display = anyVis ? "" : "none";
+        });
       }
     });
 
