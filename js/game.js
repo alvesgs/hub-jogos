@@ -169,6 +169,7 @@ const HubGame = {
       tema: this.tema,
       usaDica: this.usaDica,
       hintType: this.hintType,
+      hintLevel: this.hintLevel,
       cartas: this.cartas.slice(),
       apuracao: this.apuracao,
       rodadaPontuada: this.rodadaPontuada,
@@ -194,6 +195,7 @@ const HubGame = {
     this.tema = snap.tema;
     this.usaDica = snap.usaDica;
     this.hintType = snap.hintType || this.hintType;
+    if (["dificil", "medio", "facil"].includes(snap.hintLevel)) this.hintLevel = snap.hintLevel;
     this.cartas = snap.cartas.slice();
     this.apuracao = snap.apuracao || {};
     this.rodadaPontuada = Boolean(snap.rodadaPontuada);
@@ -231,6 +233,7 @@ const HubGame = {
         filtroTemaAtual: this.filtroTemaAtual,
         usaDica: this.usaDica,
         hintType: this.hintType,
+        hintLevel: this.hintLevel,
         numImpostoresCustom: this.numImpostoresCustom,
         numImpostoresOutros: this.numImpostoresOutros,
         cartas: this.cartas || [],
@@ -277,6 +280,7 @@ const HubGame = {
       if (data.filtroTemaAtual) this.filtroTemaAtual = data.filtroTemaAtual;
       if (typeof data.usaDica === "boolean") this.usaDica = data.usaDica;
       if (data.hintType) this.hintType = data.hintType;
+      if (["dificil", "medio", "facil"].includes(data.hintLevel)) this.hintLevel = data.hintLevel;
       if (typeof data.numImpostoresCustom !== "undefined") this.numImpostoresCustom = data.numImpostoresCustom;
       if (typeof data.numImpostoresOutros === "number") this.numImpostoresOutros = data.numImpostoresOutros;
       this.historyStack = Array.isArray(data.historyStack) ? data.historyStack : [];
@@ -771,16 +775,16 @@ const HubGame = {
         <div class="opt" style="${!this.usaDica ? 'opacity: 0.4; pointer-events: none;' : ''}">
           <span>📝 Estilo da dica</span>
           <div class="seg">
-            <button class="${this.hintType === 'word' ? 'on' : ''}" data-action="set-hint-type" data-val="word" title="Apenas 1 palavra sutil e difícil">Palavra</button>
-            <button class="${this.hintType === 'phrase' ? 'on' : ''}" data-action="set-hint-type" data-val="phrase" title="Uma frase curta e enigmática">Frase</button>
+            <button class="${this.hintType === 'word' ? 'on' : ''}" data-action="set-hint-type" data-val="word" title="Apenas 1 palavra sutil">Palavra</button>
+            <button class="${this.hintType === 'phrase' ? 'on' : ''}" data-action="set-hint-type" data-val="phrase" title="Uma frase curta ajustada ao grau escolhido">Frase</button>
           </div>
         </div>
-        <div class="opt" style="${(!this.usaDica || this.hintType !== 'word') ? 'opacity: 0.4; pointer-events: none;' : ''}">
+        <div class="opt" style="${!this.usaDica ? 'opacity: 0.4; pointer-events: none;' : ''}">
           <span>🎚️ Grau da dica</span>
           <div class="seg">
-            <button class="${this.hintLevel === 'dificil' ? 'on' : ''}" data-action="set-hint-level" data-val="dificil">Difícil</button>
-            <button class="${this.hintLevel === 'medio' ? 'on' : ''}" data-action="set-hint-level" data-val="medio">Médio</button>
-            <button class="${this.hintLevel === 'facil' ? 'on' : ''}" data-action="set-hint-level" data-val="facil">Fácil</button>
+            <button class="${this.hintLevel === 'dificil' ? 'on' : ''}" data-action="set-hint-level" data-val="dificil" title="Pista mais sutil e indireta">Difícil</button>
+            <button class="${this.hintLevel === 'medio' ? 'on' : ''}" data-action="set-hint-level" data-val="medio" title="Equilíbrio clássico do jogo">Médio</button>
+            <button class="${this.hintLevel === 'facil' ? 'on' : ''}" data-action="set-hint-level" data-val="facil" title="Pista mais clara e direta sem entregar o nome">Fácil</button>
           </div>
         </div>
       `;

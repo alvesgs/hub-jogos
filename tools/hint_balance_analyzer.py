@@ -300,7 +300,11 @@ def analyze_db(db: dict) -> dict:
     for t_name, t_obj in db.items():
         for it in t_obj["items"]:
             name_to_themes[it["name"]].append(t_name)
-            for p in it.get("phrases", []):
+            pl = it.get("phraseLevels") or {}
+            pl_flat = []
+            for lv in ("dificil", "medio", "facil"):
+                pl_flat.extend(pl.get(lv) or [])
+            for p in dict.fromkeys(list(it.get("phrases", [])) + pl_flat):
                 phrase_counts[p] += 1
             for w in it.get("words", []):
                 word_global[norm(w)] += 1
@@ -325,6 +329,7 @@ def analyze_db(db: dict) -> dict:
             "typos": [],
             "duplicate_items": [],
             "duplicate_level_sets": [],
+            "invalid_phrase_levels": [],
         }
 
         seen_norm_names = {}
@@ -345,6 +350,26 @@ def analyze_db(db: dict) -> dict:
             words = it.get("words", [])
             phrases = it.get("phrases", [])
             levels = it.get("levels") or {}
+            phrase_levels = it.get("phraseLevels") or {}
+            pl_list = []
+            pl_bad = False
+            for lv in ("dificil", "medio", "facil"):
+                arr = phrase_levels.get(lv)
+                if not isinstance(arr, list) or len(arr) < 1:
+                    pl_bad = True
+                else:
+                    for ps in arr:
+                        ps_clean = str(ps or "").strip()
+                        if len(ps_clean) < 25:
+                            pl_bad = True
+                        pl_list.append(ps_clean)
+            if pl_bad or len({norm(x) for x in pl_list}) < 3:
+                t_metrics["missing_or_invalid_phrase_levels"] += 1
+                global_metrics["missing_or_invalid_phrase_levels"] += 1
+                if len(t_samples["invalid_phrase_levels"]) < 8:
+                    t_samples["invalid_phrase_levels"].append({"name": name, "phraseLevels": phrase_levels})
+
+            all_phrases_checked = list(dict.fromkeys(list(phrases) + pl_list))
             level_words = []
             for lv in ("dificil", "medio", "facil"):
                 level_words.extend(levels.get(lv) or [])
@@ -372,16 +397,17 @@ def analyze_db(db: dict) -> dict:
             t_metrics["items"] += 1
             t_metrics["total_words"] += len(words)
             t_metrics["total_level_words"] += len(level_words)
-            t_metrics["total_phrases"] += len(phrases)
+            t_metrics["total_phrases"] += len(all_phrases_checked)
             global_metrics["items"] += 1
             global_metrics["total_words"] += len(words)
             global_metrics["total_level_words"] += len(level_words)
-            global_metrics["total_phrases"] += len(phrases)
+            global_metrics["total_phrases"] += len(all_phrases_checked)
 
             name_toks = set(tokenize(name))
             name_stems = {t[:4] for t in name_toks if len(t) >= 4}
-            all_p_norm = norm(" ".join(phrases))
+            all_p_norm = norm(" ".join(all_phrases_checked))
             p_stems = {t[:4] for t in re.split(r"[^a-z0-9]+", all_p_norm) if len(t) >= 4 and t not in STOPWORDS}
+            phrases = all_phrases_checked
 
             bad_abs = [w for w in words if norm(w) in ABSTRACT_WORDS]
             bad_abs_lv = [w for w in level_words if norm(w) in ABSTRACT_WORDS]
@@ -547,7 +573,7 @@ def main() -> int:
         "bilingual_or_stem_leaks", "wikipedia_superlatives_and_numbers",
         "dictionary_genus_openers", "proper_noun_spoilers",
         "shared_pool_phrases", "duplicate_items", "duplicate_level_sets",
-        "duplicate_words4_sets", "typos",
+        "duplicate_words4_sets", "missing_or_invalid_phrase_levels", "typos",
     ]:
         print(f"  {k:36s}: {g.get(k, 0)}")
     for t_name, m in result["by_theme"].items():

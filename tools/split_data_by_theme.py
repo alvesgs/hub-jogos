@@ -20,7 +20,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_VERSION = "13"
+DATA_VERSION = "14"
 
 
 def slugify(name: str) -> str:
@@ -84,7 +84,8 @@ const HubDataLoader = {{
         phrases: it.phrases || [it.phrase || "Preste muita atenção."],
         word: it.word || (it.words && it.words[0]) || "segredo",
         phrase: it.phrase || (it.phrases && it.phrases[0]) || "Preste muita atenção.",
-        levels: it.levels || null
+        levels: it.levels || null,
+        phraseLevels: it.phraseLevels || null
       }};
       ITEM_HINTS[it.name] = entry;
       ITEM_HINTS_BY_THEME[themeName][it.name] = entry;
@@ -201,6 +202,17 @@ function getHintForWord(word, hintType = "word", impostorIndex = 0, excludedHint
   }}
 
   if (hintType === "phrase") {{
+    if (item.phraseLevels) {{
+      const order = {{
+        dificil: ["dificil", "medio", "facil"],
+        medio: ["medio", "dificil", "facil"],
+        facil: ["facil", "medio", "dificil"]
+      }}[hintLevel] || ["medio", "dificil", "facil"];
+      for (const lv of order) {{
+        const free = (item.phraseLevels[lv] || []).filter((p) => !excludedHints.includes(p));
+        if (free.length) return free[_secureRandIndex(free.length)];
+      }}
+    }}
     const list = Array.isArray(item.phrases) && item.phrases.length
       ? item.phrases
       : [item.phrase || "Preste atenção aos outros."];

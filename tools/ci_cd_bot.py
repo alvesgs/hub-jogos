@@ -1571,6 +1571,61 @@ if (typeof HubGame.showAlert !== "function" || typeof HubGame.showConfirm !== "f
   }
 }
 
+// 27) Frases calibradas em 3 graus (Difícil / Médio / Fácil) + UI habilitada no modo Frase (Offline e Online)
+{
+  for (const t of themeNames) {
+    for (const it of DB[t].items) {
+      const pl = it.phraseLevels;
+      if (!pl || !Array.isArray(pl.dificil) || !pl.dificil.length || !Array.isArray(pl.medio) || !pl.medio.length || !Array.isArray(pl.facil) || !pl.facil.length) {
+        errors.push(`phraseLevels incompleto em [${t}] ${it.name}`);
+        break;
+      }
+      const pD = getHintForWord(it.name, "phrase", 0, [], "dificil", t);
+      const pM = getHintForWord(it.name, "phrase", 0, [], "medio", t);
+      const pF = getHintForWord(it.name, "phrase", 0, [], "facil", t);
+      if (!pl.dificil.includes(pD) || !pl.medio.includes(pM) || !pl.facil.includes(pF)) {
+        errors.push(`getHintForWord(phrase) não respeitou phraseLevels em [${t}] ${it.name}`);
+        break;
+      }
+      if (new Set([pD, pM, pF]).size !== 3) {
+        errors.push(`phraseLevels repetiu frase entre graus em [${t}] ${it.name}`);
+        break;
+      }
+      // 2º impostor recebe outra frase sem repetir
+      const pM2 = getHintForWord(it.name, "phrase", 1, [pM], "medio", t);
+      if (!pM2 || pM2 === pM) {
+        errors.push(`getHintForWord(phrase) repetiu frase para 2º impostor em [${t}] ${it.name}`);
+        break;
+      }
+    }
+  }
+  // UI offline: Grau da dica habilitado quando hintType === "phrase" e usaDica === true
+  HubGame.gameEnvironment = "offline";
+  HubGame.modo = "impostor";
+  HubGame.usaDica = true;
+  HubGame.hintType = "phrase";
+  HubGame.hintLevel = "facil";
+  HubGame.renderJogadores();
+  const jogHtml = elCache.card.innerHTML;
+  if (/pointer-events:\s*none[^>]*>\s*<span>🎚️ Grau da dica/.test(jogHtml)) {
+    errors.push("renderJogadores manteve Grau da dica bloqueado no modo Frase");
+  }
+  // UI online: Grau da dica habilitado quando hintType === "phrase"
+  HubOnline.isOnline = true;
+  HubOnline.isHost = true;
+  HubOnline.roomPin = "123456";
+  HubOnline.currentMode = "impostor";
+  HubOnline.players = [{ id: "h", name: "Host", isHost: true }];
+  HubGame.renderOnlineLobby();
+  const lobHtml = elCache.card.innerHTML;
+  if (/pointer-events:\s*none[^>]*>\s*<span>🎚️ Grau da dica/.test(lobHtml)) {
+    errors.push("renderOnlineLobby manteve Grau da dica bloqueado no modo Frase");
+  }
+  HubOnline.leaveRoom();
+  HubGame.hintType = "word";
+  HubGame.hintLevel = "medio";
+}
+
 if (errors.length) {
   console.error(JSON.stringify(errors, null, 2));
   process.exit(1);
@@ -1618,6 +1673,7 @@ def check_hint_balance(repo_dir: Path) -> list:
             "duplicate_items",
             "duplicate_level_sets",
             "duplicate_words4_sets",
+            "missing_or_invalid_phrase_levels",
         ):
             if g.get(k, 0) > 0:
                 errs.append(f"Qualidade das dicas: {k} = {g.get(k)} (esperado 0)")
@@ -1638,7 +1694,7 @@ def run_ci(repo_dir: Path) -> bool:
     errs = check_html_assets(repo_dir)
     all_errors.extend(errs)
 
-    log_step("3/4", "Validando banco de dados e rodando 26 testes funcionais...")
+    log_step("3/4", "Validando banco de dados e rodando 27 testes funcionais...")
     errs = check_data_and_functional_tests(repo_dir)
     all_errors.extend(errs)
 

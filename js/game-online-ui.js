@@ -387,7 +387,7 @@ const HubOnlineUiMixin = {
                 <button type="button" class="${this.hintType === 'phrase' ? 'on' : ''}" data-action="online-set-hint-type" data-val="phrase">Frase</button>
               </div>
             </div>
-            <div class="opt" style="${this.hintType !== 'word' ? 'opacity: 0.4; pointer-events: none;' : ''}">
+            <div class="opt">
               <span>🎚️ Grau da dica</span>
               <div class="seg">
                 <button type="button" class="${this.hintLevel === 'dificil' ? 'on' : ''}" data-action="online-set-hint-level" data-val="dificil">Difícil</button>
