@@ -8,21 +8,21 @@ Um aplicativo web interativo, rápido e responsivo para jogar em grupo com amigo
 
 ---
 
-## ✨ Recursos Principais (`v2.6`)
+## ✨ Recursos Principais (`v2.7`)
 
 - **4 Modos de Jogo:** Impostor, Duplas, Mímica e Pergunta & Resposta (Invertida).
 - **16 Temas · `5.619` palavras únicas · `143` filtros granulares + filtro `Por Streaming`:**
   - `Super-herói` (11 filtros, incluindo **⚡ The Flash (CW)** com 51 personagens e elenco de **Vingadores: Doomsday**), `Filmes & Séries` (alternável entre **`🎬 Por Gênero`** com 10 categorias incl. **🐺 Teen Wolf (Paramount)** e **`📺 Por Streaming`** — **Disney+**, **Netflix**, **HBO/Max**, **Paramount+**, **Prime Video**, **Apple TV+/Outros** e **Cinema & Clássicos**, incl. **Vingadores: Doomsday**), `Personagens Bíblicos` (Velho e Novo Testamento, alternável entre *Por Passagens* e *Por Livros* — 18 livros) e os outros 13 temas com 8 categorias cada.
   - Busca rápida de categorias nos filtros, indicador de filtro ativo (`⚙️ X/Y`) nos cards e filtro também no modo **Misto**.
-- **Dicas equilibradas e 100% únicas em 3 graus (`Difícil` | `Médio` | `Fácil`) para Palavra E Frase:**
-  - **`33.714` palavras-dica** e **`16.857` frases** calibradas nos 3 níveis (Offline e Online), auditadas com `tools/hint_balance_analyzer.py` (coerência 100% e equilíbrio 100% nos 16 temas, zero duplicatas e zero spoilers).
+- **Dicas equilibradas, relacionais e 100% únicas em 3 graus (`Difícil` | `Médio` | `Fácil`) para Palavra E Frase:**
+  - **`33.714` palavras-dica** e **`16.857` frases** revisadas por 5 agentes juízes (`2.034` frases reescritas com referências relacionais claras sem spoiler), auditadas com `tools/hint_balance_analyzer.py` (coerência 100% e equilíbrio 100% nos 16 temas, zero duplicatas e zero spoilers).
 - **Avaliação das dicas pelo Impostor (1 a 5 estrelas) + Banco Supabase:**
   - Ao revelar a rodada (Offline e Online), o impostor avalia a dica de **1 a 5 estrelas** (com tags opcionais: *Equilibrada*, *Fácil demais*, *Difícil demais*, *Sem sentido*), gravando na tabela `hint_ratings` do Supabase (com fila offline automática) para análise contínua de padrões via `tools/analyze_hint_ratings.py`.
 - **Modo "Segurar para Ver" (*Hold-to-Peek*):** no presencial, a carta só aparece enquanto o dedo pressiona o botão — soltou, escondeu na hora.
 - **QR Code instantâneo no Lobby Online:** gerado localmente em SVG (zero dependências externas) apontando direto para `?pin=<PIN>`.
 - **Modo Offline completo:** arraste e solte para reordenar jogadores, placar acumulado, apuração de rodada, histórico anti-repetição persistente e sessão salva contra F5 acidental.
 - **Modo Online (WebRTC / PeerJS):** salas privadas com PIN de 6 dígitos (CSPRNG), tolerância a queda de 90 s, reconexão automática do host, reenvio de carta privada, chat, cronômetro sincronizado e votação.
-- **PWA Offline-First (`v15`):** instalável no Android, iOS e Desktop, com pré-cache dos 16 temas e fallback rápido de 2,5 s em redes fracas.
+- **PWA Offline-First (`v16`):** instalável no Android, iOS e Desktop, com pré-cache dos 16 temas e fallback rápido de 2,5 s em redes fracas.
 
 ---
 
@@ -30,7 +30,7 @@ Um aplicativo web interativo, rápido e responsivo para jogar em grupo com amigo
 
 ```text
 hub-jogos/
-├── index.html              # Shell leve + open graph + assets versionados (?v=15)
+├── index.html              # Shell leve + open graph + assets versionados (?v=16)
 ├── manifest.webmanifest    # Configuração PWA
 ├── sw.js                   # Service Worker (Network-First 2,5s + Cache-First data/)
 ├── css/                    # style.css, online.css, tour.css, animations.css
