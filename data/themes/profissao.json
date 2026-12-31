@@ -56,7 +56,7 @@
         "estetoscópio"
       ],
       "phrases": [
-        "Traduz queixas vagas e sinais discretos em decisões que podem mudar toda uma rotina.",
+        "Escuta a queixa no consultório, checa o pulso e decide entre repouso ou receita.",
         "Vive entre plantões longos, leitura de exames e conversas francas no consultório.",
         "Carrega estetoscópio no pescoço, examina sintomas e assina receitas para tratar doenças."
       ],
@@ -76,7 +76,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Traduz queixas vagas e sinais discretos em decisões que podem mudar toda uma rotina."
+          "Escuta a queixa no consultório, checa o pulso e decide entre repouso ou receita."
         ],
         "medio": [
           "Vive entre plantões longos, leitura de exames e conversas francas no consultório."
@@ -266,7 +266,7 @@
         "terapia"
       ],
       "phrases": [
-        "Às vezes o silêncio de um minuto diz muito mais do que uma hora de desabafo.",
+        "Na poltrona da clínica, escuta pausas longas e ajuda a organizar pensamentos difíceis.",
         "Acolhe dilemas emocionais sem julgar, ajudando a organizar pensamentos difíceis.",
         "Faz sessões semanais de escuta no consultório para ajudar a lidar com a mente."
       ],
@@ -286,7 +286,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Às vezes o silêncio de um minuto diz muito mais do que uma hora de desabafo."
+          "Na poltrona da clínica, escuta pausas longas e ajuda a organizar pensamentos difíceis."
         ],
         "medio": [
           "Acolhe dilemas emocionais sem julgar, ajudando a organizar pensamentos difíceis."
@@ -1148,7 +1148,7 @@
         "notícia"
       ],
       "phrases": [
-        "Às vezes o silêncio de uma fonte recusando entrevista já vira pista para a próxima pergunta.",
+        "Quando uma fonte fecha a porta, a própria recusa já vira pista na pauta da redação.",
         "Confere versões opostas com o bloquinho na mão antes de fechar o texto na redação.",
         "Apura notícias, entrevista pessoas e relata fatos no jornal, rádio ou televisão."
       ],
@@ -1168,7 +1168,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Às vezes o silêncio de uma fonte recusando entrevista já vira pista para a próxima pergunta."
+          "Quando uma fonte fecha a porta, a própria recusa já vira pista na pauta da redação."
         ],
         "medio": [
           "Confere versões opostas com o bloquinho na mão antes de fechar o texto na redação."
@@ -3166,7 +3166,7 @@
       "phrases": [
         "Vira negociador paciente quando precisa examinar a garganta de quem chora só de entrar.",
         "Anota curvas de peso e altura enquanto tira dúvidas dos pais sobre febres e sono.",
-        "Cuida da saúde, das vacinas e do crescimento de bebês, crianças e adolescentes."
+        "Acompanha vacinas, febres e curvas de crescimento desde os primeiros meses na clínica."
       ],
       "levels": {
         "dificil": [
@@ -3190,7 +3190,7 @@
           "Anota curvas de peso e altura enquanto tira dúvidas dos pais sobre febres e sono."
         ],
         "facil": [
-          "Cuida da saúde, das vacinas e do crescimento de bebês, crianças e adolescentes."
+          "Acompanha vacinas, febres e curvas de crescimento desde os primeiros meses na clínica."
         ]
       }
     },
@@ -3374,7 +3374,7 @@
         "mente"
       ],
       "phrases": [
-        "Precisa equilibrar sintomas invisíveis que mudam bastante de um organismo para outro.",
+        "Combina conversas longas sobre sono e humor com ajustes cuidadosos na prescrição.",
         "Acompanha quadros de ansiedade, humor e sono ajustando doses ao longo dos meses.",
         "Cuida de transtornos mentais no consultório podendo receitar remédios controlados."
       ],
@@ -3394,7 +3394,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Precisa equilibrar sintomas invisíveis que mudam bastante de um organismo para outro."
+          "Combina conversas longas sobre sono e humor com ajustes cuidadosos na prescrição."
         ],
         "medio": [
           "Acompanha quadros de ansiedade, humor e sono ajustando doses ao longo dos meses."
@@ -3584,7 +3584,7 @@
         "cadáver"
       ],
       "phrases": [
-        "O silêncio de sua sala diz o que a vítima não consegue mais contar para a investigação.",
+        "Examina horários aproximados e marcas discretas na maca fria para apoiar inquéritos.",
         "Redige laudos técnicos sobre ferimentos e vestígios biológicos que ajudam inquéritos.",
         "Realiza autópsias em corpos no instituto legal para descobrir a causa da morte."
       ],
@@ -3604,7 +3604,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O silêncio de sua sala diz o que a vítima não consegue mais contar para a investigação."
+          "Examina horários aproximados e marcas discretas na maca fria para apoiar inquéritos."
         ],
         "medio": [
           "Redige laudos técnicos sobre ferimentos e vestígios biológicos que ajudam inquéritos."
@@ -5978,7 +5978,7 @@
         "livros"
       ],
       "phrases": [
-        "Sabe de cor em qual corredor silencioso dorme aquele volume antigo que quase ninguém pede.",
+        "Conhece pelo código na lombada onde dorme aquele livro antigo que quase ninguém pede.",
         "Etiqueta obras por códigos decimais, cataloga acervos e preserva papéis frágeis.",
         "Organiza estantes cheias de livros e orienta leitores em empréstimos e pesquisas."
       ],
@@ -5998,7 +5998,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Sabe de cor em qual corredor silencioso dorme aquele volume antigo que quase ninguém pede."
+          "Conhece pelo código na lombada onde dorme aquele livro antigo que quase ninguém pede."
         ],
         "medio": [
           "Etiqueta obras por códigos decimais, cataloga acervos e preserva papéis frágeis."
@@ -6566,7 +6566,7 @@
         "cemitério"
       ],
       "phrases": [
-        "Acostuma-se a trabalhar no silêncio respeitando choros que não precisam de consolo pronto.",
+        "Prepara o terreno com pá e enxada antes de o cortejo cruzar os portões do campo-santo.",
         "Organiza quadras, cuida da alvenaria simples e mantém o terreno sempre preparado.",
         "Abre túmulos com pá e realiza sepultamentos em cemitérios com dignidade."
       ],
@@ -6586,7 +6586,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Acostuma-se a trabalhar no silêncio respeitando choros que não precisam de consolo pronto."
+          "Prepara o terreno com pá e enxada antes de o cortejo cruzar os portões do campo-santo."
         ],
         "medio": [
           "Organiza quadras, cuida da alvenaria simples e mantém o terreno sempre preparado."
@@ -7952,7 +7952,7 @@
         "sonda"
       ],
       "phrases": [
-        "Garante que o organismo receba energia suficiente mesmo quando não existe fome nem mastigação.",
+        "Prepara dietas líquidas calculadas para sondas quando mastigar não é uma opção.",
         "Monitora balanço calórico, proteínas e tolerância intestinal em pacientes acamados.",
         "Prepara e prescreve fórmulas líquidas aplicadas por sonda alimentar em hospitais."
       ],
@@ -7972,7 +7972,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Garante que o organismo receba energia suficiente mesmo quando não existe fome nem mastigação."
+          "Prepara dietas líquidas calculadas para sondas quando mastigar não é uma opção."
         ],
         "medio": [
           "Monitora balanço calórico, proteínas e tolerância intestinal em pacientes acamados."
@@ -7994,7 +7994,7 @@
         "luto"
       ],
       "phrases": [
-        "Dá suporte emocional nas enfermarias e em momentos de despedida ou luto.",
+        "Puxa uma cadeira ao lado do leito para acolher medos antes de uma cirurgia delicada.",
         "Trabalha medos e angústias antes de procedimentos cirúrgicos de grande porte.",
         "Oferece escuta acolhedora a pacientes internados e famílias que enfrentam diagnósticos difíceis."
       ],
@@ -8014,7 +8014,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Dá suporte emocional nas enfermarias e em momentos de despedida ou luto."
+          "Puxa uma cadeira ao lado do leito para acolher medos antes de uma cirurgia delicada."
         ],
         "medio": [
           "Trabalha medos e angústias antes de procedimentos cirúrgicos de grande porte."
@@ -8112,7 +8112,7 @@
       "name": "Perfusionista",
       "sub": "medicina_saude",
       "word": "bomba",
-      "phrase": "Garante que o oxigênio e o fluxo sanguíneo continuem irrigando o cérebro durante a operação.",
+      "phrase": "Mantém oxigênio e circulação ativos na máquina enquanto o peito está aberto na mesa.",
       "words": [
         "bomba",
         "cirurgia",
@@ -8121,7 +8121,7 @@
       ],
       "phrases": [
         "Monitora gases, temperatura e anticoagulação na máquina a todo instante.",
-        "Garante que o oxigênio e o fluxo sanguíneo continuem irrigando o cérebro durante a operação.",
+        "Mantém oxigênio e circulação ativos na máquina enquanto o peito está aberto na mesa.",
         "Opera a máquina de circulação extracorpórea enquanto o coração do paciente está parado na cirurgia."
       ],
       "levels": {
@@ -8143,7 +8143,7 @@
           "Monitora gases, temperatura e anticoagulação na máquina a todo instante."
         ],
         "medio": [
-          "Garante que o oxigênio e o fluxo sanguíneo continuem irrigando o cérebro durante a operação."
+          "Mantém oxigênio e circulação ativos na máquina enquanto o peito está aberto na mesa."
         ],
         "facil": [
           "Opera a máquina de circulação extracorpórea enquanto o coração do paciente está parado na cirurgia."
@@ -8162,7 +8162,7 @@
         "genoma"
       ],
       "phrases": [
-        "Oferece aconselhamento para casais sobre riscos de transmissão de anomalias.",
+        "Desenha árvores familiares no prontuário para explicar riscos hereditários ao casal.",
         "Analisa painéis de sequenciamento de exoma completo para orientar diagnósticos.",
         "Investiga mutações no código hereditário responsáveis por síndromes e doenças raras."
       ],
@@ -8182,7 +8182,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Oferece aconselhamento para casais sobre riscos de transmissão de anomalias."
+          "Desenha árvores familiares no prontuário para explicar riscos hereditários ao casal."
         ],
         "medio": [
           "Analisa painéis de sequenciamento de exoma completo para orientar diagnósticos."
@@ -8204,7 +8204,7 @@
         "bisturi"
       ],
       "phrases": [
-        "Lidera a equipe médica nas madrugadas agitadas de prontos-socorros de referência.",
+        "Corre entre macas do pronto-socorro quando ambulâncias chegam de acidentes graves.",
         "Realiza procedimentos de controle de danos abrindo o abdômen em minutos.",
         "Opera às pressas para conter hemorragias viscerais após acidentes gravíssimos."
       ],
@@ -8224,7 +8224,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Lidera a equipe médica nas madrugadas agitadas de prontos-socorros de referência."
+          "Corre entre macas do pronto-socorro quando ambulâncias chegam de acidentes graves."
         ],
         "medio": [
           "Realiza procedimentos de controle de danos abrindo o abdômen em minutos."
@@ -8246,7 +8246,7 @@
         "microscópio"
       ],
       "phrases": [
-        "Determina na hora se a margem de um corte cirúrgico está livre de células doentes.",
+        "Enquanto a sala cirúrgica espera, a lâmina no microscópio define se sobrou tecido ruim.",
         "Emite o laudo histopatológico conclusivo que define o tratamento oncológico.",
         "Examina fragmentos de tumores e tecidos sob lentes de aumento no laboratório."
       ],
@@ -8266,7 +8266,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Determina na hora se a margem de um corte cirúrgico está livre de células doentes."
+          "Enquanto a sala cirúrgica espera, a lâmina no microscópio define se sobrou tecido ruim."
         ],
         "medio": [
           "Emite o laudo histopatológico conclusivo que define o tratamento oncológico."
@@ -8290,7 +8290,7 @@
       "phrases": [
         "Regula o equilíbrio de líquidos, potássio e sais quando o filtro natural falha.",
         "Prescreve e supervisiona sessões de hemodiálise para quem tem falência renal.",
-        "Cuida da saúde dos rins e regula água e sais minerais no organismo."
+        "Trata doenças dos rins, acompanha diálise e equilibra sais e líquidos no sangue."
       ],
       "levels": {
         "dificil": [
@@ -8314,7 +8314,7 @@
           "Prescreve e supervisiona sessões de hemodiálise para quem tem falência renal."
         ],
         "facil": [
-          "Cuida da saúde dos rins e regula água e sais minerais no organismo."
+          "Trata doenças dos rins, acompanha diálise e equilibra sais e líquidos no sangue."
         ]
       }
     },
@@ -8456,7 +8456,7 @@
         "próstata"
       ],
       "phrases": [
-        "Atua com cirurgias robóticas de precisão quando o check-up preventivo aponta risco.",
+        "Entra com câmera fina para quebrar pedras renais e conduz check-ups preventivos.",
         "Usa lasers modernos e microcâmeras para pulverizar pedras nos rins.",
         "Cuida dos rins, ureteres, bexiga e sistema reprodutor masculino em consultório."
       ],
@@ -8476,7 +8476,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Atua com cirurgias robóticas de precisão quando o check-up preventivo aponta risco."
+          "Entra com câmera fina para quebrar pedras renais e conduz check-ups preventivos."
         ],
         "medio": [
           "Usa lasers modernos e microcâmeras para pulverizar pedras nos rins."
@@ -8498,7 +8498,7 @@
         "hemorroida"
       ],
       "phrases": [
-        "Orienta dietas ricas em fibras para funcionamento saudável do trânsito digestivo.",
+        "Fala sem rodeios sobre fibras, intestino preso e exames preventivos com câmera.",
         "Trata inflamações intestinais crônicas, fissuras e queixas do reto e cólon.",
         "Realiza exames de colonoscopia preventiva para retirar pólipos antes que virem câncer."
       ],
@@ -8518,7 +8518,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Orienta dietas ricas em fibras para funcionamento saudável do trânsito digestivo."
+          "Fala sem rodeios sobre fibras, intestino preso e exames preventivos com câmera."
         ],
         "medio": [
           "Trata inflamações intestinais crônicas, fissuras e queixas do reto e cólon."
@@ -8540,7 +8540,7 @@
         "pés"
       ],
       "phrases": [
-        "Utiliza brocas, alicates e materiais rigorosamente esterilizados em autoclave.",
+        "Pequenas brocas estéreis e alicates precisos devolvem alívio a quem mancava no sapato.",
         "Realiza curativos especializados em pés de pacientes diabéticos com perda de sensibilidade.",
         "Cuida de unhas encravadas, calos e fissuras nos pés para aliviar dores na pisada."
       ],
@@ -8560,7 +8560,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Utiliza brocas, alicates e materiais rigorosamente esterilizados em autoclave."
+          "Pequenas brocas estéreis e alicates precisos devolvem alívio a quem mancava no sapato."
         ],
         "medio": [
           "Realiza curativos especializados em pés de pacientes diabéticos com perda de sensibilidade."
@@ -8834,7 +8834,7 @@
         "vacinação"
       ],
       "phrases": [
-        "Analisa dados demográficos para planejar campanhas públicas de imunização.",
+        "Cruza bairros no mapa atrás de água contaminada antes de liberar campanhas de vacina.",
         "Investiga fontes de surtos infecciosos e contaminações na água e alimentos.",
         "Desenvolve políticas de saneamento para reduzir a mortalidade materna e infantil."
       ],
@@ -8854,7 +8854,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Analisa dados demográficos para planejar campanhas públicas de imunização."
+          "Cruza bairros no mapa atrás de água contaminada antes de liberar campanhas de vacina."
         ],
         "medio": [
           "Investiga fontes de surtos infecciosos e contaminações na água e alimentos."
@@ -8876,7 +8876,7 @@
         "pandemia"
       ],
       "phrases": [
-        "Calcula taxas de incidência e letalidade para orientar decisões de governos.",
+        "Traça mapas e curvas de contágio desde o caso zero para orientar bloqueios.",
         "Rastreia cadeias de transmissão em populações para orientar quarentenas.",
         "Cria modelos matemáticos para prever a velocidade de contágio de novos vírus."
       ],
@@ -8896,7 +8896,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Calcula taxas de incidência e letalidade para orientar decisões de governos."
+          "Traça mapas e curvas de contágio desde o caso zero para orientar bloqueios."
         ],
         "medio": [
           "Rastreia cadeias de transmissão em populações para orientar quarentenas."
@@ -8918,7 +8918,7 @@
         "postura"
       ],
       "phrases": [
-        "Reduz o cansaço postural e afastamentos de funcionários por dores nas costas.",
+        "Regula encosto da cadeira e altura do monitor para espantar dores no fim do expediente.",
         "Analisa as condições dos escritórios e fábricas para evitar lesões repetitivas.",
         "Orienta a altura certa de monitores, apoios de punho e cadeiras anatômicas."
       ],
@@ -8938,7 +8938,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Reduz o cansaço postural e afastamentos de funcionários por dores nas costas."
+          "Regula encosto da cadeira e altura do monitor para espantar dores no fim do expediente."
         ],
         "medio": [
           "Analisa as condições dos escritórios e fábricas para evitar lesões repetitivas."
@@ -8960,7 +8960,7 @@
         "surdez"
       ],
       "phrases": [
-        "Mede limiares de percepção sonora em diferentes frequências e intensidades.",
+        "Fecha a cabine silenciosa e pede para erguer a mão cada vez que um apito surgir.",
         "Faz o teste da orelhinha em bebês recém-nascidos na maternidade para triagem.",
         "Realiza exames precisos dentro de cabines acústicas à prova de ruído externo."
       ],
@@ -8980,7 +8980,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mede limiares de percepção sonora em diferentes frequências e intensidades."
+          "Fecha a cabine silenciosa e pede para erguer a mão cada vez que um apito surgir."
         ],
         "medio": [
           "Faz o teste da orelhinha em bebês recém-nascidos na maternidade para triagem."
@@ -9086,7 +9086,7 @@
         "pétala"
       ],
       "phrases": [
-        "Oferece escuta atenta para identificar sentimentos de angústia, medo e timidez.",
+        "Prepara vidrinhos escuros com conta-gotas para aliviar tensão e timidez na rotina.",
         "Prática integrativa complementar que receita gotas naturais para ansiedade cotidiana.",
         "Prepara fórmulas diluídas de extratos vegetais em frascos com conta-gotas."
       ],
@@ -9106,7 +9106,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Oferece escuta atenta para identificar sentimentos de angústia, medo e timidez."
+          "Prepara vidrinhos escuros com conta-gotas para aliviar tensão e timidez na rotina."
         ],
         "medio": [
           "Prática integrativa complementar que receita gotas naturais para ansiedade cotidiana."
@@ -9128,7 +9128,7 @@
         "osteoporose"
       ],
       "phrases": [
-        "Acompanha a resposta a reposições de cálcio e vitamina D no organismo.",
+        "Lê imagens do quadril e da coluna para flagrar perda mineral antes da primeira fratura.",
         "Diagnostica precocemente a osteopenia e osteoporose antes que ocorram fraturas.",
         "Mede a densidade mineral dos ossos do quadril e da coluna em aparelho especial."
       ],
@@ -9148,7 +9148,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Acompanha a resposta a reposições de cálcio e vitamina D no organismo."
+          "Lê imagens do quadril e da coluna para flagrar perda mineral antes da primeira fratura."
         ],
         "medio": [
           "Diagnostica precocemente a osteopenia e osteoporose antes que ocorram fraturas."
@@ -9162,7 +9162,7 @@
       "name": "Engenheiro de Inteligência Artificial",
       "sub": "tech_engenharia",
       "word": "dados",
-      "phrase": "Desenvolve arquiteturas de atenção e modelos generativos para automação.",
+      "phrase": "Constrói modelos generativos capazes de resumir textos e classificar fotos sozinhos.",
       "words": [
         "dados",
         "modelo",
@@ -9170,8 +9170,8 @@
         "robô"
       ],
       "phrases": [
-        "Aplica visão computacional para reconhecimento de padrões complexos.",
-        "Desenvolve arquiteturas de atenção e modelos generativos para automação.",
+        "Ajusta pesos de redes treinadas em placas gráficas até o programa reconhecer imagens.",
+        "Constrói modelos generativos capazes de resumir textos e classificar fotos sozinhos.",
         "Treina redes neurais profundas com terabytes de dados em supercomputadores."
       ],
       "levels": {
@@ -9190,10 +9190,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Aplica visão computacional para reconhecimento de padrões complexos."
+          "Ajusta pesos de redes treinadas em placas gráficas até o programa reconhecer imagens."
         ],
         "medio": [
-          "Desenvolve arquiteturas de atenção e modelos generativos para automação."
+          "Constrói modelos generativos capazes de resumir textos e classificar fotos sozinhos."
         ],
         "facil": [
           "Treina redes neurais profundas com terabytes de dados em supercomputadores."
@@ -9212,7 +9212,7 @@
         "contêiner"
       ],
       "phrases": [
-        "Gerencia infraestruturas elásticas que suportam milhões de acessos simultâneos.",
+        "Recebe alerta no celular de madrugada quando o servidor engasga sob pico de acessos.",
         "Configura contêineres e orquestração de servidores para escalabilidade garantida.",
         "Automatiza esteiras de publicação de novos códigos em servidores na nuvem."
       ],
@@ -9232,7 +9232,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Gerencia infraestruturas elásticas que suportam milhões de acessos simultâneos."
+          "Recebe alerta no celular de madrugada quando o servidor engasga sob pico de acessos."
         ],
         "medio": [
           "Configura contêineres e orquestração de servidores para escalabilidade garantida."
@@ -9254,7 +9254,7 @@
         "prótese"
       ],
       "phrases": [
-        "Gerencia o parque tecnológico de aparelhos hospitalares de alta precisão.",
+        "Testa bombas de infusão e monitores hospitalares antes que retornem para a UTI.",
         "Desenvolve sensores que medem batimentos, oxigenação e pressão arterial.",
         "Projeta próteses mecânicas controladas por impulsos elétricos dos músculos."
       ],
@@ -9274,7 +9274,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Gerencia o parque tecnológico de aparelhos hospitalares de alta precisão."
+          "Testa bombas de infusão e monitores hospitalares antes que retornem para a UTI."
         ],
         "medio": [
           "Desenvolve sensores que medem batimentos, oxigenação e pressão arterial."
@@ -9380,7 +9380,7 @@
         "antena"
       ],
       "phrases": [
-        "Otimiza a largura de banda e reduz latências para comunicações em tempo real.",
+        "Mantém torres e cabos submarinos ativos para uma chamada atravessar oceanos sem atraso.",
         "Calcula propagação de sinais ópticos em cabos que cruzam continentes no fundo do mar.",
         "Projeta torres de transmissão e enlaces sem fio para cobertura de internet móvel."
       ],
@@ -9400,7 +9400,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Otimiza a largura de banda e reduz latências para comunicações em tempo real."
+          "Mantém torres e cabos submarinos ativos para uma chamada atravessar oceanos sem atraso."
         ],
         "medio": [
           "Calcula propagação de sinais ópticos em cabos que cruzam continentes no fundo do mar."
@@ -9422,7 +9422,7 @@
         "robô"
       ],
       "phrases": [
-        "Desenvolve sistemas autônomos que operam sem qualquer interferência humana.",
+        "Une engrenagens, sensores e código para pôr o braço mecânico industrial em movimento.",
         "Integra sensores ópticos, circuitos eletrônicos e atuadores pneumáticos.",
         "Programa braços robóticos industriais que soldam carros em linhas de montagem."
       ],
@@ -9442,7 +9442,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Desenvolve sistemas autônomos que operam sem qualquer interferência humana."
+          "Une engrenagens, sensores e código para pôr o braço mecânico industrial em movimento."
         ],
         "medio": [
           "Integra sensores ópticos, circuitos eletrônicos e atuadores pneumáticos."
@@ -9800,7 +9800,7 @@
         "moscas"
       ],
       "phrases": [
-        "Auxilia a polícia científica a solucionar assassinatos e mortes misteriosas.",
+        "Procura larvas minúsculas perto do cadáver porque o estágio delas revela dias passados.",
         "Coleta e cria larvas de moscas e besouros encontrados em cenas de crimes.",
         "Determina há quantos dias a vítima morreu através do estágio de vida dos insetos."
       ],
@@ -9820,7 +9820,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Auxilia a polícia científica a solucionar assassinatos e mortes misteriosas."
+          "Procura larvas minúsculas perto do cadáver porque o estágio delas revela dias passados."
         ],
         "medio": [
           "Coleta e cria larvas de moscas e besouros encontrados em cenas de crimes."
@@ -10094,7 +10094,7 @@
         "urânio"
       ],
       "phrases": [
-        "Garante protocolos de segurança máxima contra vazamentos radioativos.",
+        "Vigia barras de controle e água pesada sob paredes espessas de concreto armado.",
         "Controla o calor da reação e a geração de vapor que move grandes turbinas.",
         "Supervisiona reatores em usinas onde átomos pesados de urânio sofrem fissão."
       ],
@@ -10114,7 +10114,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Garante protocolos de segurança máxima contra vazamentos radioativos."
+          "Vigia barras de controle e água pesada sob paredes espessas de concreto armado."
         ],
         "medio": [
           "Controla o calor da reação e a geração de vapor que move grandes turbinas."
@@ -10136,7 +10136,7 @@
         "barril"
       ],
       "phrases": [
-        "Trabalha embarcado em plataformas gigantescas no mar aberto.",
+        "Embarca de helicóptero para ficar quinze dias cercado de mar sob a torre de perfuração.",
         "Garante o fluxo seguro de hidrocarbonetos sob altíssimas pressões e temperaturas.",
         "Coordena poços que perfuram quilômetros de rocha e sal abaixo do leito oceânico."
       ],
@@ -10156,7 +10156,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Trabalha embarcado em plataformas gigantescas no mar aberto."
+          "Embarca de helicóptero para ficar quinze dias cercado de mar sob a torre de perfuração."
         ],
         "medio": [
           "Garante o fluxo seguro de hidrocarbonetos sob altíssimas pressões e temperaturas."
@@ -10178,7 +10178,7 @@
         "solar"
       ],
       "phrases": [
-        "Integra a eletricidade sustentável gerada na rede de distribuição nacional.",
+        "Mede rajadas de vento e sol forte antes de erguer torres brancas ou painéis escuros.",
         "Projeta sistemas de armazenamento em baterias de grande porte para energia limpa.",
         "Calcula a incidência solar e o potencial dos ventos para instalar parques geradores."
       ],
@@ -10198,7 +10198,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Integra a eletricidade sustentável gerada na rede de distribuição nacional."
+          "Mede rajadas de vento e sol forte antes de erguer torres brancas ou painéis escuros."
         ],
         "medio": [
           "Projeta sistemas de armazenamento em baterias de grande porte para energia limpa."
@@ -10380,7 +10380,7 @@
       "name": "Físico Médico",
       "sub": "ciencia_educacao",
       "word": "hospital",
-      "phrase": "Garante que o paciente receba a dose exata para eliminar o tumor sem queimar tecidos sadios.",
+      "phrase": "Regula o feixe do acelerador linear para atingir o tumor poupando órgãos vizinhos.",
       "words": [
         "hospital",
         "calibração",
@@ -10389,7 +10389,7 @@
       ],
       "phrases": [
         "Realiza testes de controle de qualidade em equipamentos de tomografia e ressonância.",
-        "Garante que o paciente receba a dose exata para eliminar o tumor sem queimar tecidos sadios.",
+        "Regula o feixe do acelerador linear para atingir o tumor poupando órgãos vizinhos.",
         "Mede e calibra com extrema precisão os feixes de radiação em clínicas de radioterapia."
       ],
       "levels": {
@@ -10411,7 +10411,7 @@
           "Realiza testes de controle de qualidade em equipamentos de tomografia e ressonância."
         ],
         "medio": [
-          "Garante que o paciente receba a dose exata para eliminar o tumor sem queimar tecidos sadios."
+          "Regula o feixe do acelerador linear para atingir o tumor poupando órgãos vizinhos."
         ],
         "facil": [
           "Mede e calibra com extrema precisão os feixes de radiação em clínicas de radioterapia."
@@ -10464,7 +10464,7 @@
       "name": "Especialista em Blockchain",
       "sub": "tech_engenharia",
       "word": "hash",
-      "phrase": "Escreve contratos inteligentes autoexecutáveis que garantem segurança sem intermediários.",
+      "phrase": "Escreve contratos digitais automáticos que validam trocas sem banco central.",
       "words": [
         "hash",
         "rede",
@@ -10472,8 +10472,8 @@
         "bitcoin"
       ],
       "phrases": [
-        "Desenvolve protocolos de consenso que validam transações de criptoativos na rede.",
-        "Escreve contratos inteligentes autoexecutáveis que garantem segurança sem intermediários.",
+        "Monta livros digitais públicos onde cada bloco trava o anterior por código criptográfico.",
+        "Escreve contratos digitais automáticos que validam trocas sem banco central.",
         "Cria redes descentralizadas onde registros são imutáveis e auditáveis por todos."
       ],
       "levels": {
@@ -10492,10 +10492,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Desenvolve protocolos de consenso que validam transações de criptoativos na rede."
+          "Monta livros digitais públicos onde cada bloco trava o anterior por código criptográfico."
         ],
         "medio": [
-          "Escreve contratos inteligentes autoexecutáveis que garantem segurança sem intermediários."
+          "Escreve contratos digitais automáticos que validam trocas sem banco central."
         ],
         "facil": [
           "Cria redes descentralizadas onde registros são imutáveis e auditáveis por todos."
@@ -10556,7 +10556,7 @@
         "clonagem"
       ],
       "phrases": [
-        "Orienta hospitais em dilemas éticos complexos sobre fim da vida e transplantes.",
+        "Participa do comitê do hospital diante de dilemas morais sobre limites da medicina.",
         "Analisa os limites morais de tecnologias revolucionárias como a edição genética de embriões.",
         "Avalia projetos científicos para garantir que experimentos com humanos e animais respeitem a vida."
       ],
@@ -10576,7 +10576,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Orienta hospitais em dilemas éticos complexos sobre fim da vida e transplantes."
+          "Participa do comitê do hospital diante de dilemas morais sobre limites da medicina."
         ],
         "medio": [
           "Analisa os limites morais de tecnologias revolucionárias como a edição genética de embriões."
@@ -10598,7 +10598,7 @@
         "trator"
       ],
       "phrases": [
-        "Evita desperdício de insumos aumentando a produtividade de tratores e colheitas.",
+        "Programa tratores guiados por satélite para adubar só a faixa carente do terreno.",
         "Aplica adubos e defensivos agrícolas na medida exata metro a metro no campo.",
         "Utiliza imagens multiespectrais de satélites e drones para monitorar a lavoura."
       ],
@@ -10618,7 +10618,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Evita desperdício de insumos aumentando a produtividade de tratores e colheitas."
+          "Programa tratores guiados por satélite para adubar só a faixa carente do terreno."
         ],
         "medio": [
           "Aplica adubos e defensivos agrícolas na medida exata metro a metro no campo."
@@ -10850,7 +10850,7 @@
         "manutenção"
       ],
       "phrases": [
-        "Planeja cronogramas preventivos que evitam acidentes catastróficos na indústria.",
+        "Investiga falhas e trincas ocultas em turbinas com ultrassom antes que um parafuso ceda.",
         "Aplica ensaios não destrutivos com ultrassom e raios-x para achar trincas invisíveis.",
         "Calcula a vida útil de peças críticas de aviões e turbinas antes que ocorra quebra."
       ],
@@ -10870,7 +10870,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Planeja cronogramas preventivos que evitam acidentes catastróficos na indústria."
+          "Investiga falhas e trincas ocultas em turbinas com ultrassom antes que um parafuso ceda."
         ],
         "medio": [
           "Aplica ensaios não destrutivos com ultrassom e raios-x para achar trincas invisíveis."
@@ -10892,7 +10892,7 @@
         "vulnerabilidade"
       ],
       "phrases": [
-        "Procura brechas silenciosas antes que invasores explorem uma falha em produção.",
+        "Lê linha por linha do programa procurando portas esquecidas abertas antes da invasão.",
         "Garante que os sistemas respeitem as melhores práticas mundiais de segurança da informação.",
         "Emite relatórios técnicos apontando correções urgentes antes do lançamento de apps."
       ],
@@ -10912,7 +10912,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Procura brechas silenciosas antes que invasores explorem uma falha em produção."
+          "Lê linha por linha do programa procurando portas esquecidas abertas antes da invasão."
         ],
         "medio": [
           "Garante que os sistemas respeitem as melhores práticas mundiais de segurança da informação."
@@ -11060,7 +11060,7 @@
         "mapa"
       ],
       "phrases": [
-        "Identifica desmatamentos ilegais, expansões de cidades e rotas estratégicas.",
+        "Compara fotos de satélite de meses atrás para flagrar clareiras novas no meio da mata.",
         "Produz mapas interativos e modelos digitais do terreno para decisões críticas.",
         "Cruza imagens orbitais de satélites com camadas de relevo e densidade urbana."
       ],
@@ -11080,7 +11080,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Identifica desmatamentos ilegais, expansões de cidades e rotas estratégicas."
+          "Compara fotos de satélite de meses atrás para flagrar clareiras novas no meio da mata."
         ],
         "medio": [
           "Produz mapas interativos e modelos digitais do terreno para decisões críticas."
@@ -11144,7 +11144,7 @@
         "qubit"
       ],
       "phrases": [
-        "Lida com estados frágeis que desmoronam ao menor ruído térmico do ambiente.",
+        "Conduz cabos dourados em câmaras geladas onde qualquer vibração estraga o cálculo.",
         "Trabalha com processadores experimentais resfriados quase ao zero absoluto com hélio.",
         "Programa qubits em laboratório para resolver problemas impossíveis em chips comuns."
       ],
@@ -11164,7 +11164,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Lida com estados frágeis que desmoronam ao menor ruído térmico do ambiente."
+          "Conduz cabos dourados em câmaras geladas onde qualquer vibração estraga o cálculo."
         ],
         "medio": [
           "Trabalha com processadores experimentais resfriados quase ao zero absoluto com hélio."
@@ -11186,7 +11186,7 @@
         "átomo"
       ],
       "phrases": [
-        "Investiga do que é feita a matéria nos primeiros instantes de origem do universo.",
+        "Analisa trilhas coloridas nascidas de colisões em túneis circulares subterrâneos.",
         "Analisa os rastros deixados por quarks, glúons e bósons em detectores gigantescos.",
         "Monitora colisões de prótons em altíssima velocidade dentro de túneis subterrâneos."
       ],
@@ -11206,7 +11206,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Investiga do que é feita a matéria nos primeiros instantes de origem do universo."
+          "Analisa trilhas coloridas nascidas de colisões em túneis circulares subterrâneos."
         ],
         "medio": [
           "Analisa os rastros deixados por quarks, glúons e bósons em detectores gigantescos."
@@ -11774,7 +11774,7 @@
         "exposição"
       ],
       "phrases": [
-        "Transforma peças guardadas na reserva técnica em uma conversa que faz sentido ao visitante.",
+        "Decide quais quadros saem do depósito escuro para dialogar na mesma parede iluminada.",
         "Organiza a narrativa espacial da exposição para contextualizar cada obra na parede.",
         "Escolhe pinturas, esculturas e quadros do acervo que vão compor uma nova mostra."
       ],
@@ -11794,7 +11794,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Transforma peças guardadas na reserva técnica em uma conversa que faz sentido ao visitante."
+          "Decide quais quadros saem do depósito escuro para dialogar na mesma parede iluminada."
         ],
         "medio": [
           "Organiza a narrativa espacial da exposição para contextualizar cada obra na parede."
@@ -12530,7 +12530,7 @@
         "anúncio"
       ],
       "phrases": [
-        "Orienta fotógrafos e cineastas nas gravações de comerciais de TV e mídia social.",
+        "Risca layouts no estúdio escolhendo paleta, luz e enquadramento da campanha inteira.",
         "Define as cores, tipografia, fotos e ilustrações que farão o público desejar o produto.",
         "Cria a identidade visual de campanhas publicitárias em conjunto com o redator."
       ],
@@ -12550,7 +12550,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Orienta fotógrafos e cineastas nas gravações de comerciais de TV e mídia social."
+          "Risca layouts no estúdio escolhendo paleta, luz e enquadramento da campanha inteira."
         ],
         "medio": [
           "Define as cores, tipografia, fotos e ilustrações que farão o público desejar o produto."
@@ -12572,7 +12572,7 @@
         "slogan"
       ],
       "phrases": [
-        "Escreve piadas, manifestos e histórias para vídeos e campanhas digitais.",
+        "Troca vinte rascunhos de slogan até acertar uma frase curta que gruda na memória.",
         "Pensa em metáforas e argumentos persuasivos que conectam pessoas a marcas.",
         "Cria frases curtas, slogans inesquecíveis e textos envolventes para comerciais."
       ],
@@ -12592,7 +12592,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Escreve piadas, manifestos e histórias para vídeos e campanhas digitais."
+          "Troca vinte rascunhos de slogan até acertar uma frase curta que gruda na memória."
         ],
         "medio": [
           "Pensa em metáforas e argumentos persuasivos que conectam pessoas a marcas."
@@ -12614,7 +12614,7 @@
         "modelo"
       ],
       "phrases": [
-        "Trabalha com equipes de maquiagem e estilo criando visuais de vanguarda.",
+        "Comanda rebatedores de luz e ventilador no estúdio enquanto o figurino muda rápido.",
         "Domina luzes de estúdio, sombras difusas e ângulos que valorizam o caimento dos tecidos.",
         "Dirige modelos em poses marcantes para editoriais de revistas conceituadas e marcas de roupa."
       ],
@@ -12634,7 +12634,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Trabalha com equipes de maquiagem e estilo criando visuais de vanguarda."
+          "Comanda rebatedores de luz e ventilador no estúdio enquanto o figurino muda rápido."
         ],
         "medio": [
           "Domina luzes de estúdio, sombras difusas e ângulos que valorizam o caimento dos tecidos."
@@ -12656,7 +12656,7 @@
         "câmera"
       ],
       "phrases": [
-        "Publica livros fotográficos que funcionam como documentos históricos para o futuro.",
+        "Carrega duas câmeras gastas no ombro registrando ruas comuns sem dirigir nenhuma pose.",
         "Retrata a rotina de povos originários, trabalhadores e realidades sociais profundas.",
         "Viaja para comunidades isoladas e locais históricos documentando modos de vida tradicionais."
       ],
@@ -12676,7 +12676,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Publica livros fotográficos que funcionam como documentos históricos para o futuro."
+          "Carrega duas câmeras gastas no ombro registrando ruas comuns sem dirigir nenhuma pose."
         ],
         "medio": [
           "Retrata a rotina de povos originários, trabalhadores e realidades sociais profundas."
@@ -12698,7 +12698,7 @@
         "dados"
       ],
       "phrases": [
-        "Desenvolve personalidades e motivações para dezenas de personagens secundários.",
+        "Escreve árvores longas de diálogo imaginando o que um personagem diz se você mentir.",
         "Escreve o histórico, reinos antigos e mitologia do universo dos videogames.",
         "Cria árvores de diálogos onde cada escolha do jogador altera o final da história."
       ],
@@ -12718,7 +12718,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Desenvolve personalidades e motivações para dezenas de personagens secundários."
+          "Escreve árvores longas de diálogo imaginando o que um personagem diz se você mentir."
         ],
         "medio": [
           "Escreve o histórico, reinos antigos e mitologia do universo dos videogames."
@@ -12740,7 +12740,7 @@
         "criaturas"
       ],
       "phrases": [
-        "Suas artes orientam os figurinistas, cenógrafos e equipes de efeitos especiais.",
+        "Rabisca naves, ruínas e criaturas no tablet meses antes de o elenco pisar no estúdio.",
         "Dá forma concreta às ideias descritas pelo diretor no roteiro de ficção ou fantasia.",
         "Pinta os primeiros esboços visuais de espaçonaves, castelos e criaturas antes das filmagens."
       ],
@@ -12760,7 +12760,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Suas artes orientam os figurinistas, cenógrafos e equipes de efeitos especiais."
+          "Rabisca naves, ruínas e criaturas no tablet meses antes de o elenco pisar no estúdio."
         ],
         "medio": [
           "Dá forma concreta às ideias descritas pelo diretor no roteiro de ficção ou fantasia."
@@ -12824,7 +12824,7 @@
         "teclas"
       ],
       "phrases": [
-        "Domina os pedais de sustentação e abafamento para modular a ressonância acústica.",
+        "Domina o peso das teclas de marfim e dos pedais diante de uma plateia imóvel no teatro.",
         "Executa passagens virtuosas com velocidade impressionante e sensibilidade de toque.",
         "Apresenta-se em salas nobres tocando pianos de cauda sem olhar para partituras."
       ],
@@ -12844,7 +12844,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Domina os pedais de sustentação e abafamento para modular a ressonância acústica."
+          "Domina o peso das teclas de marfim e dos pedais diante de uma plateia imóvel no teatro."
         ],
         "medio": [
           "Executa passagens virtuosas com velocidade impressionante e sensibilidade de toque."
@@ -12866,7 +12866,7 @@
         "cordas"
       ],
       "phrases": [
-        "Extrai timbres ricos, graves aveludados e harmônicos brilhantes do instrumento.",
+        "Lixa as unhas da mão direita antes do recital para arrancar notas limpas das cordas.",
         "Interpreta choros tradicionais brasileiros, prelúdios e transcrições renascentistas.",
         "Toca violão com cordas de nylon utilizando a ponta das unhas modeladas à mão."
       ],
@@ -12886,7 +12886,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Extrai timbres ricos, graves aveludados e harmônicos brilhantes do instrumento."
+          "Lixa as unhas da mão direita antes do recital para arrancar notas limpas das cordas."
         ],
         "medio": [
           "Interpreta choros tradicionais brasileiros, prelúdios e transcrições renascentistas."
@@ -13034,7 +13034,7 @@
         "bolinhas"
       ],
       "phrases": [
-        "Reflexos felinos e coordenação motora afiada desenvolvidos após anos de treino.",
+        "Põe três ou cinco pinos girando no ar enquanto caminha sem perder o compasso da queda.",
         "Equilibra tochas de fogo acesas pedalando sobre um monociclo no picadeiro.",
         "Lança cinco ou mais clavas no ar girando sem deixar nenhuma cair no chão."
       ],
@@ -13054,7 +13054,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Reflexos felinos e coordenação motora afiada desenvolvidos após anos de treino."
+          "Põe três ou cinco pinos girando no ar enquanto caminha sem perder o compasso da queda."
         ],
         "medio": [
           "Equilibra tochas de fogo acesas pedalando sobre um monociclo no picadeiro."
@@ -13750,7 +13750,7 @@
       "phrases": [
         "Instala corrediças invisíveis e detalhes entalhados que valorizam a decoração.",
         "Utiliza plainas manuais e lixadeiras elétricas até a madeira atingir toque sedoso.",
-        "Fabrica armários, mesas e estantes sob medida com encaixes precisos sem pregos aparentes."
+        "Encaixa madeira maciça sem pregos aparentes para montar estantes e armários de luxo."
       ],
       "levels": {
         "dificil": [
@@ -13774,7 +13774,7 @@
           "Utiliza plainas manuais e lixadeiras elétricas até a madeira atingir toque sedoso."
         ],
         "facil": [
-          "Fabrica armários, mesas e estantes sob medida com encaixes precisos sem pregos aparentes."
+          "Encaixa madeira maciça sem pregos aparentes para montar estantes e armários de luxo."
         ]
       }
     },
@@ -14420,7 +14420,7 @@
         "interfone"
       ],
       "phrases": [
-        "Monitora câmeras de segurança e atende chamadas de interfone com cordialidade.",
+        "Confere entregas no interfone e reconhece pelo som da chave quem chegou mais tarde.",
         "Recebe pacotes e encomendas cadastrando tudo no sistema de correspondência.",
         "Controla a entrada e saída de moradores, visitantes e entregadores na guarita."
       ],
@@ -14440,7 +14440,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Monitora câmeras de segurança e atende chamadas de interfone com cordialidade."
+          "Confere entregas no interfone e reconhece pelo som da chave quem chegou mais tarde."
         ],
         "medio": [
           "Recebe pacotes e encomendas cadastrando tudo no sistema de correspondência."
@@ -14462,7 +14462,7 @@
         "desinfetante"
       ],
       "phrases": [
-        "A troca rápida de cada quarto precisa deixar o ambiente seguro antes do próximo paciente.",
+        "Desinfeta grades de cama e maçanetas com panos separados por cor antes do próximo leito.",
         "Segue protocolos rígidos de biossegurança para evitar contaminação cruzada entre quartos.",
         "Higieniza maçanetas, leitos e pisos de hospitais com produtos químicos desinfetantes."
       ],
@@ -14482,7 +14482,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A troca rápida de cada quarto precisa deixar o ambiente seguro antes do próximo paciente."
+          "Desinfeta grades de cama e maçanetas com panos separados por cor antes do próximo leito."
         ],
         "medio": [
           "Segue protocolos rígidos de biossegurança para evitar contaminação cruzada entre quartos."
@@ -14504,7 +14504,7 @@
         "vassoura"
       ],
       "phrases": [
-        "Trabalha com disposição recolhendo quilos de sujeira em sacos plásticos resistentes.",
+        "Arrasta o carrinho laranja cedo pela manhã recolhendo folhas e lixo junto ao meio-fio.",
         "Usa colete alaranjado com faixas refletivas para ser visto pelos motoristas no trânsito.",
         "Varre folhas secas, papéis e detritos das calçadas e sarjetas logo cedo."
       ],
@@ -14524,7 +14524,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Trabalha com disposição recolhendo quilos de sujeira em sacos plásticos resistentes."
+          "Arrasta o carrinho laranja cedo pela manhã recolhendo folhas e lixo junto ao meio-fio."
         ],
         "medio": [
           "Usa colete alaranjado com faixas refletivas para ser visto pelos motoristas no trânsito."
@@ -14798,7 +14798,7 @@
         "caminhão"
       ],
       "phrases": [
-        "Possui força física e agilidade para esvaziar carretas inteiras em poucas horas.",
+        "Espera na beira da estrada pronto para descarregar sacarias e caixas pesadas da carreta.",
         "Equilibra fardos pesados nas costas descendo pranchas de madeira com firmeza.",
         "Trabalha em centros de abastecimento descarregando sacas de batatas e caixas de frutas."
       ],
@@ -14818,7 +14818,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Possui força física e agilidade para esvaziar carretas inteiras em poucas horas."
+          "Espera na beira da estrada pronto para descarregar sacarias e caixas pesadas da carreta."
         ],
         "medio": [
           "Equilibra fardos pesados nas costas descendo pranchas de madeira com firmeza."
@@ -14966,7 +14966,7 @@
         "passageiro"
       ],
       "phrases": [
-        "Gosta de conversar sobre futebol, trânsito e notícias com quem entra no carro.",
+        "Conhece atalhos de avenida e comenta o placar da rodada olhando pelo retrovisor interno.",
         "Fica estacionado em pontos estratégicos atendendo passageiros com pontualidade.",
         "Conhece atalhos, nomes antigos de ruas e desvios sem precisar olhar no GPS."
       ],
@@ -14986,7 +14986,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Gosta de conversar sobre futebol, trânsito e notícias com quem entra no carro."
+          "Conhece atalhos de avenida e comenta o placar da rodada olhando pelo retrovisor interno."
         ],
         "medio": [
           "Fica estacionado em pontos estratégicos atendendo passageiros com pontualidade."
@@ -15218,7 +15218,7 @@
         "andar"
       ],
       "phrases": [
-        "Recepciona visitantes em edifícios públicos antigos com cortesia e simpatia.",
+        "Aperta botões do painel em prédios clássicos desejando bom-dia a cada novo andar.",
         "Nivela a cabine perfeitamente com o chão do andar operando alavancas manuais.",
         "Conduz cabines históricas abrindo e fechando grades pantográficas de ferro com cuidado."
       ],
@@ -15238,7 +15238,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Recepciona visitantes em edifícios públicos antigos com cortesia e simpatia."
+          "Aperta botões do painel em prédios clássicos desejando bom-dia a cada novo andar."
         ],
         "medio": [
           "Nivela a cabine perfeitamente com o chão do andar operando alavancas manuais."
@@ -15806,7 +15806,7 @@
         "escritório"
       ],
       "phrases": [
-        "Busca cortar gargalos invisíveis entre setores que quase nunca se conversam.",
+        "Aproxima compras, estoque e financeiro quando cada setor culpa o outro pelo atraso.",
         "Organiza departamentos e acompanha relatórios de desempenho financeiro.",
         "Revisa planilhas de custo e metas trimestrais em reuniões no escritório."
       ],
@@ -15826,7 +15826,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Busca cortar gargalos invisíveis entre setores que quase nunca se conversam."
+          "Aproxima compras, estoque e financeiro quando cada setor culpa o outro pelo atraso."
         ],
         "medio": [
           "Organiza departamentos e acompanha relatórios de desempenho financeiro."

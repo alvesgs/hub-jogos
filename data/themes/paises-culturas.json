@@ -268,7 +268,7 @@
       "phrases": [
         "Flores coloridas desfilam nas serras em festivais que celebram colheitas e memória rural.",
         "Banhado por dois mares, combina lavouras de café nas montanhas com vilas coloniais coloridas.",
-        "Famoso por esmeraldas verdes, danças de salão animadas e massas de milho grelhadas."
+        "Esmeraldas lapidadas, danças ritmadas de salão e arepas quentinhas marcam suas feiras."
       ],
       "levels": {
         "dificil": [
@@ -292,7 +292,7 @@
           "Banhado por dois mares, combina lavouras de café nas montanhas com vilas coloniais coloridas."
         ],
         "facil": [
-          "Famoso por esmeraldas verdes, danças de salão animadas e massas de milho grelhadas."
+          "Esmeraldas lapidadas, danças ritmadas de salão e arepas quentinhas marcam suas feiras."
         ]
       }
     },
@@ -342,7 +342,7 @@
       "name": "Peru",
       "sub": "america_sul",
       "word": "lhama",
-      "phrase": "Conhecido por tecidos coloridos de lã, batatas variadas e peixe marinado no limão.",
+      "phrase": "Tecelões de lã colorida dividem vales andinos com centenas de batatas e peixe no limão.",
       "words": [
         "lhama",
         "cidadela",
@@ -351,7 +351,7 @@
       ],
       "phrases": [
         "Lhamas pastam livremente nas encostas onde antigos impérios dominaram agricultura de altitude.",
-        "Conhecido por tecidos coloridos de lã, batatas variadas e peixe marinado no limão.",
+        "Tecelões de lã colorida dividem vales andinos com centenas de batatas e peixe no limão.",
         "Guarda cidadelas de pedra encaixada em terraços altos cercados por nuvens e montanhas."
       ],
       "levels": {
@@ -373,7 +373,7 @@
           "Lhamas pastam livremente nas encostas onde antigos impérios dominaram agricultura de altitude."
         ],
         "medio": [
-          "Conhecido por tecidos coloridos de lã, batatas variadas e peixe marinado no limão."
+          "Tecelões de lã colorida dividem vales andinos com centenas de batatas e peixe no limão."
         ],
         "facil": [
           "Guarda cidadelas de pedra encaixada em terraços altos cercados por nuvens e montanhas."
@@ -426,7 +426,7 @@
       "name": "Uruguai",
       "sub": "america_sul",
       "word": "mate",
-      "phrase": "Famosa por estádios históricos, praias tranquilas e aplausos coletivos ao pôr do sol.",
+      "phrase": "Estádios antigos, ramblas calmas e palmas na praia saúdam o sol descendo sobre o rio.",
       "words": [
         "mate",
         "estádio",
@@ -435,7 +435,7 @@
       ],
       "phrases": [
         "Carnes de pasto livre, chivito no pão macio e tardes tranquilas definem seu ritmo calmo.",
-        "Famosa por estádios históricos, praias tranquilas e aplausos coletivos ao pôr do sol.",
+        "Estádios antigos, ramblas calmas e palmas na praia saúdam o sol descendo sobre o rio.",
         "Pequena república vizinha onde caminhar pela orla com cuia e térmica debaixo do braço é hábito."
       ],
       "levels": {
@@ -457,7 +457,7 @@
           "Carnes de pasto livre, chivito no pão macio e tardes tranquilas definem seu ritmo calmo."
         ],
         "medio": [
-          "Famosa por estádios históricos, praias tranquilas e aplausos coletivos ao pôr do sol."
+          "Estádios antigos, ramblas calmas e palmas na praia saúdam o sol descendo sobre o rio."
         ],
         "facil": [
           "Pequena república vizinha onde caminhar pela orla com cuia e térmica debaixo do braço é hábito."
@@ -594,7 +594,7 @@
       "name": "Paraguai",
       "sub": "america_sul",
       "word": "hidrelétrica",
-      "phrase": "Conhecido por rendas artesanais delicadas, música de harpa e imensa usina na fronteira.",
+      "phrase": "Rendas delicadas de algodão, cordas de harpa guarani e uma usina gigante definem a divisa.",
       "words": [
         "hidrelétrica",
         "renda",
@@ -603,7 +603,7 @@
       ],
       "phrases": [
         "Sopa salgada sólida de milho e queijo aparece em quase todas as mesas de festa familiar.",
-        "Conhecido por rendas artesanais delicadas, música de harpa e imensa usina na fronteira.",
+        "Rendas delicadas de algodão, cordas de harpa guarani e uma usina gigante definem a divisa.",
         "Território bilíngue onde o idioma indígena convive nas ruas com o mate bem gelado na guampa."
       ],
       "levels": {
@@ -625,7 +625,7 @@
           "Sopa salgada sólida de milho e queijo aparece em quase todas as mesas de festa familiar."
         ],
         "medio": [
-          "Conhecido por rendas artesanais delicadas, música de harpa e imensa usina na fronteira."
+          "Rendas delicadas de algodão, cordas de harpa guarani e uma usina gigante definem a divisa."
         ],
         "facil": [
           "Território bilíngue onde o idioma indígena convive nas ruas com o mate bem gelado na guampa."
@@ -762,7 +762,7 @@
       "name": "Bahamas",
       "sub": "america_norte_central",
       "word": "ilhotas",
-      "phrase": "Famoso por mergulhos em recifes rasos e bancos de areia clara vistos do alto.",
+      "phrase": "Recifes rasos transparentes e faixas de areia quase branca desenham riscos azuis vistos do avião.",
       "words": [
         "ilhotas",
         "mergulho",
@@ -771,7 +771,7 @@
       ],
       "phrases": [
         "Casinhas pintadas em tons pastéis cercam portos de cruzeiro e águas rasas azul-turquesa.",
-        "Famoso por mergulhos em recifes rasos e bancos de areia clara vistos do alto.",
+        "Recifes rasos transparentes e faixas de areia quase branca desenham riscos azuis vistos do avião.",
         "Arquipélago de centenas de ilhotas rasas onde porquinhos nadam em praias de água morna."
       ],
       "levels": {
@@ -793,7 +793,7 @@
           "Casinhas pintadas em tons pastéis cercam portos de cruzeiro e águas rasas azul-turquesa."
         ],
         "medio": [
-          "Famoso por mergulhos em recifes rasos e bancos de areia clara vistos do alto."
+          "Recifes rasos transparentes e faixas de areia quase branca desenham riscos azuis vistos do avião."
         ],
         "facil": [
           "Arquipélago de centenas de ilhotas rasas onde porquinhos nadam em praias de água morna."
@@ -814,7 +814,7 @@
       "phrases": [
         "Resina dourada com insetos preservados e pedra azul local viram joias em mercados costeiros.",
         "Divide uma grande ilha tropical marcada por praias de coqueiros e resorts à beira-mar.",
-        "Famosa por danças de salão animadas e por revelar estrelas do beisebol profissional."
+        "Ritmos caribenhos acelerados nos salões convivem com campos lotados revelando rebatedores."
       ],
       "levels": {
         "dificil": [
@@ -838,7 +838,7 @@
           "Divide uma grande ilha tropical marcada por praias de coqueiros e resorts à beira-mar."
         ],
         "facil": [
-          "Famosa por danças de salão animadas e por revelar estrelas do beisebol profissional."
+          "Ritmos caribenhos acelerados nos salões convivem com campos lotados revelando rebatedores."
         ]
       }
     },
@@ -1098,7 +1098,7 @@
       "name": "El Salvador",
       "sub": "america_norte_central",
       "word": "surfe",
-      "phrase": "Famoso por tortilhas grossas de milho recheadas com queijo e feijão servidas quentes.",
+      "phrase": "Chapas de rua assam discos grossos de milho recheados com queijo derretido e feijão.",
       "words": [
         "surfe",
         "vulcão",
@@ -1107,7 +1107,7 @@
       ],
       "phrases": [
         "Muralhas baixas de pedra e feiras matinais animam povoados cercados por cones vulcânicos.",
-        "Famoso por tortilhas grossas de milho recheadas com queijo e feijão servidas quentes.",
+        "Chapas de rua assam discos grossos de milho recheados com queijo derretido e feijão.",
         "Território compacto repleto de vulcões ativos e praias de areia escura procuradas para surfe."
       ],
       "levels": {
@@ -1129,7 +1129,7 @@
           "Muralhas baixas de pedra e feiras matinais animam povoados cercados por cones vulcânicos."
         ],
         "medio": [
-          "Famoso por tortilhas grossas de milho recheadas com queijo e feijão servidas quentes."
+          "Chapas de rua assam discos grossos de milho recheados com queijo derretido e feijão."
         ],
         "facil": [
           "Território compacto repleto de vulcões ativos e praias de areia escura procuradas para surfe."
@@ -1276,7 +1276,7 @@
       "phrases": [
         "Meses de inverno com pouco sol dão lugar ao verão claro em que barcos deslizam entre gelos.",
         "Vilas coloridas à beira do mar cercadas por icebergs gigantes e tradição de caiaque.",
-        "Território gelado no extremo norte coberto por manto espesso de neve e fiordes profundos."
+        "Um manto quase contínuo de neve e gelo separa seus povoados de casas pintadas no ártico."
       ],
       "levels": {
         "dificil": [
@@ -1300,7 +1300,7 @@
           "Vilas coloridas à beira do mar cercadas por icebergs gigantes e tradição de caiaque."
         ],
         "facil": [
-          "Território gelado no extremo norte coberto por manto espesso de neve e fiordes profundos."
+          "Um manto quase contínuo de neve e gelo separa seus povoados de casas pintadas no ártico."
         ]
       }
     },
@@ -1318,7 +1318,7 @@
       "phrases": [
         "Valoriza refeições sem pressa em calçadas, arquitetura simétrica e debates em bistrôs.",
         "Ponte iluminada sobre o rio e museus monumentais atraem visitantes de todas as estações.",
-        "Conhecida por transformar alta moda, perfumes e padarias artesanais em referência global."
+        "Ateliês de alta costura, casas de perfume e padarias de croissant viraram vitrine para o planeta."
       ],
       "levels": {
         "dificil": [
@@ -1342,7 +1342,7 @@
           "Ponte iluminada sobre o rio e museus monumentais atraem visitantes de todas as estações."
         ],
         "facil": [
-          "Conhecida por transformar alta moda, perfumes e padarias artesanais em referência global."
+          "Ateliês de alta costura, casas de perfume e padarias de croissant viraram vitrine para o planeta."
         ]
       }
     },
@@ -1486,7 +1486,7 @@
       "phrases": [
         "Catedrais cheias de torres detalhadas e tapas compartilhadas no balcão animam o entardecer.",
         "Praças cheias de vida até tarde da noite e o hábito tradicional do descanso após o almoço.",
-        "Famosa por dançarinas com castanholas no tablado e panelas de arroz com frutos do mar."
+        "Sapateados com castanholas ressoam no tablado perto de panelas largas de arroz com mariscos."
       ],
       "levels": {
         "dificil": [
@@ -1510,7 +1510,7 @@
           "Praças cheias de vida até tarde da noite e o hábito tradicional do descanso após o almoço."
         ],
         "facil": [
-          "Famosa por dançarinas com castanholas no tablado e panelas de arroz com frutos do mar."
+          "Sapateados com castanholas ressoam no tablado perto de panelas largas de arroz com mariscos."
         ]
       }
     },
@@ -1612,7 +1612,7 @@
       "phrases": [
         "Território alpino de neutralidade diplomática, picos nevados e trens pontuais entre vales.",
         "Idiomas distintos convivem nos rótulos de trem, placas de estrada e conversas de cotidiano.",
-        "Famosa por relógios mecânicos de alta precisão, queijos derretidos e canivetes vermelhos."
+        "Engrenagens minúsculas de relógio, panelas de queijo quente e canivetes vermelhos traduzem o país."
       ],
       "levels": {
         "dificil": [
@@ -1636,7 +1636,7 @@
           "Idiomas distintos convivem nos rótulos de trem, placas de estrada e conversas de cotidiano."
         ],
         "facil": [
-          "Famosa por relógios mecânicos de alta precisão, queijos derretidos e canivetes vermelhos."
+          "Engrenagens minúsculas de relógio, panelas de queijo quente e canivetes vermelhos traduzem o país."
         ]
       }
     },
@@ -1686,7 +1686,7 @@
       "name": "Irlanda",
       "sub": "europa_ocidental",
       "word": "pasto",
-      "phrase": "Pastos de verde intenso, ruínas de castelos de pedra e música animada de violino em pubs.",
+      "phrase": "Pastos muito verdes e muros de castelos cercam pubs onde violinos puxam rodas noturnas.",
       "words": [
         "pasto",
         "violino",
@@ -1695,7 +1695,7 @@
       ],
       "phrases": [
         "Penhascos dramáticos despencam sobre ondas escuras onde aves marinhas fazem ninhos.",
-        "Pastos de verde intenso, ruínas de castelos de pedra e música animada de violino em pubs.",
+        "Pastos muito verdes e muros de castelos cercam pubs onde violinos puxam rodas noturnas.",
         "Festas em que ruas e roupas se vestem de verde em homenagem ao padroeiro dos trevos."
       ],
       "levels": {
@@ -1717,7 +1717,7 @@
           "Penhascos dramáticos despencam sobre ondas escuras onde aves marinhas fazem ninhos."
         ],
         "medio": [
-          "Pastos de verde intenso, ruínas de castelos de pedra e música animada de violino em pubs."
+          "Pastos muito verdes e muros de castelos cercam pubs onde violinos puxam rodas noturnas."
         ],
         "facil": [
           "Festas em que ruas e roupas se vestem de verde em homenagem ao padroeiro dos trevos."
@@ -1990,7 +1990,7 @@
       "phrases": [
         "Âmbar coletado nas praias frias do norte vira pingentes expostos em feiras de artesanato.",
         "Reconstruiu centros históricos tijolo por tijolo com fachadas coloridas e praças amplas.",
-        "Conhecida por massas cozidas recheadas, música romântica de piano e castelos medievais."
+        "Pastéis cozidos de batata, prelúdios de piano romântico e torres medievais atravessam o país."
       ],
       "levels": {
         "dificil": [
@@ -2014,7 +2014,7 @@
           "Reconstruiu centros históricos tijolo por tijolo com fachadas coloridas e praças amplas."
         ],
         "facil": [
-          "Conhecida por massas cozidas recheadas, música romântica de piano e castelos medievais."
+          "Pastéis cozidos de batata, prelúdios de piano romântico e torres medievais atravessam o país."
         ]
       }
     },
@@ -2368,7 +2368,7 @@
       "phrases": [
         "Monastérios pintados em tons vivos no exterior escondem afrescos preservados há séculos.",
         "Estradas sinuosas de montanha cruzam florestas onde ursos pardos ainda vivem soltos.",
-        "Serras arborizadas pontilhadas por fortalezas góticas cercadas de névoa e lendas noturnas."
+        "Encostas escuras pontuadas por castelos pontiagudos alimentam histórias de névoa e morcegos."
       ],
       "levels": {
         "dificil": [
@@ -2392,7 +2392,7 @@
           "Estradas sinuosas de montanha cruzam florestas onde ursos pardos ainda vivem soltos."
         ],
         "facil": [
-          "Serras arborizadas pontilhadas por fortalezas góticas cercadas de névoa e lendas noturnas."
+          "Encostas escuras pontuadas por castelos pontiagudos alimentam histórias de névoa e morcegos."
         ]
       }
     },
@@ -2746,7 +2746,7 @@
       "phrases": [
         "Pequenos animais sorridentes em ilhotas costeiras e recifes coloridos encantam quem viaja.",
         "Território continental do hemisfério sul com marsupiais únicos e interior de terra vermelha.",
-        "Teatro icônico à beira-mar com telhados em forma de velas e praias procuradas para surfe."
+        "Uma casa de ópera com conchas brancas junto ao mar divide holofotes com praias de surfe."
       ],
       "levels": {
         "dificil": [
@@ -2770,7 +2770,7 @@
           "Território continental do hemisfério sul com marsupiais únicos e interior de terra vermelha."
         ],
         "facil": [
-          "Teatro icônico à beira-mar com telhados em forma de velas e praias procuradas para surfe."
+          "Uma casa de ópera com conchas brancas junto ao mar divide holofotes com praias de surfe."
         ]
       }
     },
@@ -2828,7 +2828,7 @@
         "templo"
       ],
       "phrases": [
-        "Barcos de madeira decorados com fitas coloridas deslizam sobre águas turquesa entre rochedos.",
+        "Embarcações de proa longa enfeitadas com fitas cortam águas turquesa entre falésias verdes.",
         "Triciclos motorizados cruzam o trânsito entre canais, mercados flutuantes e praias verdes.",
         "Monges de vestes alaranjadas, templos dourados e barracas aromáticas de comida de rua."
       ],
@@ -2848,7 +2848,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Barcos de madeira decorados com fitas coloridas deslizam sobre águas turquesa entre rochedos."
+          "Embarcações de proa longa enfeitadas com fitas cortam águas turquesa entre falésias verdes."
         ],
         "medio": [
           "Triciclos motorizados cruzam o trânsito entre canais, mercados flutuantes e praias verdes."
@@ -2862,7 +2862,7 @@
       "name": "Vietnã",
       "sub": "asia_leste_sul",
       "word": "motocicleta",
-      "phrase": "Baías de águas esmeraldas pontilhadas por milhares de pilares altos de pedra calcária.",
+      "phrase": "Paredões calcários verdes emergem em silêncio de enseadas calmas onde flutuam casas de pescadores.",
       "words": [
         "motocicleta",
         "flutuante",
@@ -2871,7 +2871,7 @@
       ],
       "phrases": [
         "Chapéus cônicos de palha protegem agricultores do sol entre arrozais verdes e bicicletas lentas.",
-        "Baías de águas esmeraldas pontilhadas por milhares de pilares altos de pedra calcária.",
+        "Paredões calcários verdes emergem em silêncio de enseadas calmas onde flutuam casas de pescadores.",
         "Ruas tomadas por enxames de motocicletas, mercados flutuantes e caldos aromáticos."
       ],
       "levels": {
@@ -2893,7 +2893,7 @@
           "Chapéus cônicos de palha protegem agricultores do sol entre arrozais verdes e bicicletas lentas."
         ],
         "medio": [
-          "Baías de águas esmeraldas pontilhadas por milhares de pilares altos de pedra calcária."
+          "Paredões calcários verdes emergem em silêncio de enseadas calmas onde flutuam casas de pescadores."
         ],
         "facil": [
           "Ruas tomadas por enxames de motocicletas, mercados flutuantes e caldos aromáticos."
@@ -2946,7 +2946,7 @@
       "name": "Filipinas",
       "sub": "asia_leste_sul",
       "word": "jipe",
-      "phrase": "Povo apaixonado por cantar em karaokês de família junto a lagoas de água cristalina.",
+      "phrase": "Quase toda reunião de família termina com microfone de karaokê aberto perto de enseadas claras.",
       "words": [
         "jipe",
         "karaokê",
@@ -2955,7 +2955,7 @@
       ],
       "phrases": [
         "Colinas verdes em formato cônico se alinham no horizonte perto de praias quase desertas.",
-        "Povo apaixonado por cantar em karaokês de família junto a lagoas de água cristalina.",
+        "Quase toda reunião de família termina com microfone de karaokê aberto perto de enseadas claras.",
         "Arquipélago tropical onde jipes coloridos adaptados fazem o transporte urbano diário."
       ],
       "levels": {
@@ -2977,7 +2977,7 @@
           "Colinas verdes em formato cônico se alinham no horizonte perto de praias quase desertas."
         ],
         "medio": [
-          "Povo apaixonado por cantar em karaokês de família junto a lagoas de água cristalina."
+          "Quase toda reunião de família termina com microfone de karaokê aberto perto de enseadas claras."
         ],
         "facil": [
           "Arquipélago tropical onde jipes coloridos adaptados fazem o transporte urbano diário."
@@ -3208,7 +3208,7 @@
       "phrases": [
         "Pequenos cafés de rua servem bebidas doces espumadas entre vitrines modernas e templos antigos.",
         "Reúne florestas tropicais antigas, mesquitas modernas e culinária rica em especiarias.",
-        "Famosa por duas torres gêmeas espelhadas ligadas por uma passarela suspensa nas alturas."
+        "Duas torres espelhadas gêmeas se conectam por uma passarela suspensa bem acima das ruas."
       ],
       "levels": {
         "dificil": [
@@ -3232,7 +3232,7 @@
           "Reúne florestas tropicais antigas, mesquitas modernas e culinária rica em especiarias."
         ],
         "facil": [
-          "Famosa por duas torres gêmeas espelhadas ligadas por uma passarela suspensa nas alturas."
+          "Duas torres espelhadas gêmeas se conectam por uma passarela suspensa bem acima das ruas."
         ]
       }
     },
@@ -3450,7 +3450,7 @@
       "name": "Fiji",
       "sub": "oceania_ilhas",
       "word": "lagoa",
-      "phrase": "Povo apaixonado por rúgbi que vive entre lagoas azuladas, coqueirais e vilas costeiras.",
+      "phrase": "Campos de rúgbi improvisados junto aos coqueirais animam aldeias inteiras à beira de recifes.",
       "words": [
         "lagoa",
         "coral",
@@ -3459,7 +3459,7 @@
       ],
       "phrases": [
         "Pequenas cabanas à beira da areia convidam a beber infusões tradicionais em tigelas de madeira.",
-        "Povo apaixonado por rúgbi que vive entre lagoas azuladas, coqueirais e vilas costeiras.",
+        "Campos de rúgbi improvisados junto aos coqueirais animam aldeias inteiras à beira de recifes.",
         "Arquipélago tropical de recifes vibrantes onde visitantes são recebidos com colares de flores."
       ],
       "levels": {
@@ -3481,7 +3481,7 @@
           "Pequenas cabanas à beira da areia convidam a beber infusões tradicionais em tigelas de madeira."
         ],
         "medio": [
-          "Povo apaixonado por rúgbi que vive entre lagoas azuladas, coqueirais e vilas costeiras."
+          "Campos de rúgbi improvisados junto aos coqueirais animam aldeias inteiras à beira de recifes."
         ],
         "facil": [
           "Arquipélago tropical de recifes vibrantes onde visitantes são recebidos com colares de flores."
@@ -3534,7 +3534,7 @@
       "name": "Taiti (Polinésia Francesa)",
       "sub": "oceania_ilhas",
       "word": "bangalô",
-      "phrase": "Famoso por pérolas negras, flores perfumadas atrás da orelha e picos vulcânicos verdes.",
+      "phrase": "Pérolas escuras, flores brancas perfumadas atrás da orelha e picos verdes emolduram a lagoa.",
       "words": [
         "bangalô",
         "lagoa",
@@ -3543,7 +3543,7 @@
       ],
       "phrases": [
         "Canoas estreitas com estabilizador lateral cortam águas calmas entre montanhas pontiagudas.",
-        "Famoso por pérolas negras, flores perfumadas atrás da orelha e picos vulcânicos verdes.",
+        "Pérolas escuras, flores brancas perfumadas atrás da orelha e picos verdes emolduram a lagoa.",
         "Bangalôs de madeira erguidos sobre estacas em lagoas rasas de águas cristalinas."
       ],
       "levels": {
@@ -3565,7 +3565,7 @@
           "Canoas estreitas com estabilizador lateral cortam águas calmas entre montanhas pontiagudas."
         ],
         "medio": [
-          "Famoso por pérolas negras, flores perfumadas atrás da orelha e picos vulcânicos verdes."
+          "Pérolas escuras, flores brancas perfumadas atrás da orelha e picos verdes emolduram a lagoa."
         ],
         "facil": [
           "Bangalôs de madeira erguidos sobre estacas em lagoas rasas de águas cristalinas."
@@ -3838,7 +3838,7 @@
       "phrases": [
         "Mercados noturnos cheios de lâmpadas de latão e cheiro de especiarias animam o centro antigo.",
         "Civilização moldada pelas cheias regulares de um grande rio que corta terras áridas.",
-        "Famoso por pirâmides monumentais, tumbas antigas e templos erguidos em pedra arenosa."
+        "Monumentos triangulares de pedra, câmaras funerárias pintadas e templos arenosos desafiam os séculos."
       ],
       "levels": {
         "dificil": [
@@ -3862,7 +3862,7 @@
           "Civilização moldada pelas cheias regulares de um grande rio que corta terras áridas."
         ],
         "facil": [
-          "Famoso por pirâmides monumentais, tumbas antigas e templos erguidos em pedra arenosa."
+          "Monumentos triangulares de pedra, câmaras funerárias pintadas e templos arenosos desafiam os séculos."
         ]
       }
     },
@@ -4122,7 +4122,7 @@
       "name": "Gana",
       "sub": "africa",
       "word": "cacau",
-      "phrase": "Conhecida por tecidos listrados feitos em teares manuais e antigos fortes costeiros.",
+      "phrase": "Teares manuais produzem panos listrados vibrantes perto de fortalezas antigas junto às ondas.",
       "words": [
         "cacau",
         "ouro",
@@ -4131,7 +4131,7 @@
       ],
       "phrases": [
         "Tambores falantes e roupas estampadas vibrantes dão energia a cortejos festivos de domingo.",
-        "Conhecida por tecidos listrados feitos em teares manuais e antigos fortes costeiros.",
+        "Teares manuais produzem panos listrados vibrantes perto de fortalezas antigas junto às ondas.",
         "Bandeira marcada por uma estrela negra central e forte tradição na produção de cacau."
       ],
       "levels": {
@@ -4153,7 +4153,7 @@
           "Tambores falantes e roupas estampadas vibrantes dão energia a cortejos festivos de domingo."
         ],
         "medio": [
-          "Conhecida por tecidos listrados feitos em teares manuais e antigos fortes costeiros."
+          "Teares manuais produzem panos listrados vibrantes perto de fortalezas antigas junto às ondas."
         ],
         "facil": [
           "Bandeira marcada por uma estrela negra central e forte tradição na produção de cacau."
@@ -4214,7 +4214,7 @@
         "savana"
       ],
       "phrases": [
-        "Barcos de vela triangular deslizam ao pôr do sol perto de vielas de madeira entalhada.",
+        "Veleiros estreitos de lona triangular cruzam canais tranquilos perto de portas entalhadas.",
         "Une safáris em crateras verdes com ilhas costeiras perfumadas por cravo e canela.",
         "Reúne um vulcão altíssimo de topo nevado e vastas planícies repletas de vida selvagem."
       ],
@@ -4234,7 +4234,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Barcos de vela triangular deslizam ao pôr do sol perto de vielas de madeira entalhada."
+          "Veleiros estreitos de lona triangular cruzam canais tranquilos perto de portas entalhadas."
         ],
         "medio": [
           "Une safáris em crateras verdes com ilhas costeiras perfumadas por cravo e canela."
@@ -4258,7 +4258,7 @@
       "phrases": [
         "Capulanas estampadas e xilofones de madeira afinada animam praças costeiras cheias de brisa.",
         "Litoral lusófono de águas mornas e arquipélagos onde tartarugas marinhas fazem ninhos.",
-        "Famoso por barcos a vela tradicionais, camarões apimentados e música de marrabenta."
+        "Velas latinas no oceano, pratos apimentados de camarão e acordes de marrabenta marcam o litoral."
       ],
       "levels": {
         "dificil": [
@@ -4282,7 +4282,7 @@
           "Litoral lusófono de águas mornas e arquipélagos onde tartarugas marinhas fazem ninhos."
         ],
         "facil": [
-          "Famoso por barcos a vela tradicionais, camarões apimentados e música de marrabenta."
+          "Velas latinas no oceano, pratos apimentados de camarão e acordes de marrabenta marcam o litoral."
         ]
       }
     },
@@ -4342,7 +4342,7 @@
       "phrases": [
         "Bairros artísticos exibem murais coloridos e tecidos tingidos secando sob sol intenso.",
         "Tradição vibrante de percussão de rua, lutas na areia e arroz cozido com peixe.",
-        "Famoso por um lago de águas rosadas, baobás antigos e pela chegada histórica de um rali."
+        "Águas cor-de-rosa ricas em sal, troncos grossos de baobá e a reta final de um rali no deserto."
       ],
       "levels": {
         "dificil": [
@@ -4366,7 +4366,7 @@
           "Tradição vibrante de percussão de rua, lutas na areia e arroz cozido com peixe."
         ],
         "facil": [
-          "Famoso por um lago de águas rosadas, baobás antigos e pela chegada histórica de um rali."
+          "Águas cor-de-rosa ricas em sal, troncos grossos de baobá e a reta final de um rali no deserto."
         ]
       }
     },
@@ -4678,7 +4678,7 @@
       "phrases": [
         "Danças mascaradas em praças rurais celebram colheitas sob o som forte de tambores.",
         "Combina parques de safári a pé, rios largos cheios de hipopótamos e reservas de cobre.",
-        "Famosa por uma piscina natural formada bem na beira do precipício de uma grande queda."
+        "Aventureiros mergulham numa piscina de pedra bem na quina onde despenca um rio furioso."
       ],
       "levels": {
         "dificil": [
@@ -4702,7 +4702,7 @@
           "Combina parques de safári a pé, rios largos cheios de hipopótamos e reservas de cobre."
         ],
         "facil": [
-          "Famosa por uma piscina natural formada bem na beira do precipício de uma grande queda."
+          "Aventureiros mergulham numa piscina de pedra bem na quina onde despenca um rio furioso."
         ]
       }
     },
@@ -4802,7 +4802,7 @@
         "floresta"
       ],
       "phrases": [
-        "Barcos de madeira sobem rios largos ligando vilas ribeirinhas cercadas pela floresta.",
+        "Balsas e canoas largas sobem correntezas extensas ligando comunidades isoladas na mata.",
         "Enorme bacia fluvial coberta por selva densa, vulcões ativos e raros gorilas de montanha.",
         "Rica em minérios raros, música rumba contagiante e fauna silvestre pouco estudada."
       ],
@@ -4822,7 +4822,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Barcos de madeira sobem rios largos ligando vilas ribeirinhas cercadas pela floresta."
+          "Balsas e canoas largas sobem correntezas extensas ligando comunidades isoladas na mata."
         ],
         "medio": [
           "Enorme bacia fluvial coberta por selva densa, vulcões ativos e raros gorilas de montanha."
@@ -4836,7 +4836,7 @@
       "name": "Mali",
       "sub": "africa",
       "word": "barro",
-      "phrase": "Famoso por grandes mesquitas moldadas em barro seco e pela música hipnótica de cordas.",
+      "phrase": "Paredes de barro secadas ao sol erguem santuários imensos onde ecoam notas de cordas antigas.",
       "words": [
         "barro",
         "mesquita",
@@ -4845,7 +4845,7 @@
       ],
       "phrases": [
         "Tecidos de algodão pintados com lama fermentada revelam padrões gráficos muito antigos.",
-        "Famoso por grandes mesquitas moldadas em barro seco e pela música hipnótica de cordas.",
+        "Paredes de barro secadas ao sol erguem santuários imensos onde ecoam notas de cordas antigas.",
         "Antigas rotas de sal e ouro cruzavam o deserto até bibliotecas cheias de manuscritos."
       ],
       "levels": {
@@ -4867,7 +4867,7 @@
           "Tecidos de algodão pintados com lama fermentada revelam padrões gráficos muito antigos."
         ],
         "medio": [
-          "Famoso por grandes mesquitas moldadas em barro seco e pela música hipnótica de cordas."
+          "Paredes de barro secadas ao sol erguem santuários imensos onde ecoam notas de cordas antigas."
         ],
         "facil": [
           "Antigas rotas de sal e ouro cruzavam o deserto até bibliotecas cheias de manuscritos."
@@ -4878,7 +4878,7 @@
       "name": "Guiné-Bissau",
       "sub": "africa",
       "word": "arquipélago",
-      "phrase": "Famosa por um arquipélago sagrado onde hipopótamos chegam a nadar nas águas salgadas.",
+      "phrase": "Ilhotas sagradas guardam a cena rara de hipopótamos entrando nas ondas salgadas do oceano.",
       "words": [
         "arquipélago",
         "português",
@@ -4887,7 +4887,7 @@
       ],
       "phrases": [
         "Canoas esculpidas em troncos ligam comunidades pesqueiras entre canais de maré e mangue.",
-        "Famosa por um arquipélago sagrado onde hipopótamos chegam a nadar nas águas salgadas.",
+        "Ilhotas sagradas guardam a cena rara de hipopótamos entrando nas ondas salgadas do oceano.",
         "Pequena nação lusófona de manguezais, colheita de caju e ilhas costeiras preservadas."
       ],
       "levels": {
@@ -4909,7 +4909,7 @@
           "Canoas esculpidas em troncos ligam comunidades pesqueiras entre canais de maré e mangue."
         ],
         "medio": [
-          "Famosa por um arquipélago sagrado onde hipopótamos chegam a nadar nas águas salgadas."
+          "Ilhotas sagradas guardam a cena rara de hipopótamos entrando nas ondas salgadas do oceano."
         ],
         "facil": [
           "Pequena nação lusófona de manguezais, colheita de caju e ilhas costeiras preservadas."
@@ -5466,7 +5466,7 @@
       "name": "Sertão Nordestino e Caatinga",
       "sub": "america_sul",
       "word": "cordel",
-      "phrase": "Terra de literatura de cordel, xilogravuras marcantes e música animada de sanfona.",
+      "phrase": "Folhetos de cordel pendurados em barbante acompanham xilogravuras e forrós de sanfona.",
       "words": [
         "cordel",
         "couro",
@@ -5475,7 +5475,7 @@
       ],
       "phrases": [
         "Açudes guardam esperança em meio à poeira vermelha e tardes de viola nos alpendres.",
-        "Terra de literatura de cordel, xilogravuras marcantes e música animada de sanfona.",
+        "Folhetos de cordel pendurados em barbante acompanham xilogravuras e forrós de sanfona.",
         "Vegetação adaptada à seca longa, pontilhada por cactos resistentes que guardam água."
       ],
       "levels": {
@@ -5497,7 +5497,7 @@
           "Açudes guardam esperança em meio à poeira vermelha e tardes de viola nos alpendres."
         ],
         "medio": [
-          "Terra de literatura de cordel, xilogravuras marcantes e música animada de sanfona."
+          "Folhetos de cordel pendurados em barbante acompanham xilogravuras e forrós de sanfona."
         ],
         "facil": [
           "Vegetação adaptada à seca longa, pontilhada por cactos resistentes que guardam água."
@@ -5560,7 +5560,7 @@
       "phrases": [
         "Redes esticadas entre coqueiros oferecem sombra leve em bancos de areia quase sem pegadas.",
         "Mulheres confeccionam tecidos bordados em camadas vibrantes enquanto canoas cruzam recifes.",
-        "Centenas de pequenas ilhas rasas administradas por um povo indígena autônomo no mar azul."
+        "Inúmeras ilhotas baixas com coqueiros são cuidadas por comunidades indígenas autônomas."
       ],
       "levels": {
         "dificil": [
@@ -5584,7 +5584,7 @@
           "Mulheres confeccionam tecidos bordados em camadas vibrantes enquanto canoas cruzam recifes."
         ],
         "facil": [
-          "Centenas de pequenas ilhas rasas administradas por um povo indígena autônomo no mar azul."
+          "Inúmeras ilhotas baixas com coqueiros são cuidadas por comunidades indígenas autônomas."
         ]
       }
     },
@@ -5896,7 +5896,7 @@
       "phrases": [
         "Tapetes de bactérias criam anéis laranja, amarelo e azul em fontes fumegantes cristalinas.",
         "Manadas de bisões atravessam estradas sobre uma imensa caldeira vulcânica adormecida.",
-        "Famoso por gêiseres pontuais que lançam jatos ferventes e piscinas coloridas de águas termais."
+        "Fontes termais arco-íris e jatos de vapor que disparam em intervalos regulares brotam do solo."
       ],
       "levels": {
         "dificil": [
@@ -5920,7 +5920,7 @@
           "Manadas de bisões atravessam estradas sobre uma imensa caldeira vulcânica adormecida."
         ],
         "facil": [
-          "Famoso por gêiseres pontuais que lançam jatos ferventes e piscinas coloridas de águas termais."
+          "Fontes termais arco-íris e jatos de vapor que disparam em intervalos regulares brotam do solo."
         ]
       }
     },
@@ -6064,7 +6064,7 @@
       "phrases": [
         "Aviões com esquis e trenós de cães substituem estradas comuns em povoados isolados.",
         "Noites de inverno iluminadas por cortinas verdes no céu sobre imensas paredes de gelo.",
-        "Território gelado de tundra, fiordes profundos e rios cheios de salmão no extremo norte."
+        "Rios repletos de salmão correm entre geleiras que despencam em fiordes gelados no norte."
       ],
       "levels": {
         "dificil": [
@@ -6088,7 +6088,7 @@
           "Noites de inverno iluminadas por cortinas verdes no céu sobre imensas paredes de gelo."
         ],
         "facil": [
-          "Território gelado de tundra, fiordes profundos e rios cheios de salmão no extremo norte."
+          "Rios repletos de salmão correm entre geleiras que despencam em fiordes gelados no norte."
         ]
       }
     },
@@ -6568,7 +6568,7 @@
       "phrases": [
         "Caminhos de areia clara em meio ao oceano raso reúnem barcos ancorados sob sol constante.",
         "Arquipélago conhecido mundialmente por bancos discretos e bancos rasos de areia clara.",
-        "Águas de visibilidade impressionante atraem mergulhadores para nadar junto a animais marinhos."
+        "Águas cristalinas deixam mergulhadores nadarem junto a peixes achatados mansos em bancos rasos."
       ],
       "levels": {
         "dificil": [
@@ -6592,7 +6592,7 @@
           "Arquipélago conhecido mundialmente por bancos discretos e bancos rasos de areia clara."
         ],
         "facil": [
-          "Águas de visibilidade impressionante atraem mergulhadores para nadar junto a animais marinhos."
+          "Águas cristalinas deixam mergulhadores nadarem junto a peixes achatados mansos em bancos rasos."
         ]
       }
     },
@@ -6852,7 +6852,7 @@
       "name": "Cultura dos Vaqueiros de Couro",
       "sub": "america_sul",
       "word": "toada",
-      "phrase": "Aboios cantados ecoam no fim da tarde enquanto cavaleiros conduzem o rebanho pelo mato.",
+      "phrase": "Aboios longos ecoam pela caatinga quando cavaleiros recolhem o gado antes do anoitecer.",
       "words": [
         "toada",
         "rebanho",
@@ -6861,7 +6861,7 @@
       ],
       "phrases": [
         "Peças inteiras de pele curtida resistem aos galhos secos durante longas jornadas a cavalo.",
-        "Aboios cantados ecoam no fim da tarde enquanto cavaleiros conduzem o rebanho pelo mato.",
+        "Aboios longos ecoam pela caatinga quando cavaleiros recolhem o gado antes do anoitecer.",
         "Vestimenta completa de gibão, perneiras e chapéu protege o corpo dos espinhos da mata seca."
       ],
       "levels": {
@@ -6883,7 +6883,7 @@
           "Peças inteiras de pele curtida resistem aos galhos secos durante longas jornadas a cavalo."
         ],
         "medio": [
-          "Aboios cantados ecoam no fim da tarde enquanto cavaleiros conduzem o rebanho pelo mato."
+          "Aboios longos ecoam pela caatinga quando cavaleiros recolhem o gado antes do anoitecer."
         ],
         "facil": [
           "Vestimenta completa de gibão, perneiras e chapéu protege o corpo dos espinhos da mata seca."
@@ -7198,7 +7198,7 @@
       "phrases": [
         "Florestas de sobreiros abastecem oficinas de cortiça entre pastos secos e vilas de pedra.",
         "Guarda misteriosas torres cônicas pré-históricas de pedra e pastores de queijo pecorino.",
-        "Famosa por águas translúcidas de tom turquesa, areias finas e rochas esculpidas de granito."
+        "Enseadas claras em tom turquesa cercam torres pré-históricas de pedra e maciços de granito."
       ],
       "levels": {
         "dificil": [
@@ -7222,7 +7222,7 @@
           "Guarda misteriosas torres cônicas pré-históricas de pedra e pastores de queijo pecorino."
         ],
         "facil": [
-          "Famosa por águas translúcidas de tom turquesa, areias finas e rochas esculpidas de granito."
+          "Enseadas claras em tom turquesa cercam torres pré-históricas de pedra e maciços de granito."
         ]
       }
     },
@@ -7314,7 +7314,7 @@
       "name": "Chipre Ilha de Afrodite",
       "sub": "europa_leste_norte",
       "word": "fronteira",
-      "phrase": "Conhecida por queijo grelhado firme, ruínas antigas e praias ligadas a mitos clássicos.",
+      "phrase": "Queijo firme que não derrete na grelha divide a mesa com lendas antigas e ruínas litorâneas.",
       "words": [
         "fronteira",
         "mosaico",
@@ -7323,7 +7323,7 @@
       ],
       "phrases": [
         "Vilas de pedra clara guardam oficinas de renda fina e tabernas com pratos em miniatura.",
-        "Conhecida por queijo grelhado firme, ruínas antigas e praias ligadas a mitos clássicos.",
+        "Queijo firme que não derrete na grelha divide a mesa com lendas antigas e ruínas litorâneas.",
         "Capital dividida ao meio por uma linha de fronteira em território mediterrâneo ensolarado."
       ],
       "levels": {
@@ -7345,7 +7345,7 @@
           "Vilas de pedra clara guardam oficinas de renda fina e tabernas com pratos em miniatura."
         ],
         "medio": [
-          "Conhecida por queijo grelhado firme, ruínas antigas e praias ligadas a mitos clássicos."
+          "Queijo firme que não derrete na grelha divide a mesa com lendas antigas e ruínas litorâneas."
         ],
         "facil": [
           "Capital dividida ao meio por uma linha de fronteira em território mediterrâneo ensolarado."
@@ -7356,7 +7356,7 @@
       "name": "Sérvia Belgrado e os Rios Danúbio e Sava",
       "sub": "europa_leste_norte",
       "word": "fortaleza",
-      "phrase": "Conhecida por festas noturnas em barcaças flutuantes, festivais de sopro e ídolos do tênis.",
+      "phrase": "Festas noturnas flutuam em barcaças ancoradas enquanto trompetes e tenistas movimentam a cidade.",
       "words": [
         "fortaleza",
         "confluência",
@@ -7365,7 +7365,7 @@
       ],
       "phrases": [
         "Bares aconchegantes servem destilado de frutas em copinhos durante noites frias de inverno.",
-        "Conhecida por festas noturnas em barcaças flutuantes, festivais de sopro e ídolos do tênis.",
+        "Festas noturnas flutuam em barcaças ancoradas enquanto trompetes e tenistas movimentam a cidade.",
         "Antiga fortaleza de pedra vigia a confluência de dois grandes cursos fluviais na capital."
       ],
       "levels": {
@@ -7387,7 +7387,7 @@
           "Bares aconchegantes servem destilado de frutas em copinhos durante noites frias de inverno."
         ],
         "medio": [
-          "Conhecida por festas noturnas em barcaças flutuantes, festivais de sopro e ídolos do tênis."
+          "Festas noturnas flutuam em barcaças ancoradas enquanto trompetes e tenistas movimentam a cidade."
         ],
         "facil": [
           "Antiga fortaleza de pedra vigia a confluência de dois grandes cursos fluviais na capital."
@@ -7618,7 +7618,7 @@
       "phrases": [
         "Pastores produzem queijo defumado de ovelha em cabanas simples espalhadas pelos campos altos.",
         "Esconde centenas de cavernas geladas, vilas de madeira e vales procurados para trilhas.",
-        "Serras arborizadas pontilhadas por fortalezas medievais erguidas no topo de colinas calcárias."
+        "Vales verdes escondem fortalezas medievais erguidas no alto de rochedos calcários antigos."
       ],
       "levels": {
         "dificil": [
@@ -7642,7 +7642,7 @@
           "Esconde centenas de cavernas geladas, vilas de madeira e vales procurados para trilhas."
         ],
         "facil": [
-          "Serras arborizadas pontilhadas por fortalezas medievais erguidas no topo de colinas calcárias."
+          "Vales verdes escondem fortalezas medievais erguidas no alto de rochedos calcários antigos."
         ]
       }
     },
@@ -7786,7 +7786,7 @@
       "phrases": [
         "Sopa fria cor-de-rosa de beterraba e endro refresca almoços nos dias mais quentes do ano.",
         "Guarda um morro coberto por milhares de símbolos religiosos deixados por peregrinos.",
-        "Povo apaixonado por basquete cuja língua conserva raízes muito antigas do continente."
+        "Quadras de basquete cheias convivem com um idioma antigo e o respeito à fé local."
       ],
       "levels": {
         "dificil": [
@@ -7810,7 +7810,7 @@
           "Guarda um morro coberto por milhares de símbolos religiosos deixados por peregrinos."
         ],
         "facil": [
-          "Povo apaixonado por basquete cuja língua conserva raízes muito antigas do continente."
+          "Quadras de basquete cheias convivem com um idioma antigo e o respeito à fé local."
         ]
       }
     },
@@ -7860,7 +7860,7 @@
       "name": "San Marino a República Mais Antiga",
       "sub": "europa_ocidental",
       "word": "enclave",
-      "phrase": "Famoso por selos colecionáveis, ruas íngremes de pedra e longa tradição independente.",
+      "phrase": "Selos raros para colecionadores e ladeiras de pedra muradas preservam séculos de autonomia.",
       "words": [
         "enclave",
         "torre",
@@ -7869,7 +7869,7 @@
       ],
       "phrases": [
         "Passadiços íngremes oferecem vistas abertas até o litoral distante em dias de céu claro.",
-        "Famoso por selos colecionáveis, ruas íngremes de pedra e longa tradição independente.",
+        "Selos raros para colecionadores e ladeiras de pedra muradas preservam séculos de autonomia.",
         "Microestado encravado sobre uma crista rochosa vigiada por três torres medievais ligadas."
       ],
       "levels": {
@@ -7891,7 +7891,7 @@
           "Passadiços íngremes oferecem vistas abertas até o litoral distante em dias de céu claro."
         ],
         "medio": [
-          "Famoso por selos colecionáveis, ruas íngremes de pedra e longa tradição independente."
+          "Selos raros para colecionadores e ladeiras de pedra muradas preservam séculos de autonomia."
         ],
         "facil": [
           "Microestado encravado sobre uma crista rochosa vigiada por três torres medievais ligadas."
@@ -7954,7 +7954,7 @@
       "phrases": [
         "Flores exóticas desabrocham o ano inteiro graças à umidade suave trazida pelas correntes.",
         "Caminhos estreitos acompanham canais de pedra que levam água fresca pelas serras verdes.",
-        "Conhecida por vinhos fortificados, jardins floridos e descidas em carros de cesto nas ladeiras."
+        "Vinhos encorpados, flores exóticas e trenós de vime descendo ladeiras marcam o arquipélago."
       ],
       "levels": {
         "dificil": [
@@ -7978,7 +7978,7 @@
           "Caminhos estreitos acompanham canais de pedra que levam água fresca pelas serras verdes."
         ],
         "facil": [
-          "Conhecida por vinhos fortificados, jardins floridos e descidas em carros de cesto nas ladeiras."
+          "Vinhos encorpados, flores exóticas e trenós de vime descendo ladeiras marcam o arquipélago."
         ]
       }
     },
@@ -8112,7 +8112,7 @@
       "name": "Galícia Santiago de Compostela e Gaitas",
       "sub": "europa_ocidental",
       "word": "chuva",
-      "phrase": "Famosa por pratos de polvo com páprica, praças de granito molhado e música tradicional.",
+      "phrase": "Travessas de polvo com páprica acompanham peregrinos que chegam a praças de granito úmido.",
       "words": [
         "chuva",
         "catedral",
@@ -8121,7 +8121,7 @@
       ],
       "phrases": [
         "Cruzeiros de pedra em encruzilhadas guiam quem avança devagar sob neblina e chuva fina.",
-        "Famosa por pratos de polvo com páprica, praças de granito molhado e música tradicional.",
+        "Travessas de polvo com páprica acompanham peregrinos que chegam a praças de granito úmido.",
         "Terras chuvosas de herança celta onde conchas simbolizam o destino final de longas caminhadas."
       ],
       "levels": {
@@ -8143,7 +8143,7 @@
           "Cruzeiros de pedra em encruzilhadas guiam quem avança devagar sob neblina e chuva fina."
         ],
         "medio": [
-          "Famosa por pratos de polvo com páprica, praças de granito molhado e música tradicional."
+          "Travessas de polvo com páprica acompanham peregrinos que chegam a praças de granito úmido."
         ],
         "facil": [
           "Terras chuvosas de herança celta onde conchas simbolizam o destino final de longas caminhadas."
@@ -8238,7 +8238,7 @@
       "name": "Normandia Falésias e o Dia D",
       "sub": "europa_ocidental",
       "word": "abadia",
-      "phrase": "Famosa por uma abadia cercada pela maré, queijos cremosos e pomares de maçã para sidra.",
+      "phrase": "Uma abadia medieval cercada pela maré divide a região com queijos macios e pomares de sidra.",
       "words": [
         "abadia",
         "praia",
@@ -8247,7 +8247,7 @@
       ],
       "phrases": [
         "Casas enxaimel inclinadas emolduram pequenos mercados de fazenda entre campos macios.",
-        "Famosa por uma abadia cercada pela maré, queijos cremosos e pomares de maçã para sidra.",
+        "Uma abadia medieval cercada pela maré divide a região com queijos macios e pomares de sidra.",
         "Praias extensas marcadas pelo histórico desembarque aliado diante de paredões brancos de giz."
       ],
       "levels": {
@@ -8269,7 +8269,7 @@
           "Casas enxaimel inclinadas emolduram pequenos mercados de fazenda entre campos macios."
         ],
         "medio": [
-          "Famosa por uma abadia cercada pela maré, queijos cremosos e pomares de maçã para sidra."
+          "Uma abadia medieval cercada pela maré divide a região com queijos macios e pomares de sidra."
         ],
         "facil": [
           "Praias extensas marcadas pelo histórico desembarque aliado diante de paredões brancos de giz."
@@ -8374,7 +8374,7 @@
       "phrases": [
         "Varandas floridas e relógios de igreja marcam o ritmo sereno dos povoados entre lagos.",
         "Famosa por enormes tendas festivas com música de metais, pães trançados e canecas cheias.",
-        "Região alpina de vilas pintadas, palácios de conto de fadas e trajes típicos de couro."
+        "Tendas festivas gigantes servem canecas espumantes e pães trançados ao som de bandas de metais."
       ],
       "levels": {
         "dificil": [
@@ -8398,7 +8398,7 @@
           "Famosa por enormes tendas festivas com música de metais, pães trançados e canecas cheias."
         ],
         "facil": [
-          "Região alpina de vilas pintadas, palácios de conto de fadas e trajes típicos de couro."
+          "Tendas festivas gigantes servem canecas espumantes e pães trançados ao som de bandas de metais."
         ]
       }
     },
@@ -8406,7 +8406,7 @@
       "name": "Floresta Negra Alemã e Relógios Cuco",
       "sub": "europa_ocidental",
       "word": "pêndulo",
-      "phrase": "Conhecida por oficinas de entalhe em madeira, bolos de chocolate com cereja e trilhas.",
+      "phrase": "Oficinas de entalhe criam casinhas sonoras de madeira perto de bolos escuros com cereja.",
       "words": [
         "pêndulo",
         "torta",
@@ -8415,7 +8415,7 @@
       ],
       "phrases": [
         "Pequenas casinhas entalhadas soltam o som de um pássaro a cada hora cheia no corredor.",
-        "Conhecida por oficinas de entalhe em madeira, bolos de chocolate com cereja e trilhas.",
+        "Oficinas de entalhe criam casinhas sonoras de madeira perto de bolos escuros com cereja.",
         "Serras cobertas por pinheiros escuros que inspiraram antigos contos de fadas europeus."
       ],
       "levels": {
@@ -8437,7 +8437,7 @@
           "Pequenas casinhas entalhadas soltam o som de um pássaro a cada hora cheia no corredor."
         ],
         "medio": [
-          "Conhecida por oficinas de entalhe em madeira, bolos de chocolate com cereja e trilhas."
+          "Oficinas de entalhe criam casinhas sonoras de madeira perto de bolos escuros com cereja."
         ],
         "facil": [
           "Serras cobertas por pinheiros escuros que inspiraram antigos contos de fadas europeus."
@@ -8542,7 +8542,7 @@
       "phrases": [
         "Waffles quentes com açúcar caramelizado perfumam praças antigas perto das matas úmidas.",
         "Famosa por cervejas artesanais produzidas em antigas abadias e circuitos históricos no bosque.",
-        "Região francófona de colinas verdes, matas fechadas e castelos erguidos sobre vales fluviais."
+        "Monges fabricam cervejas artesanais densas dentro de abadias escondidas em bosques frios."
       ],
       "levels": {
         "dificil": [
@@ -8566,7 +8566,7 @@
           "Famosa por cervejas artesanais produzidas em antigas abadias e circuitos históricos no bosque."
         ],
         "facil": [
-          "Região francófona de colinas verdes, matas fechadas e castelos erguidos sobre vales fluviais."
+          "Monges fabricam cervejas artesanais densas dentro de abadias escondidas em bosques frios."
         ]
       }
     },
@@ -8624,7 +8624,7 @@
         "pomar"
       ],
       "phrases": [
-        "Ônibus e motinhas negociam curvas estreitas de tirar o fôlego sobre varandas floridas.",
+        "Micro-ônibus e motinhas fazem curvas apertadas rente a varandas cheias de vasos floridos.",
         "Terraços ensolarados de pomares cítricos produzem famoso licor amarelo e cerâmicas coloridas.",
         "Vilarejos em tons pastéis empilhados em penhascos íngremes sobre curvas fechadas à beira-mar."
       ],
@@ -8644,7 +8644,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ônibus e motinhas negociam curvas estreitas de tirar o fôlego sobre varandas floridas."
+          "Micro-ônibus e motinhas fazem curvas apertadas rente a varandas cheias de vasos floridos."
         ],
         "medio": [
           "Terraços ensolarados de pomares cítricos produzem famoso licor amarelo e cerâmicas coloridas."
@@ -8920,7 +8920,7 @@
       "phrases": [
         "Filas silenciosas se estendem pelo muro externo enquanto todos olham sempre para cima.",
         "Além das galerias repletas de esculturas clássicas, o salão sedia a escolha de novos papas.",
-        "Abóbada coberta por afrescos renascentistas que retratam cenas bíblicas de tirar o fôlego."
+        "O teto curvo exibe cenas pintadas em afresco por mestres do renascimento sobre os visitantes."
       ],
       "levels": {
         "dificil": [
@@ -8944,7 +8944,7 @@
           "Além das galerias repletas de esculturas clássicas, o salão sedia a escolha de novos papas."
         ],
         "facil": [
-          "Abóbada coberta por afrescos renascentistas que retratam cenas bíblicas de tirar o fôlego."
+          "O teto curvo exibe cenas pintadas em afresco por mestres do renascimento sobre os visitantes."
         ]
       }
     },
@@ -9246,7 +9246,7 @@
       "name": "Turcomenistão",
       "sub": "asia_leste_sul",
       "word": "mármore",
-      "phrase": "Famoso por cavalos de pelagem brilhante, tapetes vermelhos e uma cratera de gás em chamas.",
+      "phrase": "Cavalos de pelo metálico, tapetes vermelhos tecidos à mão e uma cratera flamejante de gás.",
       "words": [
         "mármore",
         "cratera",
@@ -9255,7 +9255,7 @@
       ],
       "phrases": [
         "O gás aceso em uma grande fenda ilumina o céu noturno há décadas sem se apagar.",
-        "Famoso por cavalos de pelagem brilhante, tapetes vermelhos e uma cratera de gás em chamas.",
+        "Cavalos de pelo metálico, tapetes vermelhos tecidos à mão e uma cratera flamejante de gás.",
         "Capital futurista de prédios reluzentes em mármore branco às bordas de um deserto vasto."
       ],
       "levels": {
@@ -9277,7 +9277,7 @@
           "O gás aceso em uma grande fenda ilumina o céu noturno há décadas sem se apagar."
         ],
         "medio": [
-          "Famoso por cavalos de pelagem brilhante, tapetes vermelhos e uma cratera de gás em chamas."
+          "Cavalos de pelo metálico, tapetes vermelhos tecidos à mão e uma cratera flamejante de gás."
         ],
         "facil": [
           "Capital futurista de prédios reluzentes em mármore branco às bordas de um deserto vasto."
@@ -9372,7 +9372,7 @@
       "name": "Tonga",
       "sub": "oceania_ilhas",
       "word": "rúgbi",
-      "phrase": "Famosa por nadar perto de baleias jubarte na temporada e pela força marcante no rúgbi.",
+      "phrase": "Mergulhos guiados aproximam viajantes de baleias jubarte perto de uma nação apaixonada por rúgbi.",
       "words": [
         "rúgbi",
         "recife",
@@ -9381,7 +9381,7 @@
       ],
       "phrases": [
         "Saias de fibra trançada enfeitam encontros festivos junto a banquetes assados sob folhas.",
-        "Famosa por nadar perto de baleias jubarte na temporada e pela força marcante no rúgbi.",
+        "Mergulhos guiados aproximam viajantes de baleias jubarte perto de uma nação apaixonada por rúgbi.",
         "Pequena monarquia polinésia formada por ilhas de coral cercadas por águas profundas."
       ],
       "levels": {
@@ -9403,7 +9403,7 @@
           "Saias de fibra trançada enfeitam encontros festivos junto a banquetes assados sob folhas."
         ],
         "medio": [
-          "Famosa por nadar perto de baleias jubarte na temporada e pela força marcante no rúgbi."
+          "Mergulhos guiados aproximam viajantes de baleias jubarte perto de uma nação apaixonada por rúgbi."
         ],
         "facil": [
           "Pequena monarquia polinésia formada por ilhas de coral cercadas por águas profundas."
@@ -9466,7 +9466,7 @@
       "phrases": [
         "Bancos circulares de pedra esculpida já serviram como moeda rara em certas comunidades.",
         "Guarda misteriosas ruínas de basaltos sobre canais e famosos naufrágios para mergulho.",
-        "Centenas de pequenas ilhas e atóis espalhados pelo oceano com águas mornas e transparentes."
+        "Atóis e ilhotas espalhados pelo oceano formam canais mornos cheios de corais intactos."
       ],
       "levels": {
         "dificil": [
@@ -9490,7 +9490,7 @@
           "Guarda misteriosas ruínas de basaltos sobre canais e famosos naufrágios para mergulho."
         ],
         "facil": [
-          "Centenas de pequenas ilhas e atóis espalhados pelo oceano com águas mornas e transparentes."
+          "Atóis e ilhotas espalhados pelo oceano formam canais mornos cheios de corais intactos."
         ]
       }
     },
@@ -9498,7 +9498,7 @@
       "name": "Palau",
       "sub": "oceania_ilhas",
       "word": "lagoa",
-      "phrase": "Famoso por um lago interior onde mergulhadores nadam entre milhares de medusas inofensivas.",
+      "phrase": "Um lago salgado isolado deixa mergulhadores flutuarem cercados por medusas sem veneno.",
       "words": [
         "lagoa",
         "mergulho",
@@ -9507,7 +9507,7 @@
       ],
       "phrases": [
         "Cais de madeira avançam sobre águas transparentes onde tubarões pequenos patrulham recifes.",
-        "Famoso por um lago interior onde mergulhadores nadam entre milhares de medusas inofensivas.",
+        "Um lago salgado isolado deixa mergulhadores flutuarem cercados por medusas sem veneno.",
         "Ilhotas verdes em formato de cogumelo flutuam sobre lagoas turquesa cheias de vida marinha."
       ],
       "levels": {
@@ -9529,7 +9529,7 @@
           "Cais de madeira avançam sobre águas transparentes onde tubarões pequenos patrulham recifes."
         ],
         "medio": [
-          "Famoso por um lago interior onde mergulhadores nadam entre milhares de medusas inofensivas."
+          "Um lago salgado isolado deixa mergulhadores flutuarem cercados por medusas sem veneno."
         ],
         "facil": [
           "Ilhotas verdes em formato de cogumelo flutuam sobre lagoas turquesa cheias de vida marinha."
@@ -10002,7 +10002,7 @@
       "name": "Outback Australiano",
       "sub": "oceania_ilhas",
       "word": "vermelho",
-      "phrase": "Pontilhado por acácias resistentes, cangurus ao entardecer e antigas fazendas isoladas.",
+      "phrase": "Acácias secas e fazendas isoladas dividem o horizonte avermelhado com cangurus saltando ao crepúsculo.",
       "words": [
         "vermelho",
         "canguru",
@@ -10011,7 +10011,7 @@
       ],
       "phrases": [
         "Correio aéreo e rádios de onda curta conectam propriedades muito distantes umas das outras.",
-        "Pontilhado por acácias resistentes, cangurus ao entardecer e antigas fazendas isoladas.",
+        "Acácias secas e fazendas isoladas dividem o horizonte avermelhado com cangurus saltando ao crepúsculo.",
         "Imenso interior de terra vermelha, estradas retas sem fim e céus estrelados longe das cidades."
       ],
       "levels": {
@@ -10033,7 +10033,7 @@
           "Correio aéreo e rádios de onda curta conectam propriedades muito distantes umas das outras."
         ],
         "medio": [
-          "Pontilhado por acácias resistentes, cangurus ao entardecer e antigas fazendas isoladas."
+          "Acácias secas e fazendas isoladas dividem o horizonte avermelhado com cangurus saltando ao crepúsculo."
         ],
         "facil": [
           "Imenso interior de terra vermelha, estradas retas sem fim e céus estrelados longe das cidades."
@@ -10254,7 +10254,7 @@
       "name": "Tuvalu",
       "sub": "oceania_ilhas",
       "word": "maré",
-      "phrase": "Sem trânsito pesado, moradores usam até a pista do aeroporto para jogar bola ao entardecer.",
+      "phrase": "Como o espaço plano é raro, crianças até usam a pista do aeroporto para partidas de bola.",
       "words": [
         "maré",
         "recife",
@@ -10262,8 +10262,8 @@
         "atol"
       ],
       "phrases": [
-        "Moradores se juntam na faixa de areia ao entardecer para conversar sob palmeiras leves.",
-        "Sem trânsito pesado, moradores usam até a pista do aeroporto para jogar bola ao entardecer.",
+        "Vizinhos estendem esteiras perto da arrebentação quando o calor diminui sob palmeiras altas.",
+        "Como o espaço plano é raro, crianças até usam a pista do aeroporto para partidas de bola.",
         "Minúsculo arquipélago plano de atóis muito vulnerável à subida gradual do nível do mar."
       ],
       "levels": {
@@ -10282,10 +10282,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Moradores se juntam na faixa de areia ao entardecer para conversar sob palmeiras leves."
+          "Vizinhos estendem esteiras perto da arrebentação quando o calor diminui sob palmeiras altas."
         ],
         "medio": [
-          "Sem trânsito pesado, moradores usam até a pista do aeroporto para jogar bola ao entardecer."
+          "Como o espaço plano é raro, crianças até usam a pista do aeroporto para partidas de bola."
         ],
         "facil": [
           "Minúsculo arquipélago plano de atóis muito vulnerável à subida gradual do nível do mar."
@@ -10422,7 +10422,7 @@
       "name": "Caxemira",
       "sub": "asia_leste_sul",
       "word": "lago",
-      "phrase": "Conhecida por xales macios com bordado fino, jardins antigos e colheita de açafrão.",
+      "phrase": "Xales leves bordados à mão, jardins antigos e colheita roxa de açafrão perfumam seus vales.",
       "words": [
         "lago",
         "xale",
@@ -10431,7 +10431,7 @@
       ],
       "phrases": [
         "Barqueiros remam suavemente em canoas de madeira oferecendo flores e tapetes em lagos.",
-        "Conhecida por xales macios com bordado fino, jardins antigos e colheita de açafrão.",
+        "Xales leves bordados à mão, jardins antigos e colheita roxa de açafrão perfumam seus vales.",
         "Vale alto cercado por picos nevados famoso por casas-barco coloridas flutuando em lagos calmos."
       ],
       "levels": {
@@ -10453,7 +10453,7 @@
           "Barqueiros remam suavemente em canoas de madeira oferecendo flores e tapetes em lagos."
         ],
         "medio": [
-          "Conhecida por xales macios com bordado fino, jardins antigos e colheita de açafrão."
+          "Xales leves bordados à mão, jardins antigos e colheita roxa de açafrão perfumam seus vales."
         ],
         "facil": [
           "Vale alto cercado por picos nevados famoso por casas-barco coloridas flutuando em lagos calmos."
@@ -10516,7 +10516,7 @@
       "phrases": [
         "Telhados curvos que lembram chifres de búfalo distinguem casas tradicionais nas colinas.",
         "Famosa por grãos de café encorpados, aroma de especiarias e enorme lago em cratera vulcânica.",
-        "Grande território tropical de selvas densas que serve de refúgio para tigres e orangotangos."
+        "Grãos escuros de café intenso, especiarias e um imenso lago em cratera definem a paisagem."
       ],
       "levels": {
         "dificil": [
@@ -10540,7 +10540,7 @@
           "Famosa por grãos de café encorpados, aroma de especiarias e enorme lago em cratera vulcânica."
         ],
         "facil": [
-          "Grande território tropical de selvas densas que serve de refúgio para tigres e orangotangos."
+          "Grãos escuros de café intenso, especiarias e um imenso lago em cratera definem a paisagem."
         ]
       }
     },
@@ -10926,7 +10926,7 @@
       "name": "Baía de Ha Long",
       "sub": "asia_leste_sul",
       "word": "esmeralda",
-      "phrase": "Barcos de madeira navegam lentamente entre grutas escondidas e pequenas vilas flutuantes.",
+      "phrase": "Juncos tradicionais cruzam fendas de rocha e ancoram junto a pequenas aldeias flutuantes.",
       "words": [
         "esmeralda",
         "pilar",
@@ -10935,8 +10935,8 @@
       ],
       "phrases": [
         "Caiaques entram por fendas estreitas revelando lagoas fechadas entre paredões de pedra.",
-        "Barcos de madeira navegam lentamente entre grutas escondidas e pequenas vilas flutuantes.",
-        "Milhares de pilares altos de pedra calcária cobertos de mata brotam de águas esmeraldas."
+        "Juncos tradicionais cruzam fendas de rocha e ancoram junto a pequenas aldeias flutuantes.",
+        "Agulhas calcárias cobertas de vegetação sobem direto de águas verdes num labirinto marinho."
       ],
       "levels": {
         "dificil": [
@@ -10957,10 +10957,10 @@
           "Caiaques entram por fendas estreitas revelando lagoas fechadas entre paredões de pedra."
         ],
         "medio": [
-          "Barcos de madeira navegam lentamente entre grutas escondidas e pequenas vilas flutuantes."
+          "Juncos tradicionais cruzam fendas de rocha e ancoram junto a pequenas aldeias flutuantes."
         ],
         "facil": [
-          "Milhares de pilares altos de pedra calcária cobertos de mata brotam de águas esmeraldas."
+          "Agulhas calcárias cobertas de vegetação sobem direto de águas verdes num labirinto marinho."
         ]
       }
     },
@@ -11220,7 +11220,7 @@
       "name": "Jaipur a Cidade Rosa",
       "sub": "asia_leste_sul",
       "word": "fachada",
-      "phrase": "Famosa por um palácio com centenas de pequenas janelas esculpidas para deixar o vento passar.",
+      "phrase": "Uma fachada cor de terracota esconde centenas de janelinhas feitas para ventilar sem mostrar quem olha.",
       "words": [
         "fachada",
         "bazar",
@@ -11229,7 +11229,7 @@
       ],
       "phrases": [
         "Bancas cheias de tecidos estampados à mão colorem pátios cercados por arcos altos.",
-        "Famosa por um palácio com centenas de pequenas janelas esculpidas para deixar o vento passar.",
+        "Uma fachada cor de terracota esconde centenas de janelinhas feitas para ventilar sem mostrar quem olha.",
         "Fachadas pintadas em tom terracota avermelhado cercam bazares movimentados de joias e tecidos."
       ],
       "levels": {
@@ -11251,7 +11251,7 @@
           "Bancas cheias de tecidos estampados à mão colorem pátios cercados por arcos altos."
         ],
         "medio": [
-          "Famosa por um palácio com centenas de pequenas janelas esculpidas para deixar o vento passar."
+          "Uma fachada cor de terracota esconde centenas de janelinhas feitas para ventilar sem mostrar quem olha."
         ],
         "facil": [
           "Fachadas pintadas em tom terracota avermelhado cercam bazares movimentados de joias e tecidos."
@@ -11356,7 +11356,7 @@
       "phrases": [
         "Barracas simples à beira da areia servem curries perfumados enquanto ondas lambem os pés.",
         "Famosa por mercados noturnos à beira-mar, mergulhos em recifes e uma grande estátua dourada.",
-        "Território tropical cercado por coqueirais densos, enseadas calmas e praias de areia clara."
+        "Feiras noturnas perto da areia, recifes claros para mergulho e uma grande estátua dourada sentada."
       ],
       "levels": {
         "dificil": [
@@ -11380,7 +11380,7 @@
           "Famosa por mercados noturnos à beira-mar, mergulhos em recifes e uma grande estátua dourada."
         ],
         "facil": [
-          "Território tropical cercado por coqueirais densos, enseadas calmas e praias de areia clara."
+          "Feiras noturnas perto da areia, recifes claros para mergulho e uma grande estátua dourada sentada."
         ]
       }
     },
@@ -11430,7 +11430,7 @@
       "name": "Boracay das Praias",
       "sub": "asia_leste_sul",
       "word": "areia",
-      "phrase": "Ao entardecer, veleiros de casco estreito deslizam diante do horizonte dourado sobre o mar.",
+      "phrase": "Veleiros finos de bambu recortam o horizonte dourado quando o sol mergulha no oceano.",
       "words": [
         "areia",
         "mergulho",
@@ -11439,7 +11439,7 @@
       ],
       "phrases": [
         "Águas rasas e mornas refletem nuvens claras enquanto a maré baixa desenha bancos macios.",
-        "Ao entardecer, veleiros de casco estreito deslizam diante do horizonte dourado sobre o mar.",
+        "Veleiros finos de bambu recortam o horizonte dourado quando o sol mergulha no oceano.",
         "Pequena ilha tropical célebre por uma faixa longa de areia finíssima e águas bem calmas."
       ],
       "levels": {
@@ -11461,7 +11461,7 @@
           "Águas rasas e mornas refletem nuvens claras enquanto a maré baixa desenha bancos macios."
         ],
         "medio": [
-          "Ao entardecer, veleiros de casco estreito deslizam diante do horizonte dourado sobre o mar."
+          "Veleiros finos de bambu recortam o horizonte dourado quando o sol mergulha no oceano."
         ],
         "facil": [
           "Pequena ilha tropical célebre por uma faixa longa de areia finíssima e águas bem calmas."
@@ -11850,7 +11850,7 @@
       "name": "Povo Bérbere",
       "sub": "oriente_medio_culturas",
       "word": "aldeia",
-      "phrase": "Preservam língua própria, tapetes geométricos feitos à mão e música animada de percussão.",
+      "phrase": "Tapetes geométricos tecidos em lã e batidas de tambor acompanham sua língua antiga.",
       "words": [
         "aldeia",
         "barro",
@@ -11859,7 +11859,7 @@
       ],
       "phrases": [
         "Óleo aromático extraído de nozes raras é preparado em oficinas cooperativas femininas.",
-        "Preservam língua própria, tapetes geométricos feitos à mão e música animada de percussão.",
+        "Tapetes geométricos tecidos em lã e batidas de tambor acompanham sua língua antiga.",
         "Comunidades originárias do norte africano que habitam aldeias de barro em serras e oásis."
       ],
       "levels": {
@@ -11881,7 +11881,7 @@
           "Óleo aromático extraído de nozes raras é preparado em oficinas cooperativas femininas."
         ],
         "medio": [
-          "Preservam língua própria, tapetes geométricos feitos à mão e música animada de percussão."
+          "Tapetes geométricos tecidos em lã e batidas de tambor acompanham sua língua antiga."
         ],
         "facil": [
           "Comunidades originárias do norte africano que habitam aldeias de barro em serras e oásis."
@@ -12196,7 +12196,7 @@
       "phrases": [
         "Ao amanhecer, binóculos varrem capinzais dourados à espera de movimento perto dos rios.",
         "Famosa por abrigar leões, leopardos, elefantes, búfalos e rinocerontes em liberdade.",
-        "Imensa reserva de savana cortada por estradas onde visitantes avistam manadas em safáris."
+        "Reserva aberta onde leões, leopardos, elefantes, búfalos e rinocerontes circulam livres."
       ],
       "levels": {
         "dificil": [
@@ -12220,7 +12220,7 @@
           "Famosa por abrigar leões, leopardos, elefantes, búfalos e rinocerontes em liberdade."
         ],
         "facil": [
-          "Imensa reserva de savana cortada por estradas onde visitantes avistam manadas em safáris."
+          "Reserva aberta onde leões, leopardos, elefantes, búfalos e rinocerontes circulam livres."
         ]
       }
     },
@@ -12816,7 +12816,7 @@
       "name": "Nilo Sagrado",
       "sub": "africa",
       "word": "vela",
-      "phrase": "Barcos de vela triangular deslizam lentamente diante de templos antigos e campos cultivados.",
+      "phrase": "Pequenos barcos brancos deslizam vagarosos diante de colunas esculpidas e plantações antigas.",
       "words": [
         "vela",
         "margem",
@@ -12825,7 +12825,7 @@
       ],
       "phrases": [
         "Rodas de água antigas e palmeiras acompanham a margem cultivada lado a lado com a areia.",
-        "Barcos de vela triangular deslizam lentamente diante de templos antigos e campos cultivados.",
+        "Pequenos barcos brancos deslizam vagarosos diante de colunas esculpidas e plantações antigas.",
         "Longa faixa verde de margens férteis que serpenteia pelo deserto sustentando cidades milenares."
       ],
       "levels": {
@@ -12847,7 +12847,7 @@
           "Rodas de água antigas e palmeiras acompanham a margem cultivada lado a lado com a areia."
         ],
         "medio": [
-          "Barcos de vela triangular deslizam lentamente diante de templos antigos e campos cultivados."
+          "Pequenos barcos brancos deslizam vagarosos diante de colunas esculpidas e plantações antigas."
         ],
         "facil": [
           "Longa faixa verde de margens férteis que serpenteia pelo deserto sustentando cidades milenares."
@@ -12908,7 +12908,7 @@
         "mesquita"
       ],
       "phrases": [
-        "Tapetes estendidos sob arcos azuis ganham destaque quando moradores cantam ao entardecer.",
+        "Tapetes abertos sob arcos azulados acolhem vozes ecoando sobre o rio quando a noite cai.",
         "Guarda uma praça imensa cercada por bazares, palácios e mesquitas revestidas de azulejos.",
         "Antiga capital persa celebrada por travessias históricas de arcos iluminados sobre o rio."
       ],
@@ -12928,7 +12928,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Tapetes estendidos sob arcos azuis ganham destaque quando moradores cantam ao entardecer."
+          "Tapetes abertos sob arcos azulados acolhem vozes ecoando sobre o rio quando a noite cai."
         ],
         "medio": [
           "Guarda uma praça imensa cercada por bazares, palácios e mesquitas revestidas de azulejos."

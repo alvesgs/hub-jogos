@@ -20,7 +20,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_VERSION = "15"
+DATA_VERSION = "16"
 
 
 def slugify(name: str) -> str:

@@ -1,5 +1,5 @@
 /**
- * HUB DE JOGOS - MANIFEST LEVE + CARREGADOR ASSÍNCRONO DE TEMAS (v15)
+ * HUB DE JOGOS - MANIFEST LEVE + CARREGADOR ASSÍNCRONO DE TEMAS (v16)
  * Os itens de cada tema vivem em ./data/themes/<slug>.json e os modos
  * Duplas/Perguntas em ./data/modes.json (pré-aquecidos em idle e cacheados pela PWA).
  */
@@ -1273,7 +1273,7 @@ function _secureRandIndex(max) {
 }
 
 const HubDataLoader = {
-  DATA_VERSION: "15",
+  DATA_VERSION: "16",
   _themePromises: {},
   _modesPromise: null,
   _modesLoaded: false,

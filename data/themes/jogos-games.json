@@ -56,7 +56,7 @@
         "correntes"
       ],
       "phrases": [
-        "O luto silencioso pesa na travessia de canoa entre arrependimentos antigos e um abraço adiado.",
+        "Pai barbudo e filho silencioso remam em um lago congelado levando as cinzas até o pico.",
         "Um pai rígido cruza terras geladas com o filho para cumprir uma promessa no alto do monte.",
         "Lâminas presas por correntes e um machado gélido enfrentam divindades vingativas."
       ],
@@ -76,7 +76,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O luto silencioso pesa na travessia de canoa entre arrependimentos antigos e um abraço adiado."
+          "Pai barbudo e filho silencioso remam em um lago congelado levando as cinzas até o pico."
         ],
         "medio": [
           "Um pai rígido cruza terras geladas com o filho para cumprir uma promessa no alto do monte."
@@ -98,7 +98,7 @@
         "triforce"
       ],
       "phrases": [
-        "A coragem costuma andar calada diante de profecias antigas e ecos de eras perdidas.",
+        "Quebrar vasos de barro atrás de moedas e erguer baús com som triunfal virou rotina.",
         "Corta arbustos atrás de rubis e toca melodias antigas para salvar o reino ameaçado.",
         "Um jovem silencioso de túnica verde explora masmorras cheias de enigmas e baús escondidos."
       ],
@@ -118,7 +118,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A coragem costuma andar calada diante de profecias antigas e ecos de eras perdidas."
+          "Quebrar vasos de barro atrás de moedas e erguer baús com som triunfal virou rotina."
         ],
         "medio": [
           "Corta arbustos atrás de rubis e toca melodias antigas para salvar o reino ameaçado."
@@ -140,7 +140,7 @@
         "trio"
       ],
       "phrases": [
-        "Mansões ensolaradas escondem hipocrisia, sessões de terapia e crises de meia-idade.",
+        "Três criminosos de idades bem diferentes alternam a câmera lá do alto entre assaltos e fugas.",
         "Satiriza a fama e o luxo enquanto o jogador rouba carros ou salta de helicóptero.",
         "Três criminosos alternam entre golpes planejados e fugas caóticas de viaturas pela metrópole."
       ],
@@ -160,7 +160,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mansões ensolaradas escondem hipocrisia, sessões de terapia e crises de meia-idade."
+          "Três criminosos de idades bem diferentes alternam a câmera lá do alto entre assaltos e fugas."
         ],
         "medio": [
           "Satiriza a fama e o luxo enquanto o jogador rouba carros ou salta de helicóptero."
@@ -182,7 +182,7 @@
         "prata"
       ],
       "phrases": [
-        "O ofício ingrato cobra desdém das vilas mesmo quando você escolhe o mal menor.",
+        "Um caçador de duas espadas nas costas joga cartas em tavernas enquanto busca a protegida.",
         "Um medalhão vibra perto de perigos enquanto cartas na taverna distraem da busca principal.",
         "Caçador de monstros carrega duas lâminas nas costas e prepara poções antes de cada contrato."
       ],
@@ -202,7 +202,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O ofício ingrato cobra desdém das vilas mesmo quando você escolhe o mal menor."
+          "Um caçador de duas espadas nas costas joga cartas em tavernas enquanto busca a protegida."
         ],
         "medio": [
           "Um medalhão vibra perto de perigos enquanto cartas na taverna distraem da busca principal."
@@ -224,7 +224,7 @@
         "árvore"
       ],
       "phrases": [
-        "Ruínas melancólicas de impérios partidos convidam a desbravar o horizonte sem bússola.",
+        "Cavalgar um corcel espiritual diante de uma árvore dourada imensa guia quem busca o trono.",
         "Chefes colossais exigem esquivas precisas e paciência infinita entre pontos de graça.",
         "Montado em um corcel espectral, o viajante explora ruínas sob uma imensa árvore luminosa."
       ],
@@ -244,7 +244,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ruínas melancólicas de impérios partidos convidam a desbravar o horizonte sem bússola."
+          "Cavalgar um corcel espiritual diante de uma árvore dourada imensa guia quem busca o trono."
         ],
         "medio": [
           "Chefes colossais exigem esquivas precisas e paciência infinita entre pontos de graça."
@@ -560,7 +560,7 @@
         "paraquedas"
       ],
       "phrases": [
-        "A correria logo ao tocar o solo virou assunto garantido nas risadas do intervalo escolar.",
+        "Quedas rápidas de paraquedas em partidas curtas com gelo instantâneo viraram mania móvel.",
         "Levantar paredes de gelo em segundos e puxar a mira para a cabeça define o sobrevivente.",
         "Partidas rápidas no celular colocam dezenas de competidores saltando de paraquedas numa ilha."
       ],
@@ -580,7 +580,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A correria logo ao tocar o solo virou assunto garantido nas risadas do intervalo escolar."
+          "Quedas rápidas de paraquedas em partidas curtas com gelo instantâneo viraram mania móvel."
         ],
         "medio": [
           "Levantar paredes de gelo em segundos e puxar a mira para a cabeça define o sobrevivente."
@@ -686,7 +686,7 @@
         "soldado"
       ],
       "phrases": [
-        "O rádio chia em meio à poeira enquanto você aguarda a visão limpar atrás da mureta.",
+        "Agachar atrás de muretas até a tela vermelha clarear resume suas campanhas de tiro.",
         "Trocar carregadores atrás de cobertura e coordenar o esquadrão decide cada confronto.",
         "Soldados de farda cruzam zonas de combate intenso em campanhas explosivas e partidas velozes."
       ],
@@ -706,7 +706,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O rádio chia em meio à poeira enquanto você aguarda a visão limpar atrás da mureta."
+          "Agachar atrás de muretas até a tela vermelha clarear resume suas campanhas de tiro."
         ],
         "medio": [
           "Trocar carregadores atrás de cobertura e coordenar o esquadrão decide cada confronto."
@@ -728,7 +728,7 @@
         "heróis"
       ],
       "phrases": [
-        "Esperar o parceiro alinhar o ângulo antes de soltar o golpe combinado muda toda a rodada.",
+        "Escolta de carga entre heróis distintos que anunciam o golpe supremo bem alto na arena.",
         "Poderes supremos sincronizados viram a partida nos metros finais antes do ponto de entrega.",
         "Equipes combinam tanques, curandeiros e atacantes para escoltar uma carga colorida pelo mapa."
       ],
@@ -748,7 +748,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Esperar o parceiro alinhar o ângulo antes de soltar o golpe combinado muda toda a rodada."
+          "Escolta de carga entre heróis distintos que anunciam o golpe supremo bem alto na arena."
         ],
         "medio": [
           "Poderes supremos sincronizados viram a partida nos metros finais antes do ponto de entrega."
@@ -770,7 +770,7 @@
         "celular"
       ],
       "phrases": [
-        "Aquela contagem final faz todo mundo recuar desesperado tentando esconder o que juntou.",
+        "Um trio colorido recolhe pedras roxas no poço central e foge até a contagem regressiva zerar.",
         "Esconder-se nas moitas com personagens cartunescos garante emboscadas divertidas.",
         "Partidas curtas no celular opõem trios coletando gemas no centro ou destruindo um cofre rival."
       ],
@@ -790,7 +790,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Aquela contagem final faz todo mundo recuar desesperado tentando esconder o que juntou."
+          "Um trio colorido recolhe pedras roxas no poço central e foge até a contagem regressiva zerar."
         ],
         "medio": [
           "Esconder-se nas moitas com personagens cartunescos garante emboscadas divertidas."
@@ -1064,7 +1064,7 @@
         "bonecos"
       ],
       "phrases": [
-        "Amigos saltam de uma ideia improvisada para outra na mesma tarde sem sair da mesma conta.",
+        "Avatares quadrados passam de escola para corrida de obstáculos sem sair da mesma conta.",
         "Reúne corridas de obstáculos, simulações e servidores criados pelos próprios usuários.",
         "Jogadores montam avatares quadrados e pulam entre milhares de minijogos feitos pela comunidade."
       ],
@@ -1084,7 +1084,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Amigos saltam de uma ideia improvisada para outra na mesma tarde sem sair da mesma conta."
+          "Avatares quadrados passam de escola para corrida de obstáculos sem sair da mesma conta."
         ],
         "medio": [
           "Reúne corridas de obstáculos, simulações e servidores criados pelos próprios usuários."
@@ -1232,7 +1232,7 @@
         "brutal"
       ],
       "phrases": [
-        "Rivalidades ancestrais entre clãs divididos por gelo e chamas alimentam um clima sombrio.",
+        "Dois ninjas rivais de azul e amarelo puxam o rival com arpão ou congelam todo o cenário.",
         "Quando o adversário cambaleia, uma sequência secreta dispara uma finalização impiedosa.",
         "Lutadores trocam ganchos e poderes sobrenaturais num torneio marcado por golpes viscerais."
       ],
@@ -1252,7 +1252,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Rivalidades ancestrais entre clãs divididos por gelo e chamas alimentam um clima sombrio."
+          "Dois ninjas rivais de azul e amarelo puxam o rival com arpão ou congelam todo o cenário."
         ],
         "medio": [
           "Quando o adversário cambaleia, uma sequência secreta dispara uma finalização impiedosa."
@@ -1274,7 +1274,7 @@
         "hadouken"
       ],
       "phrases": [
-        "A disciplina silenciosa de um andarilho contrasta com a soberba de quem só busca glória.",
+        "Um lutador de quimono branco dispara bolas de energia azul gritando golpes no palco.",
         "Uma faixa na testa e comandos em meia-lua no direcional marcaram gerações de revanches.",
         "Guerreiros de vários países disputam duelos de fliperama com combos e bolas de energia."
       ],
@@ -1294,7 +1294,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A disciplina silenciosa de um andarilho contrasta com a soberba de quem só busca glória."
+          "Um lutador de quimono branco dispara bolas de energia azul gritando golpes no palco."
         ],
         "medio": [
           "Uma faixa na testa e comandos em meia-lua no direcional marcaram gerações de revanches."
@@ -1400,7 +1400,7 @@
         "facções"
       ],
       "phrases": [
-        "Madrugadas combinadas no fone reúnem dezenas de desconhecidos seguindo a mesma coreografia.",
+        "Duas facções opostas montam incursões com dezenas de aliados por continentes fantásticos.",
         "Jogadores evoluem classes em guildas, negociam itens e cruzam regiões em montarias voadoras.",
         "Duas facções rivais disputam territórios em um continente vasto repleto de raides em grupo."
       ],
@@ -1420,7 +1420,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Madrugadas combinadas no fone reúnem dezenas de desconhecidos seguindo a mesma coreografia."
+          "Duas facções opostas montam incursões com dezenas de aliados por continentes fantásticos."
         ],
         "medio": [
           "Jogadores evoluem classes em guildas, negociam itens e cruzam regiões em montarias voadoras."
@@ -1694,7 +1694,7 @@
         "vampiro"
       ],
       "phrases": [
-        "Subir degraus devagar assusta porque qualquer encostada manda o herói direto para trás.",
+        "Um chicote estala entre velas flutuantes em escadarias cheias de morcegos e armaduras.",
         "Escadarias traiçoeiras, água benta e morcegos separam o herói do senhor dos vampiros.",
         "Um caçador empunha um chicote sagrado e quebra candelabros dentro de uma fortaleza gótica."
       ],
@@ -1714,7 +1714,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Subir degraus devagar assusta porque qualquer encostada manda o herói direto para trás."
+          "Um chicote estala entre velas flutuantes em escadarias cheias de morcegos e armaduras."
         ],
         "medio": [
           "Escadarias traiçoeiras, água benta e morcegos separam o herói do senhor dos vampiros."
@@ -1778,7 +1778,7 @@
         "chute"
       ],
       "phrases": [
-        "Mágoas que atravessam gerações movem uma linhagem orgulhosa e incapaz de perdoar.",
+        "Pai e filho se atiram de penhascos em um torneio familiar marcado por cabelos pontudos.",
         "Combates tridimensionais misturam artes marciais realistas com animais lutadores improváveis.",
         "Uma dinastia familiar resolve brigas arremessando parentes de penhascos entre torneios."
       ],
@@ -1798,7 +1798,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mágoas que atravessam gerações movem uma linhagem orgulhosa e incapaz de perdoar."
+          "Pai e filho se atiram de penhascos em um torneio familiar marcado por cabelos pontudos."
         ],
         "medio": [
           "Combates tridimensionais misturam artes marciais realistas com animais lutadores improváveis."
@@ -1904,7 +1904,7 @@
         "mercenário"
       ],
       "phrases": [
-        "Lembranças embaralhadas se confundem sob a luz esverdeada de uma metrópole desigual.",
+        "Um mercenário de cabelos espetados e lâmina enorme luta sob reatores verdes na metrópole.",
         "Esferas coloridas encaixadas nas armas liberam magias e invocações contra um vilão prateado.",
         "Um mercenário de espada descomunal encara uma corporação que suga a vitalidade do planeta."
       ],
@@ -1924,7 +1924,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Lembranças embaralhadas se confundem sob a luz esverdeada de uma metrópole desigual."
+          "Um mercenário de cabelos espetados e lâmina enorme luta sob reatores verdes na metrópole."
         ],
         "medio": [
           "Esferas coloridas encaixadas nas armas liberam magias e invocações contra um vilão prateado."
@@ -1946,7 +1946,7 @@
         "viajante"
       ],
       "phrases": [
-        "Girar pedidos esperando uma cor dourada costuma acabar em decepção com um rosto repetido.",
+        "Estrelas cadentes anunciam a raridade antes de planar por colinas com quatro elementos.",
         "Trocar personagens no meio do golpe gera reações elementais entre fogo, gelo e raio.",
         "Um viajante acompanhado por uma fada flutuante plana por colinas procurando seu irmão."
       ],
@@ -1966,7 +1966,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Girar pedidos esperando uma cor dourada costuma acabar em decepção com um rosto repetido."
+          "Estrelas cadentes anunciam a raridade antes de planar por colinas com quatro elementos."
         ],
         "medio": [
           "Trocar personagens no meio do golpe gera reações elementais entre fogo, gelo e raio."
@@ -2072,7 +2072,7 @@
         "fuzileiro"
       ],
       "phrases": [
-        "Ficar quieto atrás de qualquer pilar é sentença curta para quem perde o embalo da corrida.",
+        "Correr sem parar rasgando monstros espaciais com serra elétrica ao som de guitarras rápidas.",
         "Um fuzileiro solitário corre por bases espaciais abrindo portas com cartões coloridos.",
         "Riffs pesados embalam disparos de escopeta e motosserra contra invasores infernais."
       ],
@@ -2092,7 +2092,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ficar quieto atrás de qualquer pilar é sentença curta para quem perde o embalo da corrida."
+          "Correr sem parar rasgando monstros espaciais com serra elétrica ao som de guitarras rápidas."
         ],
         "medio": [
           "Um fuzileiro solitário corre por bases espaciais abrindo portas com cartões coloridos."
@@ -2450,7 +2450,7 @@
         "rock"
       ],
       "phrases": [
-        "Uma postura rebelde de banda alternativa atravessa roupas exageradas e discursos dramáticos.",
+        "Roupas cheias de cintos e guitarras pesadas acompanham duelos aéreos velozes com faíscas.",
         "Mecânicas de cancelamento e combos aéreos exigem criatividade constante na arena.",
         "Duelos frenéticos em visual de anime misturam espadas gigantes com solos de guitarra pesada."
       ],
@@ -2470,7 +2470,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Uma postura rebelde de banda alternativa atravessa roupas exageradas e discursos dramáticos."
+          "Roupas cheias de cintos e guitarras pesadas acompanham duelos aéreos velozes com faíscas."
         ],
         "medio": [
           "Mecânicas de cancelamento e combos aéreos exigem criatividade constante na arena."
@@ -2534,7 +2534,7 @@
         "comandante"
       ],
       "phrases": [
-        "Decidir quem fica para trás em meio a uma explosão deixa uma cicatriz até o fim da saga.",
+        "Decidir na nave qual colega fica para trás durante a explosão marca toda a trilogia espacial.",
         "Escolhas de diálogo moldam alianças entre espécies alienígenas ao longo de toda a trilogia.",
         "Um comandante espacial lidera uma tripulação diversa contra máquinas antigas na galáxia."
       ],
@@ -2554,7 +2554,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Decidir quem fica para trás em meio a uma explosão deixa uma cicatriz até o fim da saga."
+          "Decidir na nave qual colega fica para trás durante a explosão marca toda a trilogia espacial."
         ],
         "medio": [
           "Escolhas de diálogo moldam alianças entre espécies alienígenas ao longo de toda a trilogia."
@@ -2702,7 +2702,7 @@
         "flutuante"
       ],
       "phrases": [
-        "O brilho solar das praças esconde um preconceito rígido que incomoda logo na chegada.",
+        "Uma cidade entre nuvens brancas usa trilhos suspensos e guarda uma jovem numa torre.",
         "Deslizar por trilhos suspensos e abrir fendas dimensionais vira o jogo nos tiroteios.",
         "Um detetive sobe acima das nuvens para resgatar uma jovem presa numa metrópole flutuante."
       ],
@@ -2722,7 +2722,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O brilho solar das praças esconde um preconceito rígido que incomoda logo na chegada."
+          "Uma cidade entre nuvens brancas usa trilhos suspensos e guarda uma jovem numa torre."
         ],
         "medio": [
           "Deslizar por trilhos suspensos e abrir fendas dimensionais vira o jogo nos tiroteios."
@@ -2744,7 +2744,7 @@
         "selva"
       ],
       "phrases": [
-        "O susto inicial do forasteiro vai virando um gosto inquietante pelo perigo da selva.",
+        "Um sotaque furioso pergunta a definição de insanidade enquanto amigos somem na ilha.",
         "Um vilão de moicano discursa sobre insanidade enquanto você toma postos inimigos com arco.",
         "Um turista perdido numa ilha tropical vira guerreiro da selva para resgatar seus amigos."
       ],
@@ -2764,7 +2764,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O susto inicial do forasteiro vai virando um gosto inquietante pelo perigo da selva."
+          "Um sotaque furioso pergunta a definição de insanidade enquanto amigos somem na ilha."
         ],
         "medio": [
           "Um vilão de moicano discursa sobre insanidade enquanto você toma postos inimigos com arco."
@@ -2914,7 +2914,7 @@
       "phrases": [
         "Vitrais imensos e acordes barrocos dão um ar fúnebre e elegante a cada corredor vazio.",
         "Transformar-se em morcego ou névoa abre segredos em salas repletas de relíquias e música.",
-        "O filho rebelde do lorde das trevas explora corredores góticos que depois viram de cabeça para baixo."
+        "O herdeiro rebelde do castelo sombrio explora salões góticos que depois se invertem."
       ],
       "levels": {
         "dificil": [
@@ -2938,7 +2938,7 @@
           "Transformar-se em morcego ou névoa abre segredos em salas repletas de relíquias e música."
         ],
         "facil": [
-          "O filho rebelde do lorde das trevas explora corredores góticos que depois viram de cabeça para baixo."
+          "O herdeiro rebelde do castelo sombrio explora salões góticos que depois se invertem."
         ]
       }
     },
@@ -2954,7 +2954,7 @@
         "arena"
       ],
       "phrases": [
-        "A pressa de encostar no rival antes que ele respire dita toda a postura agressiva da luta.",
+        "Correr para frente e encadear botões numéricos rápidos inaugurou os combos com código.",
         "Trouxe um botão dedicado de corrida para encaixar sequências rápidas em cenários urbanos.",
         "Ninjas cibernéticos e golpes que arremessam o rival para outro andar elevaram a pancadaria."
       ],
@@ -2974,7 +2974,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A pressa de encostar no rival antes que ele respire dita toda a postura agressiva da luta."
+          "Correr para frente e encadear botões numéricos rápidos inaugurou os combos com código."
         ],
         "medio": [
           "Trouxe um botão dedicado de corrida para encaixar sequências rápidas em cenários urbanos."
@@ -3332,7 +3332,7 @@
         "animação"
       ],
       "phrases": [
-        "A saudade doce da praia onde amigos planejavam partir atravessa toda a aventura.",
+        "Três amigos planejam sair da ilha em jangada antes de uma chave gigante surgir na mão.",
         "Companheiros falantes e combates ágeis misturam fantasia japonesa com contos infantis.",
         "Um jovem empunha uma lâmina em forma de chave viajando por mundos de animações clássicas."
       ],
@@ -3352,7 +3352,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A saudade doce da praia onde amigos planejavam partir atravessa toda a aventura."
+          "Três amigos planejam sair da ilha em jangada antes de uma chave gigante surgir na mão."
         ],
         "medio": [
           "Companheiros falantes e combates ágeis misturam fantasia japonesa com contos infantis."
@@ -3416,7 +3416,7 @@
         "acampamento"
       ],
       "phrases": [
-        "Firmar acordos amargos com quem você desconfia é o preço para evitar o colapso do reino.",
+        "Um acampamento com cão fiel e aliados rabugentos tenta deter a praga subterrânea.",
         "Pausa tática em batalhas e conversas francas no acampamento moldam alianças difíceis.",
         "Um guardião juramentado recruta aliados improváveis para conter uma horda subterrânea."
       ],
@@ -3436,7 +3436,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Firmar acordos amargos com quem você desconfia é o preço para evitar o colapso do reino."
+          "Um acampamento com cão fiel e aliados rabugentos tenta deter a praga subterrânea."
         ],
         "medio": [
           "Pausa tática em batalhas e conversas francas no acampamento moldam alianças difíceis."
@@ -3458,7 +3458,7 @@
         "espacial"
       ],
       "phrases": [
-        "Um vazio estranho sobre quem você realmente foi assombra cada conversa no começo da viagem.",
+        "A bordo de uma nave com colegas cínicos, a memória apagada esconde um passado galáctico.",
         "Viajar pela galáxia com droides e duelos de sabre guarda uma reviravolta memorável.",
         "Milênios antes de filmes famosos, você decide entre o caminho luminoso ou o lado sombrio."
       ],
@@ -3478,7 +3478,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Um vazio estranho sobre quem você realmente foi assombra cada conversa no começo da viagem."
+          "A bordo de uma nave com colegas cínicos, a memória apagada esconde um passado galáctico."
         ],
         "medio": [
           "Viajar pela galáxia com droides e duelos de sabre guarda uma reviravolta memorável."
@@ -3542,7 +3542,7 @@
         "boné"
       ],
       "phrases": [
-        "Piadas esquisitas e nostalgia infantil suavizam o peso de uma ameaça alienígena real.",
+        "Cães comuns, caminhões nervosos e discos voadores invadem a vizinhança do subúrbio.",
         "Ligar para a mãe contra a saudade e comprar hambúrgueres dão charme excêntrico à jornada.",
         "Um garoto de boné usa taco de beisebol contra invasores bizarros em bairros suburbanos."
       ],
@@ -3562,7 +3562,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Piadas esquisitas e nostalgia infantil suavizam o peso de uma ameaça alienígena real."
+          "Cães comuns, caminhões nervosos e discos voadores invadem a vizinhança do subúrbio."
         ],
         "medio": [
           "Ligar para a mãe contra a saudade e comprar hambúrgueres dão charme excêntrico à jornada."
@@ -3626,7 +3626,7 @@
         "espadas"
       ],
       "phrases": [
-        "Pouco a pouco cai a ficha de que salvar um lado cobra uma conta injusta do outro.",
+        "Dois mundos ligados disputam a mesma energia vital enquanto peregrinos abrem selos antigos.",
         "Combates em tempo real com combos de espadas revelam segredos entre dois mundos ligados.",
         "Um grupo de jovens parte em peregrinação para regenerar um planeta com escassez de mana."
       ],
@@ -3646,7 +3646,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Pouco a pouco cai a ficha de que salvar um lado cobra uma conta injusta do outro."
+          "Dois mundos ligados disputam a mesma energia vital enquanto peregrinos abrem selos antigos."
         ],
         "medio": [
           "Combates em tempo real com combos de espadas revelam segredos entre dois mundos ligados."
@@ -3878,7 +3878,7 @@
         "alienígenas"
       ],
       "phrases": [
-        "Um clima de despedida épica acompanha uma amizade forjada entre estradas cósmicas e sacrifícios.",
+        "Um soldado de visor dourado e um aliado alienígena dividem o jipe saltando a plataforma final.",
         "Ficou marcado por partidas cooperativas, editor de mapas e duelos futuristas inesquecíveis.",
         "Soldado de armadura verde lidera jipes com torretas para encerrar o cerco alienígena."
       ],
@@ -3898,7 +3898,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Um clima de despedida épica acompanha uma amizade forjada entre estradas cósmicas e sacrifícios."
+          "Um soldado de visor dourado e um aliado alienígena dividem o jipe saltando a plataforma final."
         ],
         "medio": [
           "Ficou marcado por partidas cooperativas, editor de mapas e duelos futuristas inesquecíveis."
@@ -3962,7 +3962,7 @@
         "cientista"
       ],
       "phrases": [
-        "Cruzar uma praça cinzenta sob olhar frio de câmeras transmite opressão sem uma única frase.",
+        "Na chegada de trem, guardas mascarados mandam o recém-chegado recolher uma lata do chão.",
         "Perseguições de aerobarco e combates contra robôs gigantes elevam a narrativa interativa.",
         "Um cientista enfrenta um regime opressor usando uma arma que arremessa objetos pela física."
       ],
@@ -3982,7 +3982,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cruzar uma praça cinzenta sob olhar frio de câmeras transmite opressão sem uma única frase."
+          "Na chegada de trem, guardas mascarados mandam o recém-chegado recolher uma lata do chão."
         ],
         "medio": [
           "Perseguições de aerobarco e combates contra robôs gigantes elevam a narrativa interativa."
@@ -4466,7 +4466,7 @@
         "regime"
       ],
       "phrases": [
-        "Conversas surpreendentemente afetuosas humanizam o abrigo entre assaltos violentos.",
+        "O herói acorda de um longo coma num hospital diante de um mundo patrulhado por robôs.",
         "Empunhar duas armas pesadas contra cães mecânicos e fortalezas alimenta a resistência.",
         "Um soldado desperta após anos em coma numa linha do tempo dominada por um regime brutal."
       ],
@@ -4486,7 +4486,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Conversas surpreendentemente afetuosas humanizam o abrigo entre assaltos violentos."
+          "O herói acorda de um longo coma num hospital diante de um mundo patrulhado por robôs."
         ],
         "medio": [
           "Empunhar duas armas pesadas contra cães mecânicos e fortalezas alimenta a resistência."
@@ -4634,7 +4634,7 @@
         "caudas"
       ],
       "phrases": [
-        "A parceria leal de quem sempre alcança o líder torna qualquer corrida menos solitária.",
+        "Uma raposa amarela de duas caudas voa atrás do líder azul segurando o segundo controle.",
         "Loopings rápidos, estágios bônus em meio tubo e máquinas de um cientista definem a aventura.",
         "O ouriço veloz ganha a companhia de uma raposa de duas caudas giratórias nas fases."
       ],
@@ -4654,7 +4654,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A parceria leal de quem sempre alcança o líder torna qualquer corrida menos solitária."
+          "Uma raposa amarela de duas caudas voa atrás do líder azul segurando o segundo controle."
         ],
         "medio": [
           "Loopings rápidos, estágios bônus em meio tubo e máquinas de um cientista definem a aventura."
@@ -4928,7 +4928,7 @@
         "arqueóloga"
       ],
       "phrases": [
-        "A vastidão calada das cavernas só é cortada por ecos de passos e água pingando longe.",
+        "Tranças escuras, duas pistolas e um tiranossauro num vale perdido chocaram na estreia.",
         "Saltos milimétricos em cavernas revelam armadilhas, quebra-cabeças e até um dinossauro.",
         "Uma arqueóloga acrobática dispara duas pistolas enquanto escala ruínas antigas e templos."
       ],
@@ -4948,7 +4948,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A vastidão calada das cavernas só é cortada por ecos de passos e água pingando longe."
+          "Tranças escuras, duas pistolas e um tiranossauro num vale perdido chocaram na estreia."
         ],
         "medio": [
           "Saltos milimétricos em cavernas revelam armadilhas, quebra-cabeças e até um dinossauro."
@@ -5264,7 +5264,7 @@
         "mortos"
       ],
       "phrases": [
-        "A elegância cansada de um vendedor tentando quitar uma dívida antiga dá charme melancólico.",
+        "Um vendedor esquelético de terno branco fuma no escritório noir vendendo passagens ao além.",
         "Inspirado na festa dos mortos, combina enigmas criativos, jazz e diálogos inesquecíveis.",
         "Um agente de viagens esquelético investiga uma fraude no além em clima de filme noir."
       ],
@@ -5284,7 +5284,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A elegância cansada de um vendedor tentando quitar uma dívida antiga dá charme melancólico."
+          "Um vendedor esquelético de terno branco fuma no escritório noir vendendo passagens ao além."
         ],
         "medio": [
           "Inspirado na festa dos mortos, combina enigmas criativos, jazz e diálogos inesquecíveis."
@@ -6484,7 +6484,7 @@
       "phrases": [
         "Parar só para afagar um cão enorme alivia a frustração antes de outra fuga teimosa.",
         "Cada derrota devolve o herói à casa do pai onde diálogos afiados avançam a trama.",
-        "O filho rebelde do senhor do submundo tenta escapar sala após sala recebendo bênçãos divinas."
+        "O herdeiro teimoso do submundo tenta fugir sala após sala recebendo bênçãos divinas."
       ],
       "levels": {
         "dificil": [
@@ -6508,7 +6508,7 @@
           "Cada derrota devolve o herói à casa do pai onde diálogos afiados avançam a trama."
         ],
         "facil": [
-          "O filho rebelde do senhor do submundo tenta escapar sala após sala recebendo bênçãos divinas."
+          "O herdeiro teimoso do submundo tenta fugir sala após sala recebendo bênçãos divinas."
         ]
       }
     },
@@ -6566,7 +6566,7 @@
         "viatura"
       ],
       "phrases": [
-        "Voltar à rua antiga depois de anos fora só faz reencontrar os mesmos velhos problemas.",
+        "O retorno de táxi ao bairro antigo já começa com uma bicicleta parada perto do beco.",
         "Cortar cabelo, malhar na academia e disputar territórios de gangue marcaram gerações.",
         "Começa pedalando uma bicicleta pelo bairro natal até dominar cidades, desertos e cassinos."
       ],
@@ -6586,7 +6586,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Voltar à rua antiga depois de anos fora só faz reencontrar os mesmos velhos problemas."
+          "O retorno de táxi ao bairro antigo já começa com uma bicicleta parada perto do beco."
         ],
         "medio": [
           "Cortar cabelo, malhar na academia e disputar territórios de gangue marcaram gerações."
@@ -7364,7 +7364,7 @@
         "grupo"
       ],
       "phrases": [
-        "As discussões ácidas entre os colegas lembram uma família complicada tentando dividir a estrada.",
+        "Um roedor espacial minúsculo acompanha um guerreiro careca numa cidade cheia de intrigas.",
         "Combates estratégicos com pausa e diálogos ricos entre companheiros marcaram o gênero no computador.",
         "Um grupo de aventureiros percorre uma metrópole fantástica atrás de um mago sequestrador."
       ],
@@ -7384,7 +7384,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "As discussões ácidas entre os colegas lembram uma família complicada tentando dividir a estrada."
+          "Um roedor espacial minúsculo acompanha um guerreiro careca numa cidade cheia de intrigas."
         ],
         "medio": [
           "Combates estratégicos com pausa e diálogos ricos entre companheiros marcaram o gênero no computador."
@@ -7868,7 +7868,7 @@
         "continente"
       ],
       "phrases": [
-        "A própria alma roubada por um príncipe sombrio inicia a busca por um lugar onde todos dividem o mesmo reino.",
+        "Um prisioneiro sem alma foge da masmorra e reúne facções para cercar castelos em três cores.",
         "Permite visitar quase todas as províncias de um continente fantástico ao lado de outros jogadores.",
         "Combina missões totalmente dubladas com cercos a castelos entre três alianças rivais."
       ],
@@ -7888,7 +7888,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A própria alma roubada por um príncipe sombrio inicia a busca por um lugar onde todos dividem o mesmo reino."
+          "Um prisioneiro sem alma foge da masmorra e reúne facções para cercar castelos em três cores."
         ],
         "medio": [
           "Permite visitar quase todas as províncias de um continente fantástico ao lado de outros jogadores."
@@ -8036,7 +8036,7 @@
         "viajantes"
       ],
       "phrases": [
-        "Cada estrada começa com um motivo íntimo, desde vingar a família até quitar uma dívida antiga.",
+        "Oito viajantes espalhados pelo mapa cruzam destinos em um visual que lembra diorama de papel.",
         "Quebrar a guarda inimiga explorando fraquezas abre janela para golpes amplificados por turnos.",
         "Oito viajantes de profissões distintas cruzam estradas num visual que mistura pixel e luz moderna."
       ],
@@ -8056,7 +8056,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cada estrada começa com um motivo íntimo, desde vingar a família até quitar uma dívida antiga."
+          "Oito viajantes espalhados pelo mapa cruzam destinos em um visual que lembra diorama de papel."
         ],
         "medio": [
           "Quebrar a guarda inimiga explorando fraquezas abre janela para golpes amplificados por turnos."
@@ -8918,7 +8918,7 @@
         "ruínas"
       ],
       "phrases": [
-        "A saudade do porto ensolarado acompanha quem ousa olhar além do horizonte que os adultos diziam vazio.",
+        "Um garoto curioso escala a muralha enorme que todos juravam marcar o fim do horizonte.",
         "Uma barra de iniciativa permite cancelar golpes inimigos acertando o momento certo.",
         "Um jovem sonhador escala uma muralha colossal acreditando que há terras além do fim do mapa."
       ],
@@ -8938,7 +8938,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A saudade do porto ensolarado acompanha quem ousa olhar além do horizonte que os adultos diziam vazio."
+          "Um garoto curioso escala a muralha enorme que todos juravam marcar o fim do horizonte."
         ],
         "medio": [
           "Uma barra de iniciativa permite cancelar golpes inimigos acertando o momento certo."
@@ -9128,7 +9128,7 @@
         "torre"
       ],
       "phrases": [
-        "Entre salas cheias de enigmas, a trama abre espaço incomum para casamento, lar e sacrifício sincero.",
+        "Enigmas em templos dividem espaço com um casamento do protagonista antes do meio da trama.",
         "Traz uma caverna opcional de cem andares aleatórios que vicia até depois dos créditos.",
         "Alterna batalhas por turnos com salas cheias de blocos, bombas e enigmas dignos de aventura."
       ],
@@ -9148,7 +9148,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Entre salas cheias de enigmas, a trama abre espaço incomum para casamento, lar e sacrifício sincero."
+          "Enigmas em templos dividem espaço com um casamento do protagonista antes do meio da trama."
         ],
         "medio": [
           "Traz uma caverna opcional de cem andares aleatórios que vicia até depois dos créditos."
@@ -9170,7 +9170,7 @@
         "espada"
       ],
       "phrases": [
-        "Salvar aldeões nem sempre impede funerais ao amanhecer, e a culpa pesa sobre cada porta da vila.",
+        "Entrar nos sonhos dos vizinhos da pequena vila mistura saltos precisos e enigmas exigentes.",
         "Quebra-cabeças exigentes e tom melancólico dão peso adulto à aventura de visão superior.",
         "Um viajante entra nos pesadelos dos moradores de uma vila para enfrentar traumas e demônios."
       ],
@@ -9190,7 +9190,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Salvar aldeões nem sempre impede funerais ao amanhecer, e a culpa pesa sobre cada porta da vila."
+          "Entrar nos sonhos dos vizinhos da pequena vila mistura saltos precisos e enigmas exigentes."
         ],
         "medio": [
           "Quebra-cabeças exigentes e tom melancólico dão peso adulto à aventura de visão superior."
@@ -9592,7 +9592,7 @@
       "phrases": [
         "Descer uma simples escada vertical rende o susto que quase todo jogador comenta anos depois.",
         "Inimigos flanqueiam em equipe usando rádio enquanto luzes piscam em escritórios escuros.",
-        "Tiroteios em câmera lenta contra clones táticos se misturam a visões de uma garota assombrosa."
+        "Trocas de tiro em ritmo desacelerado contra clones se misturam a visões de uma garota."
       ],
       "levels": {
         "dificil": [
@@ -9616,7 +9616,7 @@
           "Inimigos flanqueiam em equipe usando rádio enquanto luzes piscam em escritórios escuros."
         ],
         "facil": [
-          "Tiroteios em câmera lenta contra clones táticos se misturam a visões de uma garota assombrosa."
+          "Trocas de tiro em ritmo desacelerado contra clones se misturam a visões de uma garota."
         ]
       }
     },
@@ -9760,7 +9760,7 @@
       "phrases": [
         "Hesitar meio segundo antes de puxar o gatilho pode custar a vida ou manchar toda a avaliação final.",
         "Erros mínimos em operações policiais colocam reféns e colegas de esquadrão em risco imediato.",
-        "Espiar por baixo das portas com câmera e exigir rendição antes de atirar define cada invasão."
+        "Conferir o outro lado da porta com câmera fina e exigir rendição define cada invasão."
       ],
       "levels": {
         "dificil": [
@@ -9784,7 +9784,7 @@
           "Erros mínimos em operações policiais colocam reféns e colegas de esquadrão em risco imediato."
         ],
         "facil": [
-          "Espiar por baixo das portas com câmera e exigir rendição antes de atirar define cada invasão."
+          "Conferir o outro lado da porta com câmera fina e exigir rendição define cada invasão."
         ]
       }
     },
@@ -10472,7 +10472,7 @@
         "tático"
       ],
       "phrases": [
-        "Rádios locais e festas de estrada escondem a tensão de quem opera à paisana em terreno alheio.",
+        "Um quarteto à paisana usa drones discretos e tiros sincronizados em vilarejos andinos.",
         "Um quarteto tático se infiltra em montanhas e salares para desmantelar um cartel de drogas.",
         "Marcar alvos com drone e coordenar disparos simultâneos brilha no modo cooperativo aberto."
       ],
@@ -10492,7 +10492,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Rádios locais e festas de estrada escondem a tensão de quem opera à paisana em terreno alheio."
+          "Um quarteto à paisana usa drones discretos e tiros sincronizados em vilarejos andinos."
         ],
         "medio": [
           "Um quarteto tático se infiltra em montanhas e salares para desmantelar um cartel de drogas."
@@ -10682,7 +10682,7 @@
         "paraquedista"
       ],
       "phrases": [
-        "Perder colegas entre cercas vivas e lama torna cada pequeno avanço um peso difícil de carregar.",
+        "Cobrir o inimigo sob fogo amigo antes de flanquear cercas vivas guia um sargento pela lama.",
         "Acompanha o drama de paraquedistas em vilarejos rurais durante combates históricos.",
         "Fixar o inimigo sob fogo de supressão enquanto outro grupo flanqueia pelas cercas define a tática."
       ],
@@ -10702,7 +10702,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Perder colegas entre cercas vivas e lama torna cada pequeno avanço um peso difícil de carregar."
+          "Cobrir o inimigo sob fogo amigo antes de flanquear cercas vivas guia um sargento pela lama."
         ],
         "medio": [
           "Acompanha o drama de paraquedistas em vilarejos rurais durante combates históricos."
@@ -10934,7 +10934,7 @@
         "encanador"
       ],
       "phrases": [
-        "Um jardim silencioso com pássaros vira palco de experiências só pelo prazer de correr e saltar.",
+        "Pular para dentro de quadros pendurados no castelo abriu mundos inteiros em três dimensões.",
         "A alavanca analógica permitiu correr, dar cambalhotas e explorar com liberdade inédita.",
         "Saltar dentro de quadros pendurados no castelo leva a mundos tridimensionais cheios de estrelas."
       ],
@@ -10954,7 +10954,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Um jardim silencioso com pássaros vira palco de experiências só pelo prazer de correr e saltar."
+          "Pular para dentro de quadros pendurados no castelo abriu mundos inteiros em três dimensões."
         ],
         "medio": [
           "A alavanca analógica permitiu correr, dar cambalhotas e explorar com liberdade inédita."
@@ -11774,7 +11774,7 @@
         "policial"
       ],
       "phrases": [
-        "Um grito de socorro de quem veste roupa parecida com o bandido já arruinou muitas pontuações.",
+        "Reféns de roupa parecida cruzam a mira exigindo apontar para fora da tela ao recarregar.",
         "Círculos coloridos encolhiam avisando o instante exato antes do criminoso atirar.",
         "Apontar a pistola de luz para fora da tela recarregava o pente entre bandidos e reféns."
       ],
@@ -11794,7 +11794,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Um grito de socorro de quem veste roupa parecida com o bandido já arruinou muitas pontuações."
+          "Reféns de roupa parecida cruzam a mira exigindo apontar para fora da tela ao recarregar."
         ],
         "medio": [
           "Círculos coloridos encolhiam avisando o instante exato antes do criminoso atirar."
@@ -12194,7 +12194,7 @@
         "punhos"
       ],
       "phrases": [
-        "Um narrador cansado tenta dar sentido a uma novela familiar cheia de penhascos e vinganças antigas.",
+        "Uma briga familiar de pai e filho perto do vulcão ganha narração seca até o último round.",
         "Combates tridimensionais técnicos trouxeram convidados inesperados e viradas dramáticas.",
         "A câmera desacelera nos golpes decisivos enquanto pai e filho encerram sua rixa num vulcão."
       ],
@@ -12214,7 +12214,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Um narrador cansado tenta dar sentido a uma novela familiar cheia de penhascos e vinganças antigas."
+          "Uma briga familiar de pai e filho perto do vulcão ganha narração seca até o último round."
         ],
         "medio": [
           "Combates tridimensionais técnicos trouxeram convidados inesperados e viradas dramáticas."
@@ -12614,7 +12614,7 @@
         "estratégia"
       ],
       "phrases": [
-        "A voz animada avisando da obra pronta vira companhia constante antes de cada ataque aéreo.",
+        "Avisos eletrônicos no rádio anunciam cada obra concluída enquanto zepelins avançam no mapa.",
         "Cenas gravadas com atores reais e humor exagerado embalam disputas rápidas por minério.",
         "Estratégia satírica coloca dirigíveis gigantes, golfinhos e tanques prismáticos em combate."
       ],
@@ -12634,7 +12634,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A voz animada avisando da obra pronta vira companhia constante antes de cada ataque aéreo."
+          "Avisos eletrônicos no rádio anunciam cada obra concluída enquanto zepelins avançam no mapa."
         ],
         "medio": [
           "Cenas gravadas com atores reais e humor exagerado embalam disputas rápidas por minério."
@@ -12698,7 +12698,7 @@
         "batalha"
       ],
       "phrases": [
-        "Um rugido grave ecoando sobre planícies geladas lembra que toda aliança frágil pode virar ruína.",
+        "Exércitos de ursos blindados e demônios colidem sob muralhas geladas em batalhas abertas.",
         "Facções de fantasia sombria disputam territórios com artilharia, feitiços e criaturas colossais.",
         "Mistura gestão de impérios por turnos com batalhas em tempo real de milhares de monstros e magos."
       ],
@@ -12718,7 +12718,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Um rugido grave ecoando sobre planícies geladas lembra que toda aliança frágil pode virar ruína."
+          "Exércitos de ursos blindados e demônios colidem sob muralhas geladas em batalhas abertas."
         ],
         "medio": [
           "Facções de fantasia sombria disputam territórios com artilharia, feitiços e criaturas colossais."
@@ -12942,7 +12942,7 @@
       "name": "XCOM 2",
       "sub": "estrategia_sim",
       "word": "turnos",
-      "phrase": "Combates táticos em turnos exigem proteger soldados personalizados que morrem definitivamente.",
+      "phrase": "Disputas táticas em turnos exigem proteger recrutas nomeados que não voltam se caírem.",
       "words": [
         "turnos",
         "alienígenas",
@@ -12951,7 +12951,7 @@
       ],
       "phrases": [
         "Dar o nome de amigos aos recrutas transforma cada erro bobo num silêncio dramático diante da tela.",
-        "Combates táticos em turnos exigem proteger soldados personalizados que morrem definitivamente.",
+        "Disputas táticas em turnos exigem proteger recrutas nomeados que não voltam se caírem.",
         "Errar um disparo com alta chance de acerto rende desespero enquanto você lidera a resistência."
       ],
       "levels": {
@@ -12973,7 +12973,7 @@
           "Dar o nome de amigos aos recrutas transforma cada erro bobo num silêncio dramático diante da tela."
         ],
         "medio": [
-          "Combates táticos em turnos exigem proteger soldados personalizados que morrem definitivamente."
+          "Disputas táticas em turnos exigem proteger recrutas nomeados que não voltam se caírem."
         ],
         "facil": [
           "Errar um disparo com alta chance de acerto rende desespero enquanto você lidera a resistência."
@@ -13412,7 +13412,7 @@
         "rali"
       ],
       "phrases": [
-        "Trocar o jeito de guiar entre asfalto seco e neve fofa exige coragem sem ver o fim da curva.",
+        "Notas lidas pelo copiloto antecipam curvas cegas de cascalho, lama espessa e neve fofa.",
         "Administrar o impulso elétrico nas saídas de curva faz diferença em provas contra o relógio.",
         "Combina carros híbridos modernos com etapas oficiais por florestas, neve e estradas de terra."
       ],
@@ -13432,7 +13432,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Trocar o jeito de guiar entre asfalto seco e neve fofa exige coragem sem ver o fim da curva."
+          "Notas lidas pelo copiloto antecipam curvas cegas de cascalho, lama espessa e neve fofa."
         ],
         "medio": [
           "Administrar o impulso elétrico nas saídas de curva faz diferença em provas contra o relógio."
@@ -13950,7 +13950,7 @@
       "name": "Wasteland 3",
       "sub": "rpg_fantasia",
       "word": "esquadrão",
-      "phrase": "Combates táticos em turnos combinam humor ácido, dilemas morais e explosões criativas.",
+      "phrase": "Turnos táticos na neve unem humor ácido, dilemas morais e veículos armados com canhões.",
       "words": [
         "esquadrão",
         "turnos",
@@ -13959,7 +13959,7 @@
       ],
       "phrases": [
         "Roupas de inverno berrantes e hinos religiosos no meio do tiroteio criam um contraste absurdo.",
-        "Combates táticos em turnos combinam humor ácido, dilemas morais e explosões criativas.",
+        "Turnos táticos na neve unem humor ácido, dilemas morais e veículos armados com canhões.",
         "Um esquadrão cruza estradas congeladas num caminhão blindado negociando com facções bizarras."
       ],
       "levels": {
@@ -13981,7 +13981,7 @@
           "Roupas de inverno berrantes e hinos religiosos no meio do tiroteio criam um contraste absurdo."
         ],
         "medio": [
-          "Combates táticos em turnos combinam humor ácido, dilemas morais e explosões criativas."
+          "Turnos táticos na neve unem humor ácido, dilemas morais e veículos armados com canhões."
         ],
         "facil": [
           "Um esquadrão cruza estradas congeladas num caminhão blindado negociando com facções bizarras."
@@ -14042,7 +14042,7 @@
         "pixel"
       ],
       "phrases": [
-        "Uma explosão logo no início desperta dúvidas sobre honra em quem só queria ajudar a equipe.",
+        "Armaduras voadoras em pixel moderno ligam três reinos após uma explosão logo na abertura.",
         "Mistura castelos medievais, trajes mecânicos voadores e batalhas rápidas sem encontros aleatórios.",
         "Manter um medidor de combate na zona verde fortalece golpes e evita superaquecer a equipe."
       ],
@@ -14062,7 +14062,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Uma explosão logo no início desperta dúvidas sobre honra em quem só queria ajudar a equipe."
+          "Armaduras voadoras em pixel moderno ligam três reinos após uma explosão logo na abertura."
         ],
         "medio": [
           "Mistura castelos medievais, trajes mecânicos voadores e batalhas rápidas sem encontros aleatórios."
@@ -14252,7 +14252,7 @@
         "agente"
       ],
       "phrases": [
-        "Câmeras teatrais e corredores de pedra vazios passam a sensação solitária de cinema antigo.",
+        "Pausar o combate dentro de uma esfera revela qual membro do monstro cede primeiro.",
         "Forjar armas sob medida e encadear golpes no ritmo exato compensa a ausência de lojas.",
         "Um agente solitário explora uma cidade amaldiçoada mirando em braços, pernas ou cabeça dos inimigos."
       ],
@@ -14272,7 +14272,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Câmeras teatrais e corredores de pedra vazios passam a sensação solitária de cinema antigo."
+          "Pausar o combate dentro de uma esfera revela qual membro do monstro cede primeiro."
         ],
         "medio": [
           "Forjar armas sob medida e encadear golpes no ritmo exato compensa a ausência de lojas."
@@ -14378,7 +14378,7 @@
         "irmãos"
       ],
       "phrases": [
-        "O prazer calmo de ler jornais e tomar chá prepara o choque quando o destino vira conspiração.",
+        "Dois aprendizes de protetores viajam por cidades cheias de dirigíveis e jornais diários.",
         "Cada morador das cidades muda de fala após os eventos, construindo uma trama lenta e detalhada.",
         "Dois jovens aprendizes percorrem um reino tecnológico cumprindo pedidos da guilda de protetores."
       ],
@@ -14398,7 +14398,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O prazer calmo de ler jornais e tomar chá prepara o choque quando o destino vira conspiração."
+          "Dois aprendizes de protetores viajam por cidades cheias de dirigíveis e jornais diários."
         ],
         "medio": [
           "Cada morador das cidades muda de fala após os eventos, construindo uma trama lenta e detalhada."
@@ -14462,7 +14462,7 @@
         "dormitório"
       ],
       "phrases": [
-        "Lembrar do tempo curto que resta dá peso doce a cada tarde comum passada na cobertura.",
+        "Um relógio marcando o fim da noite libera a hora oculta no dormitório cheio de mistérios.",
         "Colegas de dormitório equilibram amizades diurnas com combates estilosos e reflexões sobre finitude.",
         "À meia-noite surge uma hora oculta quando a escola vira uma torre gigantesca cheia de monstros."
       ],
@@ -14482,7 +14482,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Lembrar do tempo curto que resta dá peso doce a cada tarde comum passada na cobertura."
+          "Um relógio marcando o fim da noite libera a hora oculta no dormitório cheio de mistérios."
         ],
         "medio": [
           "Colegas de dormitório equilibram amizades diurnas com combates estilosos e reflexões sobre finitude."
@@ -14622,7 +14622,7 @@
       "name": "FEAR 2 Project Origin",
       "sub": "luta_terror",
       "word": "garota",
-      "phrase": "Tiroteios em câmera lenta com escopetas e trechos dentro de armaduras pesadas alternam ação e terror.",
+      "phrase": "Câmera lenta com escopetas e trechos dentro de blindados alternam ação e terror no escuro.",
       "words": [
         "garota",
         "lenta",
@@ -14631,7 +14631,7 @@
       ],
       "phrases": [
         "Cadeiras girando sozinhas num corredor silencioso fazem a lanterna tremer mais que os tiros.",
-        "Tiroteios em câmera lenta com escopetas e trechos dentro de armaduras pesadas alternam ação e terror.",
+        "Câmera lenta com escopetas e trechos dentro de blindados alternam ação e terror no escuro.",
         "Após uma explosão nuclear urbana, um soldado enfrenta alucinações em uma escola assombrada."
       ],
       "levels": {
@@ -14653,7 +14653,7 @@
           "Cadeiras girando sozinhas num corredor silencioso fazem a lanterna tremer mais que os tiros."
         ],
         "medio": [
-          "Tiroteios em câmera lenta com escopetas e trechos dentro de armaduras pesadas alternam ação e terror."
+          "Câmera lenta com escopetas e trechos dentro de blindados alternam ação e terror no escuro."
         ],
         "facil": [
           "Após uma explosão nuclear urbana, um soldado enfrenta alucinações em uma escola assombrada."
@@ -14832,7 +14832,7 @@
       "name": "SWAT 4",
       "sub": "tiro_fps",
       "word": "refém",
-      "phrase": "Espiar por baixo das portas e coordenar a equipe policial torna cada cômodo tenso.",
+      "phrase": "Usar câmeras estreitas na fresta e dar voz de prisão torna cada cômodo invasivo bem tenso.",
       "words": [
         "refém",
         "invasão",
@@ -14841,7 +14841,7 @@
       ],
       "phrases": [
         "Uma casa silenciosa e aparentemente comum pode guardar portas que rendem os piores sustos.",
-        "Espiar por baixo das portas e coordenar a equipe policial torna cada cômodo tenso.",
+        "Usar câmeras estreitas na fresta e dar voz de prisão torna cada cômodo invasivo bem tenso.",
         "Prender suspeitos vivos usando spray de pimenta e granadas de luz vale mais pontos que atirar."
       ],
       "levels": {
@@ -14863,7 +14863,7 @@
           "Uma casa silenciosa e aparentemente comum pode guardar portas que rendem os piores sustos."
         ],
         "medio": [
-          "Espiar por baixo das portas e coordenar a equipe policial torna cada cômodo tenso."
+          "Usar câmeras estreitas na fresta e dar voz de prisão torna cada cômodo invasivo bem tenso."
         ],
         "facil": [
           "Prender suspeitos vivos usando spray de pimenta e granadas de luz vale mais pontos que atirar."
@@ -14924,7 +14924,7 @@
         "experimento"
       ],
       "phrases": [
-        "Estátuas que mudam de forma e gravações antigas mostram uma pesquisa que fugiu do controle.",
+        "Uma luva experimental no braço envelhece guardas ou reconstrói escadas quebradas na ilha.",
         "Alterna décadas diferentes para desvendar segredos de uma base científica abandonada.",
         "Uma luva experimental envelhece soldados em segundos ou restaura pontes destruídas numa ilha."
       ],
@@ -14944,7 +14944,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Estátuas que mudam de forma e gravações antigas mostram uma pesquisa que fugiu do controle."
+          "Uma luva experimental no braço envelhece guardas ou reconstrói escadas quebradas na ilha."
         ],
         "medio": [
           "Alterna décadas diferentes para desvendar segredos de uma base científica abandonada."

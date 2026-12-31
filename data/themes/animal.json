@@ -48,7 +48,7 @@
       "name": "Leão",
       "sub": "felinos_predadores",
       "word": "savana",
-      "phrase": "Vive em uma estrutura social onde cooperação e disputa por espaço caminham juntas.",
+      "phrase": "Nas caçadas noturnas em grupo, as fêmeas cercam a presa enquanto o macho vigia o bando.",
       "words": [
         "savana",
         "bocejo",
@@ -56,9 +56,9 @@
         "juba"
       ],
       "phrases": [
-        "Raramente precisa correr sem motivo para lembrar quem domina o território.",
-        "Vive em uma estrutura social onde cooperação e disputa por espaço caminham juntas.",
-        "Passa boa parte do dia descansando à sombra antes de impor presença ao entardecer."
+        "Seu rugido grave atravessa quilômetros de planície seca ao cair da noite.",
+        "Nas caçadas noturnas em grupo, as fêmeas cercam a presa enquanto o macho vigia o bando.",
+        "Famoso pela juba espessa, descansa quase o dia inteiro sob árvores da savana."
       ],
       "levels": {
         "dificil": [
@@ -76,13 +76,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Raramente precisa correr sem motivo para lembrar quem domina o território."
+          "Seu rugido grave atravessa quilômetros de planície seca ao cair da noite."
         ],
         "medio": [
-          "Vive em uma estrutura social onde cooperação e disputa por espaço caminham juntas."
+          "Nas caçadas noturnas em grupo, as fêmeas cercam a presa enquanto o macho vigia o bando."
         ],
         "facil": [
-          "Passa boa parte do dia descansando à sombra antes de impor presença ao entardecer."
+          "Famoso pela juba espessa, descansa quase o dia inteiro sob árvores da savana."
         ]
       }
     },
@@ -394,7 +394,7 @@
       "phrases": [
         "Costuma catar pequenos insetos nos pelos do vizinho para reforçar os laços do bando.",
         "Vocaliza alto em bandos para avisar sobre frutos maduros ou predadores na mata.",
-        "Usa a cauda e as mãos para saltar entre as copas com agilidade."
+        "Agarra galhos altos com as mãos e o rabo comprido para disparar pelas copas."
       ],
       "levels": {
         "dificil": [
@@ -418,7 +418,7 @@
           "Vocaliza alto em bandos para avisar sobre frutos maduros ou predadores na mata."
         ],
         "facil": [
-          "Usa a cauda e as mãos para saltar entre as copas com agilidade."
+          "Agarra galhos altos com as mãos e o rabo comprido para disparar pelas copas."
         ]
       }
     },
@@ -478,7 +478,7 @@
       "phrases": [
         "Passa quase o dia inteiro sentado com um apetite que exige toneladas de energia vegetal.",
         "Possui um osso no punho que funciona como polegar para segurar talos de bambu.",
-        "Pelagem preta e branca mastigando caules o dia inteiro."
+        "Manchas escuras redondas ao redor dos olhos marcam o urso que rumina caules verdes."
       ],
       "levels": {
         "dificil": [
@@ -502,7 +502,7 @@
           "Possui um osso no punho que funciona como polegar para segurar talos de bambu."
         ],
         "facil": [
-          "Pelagem preta e branca mastigando caules o dia inteiro."
+          "Manchas escuras redondas ao redor dos olhos marcam o urso que rumina caules verdes."
         ]
       }
     },
@@ -602,7 +602,7 @@
         "chifre"
       ],
       "phrases": [
-        "Apesar do porte blindado, enxerga pouco de longe e depende bastante do faro e audição.",
+        "Enxerga mal à distância e costuma reagir por impulso guiado pelo faro e pela audição.",
         "Costuma tomar banhos de lama espessa para espantar insetos e refrescar o corpo.",
         "Pele blindada como couraça com uma lâmina curva no focinho."
       ],
@@ -622,7 +622,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Apesar do porte blindado, enxerga pouco de longe e depende bastante do faro e audição."
+          "Enxerga mal à distância e costuma reagir por impulso guiado pelo faro e pela audição."
         ],
         "medio": [
           "Costuma tomar banhos de lama espessa para espantar insetos e refrescar o corpo."
@@ -980,7 +980,7 @@
         "bacon"
       ],
       "phrases": [
-        "Ao contrário da fama de sujo, reserva um canto separado do espaço para fazer necessidades.",
+        "Longe de gostar de sujeira, separa o canto do sono da área onde faz suas necessidades.",
         "Usa o focinho forte para fuçar raízes e se refresca na lama nos dias quentes.",
         "Focinho achatado que adora se refrescar na terra molhada."
       ],
@@ -1000,7 +1000,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ao contrário da fama de sujo, reserva um canto separado do espaço para fazer necessidades."
+          "Longe de gostar de sujeira, separa o canto do sono da área onde faz suas necessidades."
         ],
         "medio": [
           "Usa o focinho forte para fuçar raízes e se refresca na lama nos dias quentes."
@@ -1266,7 +1266,7 @@
       "name": "Tucano",
       "sub": "aves",
       "word": "mata",
-      "phrase": "Combina elegância no movimento com agilidade ao desviar de obstáculos.",
+      "phrase": "Lança frutinhas para o alto e as engole direto com seu bico imenso e super leve.",
       "words": [
         "mata",
         "frutas",
@@ -1275,7 +1275,7 @@
       ],
       "phrases": [
         "Apesar do volume chamativo à frente, dorme encolhido com o rosto apoiado sobre as costas.",
-        "Combina elegância no movimento com agilidade ao desviar de obstáculos.",
+        "Lança frutinhas para o alto e as engole direto com seu bico imenso e super leve.",
         "Cores vivas equilibradas no galho com uma enorme ferramenta leve."
       ],
       "levels": {
@@ -1297,7 +1297,7 @@
           "Apesar do volume chamativo à frente, dorme encolhido com o rosto apoiado sobre as costas."
         ],
         "medio": [
-          "Combina elegância no movimento com agilidade ao desviar de obstáculos."
+          "Lança frutinhas para o alto e as engole direto com seu bico imenso e super leve."
         ],
         "facil": [
           "Cores vivas equilibradas no galho com uma enorme ferramenta leve."
@@ -1316,9 +1316,9 @@
         "falante"
       ],
       "phrases": [
-        "Acompanha o mesmo parceiro por décadas e reconhece sons domésticos fora do comum.",
+        "Pode viver décadas com a mesma família e adora imitar toque de telefone e campainha.",
         "Usa as garras como mãos para segurar sementes e frutos enquanto se equilibra no poleiro.",
-        "Penas verdes que imitam a voz de quem passa pela varanda."
+        "Penas verdes e bico curvo repetindo frases inteiras aprendidas dentro de casa."
       ],
       "levels": {
         "dificil": [
@@ -1336,13 +1336,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Acompanha o mesmo parceiro por décadas e reconhece sons domésticos fora do comum."
+          "Pode viver décadas com a mesma família e adora imitar toque de telefone e campainha."
         ],
         "medio": [
           "Usa as garras como mãos para segurar sementes e frutos enquanto se equilibra no poleiro."
         ],
         "facil": [
-          "Penas verdes que imitam a voz de quem passa pela varanda."
+          "Penas verdes e bico curvo repetindo frases inteiras aprendidas dentro de casa."
         ]
       }
     },
@@ -1402,7 +1402,7 @@
       "phrases": [
         "Defende o território com firmeza surpreendente sempre que algo se aproxima dos filhotes.",
         "Costuma vigiar o ambiente do alto antes de descer para se alimentar.",
-        "Desliza pelo lago com elegância impecável e penas alvas."
+        "Curva o pescoço longo em arco sobre o lago e forma par fiel por longos anos."
       ],
       "levels": {
         "dificil": [
@@ -1426,7 +1426,7 @@
           "Costuma vigiar o ambiente do alto antes de descer para se alimentar."
         ],
         "facil": [
-          "Desliza pelo lago com elegância impecável e penas alvas."
+          "Curva o pescoço longo em arco sobre o lago e forma par fiel por longos anos."
         ]
       }
     },
@@ -1434,7 +1434,7 @@
       "name": "Pavão",
       "sub": "aves",
       "word": "jardim",
-      "phrase": "Enriquece paisagens com movimento contínuo e cores ou contrastes marcantes.",
+      "phrase": "As fêmeas escolhem o parceiro observando os círculos brilhantes da enorme plumagem aberta.",
       "words": [
         "jardim",
         "leque",
@@ -1442,8 +1442,8 @@
         "cauda"
       ],
       "phrases": [
-        "Aprecia empoleirar-se em galhos altos ao entardecer depois de ciscar o jardim todo.",
-        "Enriquece paisagens com movimento contínuo e cores ou contrastes marcantes.",
+        "Deixa visitantes surpresos com seu grito agudo e alto ecoando pelo quintal.",
+        "As fêmeas escolhem o parceiro observando os círculos brilhantes da enorme plumagem aberta.",
         "Abre uma cauda monumental cheia de olhos coloridos para cortejar."
       ],
       "levels": {
@@ -1462,10 +1462,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Aprecia empoleirar-se em galhos altos ao entardecer depois de ciscar o jardim todo."
+          "Deixa visitantes surpresos com seu grito agudo e alto ecoando pelo quintal."
         ],
         "medio": [
-          "Enriquece paisagens com movimento contínuo e cores ou contrastes marcantes."
+          "As fêmeas escolhem o parceiro observando os círculos brilhantes da enorme plumagem aberta."
         ],
         "facil": [
           "Abre uma cauda monumental cheia de olhos coloridos para cortejar."
@@ -2022,7 +2022,7 @@
       "name": "Tamanduá-Bandeira",
       "sub": "savana_floresta",
       "word": "cerrado",
-      "phrase": "Usa a cauda longa e peluda como cobertor para se aquecer enquanto dorme no cerrado.",
+      "phrase": "Dobra o rabo comprido e cheio de pelos sobre o corpo como manta para dormir no cerrado.",
       "words": [
         "cerrado",
         "garras",
@@ -2031,7 +2031,7 @@
       ],
       "phrases": [
         "Abre brechas rápidas em cupinzeiros duros e parte logo para não sofrer picadas demais.",
-        "Usa a cauda longa e peluda como cobertor para se aquecer enquanto dorme no cerrado.",
+        "Dobra o rabo comprido e cheio de pelos sobre o corpo como manta para dormir no cerrado.",
         "Focinho comprido e cauda felpuda especializada em insetos sociais."
       ],
       "levels": {
@@ -2053,7 +2053,7 @@
           "Abre brechas rápidas em cupinzeiros duros e parte logo para não sofrer picadas demais."
         ],
         "medio": [
-          "Usa a cauda longa e peluda como cobertor para se aquecer enquanto dorme no cerrado."
+          "Dobra o rabo comprido e cheio de pelos sobre o corpo como manta para dormir no cerrado."
         ],
         "facil": [
           "Focinho comprido e cauda felpuda especializada em insetos sociais."
@@ -2450,7 +2450,7 @@
         "bolsa"
       ],
       "phrases": [
-        "Acompanha o mesmo parceiro em danças matinais suaves entre galhos submersos.",
+        "O casal entrelaça as caudas toda manhã em uma coreografia calma entre algas rasas.",
         "Enrola a cauda preênsil em algas e corais para não ser levado pela correnteza.",
         "O pai é quem carrega os ovos na bolsa até o momento do nascimento."
       ],
@@ -2470,7 +2470,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Acompanha o mesmo parceiro em danças matinais suaves entre galhos submersos."
+          "O casal entrelaça as caudas toda manhã em uma coreografia calma entre algas rasas."
         ],
         "medio": [
           "Enrola a cauda preênsil em algas e corais para não ser levado pela correnteza."
@@ -2662,7 +2662,7 @@
       "phrases": [
         "Divide tarefas de babá enquanto os adultos saem para escavar insetos na terra quente.",
         "Vive em colônias barulhentas cavando túneis sob o solo seco do deserto.",
-        "Fica de pé nas patas traseiras vigiando o céu contra ataques de gaviões."
+        "Sobe em cupinzeiros e se equilibra ereto vigiando o céu para alertar a família sobre gaviões."
       ],
       "levels": {
         "dificil": [
@@ -2686,7 +2686,7 @@
           "Vive em colônias barulhentas cavando túneis sob o solo seco do deserto."
         ],
         "facil": [
-          "Fica de pé nas patas traseiras vigiando o céu contra ataques de gaviões."
+          "Sobe em cupinzeiros e se equilibra ereto vigiando o céu para alertar a família sobre gaviões."
         ]
       }
     },
@@ -2778,7 +2778,7 @@
       "name": "Tamanduá-Mirim",
       "sub": "savana_floresta",
       "word": "árvore",
-      "phrase": "Usa a cauda preênsil para se pendurar nos galhos atrás de cupins.",
+      "phrase": "Apoia a cauda forte sem pelos nos galhos para ficar pendurado atrás de cupins.",
       "words": [
         "árvore",
         "garras",
@@ -2787,8 +2787,8 @@
       ],
       "phrases": [
         "Costuma dormir enroscado em ocos de árvores durante o dia antes de procurar insetos.",
-        "Usa a cauda preênsil para se pendurar nos galhos atrás de cupins.",
-        "Fica de pé de braços abertos num abraço enganoso se for ameaçado."
+        "Apoia a cauda forte sem pelos nos galhos para ficar pendurado atrás de cupins.",
+        "Ergue o tronco e abre os braços armando garras curvas quando se sente acuado."
       ],
       "levels": {
         "dificil": [
@@ -2809,10 +2809,10 @@
           "Costuma dormir enroscado em ocos de árvores durante o dia antes de procurar insetos."
         ],
         "medio": [
-          "Usa a cauda preênsil para se pendurar nos galhos atrás de cupins."
+          "Apoia a cauda forte sem pelos nos galhos para ficar pendurado atrás de cupins."
         ],
         "facil": [
-          "Fica de pé de braços abertos num abraço enganoso se for ameaçado."
+          "Ergue o tronco e abre os braços armando garras curvas quando se sente acuado."
         ]
       }
     },
@@ -2996,7 +2996,7 @@
         "toca"
       ],
       "phrases": [
-        "Permanece ativa mesmo durante a luz do dia, vigiando campos abertos sem se esconder.",
+        "Ao contrário das parentas noturnas, vigia campos abertos sob sol forte sem se esconder.",
         "Fica de guarda na cerca olhando fixamente para quem se aproxima.",
         "Mora em tocas cavadas no chão e gira o pescoço quase por completo."
       ],
@@ -3016,7 +3016,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Permanece ativa mesmo durante a luz do dia, vigiando campos abertos sem se esconder."
+          "Ao contrário das parentas noturnas, vigia campos abertos sob sol forte sem se esconder."
         ],
         "medio": [
           "Fica de guarda na cerca olhando fixamente para quem se aproxima."
@@ -3206,7 +3206,7 @@
         "tentáculos"
       ],
       "phrases": [
-        "Passa a vida inteira nas profundezas escuras quase sem nunca aparecer à luz do dia.",
+        "Passa a existência nas fossas abissais escuras longe de qualquer raio solar.",
         "Garras giratórias na ponta dos tentáculos para duelar com cachalotes.",
         "Os maiores olhos do reino animal habitando fossas oceânicas congeladas."
       ],
@@ -3226,7 +3226,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Passa a vida inteira nas profundezas escuras quase sem nunca aparecer à luz do dia."
+          "Passa a existência nas fossas abissais escuras longe de qualquer raio solar."
         ],
         "medio": [
           "Garras giratórias na ponta dos tentáculos para duelar com cachalotes."
@@ -3290,7 +3290,7 @@
         "espinhos"
       ],
       "phrases": [
-        "Prefere sair das fendas sombrias ao entardecer para cercar cardumes menores no recife.",
+        "Sai das fendas sombrias no crepúsculo para encurralar cardumes miúdos contra o coral.",
         "Espécie invasora de grande beleza que desfila lentamente pelos corais.",
         "Barbatanas abertas como leques espetaculares com espinhos carregados de veneno."
       ],
@@ -3310,7 +3310,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Prefere sair das fendas sombrias ao entardecer para cercar cardumes menores no recife."
+          "Sai das fendas sombrias no crepúsculo para encurralar cardumes miúdos contra o coral."
         ],
         "medio": [
           "Espécie invasora de grande beleza que desfila lentamente pelos corais."
@@ -3752,7 +3752,7 @@
         "tromba"
       ],
       "phrases": [
-        "Mantém trilhas antigas sempre limpas na mata e retorna aos mesmos banhos ao entardecer.",
+        "Segue trilhas antigas pela mata até os mesmos poços onde mergulha perto do anoitecer.",
         "Animal robusto e dócil com probóscide móvel que mergulha em rios para escapar de onças.",
         "Robusta habitante das matas sul-americanas conhecida por dispersar muitas sementes."
       ],
@@ -3772,7 +3772,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mantém trilhas antigas sempre limpas na mata e retorna aos mesmos banhos ao entardecer."
+          "Segue trilhas antigas pela mata até os mesmos poços onde mergulha perto do anoitecer."
         ],
         "medio": [
           "Animal robusto e dócil com probóscide móvel que mergulha em rios para escapar de onças."
@@ -3786,7 +3786,7 @@
       "name": "Cachorro Golden Retriever",
       "sub": "domesticos_fazenda",
       "word": "parque",
-      "phrase": "Companheiro canino alegre e leal muito popular entre famílias com crianças pequenas.",
+      "phrase": "Costuma ser o escolhido de famílias com crianças por juntar calma, obediência e alegria.",
       "words": [
         "parque",
         "bolinha",
@@ -3795,7 +3795,7 @@
       ],
       "phrases": [
         "Tem boca macia ideal para segurar objetos frágeis sem deixar marcas durante brincadeiras.",
-        "Companheiro canino alegre e leal muito popular entre famílias com crianças pequenas.",
+        "Costuma ser o escolhido de famílias com crianças por juntar calma, obediência e alegria.",
         "Cão dócil de pelagem brilhante que adora buscar bolinhas e ajudar pessoas cegas."
       ],
       "levels": {
@@ -3817,7 +3817,7 @@
           "Tem boca macia ideal para segurar objetos frágeis sem deixar marcas durante brincadeiras."
         ],
         "medio": [
-          "Companheiro canino alegre e leal muito popular entre famílias com crianças pequenas."
+          "Costuma ser o escolhido de famílias com crianças por juntar calma, obediência e alegria."
         ],
         "facil": [
           "Cão dócil de pelagem brilhante que adora buscar bolinhas e ajudar pessoas cegas."
@@ -3912,7 +3912,7 @@
       "name": "Gato Persa",
       "sub": "domesticos_fazenda",
       "word": "almofada",
-      "phrase": "Exige escovação frequente para evitar nós na pelagem longa e adora cochilar em almofadas.",
+      "phrase": "Precisa ser escovado com regularidade para desembaraçar os fios sedosos da pelagem farta.",
       "words": [
         "almofada",
         "escova",
@@ -3920,8 +3920,8 @@
         "achatado"
       ],
       "phrases": [
-        "Prefere ambientes calmos e previsíveis onde possa observar a rotina da casa de perto.",
-        "Exige escovação frequente para evitar nós na pelagem longa e adora cochilar em almofadas.",
+        "Passa horas quieto no sofá e exige atenção diária com o pelo longo perto dos olhos.",
+        "Precisa ser escovado com regularidade para desembaraçar os fios sedosos da pelagem farta.",
         "Calmo e peludo, exibe focinho achatado e olhos redondos muito expressivos."
       ],
       "levels": {
@@ -3940,10 +3940,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Prefere ambientes calmos e previsíveis onde possa observar a rotina da casa de perto."
+          "Passa horas quieto no sofá e exige atenção diária com o pelo longo perto dos olhos."
         ],
         "medio": [
-          "Exige escovação frequente para evitar nós na pelagem longa e adora cochilar em almofadas."
+          "Precisa ser escovado com regularidade para desembaraçar os fios sedosos da pelagem farta."
         ],
         "facil": [
           "Calmo e peludo, exibe focinho achatado e olhos redondos muito expressivos."
@@ -4300,7 +4300,7 @@
       "phrases": [
         "Reage bastante às horas de luz do dia e costuma preferir cantos quietos para descansar.",
         "Habitante do galinheiro que põe ovos com casca dura e dorme equilibrada em poleiros de madeira.",
-        "Indispensável em sítios e granjas, acorda cedo cacarejando e ciscando grãos."
+        "Acorda o sítio bem cedo cacarejando no poleiro depois de deixar mais um ovo no ninho."
       ],
       "levels": {
         "dificil": [
@@ -4324,7 +4324,7 @@
           "Habitante do galinheiro que põe ovos com casca dura e dorme equilibrada em poleiros de madeira."
         ],
         "facil": [
-          "Indispensável em sítios e granjas, acorda cedo cacarejando e ciscando grãos."
+          "Acorda o sítio bem cedo cacarejando no poleiro depois de deixar mais um ovo no ninho."
         ]
       }
     },
@@ -4340,7 +4340,7 @@
         "crista"
       ],
       "phrases": [
-        "Apesar do tamanho modesto, enfrenta animais bem maiores se sentir o ninho ameaçado.",
+        "Pequenininho perto de outras aves do quintal, parte para cima até de cachorros se provocarem o ninho.",
         "Possui crista vermelha destacada e esporões afiados com plumagem vistosa e colorida.",
         "Pequeno no tamanho, mas valente no terreiro, cantando pontualmente antes do sol nascer."
       ],
@@ -4360,7 +4360,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Apesar do tamanho modesto, enfrenta animais bem maiores se sentir o ninho ameaçado."
+          "Pequenininho perto de outras aves do quintal, parte para cima até de cachorros se provocarem o ninho."
         ],
         "medio": [
           "Possui crista vermelha destacada e esporões afiados com plumagem vistosa e colorida."
@@ -4508,7 +4508,7 @@
         "miado"
       ],
       "phrases": [
-        "Alterna momentos de completa independência com ronronadas longas no fim da tarde.",
+        "Passa a manhã sumido no telhado e só volta ronronando perto da hora do jantar.",
         "Especialista em saltos improváveis e em preferir caixas de papelão a caminhas caras.",
         "O felino mais popular dos lares com cores variadas, vigor resistente e muita personalidade."
       ],
@@ -4528,7 +4528,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Alterna momentos de completa independência com ronronadas longas no fim da tarde."
+          "Passa a manhã sumido no telhado e só volta ronronando perto da hora do jantar."
         ],
         "medio": [
           "Especialista em saltos improváveis e em preferir caixas de papelão a caminhas caras."
@@ -4930,7 +4930,7 @@
       "phrases": [
         "Tem papel sanitário silencioso nas rodovias e voa em bandos aproveitando o ar quente.",
         "Ajuda a limpar o ambiente consumindo carcaças e costuma abrir as asas ao sol da manhã.",
-        "Carniceiro indispensável ao ecossistema que plana em círculos nas correntes térmicas."
+        "Faxineiro natural de estradas e campos que plana alto em círculos usando o ar quente."
       ],
       "levels": {
         "dificil": [
@@ -4954,7 +4954,7 @@
           "Ajuda a limpar o ambiente consumindo carcaças e costuma abrir as asas ao sol da manhã."
         ],
         "facil": [
-          "Carniceiro indispensável ao ecossistema que plana em círculos nas correntes térmicas."
+          "Faxineiro natural de estradas e campos que plana alto em círculos usando o ar quente."
         ]
       }
     },
@@ -5560,7 +5560,7 @@
       "phrases": [
         "Costuma cooperar com peixes de recife para cercar presas escondidas entre corais.",
         "Habita fendas rochosas no recife e abre a boca ritmadamente para respirar.",
-        "Apresenta um muco amarelado sobre a pele que dá tom esverdeado ao corpo sinuoso."
+        "Um muco amarelado recobre a pele dando tom de musgo brilhante ao corpo sinuoso."
       ],
       "levels": {
         "dificil": [
@@ -5584,7 +5584,7 @@
           "Habita fendas rochosas no recife e abre a boca ritmadamente para respirar."
         ],
         "facil": [
-          "Apresenta um muco amarelado sobre a pele que dá tom esverdeado ao corpo sinuoso."
+          "Um muco amarelado recobre a pele dando tom de musgo brilhante ao corpo sinuoso."
         ]
       }
     },
@@ -5760,7 +5760,7 @@
       "name": "Pirarucu",
       "sub": "peixes_tubaroes",
       "word": "rio",
-      "phrase": "Escamas espessas quase impenetráveis e carne muito apreciada na culinária do norte.",
+      "phrase": "Revestido por placas ósseas tão duras que servem até de lixa artesanal nas comunidades ribeirinhas.",
       "words": [
         "rio",
         "manejo",
@@ -5769,7 +5769,7 @@
       ],
       "phrases": [
         "Projetos de pesca sustentável em lagos protegidos ajudaram a recuperar suas populações.",
-        "Escamas espessas quase impenetráveis e carne muito apreciada na culinária do norte.",
+        "Revestido por placas ósseas tão duras que servem até de lixa artesanal nas comunidades ribeirinhas.",
         "O gigante das águas doces brasileiras que precisa subir à superfície para respirar oxigênio com frequência."
       ],
       "levels": {
@@ -5791,7 +5791,7 @@
           "Projetos de pesca sustentável em lagos protegidos ajudaram a recuperar suas populações."
         ],
         "medio": [
-          "Escamas espessas quase impenetráveis e carne muito apreciada na culinária do norte."
+          "Revestido por placas ósseas tão duras que servem até de lixa artesanal nas comunidades ribeirinhas."
         ],
         "facil": [
           "O gigante das águas doces brasileiras que precisa subir à superfície para respirar oxigênio com frequência."
@@ -6684,7 +6684,7 @@
       "name": "Gato-do-Mato",
       "sub": "felinos_predadores",
       "word": "mata",
-      "phrase": "Pequeno felino silvestre brasileiro muito ágil que sobe com facilidade em troncos caçando pequenos roedores.",
+      "phrase": "Pequeno predador brasileiro de troncos que caça camundongos e lagartixas em silêncio.",
       "words": [
         "mata",
         "noite",
@@ -6692,8 +6692,8 @@
         "pintado"
       ],
       "phrases": [
-        "Evita cruzamentos abertos à luz do dia e defende uma área ampla só para si.",
-        "Pequeno felino silvestre brasileiro muito ágil que sobe com facilidade em troncos caçando pequenos roedores.",
+        "Cruza estradas rurais só no escuro e defende um trecho de mata só para si.",
+        "Pequeno predador brasileiro de troncos que caça camundongos e lagartixas em silêncio.",
         "Pelagem pintada com rosetas parecida com uma versão miniatura e graciosa de uma onça."
       ],
       "levels": {
@@ -6712,10 +6712,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Evita cruzamentos abertos à luz do dia e defende uma área ampla só para si."
+          "Cruza estradas rurais só no escuro e defende um trecho de mata só para si."
         ],
         "medio": [
-          "Pequeno felino silvestre brasileiro muito ágil que sobe com facilidade em troncos caçando pequenos roedores."
+          "Pequeno predador brasileiro de troncos que caça camundongos e lagartixas em silêncio."
         ],
         "facil": [
           "Pelagem pintada com rosetas parecida com uma versão miniatura e graciosa de uma onça."
@@ -7020,7 +7020,7 @@
       "name": "Jaguatirica",
       "sub": "felinos_predadores",
       "word": "mata",
-      "phrase": "Caçadora ágil e silenciosa que sobe em troncos com facilidade para capturar aves e pequenos roedores.",
+      "phrase": "Desloca-se junto aos igarapés entre o anoitecer e a aurora atrás de cutias e aves de solo.",
       "words": [
         "mata",
         "noite",
@@ -7029,7 +7029,7 @@
       ],
       "phrases": [
         "Deixa rastro discreto perto de igarapés e caça sobretudo entre o crepúsculo e a aurora.",
-        "Caçadora ágil e silenciosa que sobe em troncos com facilidade para capturar aves e pequenos roedores.",
+        "Desloca-se junto aos igarapés entre o anoitecer e a aurora atrás de cutias e aves de solo.",
         "Porte médio, pelagem em rosetas alongadas e excelente visão noturna nas matas."
       ],
       "levels": {
@@ -7051,7 +7051,7 @@
           "Deixa rastro discreto perto de igarapés e caça sobretudo entre o crepúsculo e a aurora."
         ],
         "medio": [
-          "Caçadora ágil e silenciosa que sobe em troncos com facilidade para capturar aves e pequenos roedores."
+          "Desloca-se junto aos igarapés entre o anoitecer e a aurora atrás de cutias e aves de solo."
         ],
         "facil": [
           "Porte médio, pelagem em rosetas alongadas e excelente visão noturna nas matas."
@@ -7238,7 +7238,7 @@
         "cauda"
       ],
       "phrases": [
-        "Caçador furtivo de pássaros, roedores e ovos.",
+        "Espreita ninhos e roedores no alto das árvores movendo o corpo fino sem fazer barulho.",
         "Move-se com extrema destreza pelas copas das árvores na escuridão.",
         "Pequeno carnívoro esguio com cauda comprida anelada."
       ],
@@ -7258,7 +7258,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Caçador furtivo de pássaros, roedores e ovos."
+          "Espreita ninhos e roedores no alto das árvores movendo o corpo fino sem fazer barulho."
         ],
         "medio": [
           "Move-se com extrema destreza pelas copas das árvores na escuridão."
@@ -7650,7 +7650,7 @@
       "name": "Raposa do Campo",
       "sub": "felinos_predadores",
       "word": "cerrado",
-      "phrase": "Porte esguio e pelagem acinzentada com ponta da cauda preta.",
+      "phrase": "Pelo acinzentado com a pontinha do rabo enegrecida destacando-se no cerrado aberto.",
       "words": [
         "cerrado",
         "cupins",
@@ -7658,8 +7658,8 @@
         "canino"
       ],
       "phrases": [
-        "Muito ágil em corridas curtas entre capins secos.",
-        "Porte esguio e pelagem acinzentada com ponta da cauda preta.",
+        "Arranca em disparadas velozes entre capins secos atrás de gafanhotos e cupins alados.",
+        "Pelo acinzentado com a pontinha do rabo enegrecida destacando-se no cerrado aberto.",
         "Canídeo esguio exclusivo do cerrado com focinho pontudo e orelhas sempre alertas."
       ],
       "levels": {
@@ -7678,10 +7678,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Muito ágil em corridas curtas entre capins secos."
+          "Arranca em disparadas velozes entre capins secos atrás de gafanhotos e cupins alados."
         ],
         "medio": [
-          "Porte esguio e pelagem acinzentada com ponta da cauda preta."
+          "Pelo acinzentado com a pontinha do rabo enegrecida destacando-se no cerrado aberto."
         ],
         "facil": [
           "Canídeo esguio exclusivo do cerrado com focinho pontudo e orelhas sempre alertas."
@@ -7700,7 +7700,7 @@
         "carapaça"
       ],
       "phrases": [
-        "Alimenta-se de vermes, larvas, carniça e raízes tenras.",
+        "Remexe o solo seco com o focinho atrás de larvas, minhocas e raízes macias.",
         "Carapaça óssea resistente articulada em bandas móveis.",
         "Cava buracos profundos na terra em questão de poucos segundos."
       ],
@@ -7720,7 +7720,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Alimenta-se de vermes, larvas, carniça e raízes tenras."
+          "Remexe o solo seco com o focinho atrás de larvas, minhocas e raízes macias."
         ],
         "medio": [
           "Carapaça óssea resistente articulada em bandas móveis."
@@ -7742,7 +7742,7 @@
         "orelhas"
       ],
       "phrases": [
-        "Caçador solitário e silencioso das noites áridas.",
+        "Tufos negros compridos nas pontas das orelhas mexem como antenas ao ouvir um ruído.",
         "Capaz de saltar até três metros no ar para capturar pássaros em voo.",
         "Elegante caçador de estepes e savanas com tufos pretos no topo das orelhas."
       ],
@@ -7762,7 +7762,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Caçador solitário e silencioso das noites áridas."
+          "Tufos negros compridos nas pontas das orelhas mexem como antenas ao ouvir um ruído."
         ],
         "medio": [
           "Capaz de saltar até três metros no ar para capturar pássaros em voo."
@@ -8372,9 +8372,9 @@
         "migração"
       ],
       "phrases": [
-        "Fica de pé minutos após nascer para acompanhar o ritmo da manada.",
+        "O filhote já consegue caminhar poucos minutos depois do parto para não ficar para trás na savana.",
         "Herbívoro incansável que protagoniza migrações gigantescas pelas planícies africanas.",
-        "Corpo musculoso cinza-azulado com listras escuras verticais e crina preta."
+        "Corpo musculoso acinzentado com listras escuras verticais e crina preta no pescoço."
       ],
       "levels": {
         "dificil": [
@@ -8392,13 +8392,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Fica de pé minutos após nascer para acompanhar o ritmo da manada."
+          "O filhote já consegue caminhar poucos minutos depois do parto para não ficar para trás na savana."
         ],
         "medio": [
           "Herbívoro incansável que protagoniza migrações gigantescas pelas planícies africanas."
         ],
         "facil": [
-          "Corpo musculoso cinza-azulado com listras escuras verticais e crina preta."
+          "Corpo musculoso acinzentado com listras escuras verticais e crina preta no pescoço."
         ]
       }
     },
@@ -8414,7 +8414,7 @@
         "lhama"
       ],
       "phrases": [
-        "Escala encostas pedregosas com grande equilíbrio.",
+        "Enfrenta ventanias geladas dos planaltos sul-americanos e dispara cuspe se alguém o irrita.",
         "Ancestral direto da lhama doméstica que vive em bandos liderados por um macho.",
         "Camelídeo silvestre de pelagem fofa castanha típico das estepes frias do sul."
       ],
@@ -8434,7 +8434,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Escala encostas pedregosas com grande equilíbrio."
+          "Enfrenta ventanias geladas dos planaltos sul-americanos e dispara cuspe se alguém o irrita."
         ],
         "medio": [
           "Ancestral direto da lhama doméstica que vive em bandos liderados por um macho."
@@ -8750,7 +8750,7 @@
         "baixinho"
       ],
       "phrases": [
-        "Apesar do tamanho reduzido possui força incrível proporcional ao corpo.",
+        "Mesmo baixinho, aguenta puxar carroças pesadas em terrenos pedregosos de ilhas frias.",
         "Equino em miniatura resistente ao frio, originário de ilhas ventosas do norte.",
         "Pelagem grossa de inverno e crina abundante que cobre os olhos."
       ],
@@ -8770,7 +8770,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Apesar do tamanho reduzido possui força incrível proporcional ao corpo."
+          "Mesmo baixinho, aguenta puxar carroças pesadas em terrenos pedregosos de ilhas frias."
         ],
         "medio": [
           "Equino em miniatura resistente ao frio, originário de ilhas ventosas do norte."
@@ -8792,7 +8792,7 @@
         "orelhudo"
       ],
       "phrases": [
-        "Passo marchado e temperamento calmo e confiável.",
+        "Seleção brasileira célebre pelo andar macio que não sacoleja quem vai na sela por horas.",
         "Raça nobre de asno desenvolvida no Brasil para produção de muares de sela.",
         "Orelhas compridas bem aprumadas e pelagem ruça característica."
       ],
@@ -8812,7 +8812,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Passo marchado e temperamento calmo e confiável."
+          "Seleção brasileira célebre pelo andar macio que não sacoleja quem vai na sela por horas."
         ],
         "medio": [
           "Raça nobre de asno desenvolvida no Brasil para produção de muares de sela."
@@ -9162,7 +9162,7 @@
       "name": "Coelho Nova Zelândia Branco",
       "sub": "domesticos_fazenda",
       "word": "laboratório",
-      "phrase": "Muito popular como animal de estimação calmo e silencioso.",
+      "phrase": "Escolhido como companheiro de estimação manso e silencioso que mastiga feno na gaiola.",
       "words": [
         "laboratório",
         "gaiola",
@@ -9171,7 +9171,7 @@
       ],
       "phrases": [
         "Pernas traseiras fortes para saltos e postura alerta.",
-        "Muito popular como animal de estimação calmo e silencioso.",
+        "Escolhido como companheiro de estimação manso e silencioso que mastiga feno na gaiola.",
         "Focinho que mexe sem parar e dentes incisivos de crescimento contínuo."
       ],
       "levels": {
@@ -9193,7 +9193,7 @@
           "Pernas traseiras fortes para saltos e postura alerta."
         ],
         "medio": [
-          "Muito popular como animal de estimação calmo e silencioso."
+          "Escolhido como companheiro de estimação manso e silencioso que mastiga feno na gaiola."
         ],
         "facil": [
           "Focinho que mexe sem parar e dentes incisivos de crescimento contínuo."
@@ -9204,7 +9204,7 @@
       "name": "Coelho Cabeça de Leão",
       "sub": "domesticos_fazenda",
       "word": "escova",
-      "phrase": "Muito procurado como pet de apartamento pelo tamanho compacto e meiguice.",
+      "phrase": "Pequeno o suficiente para viver em apartamento, ganhou fãs pela carinha redonda e mansa.",
       "words": [
         "escova",
         "gaiola",
@@ -9213,7 +9213,7 @@
       ],
       "phrases": [
         "Mantém postura alerta no cercadinho e aprecia brinquedos de madeira para desgastar dentes.",
-        "Muito procurado como pet de apartamento pelo tamanho compacto e meiguice.",
+        "Pequeno o suficiente para viver em apartamento, ganhou fãs pela carinha redonda e mansa.",
         "Requer escovação carinhosa para manter a juba livre de nós."
       ],
       "levels": {
@@ -9235,7 +9235,7 @@
           "Mantém postura alerta no cercadinho e aprecia brinquedos de madeira para desgastar dentes."
         ],
         "medio": [
-          "Muito procurado como pet de apartamento pelo tamanho compacto e meiguice."
+          "Pequeno o suficiente para viver em apartamento, ganhou fãs pela carinha redonda e mansa."
         ],
         "facil": [
           "Requer escovação carinhosa para manter a juba livre de nós."
@@ -9254,9 +9254,9 @@
         "pastoreio"
       ],
       "phrases": [
-        "Pelagem preta e branca comum com cauda de ponta alva.",
+        "Costuma ostentar manto escuro contrastado com peito alvo e ponta clara na cauda.",
         "Energia inesgotável que exige exercícios diários intensos e circuitos de agility.",
-        "Famoso pelo olhar fixo penetrante com que controla rebanhos de ovelhas."
+        "Famoso pelo olhar fixo penetrante com que conduz ovelhas pelo pasto inteiro."
       ],
       "levels": {
         "dificil": [
@@ -9274,13 +9274,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Pelagem preta e branca comum com cauda de ponta alva."
+          "Costuma ostentar manto escuro contrastado com peito alvo e ponta clara na cauda."
         ],
         "medio": [
           "Energia inesgotável que exige exercícios diários intensos e circuitos de agility."
         ],
         "facil": [
-          "Famoso pelo olhar fixo penetrante com que controla rebanhos de ovelhas."
+          "Famoso pelo olhar fixo penetrante com que conduz ovelhas pelo pasto inteiro."
         ]
       }
     },
@@ -9590,7 +9590,7 @@
         "rosetas"
       ],
       "phrases": [
-        "Gosta de brincar na água e de passear de coleira.",
+        "Manchas arredondadas no dorso lembram um pequeno felino de selva e ele ainda entra na água.",
         "Músculos bem definidos e agilidade surpreendente para saltos altos.",
         "Pelagem reluzente com manchas oceladas de contornos escuros."
       ],
@@ -9610,7 +9610,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Gosta de brincar na água e de passear de coleira."
+          "Manchas arredondadas no dorso lembram um pequeno felino de selva e ele ainda entra na água."
         ],
         "medio": [
           "Músculos bem definidos e agilidade surpreendente para saltos altos."
@@ -9960,7 +9960,7 @@
       "name": "Galo Índio Gigante",
       "sub": "domesticos_fazenda",
       "word": "criador",
-      "phrase": "Muito valorizado em leilões agropecuários por criadores especializados.",
+      "phrase": "Atinge altos lances em feiras rurais brasileiras quando exibe pernas longas e porte firme.",
       "words": [
         "criador",
         "terreiro",
@@ -9968,8 +9968,8 @@
         "altão"
       ],
       "phrases": [
-        "Apesar do porte imponente é uma ave dócil e tranquila.",
-        "Muito valorizado em leilões agropecuários por criadores especializados.",
+        "Mesmo passando de um metro de altura, surpreende criadores pelo jeitão calmo no terreiro.",
+        "Atinge altos lances em feiras rurais brasileiras quando exibe pernas longas e porte firme.",
         "Raça de galináceo desenvolvida no Brasil cujos machos passam de um metro de altura."
       ],
       "levels": {
@@ -9988,10 +9988,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Apesar do porte imponente é uma ave dócil e tranquila."
+          "Mesmo passando de um metro de altura, surpreende criadores pelo jeitão calmo no terreiro."
         ],
         "medio": [
-          "Muito valorizado em leilões agropecuários por criadores especializados."
+          "Atinge altos lances em feiras rurais brasileiras quando exibe pernas longas e porte firme."
         ],
         "facil": [
           "Raça de galináceo desenvolvida no Brasil cujos machos passam de um metro de altura."
@@ -10044,7 +10044,7 @@
       "name": "Marreco Pompom",
       "sub": "domesticos_fazenda",
       "word": "lago",
-      "phrase": "Muito apreciado em lagos de jardins e chácaras pela beleza exótica.",
+      "phrase": "Costuma enfeitar lagos de chácaras com seu nado tranquilo e plumagem alva e macia.",
       "words": [
         "lago",
         "topete",
@@ -10053,8 +10053,8 @@
       ],
       "phrases": [
         "Dócil e sociável, convive bem com outras aves aquáticas em lagos e quintais.",
-        "Muito apreciado em lagos de jardins e chácaras pela beleza exótica.",
-        "Nado calmo e gracioso exibindo seu topete peculiar."
+        "Costuma enfeitar lagos de chácaras com seu nado tranquilo e plumagem alva e macia.",
+        "Flutua sereno exibindo um tufo redondo de penas que parece boina sobre a cabeça."
       ],
       "levels": {
         "dificil": [
@@ -10075,10 +10075,10 @@
           "Dócil e sociável, convive bem com outras aves aquáticas em lagos e quintais."
         ],
         "medio": [
-          "Muito apreciado em lagos de jardins e chácaras pela beleza exótica."
+          "Costuma enfeitar lagos de chácaras com seu nado tranquilo e plumagem alva e macia."
         ],
         "facil": [
-          "Nado calmo e gracioso exibindo seu topete peculiar."
+          "Flutua sereno exibindo um tufo redondo de penas que parece boina sobre a cabeça."
         ]
       }
     },
@@ -10128,7 +10128,7 @@
       "name": "Peru Doméstico",
       "sub": "domesticos_fazenda",
       "word": "banquete",
-      "phrase": "Pele nua enrugada no pescoço que muda de cor do azul ao vermelho vivo.",
+      "phrase": "Exibe barbela pendente sobre o bico e pele rugosa que alterna azul e escarlate ao se excitar.",
       "words": [
         "banquete",
         "terreiro",
@@ -10137,7 +10137,7 @@
       ],
       "phrases": [
         "Presença tradicional nas mesas fartas e banquetes festivos de fim de ano.",
-        "Pele nua enrugada no pescoço que muda de cor do azul ao vermelho vivo.",
+        "Exibe barbela pendente sobre o bico e pele rugosa que alterna azul e escarlate ao se excitar.",
         "Grande porte e som característico de grugrulejo emitido enquanto abre a cauda em leque."
       ],
       "levels": {
@@ -10159,7 +10159,7 @@
           "Presença tradicional nas mesas fartas e banquetes festivos de fim de ano."
         ],
         "medio": [
-          "Pele nua enrugada no pescoço que muda de cor do azul ao vermelho vivo."
+          "Exibe barbela pendente sobre o bico e pele rugosa que alterna azul e escarlate ao se excitar."
         ],
         "facil": [
           "Grande porte e som característico de grugrulejo emitido enquanto abre a cauda em leque."
@@ -10296,7 +10296,7 @@
       "name": "Têm-têm da Amazônia",
       "sub": "aves",
       "word": "floresta",
-      "phrase": "Alimenta-se de pequenos frutos e bagas nas margens dos rios amazônicos.",
+      "phrase": "Procura frutinhas e bagas coloridas nos galhos que se inclinam sobre rios amazônicos.",
       "words": [
         "floresta",
         "frutas",
@@ -10305,7 +10305,7 @@
       ],
       "phrases": [
         "Move-se rapidamente entre as ramagens do sub-bosque.",
-        "Alimenta-se de pequenos frutos e bagas nas margens dos rios amazônicos.",
+        "Procura frutinhas e bagas coloridas nos galhos que se inclinam sobre rios amazônicos.",
         "Pequena ave arborícola com topete pontiagudo e cores vibrantes."
       ],
       "levels": {
@@ -10327,7 +10327,7 @@
           "Move-se rapidamente entre as ramagens do sub-bosque."
         ],
         "medio": [
-          "Alimenta-se de pequenos frutos e bagas nas margens dos rios amazônicos."
+          "Procura frutinhas e bagas coloridas nos galhos que se inclinam sobre rios amazônicos."
         ],
         "facil": [
           "Pequena ave arborícola com topete pontiagudo e cores vibrantes."
@@ -10800,7 +10800,7 @@
       "name": "Cardeal do Sul",
       "sub": "aves",
       "word": "gaúcho",
-      "phrase": "Canto flautado melodioso muito apreciado por passarinheiros.",
+      "phrase": "Seu assobio limpo e melodioso costuma animar as cercas de estâncias e estradas do pampa.",
       "words": [
         "gaúcho",
         "pampa",
@@ -10809,7 +10809,7 @@
       ],
       "phrases": [
         "Vive em casais nos campos, capões e matas ciliares do sul e centro do país.",
-        "Canto flautado melodioso muito apreciado por passarinheiros.",
+        "Seu assobio limpo e melodioso costuma animar as cercas de estâncias e estradas do pampa.",
         "Ostenta um topete pontiagudo vermelho-escarlate que se destaca nos campos abertos."
       ],
       "levels": {
@@ -10831,7 +10831,7 @@
           "Vive em casais nos campos, capões e matas ciliares do sul e centro do país."
         ],
         "medio": [
-          "Canto flautado melodioso muito apreciado por passarinheiros."
+          "Seu assobio limpo e melodioso costuma animar as cercas de estâncias e estradas do pampa."
         ],
         "facil": [
           "Ostenta um topete pontiagudo vermelho-escarlate que se destaca nos campos abertos."
@@ -10850,7 +10850,7 @@
         "gola"
       ],
       "phrases": [
-        "Muito popular e comum em áreas rurais e beiras de estradas.",
+        "Salta entre moitas de capim em estradas rurais e já inspirou muitos criadores pelo canto rápido.",
         "Alimenta-se pendurado nas hastes de capim colhendo sementes maduras.",
         "Pequeno pássaro canoro com faixa branca fina contornando o pescoço escuro."
       ],
@@ -10870,7 +10870,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Muito popular e comum em áreas rurais e beiras de estradas."
+          "Salta entre moitas de capim em estradas rurais e já inspirou muitos criadores pelo canto rápido."
         ],
         "medio": [
           "Alimenta-se pendurado nas hastes de capim colhendo sementes maduras."
@@ -10884,7 +10884,7 @@
       "name": "Trinca Ferro",
       "sub": "aves",
       "word": "gaiola",
-      "phrase": "Alimenta-se de frutos silvestres, insetos e sementes duras.",
+      "phrase": "Quebra sementes bem duras com facilidade além de colher insetos e frutinhas silvestres.",
       "words": [
         "gaiola",
         "mata",
@@ -10893,7 +10893,7 @@
       ],
       "phrases": [
         "Também conhecido popularmente em várias regiões pelo nome de pixarro.",
-        "Alimenta-se de frutos silvestres, insetos e sementes duras.",
+        "Quebra sementes bem duras com facilidade além de colher insetos e frutinhas silvestres.",
         "Pássaro robusto com bico grosso de cor chumbo e sobrancelha branca longa."
       ],
       "levels": {
@@ -10915,7 +10915,7 @@
           "Também conhecido popularmente em várias regiões pelo nome de pixarro."
         ],
         "medio": [
-          "Alimenta-se de frutos silvestres, insetos e sementes duras."
+          "Quebra sementes bem duras com facilidade além de colher insetos e frutinhas silvestres."
         ],
         "facil": [
           "Pássaro robusto com bico grosso de cor chumbo e sobrancelha branca longa."
@@ -11732,7 +11732,7 @@
         "mergulho"
       ],
       "phrases": [
-        "Olhar dócil e passos desajeitados em solo.",
+        "Caminha desengonçado entre pedras costeiras antes de se lançar da beira do penhasco.",
         "Faz ninhos no chão de ilhas rochosas oceânicas isoladas longe da costa.",
         "Lança-se do alto em mergulhos verticais como torpedo atrás de cardumes de sardinhas."
       ],
@@ -11752,7 +11752,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Olhar dócil e passos desajeitados em solo."
+          "Caminha desengonçado entre pedras costeiras antes de se lançar da beira do penhasco."
         ],
         "medio": [
           "Faz ninhos no chão de ilhas rochosas oceânicas isoladas longe da costa."
@@ -11774,7 +11774,7 @@
         "capuz"
       ],
       "phrases": [
-        "Pés avermelhados e voo ágil com ventos costeiros.",
+        "Aproveita o vento da arrebentação para planar quase imóvel procurando peixes à tona.",
         "Acompanha barcos pesqueiros disputando sobras com gritos estridentes.",
         "Adquire capuz de penas pretas na cabeça durante a temporada reprodutiva."
       ],
@@ -11794,7 +11794,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Pés avermelhados e voo ágil com ventos costeiros."
+          "Aproveita o vento da arrebentação para planar quase imóvel procurando peixes à tona."
         ],
         "medio": [
           "Acompanha barcos pesqueiros disputando sobras com gritos estridentes."
@@ -12194,7 +12194,7 @@
         "tentáculos"
       ],
       "phrases": [
-        "Apesar do porte menor que uma bola de golfe, exibe aros azulados brilhantes ao se irritar.",
+        "Cabe inteiro na mão humana, mas acende aros luminosos brilhantes quando é incomodado.",
         "Habitante discreto de poças de maré e recifes rasos em mares tropicais.",
         "A tetrodotoxina de sua saliva causa paralisia respiratória em poucos minutos."
       ],
@@ -12214,7 +12214,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Apesar do porte menor que uma bola de golfe, exibe aros azulados brilhantes ao se irritar."
+          "Cabe inteiro na mão humana, mas acende aros luminosos brilhantes quando é incomodado."
         ],
         "medio": [
           "Habitante discreto de poças de maré e recifes rasos em mares tropicais."
@@ -12614,7 +12614,7 @@
         "casco"
       ],
       "phrases": [
-        "Muito comum em igarapés, lagos e rios de água calma.",
+        "Facilmente avistada nas margens calmas de igarapés amazônicos fugindo ao menor barulho.",
         "Adora tomar sol em troncos flutuantes enfileirada com outros companheiros.",
         "Tartaruga de água doce com marcantes pintas amarelas na cabeça e queixo."
       ],
@@ -12634,7 +12634,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Muito comum em igarapés, lagos e rios de água calma."
+          "Facilmente avistada nas margens calmas de igarapés amazônicos fugindo ao menor barulho."
         ],
         "medio": [
           "Adora tomar sol em troncos flutuantes enfileirada com outros companheiros."
@@ -12992,7 +12992,7 @@
         "pernas"
       ],
       "phrases": [
-        "Espécie muito criada em ranários comerciais.",
+        "Criada em tanques comerciais para abate e temida fora de seu habitat pelo apetite voraz.",
         "Boca imensa que engole sem cerimônia insetos, peixes, passarinhos e outros sapos.",
         "Pernas traseiras extremamente musculosas capazes de impulsionar saltos enormes."
       ],
@@ -13012,7 +13012,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Espécie muito criada em ranários comerciais."
+          "Criada em tanques comerciais para abate e temida fora de seu habitat pelo apetite voraz."
         ],
         "medio": [
           "Boca imensa que engole sem cerimônia insetos, peixes, passarinhos e outros sapos."
@@ -13194,7 +13194,7 @@
       "name": "Cobra D Água Comum",
       "sub": "repteis_anfibios",
       "word": "lagoa",
-      "phrase": "Alimenta-se de alevinos, girinos e pequenas rãs nas margens com capim.",
+      "phrase": "Captura alevinos, girinos e pequenas rãs rondando o capim molhado nas beiras de lagoa.",
       "words": [
         "lagoa",
         "brejo",
@@ -13203,7 +13203,7 @@
       ],
       "phrases": [
         "Cores discretas marrom ou esverdeadas que imitam gravetos.",
-        "Alimenta-se de alevinos, girinos e pequenas rãs nas margens com capim.",
+        "Captura alevinos, girinos e pequenas rãs rondando o capim molhado nas beiras de lagoa.",
         "Serpente delgada inofensiva que nada com desenvoltura na superfície de represas."
       ],
       "levels": {
@@ -13225,7 +13225,7 @@
           "Cores discretas marrom ou esverdeadas que imitam gravetos."
         ],
         "medio": [
-          "Alimenta-se de alevinos, girinos e pequenas rãs nas margens com capim."
+          "Captura alevinos, girinos e pequenas rãs rondando o capim molhado nas beiras de lagoa."
         ],
         "facil": [
           "Serpente delgada inofensiva que nada com desenvoltura na superfície de represas."
@@ -13404,7 +13404,7 @@
       "name": "Peixe Cirurgião Azul",
       "sub": "peixes_tubaroes",
       "word": "recife",
-      "phrase": "Alimenta-se de algas filamentosas mantendo os corais limpos e saudáveis.",
+      "phrase": "Raspando algas o dia inteiro, funciona como jardineiro discreto que mantém o recife saudável.",
       "words": [
         "recife",
         "cardume",
@@ -13413,7 +13413,7 @@
       ],
       "phrases": [
         "Ficou célebre no cinema animado por sua memória curta e jeitão entusiasmado.",
-        "Alimenta-se de algas filamentosas mantendo os corais limpos e saudáveis.",
+        "Raspando algas o dia inteiro, funciona como jardineiro discreto que mantém o recife saudável.",
         "Possui lâmina óssea afiada como bisturi na base da cauda usada para defesa."
       ],
       "levels": {
@@ -13435,7 +13435,7 @@
           "Ficou célebre no cinema animado por sua memória curta e jeitão entusiasmado."
         ],
         "medio": [
-          "Alimenta-se de algas filamentosas mantendo os corais limpos e saudáveis."
+          "Raspando algas o dia inteiro, funciona como jardineiro discreto que mantém o recife saudável."
         ],
         "facil": [
           "Possui lâmina óssea afiada como bisturi na base da cauda usada para defesa."
@@ -13622,7 +13622,7 @@
         "chifres"
       ],
       "phrases": [
-        "Fica de pé nas patas traseiras para alcançar folhas de acácias altas.",
+        "Equilibra-se nos cascos de trás esticando o pescoço comprido para beliscar folhas altas de acácia.",
         "Pescoço e dorso avermelhados com peito e pernas brancas.",
         "Chifres anelados em formato elegante de lira em ambos os sexos."
       ],
@@ -13642,7 +13642,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Fica de pé nas patas traseiras para alcançar folhas de acácias altas."
+          "Equilibra-se nos cascos de trás esticando o pescoço comprido para beliscar folhas altas de acácia."
         ],
         "medio": [
           "Pescoço e dorso avermelhados com peito e pernas brancas."
@@ -13664,7 +13664,7 @@
         "enorme"
       ],
       "phrases": [
-        "Apesar do tamanho colossal possui temperamento extremamente calmo e carinhoso.",
+        "Mesmo chegando à altura da cintura de um adulto, age como companheiro gentil dentro de casa.",
         "Adora se esparramar no sofá como se fosse um cachorro de colo.",
         "Inspirou um cachorro gigante e medroso muito famoso nos desenhos animados."
       ],
@@ -13684,7 +13684,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Apesar do tamanho colossal possui temperamento extremamente calmo e carinhoso."
+          "Mesmo chegando à altura da cintura de um adulto, age como companheiro gentil dentro de casa."
         ],
         "medio": [
           "Adora se esparramar no sofá como se fosse um cachorro de colo."
@@ -13748,7 +13748,7 @@
         "tricolor"
       ],
       "phrases": [
-        "Pelagem longa e macia que exige escovação frequente.",
+        "Manto tricolor farto e macio que protege o corpo nas encostas úmidas e frias de montanha.",
         "Temperamento extraordinariamente dócil, paciente e protetor com crianças.",
         "Usado historicamente nas fazendas alpinas para puxar carrinhos de leite e pastorear."
       ],
@@ -13768,7 +13768,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Pelagem longa e macia que exige escovação frequente."
+          "Manto tricolor farto e macio que protege o corpo nas encostas úmidas e frias de montanha."
         ],
         "medio": [
           "Temperamento extraordinariamente dócil, paciente e protetor com crianças."
@@ -13866,7 +13866,7 @@
       "name": "Jacutinga da Mata",
       "sub": "aves",
       "word": "palmito",
-      "phrase": "Garganta com pele nua colorida em tons de vermelho e azul vivo.",
+      "phrase": "Barbela escarlate no pescoço e patas rosadas ganham destaque quando desce do alto das palmeiras.",
       "words": [
         "palmito",
         "sementes",
@@ -13875,7 +13875,7 @@
       ],
       "phrases": [
         "Voa com batidas lentas e planas entre as copas em busca de frutos de palmito.",
-        "Garganta com pele nua colorida em tons de vermelho e azul vivo.",
+        "Barbela escarlate no pescoço e patas rosadas ganham destaque quando desce do alto das palmeiras.",
         "Grande ave florestal arborícola com topete branco de penas crespas."
       ],
       "levels": {
@@ -13897,7 +13897,7 @@
           "Voa com batidas lentas e planas entre as copas em busca de frutos de palmito."
         ],
         "medio": [
-          "Garganta com pele nua colorida em tons de vermelho e azul vivo."
+          "Barbela escarlate no pescoço e patas rosadas ganham destaque quando desce do alto das palmeiras."
         ],
         "facil": [
           "Grande ave florestal arborícola com topete branco de penas crespas."
@@ -13916,7 +13916,7 @@
         "piado"
       ],
       "phrases": [
-        "Alimenta-se de pequenas sementes e insetos no solo.",
+        "Cisca folhas secas no chão da capoeira procurando sementes miúdas e insetos escondidos.",
         "Levanta voo explosivo e ruidoso bem diante dos pés de quem caminha na trilha.",
         "Canto melancólico que soa como um lamento agudo e trinado repetitivo."
       ],
@@ -13936,7 +13936,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Alimenta-se de pequenas sementes e insetos no solo."
+          "Cisca folhas secas no chão da capoeira procurando sementes miúdas e insetos escondidos."
         ],
         "medio": [
           "Levanta voo explosivo e ruidoso bem diante dos pés de quem caminha na trilha."
@@ -14672,7 +14672,7 @@
         "parasita"
       ],
       "phrases": [
-        "Detecta respiração e calor de quem passa perto antes de se agarrar ao pelo.",
+        "Percebe o calor e a respiração de quem se aproxima antes de se prender firme ao pelo.",
         "Espera na ponta do mato alto por um animal de passagem para se fixar na pele.",
         "Agarra-se firme atrás da orelha do gado e cresce inchado ao sugar sangue no pasto."
       ],
@@ -14692,7 +14692,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Detecta respiração e calor de quem passa perto antes de se agarrar ao pelo."
+          "Percebe o calor e a respiração de quem se aproxima antes de se prender firme ao pelo."
         ],
         "medio": [
           "Espera na ponta do mato alto por um animal de passagem para se fixar na pele."

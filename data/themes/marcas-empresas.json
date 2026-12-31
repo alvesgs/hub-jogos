@@ -56,7 +56,7 @@
         "minimalismo"
       ],
       "phrases": [
-        "Desperta debates intensos entre fidelidade devota e críticas sobre preço elevado.",
+        "Uma fruta mordida monocromática estampa caixas brancas, vitrines de vidro e cabos próprios.",
         "Aposta em minimalismo rígido, embalagens cuidadas e lançamentos encenados no palco.",
         "Constrói um ecossistema fechado em alumínio que integra telefone, relógio e computador."
       ],
@@ -76,7 +76,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Desperta debates intensos entre fidelidade devota e críticas sobre preço elevado."
+          "Uma fruta mordida monocromática estampa caixas brancas, vitrines de vidro e cabos próprios."
         ],
         "medio": [
           "Aposta em minimalismo rígido, embalagens cuidadas e lançamentos encenados no palco."
@@ -1308,7 +1308,7 @@
       "name": "McDonald's",
       "sub": "alimentos_fastfood",
       "word": "arcos",
-      "phrase": "Ficou inseparável do atendimento rápido em bandejas e combos para viagem.",
+      "phrase": "Bandejas vermelhas, drive-thru ágil e pacotes de papel identificam seus lanches rápidos.",
       "words": [
         "arcos",
         "combo",
@@ -1316,8 +1316,8 @@
         "drive"
       ],
       "phrases": [
-        "Promete previsibilidade absoluta em qualquer estrada, shopping ou aeroporto.",
-        "Ficou inseparável do atendimento rápido em bandejas e combos para viagem.",
+        "Dois arcos amarelos formando letra gigante brilham à distância em estradas e praças de lanche.",
+        "Bandejas vermelhas, drive-thru ágil e pacotes de papel identificam seus lanches rápidos.",
         "Seus arcos dourados despertam nostalgia de passeios curtos e lanches em grupo."
       ],
       "levels": {
@@ -1336,10 +1336,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Promete previsibilidade absoluta em qualquer estrada, shopping ou aeroporto."
+          "Dois arcos amarelos formando letra gigante brilham à distância em estradas e praças de lanche."
         ],
         "medio": [
-          "Ficou inseparável do atendimento rápido em bandejas e combos para viagem."
+          "Bandejas vermelhas, drive-thru ágil e pacotes de papel identificam seus lanches rápidos."
         ],
         "facil": [
           "Seus arcos dourados despertam nostalgia de passeios curtos e lanches em grupo."
@@ -1358,7 +1358,7 @@
         "fórmula"
       ],
       "phrases": [
-        "Associa o refrigerante gelado a brindes coletivos e refeições compartilhadas.",
+        "Letras cursivas brancas sobre fundo vermelho vestem garrafas curvilíneas com tampinha metálica.",
         "Preserva uma fórmula cercada de lendas comerciais e forte presença em datas festivas.",
         "A garrafa de vidro curvilínea e o rótulo vermelho dispensam leitura na prateleira."
       ],
@@ -1378,7 +1378,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Associa o refrigerante gelado a brindes coletivos e refeições compartilhadas."
+          "Letras cursivas brancas sobre fundo vermelho vestem garrafas curvilíneas com tampinha metálica."
         ],
         "medio": [
           "Preserva uma fórmula cercada de lendas comerciais e forte presença em datas festivas."
@@ -1400,7 +1400,7 @@
         "grelha"
       ],
       "phrases": [
-        "Disputa o público de lanches rápidos com sanduíches robustos e batatas crocantes.",
+        "Coroas de papelão distribuídas no balcão acompanham sanduíches grelhados direto na chama.",
         "Destaca o preparo da carne direto na grelha com leve toque defumado de churrasco.",
         "Distribui coroas de papelão douradas enquanto provoca rivais em campanhas bem-humoradas."
       ],
@@ -1420,7 +1420,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Disputa o público de lanches rápidos com sanduíches robustos e batatas crocantes."
+          "Coroas de papelão distribuídas no balcão acompanham sanduíches grelhados direto na chama."
         ],
         "medio": [
           "Destaca o preparo da carne direto na grelha com leve toque defumado de churrasco."
@@ -1442,7 +1442,7 @@
         "avelãs"
       ],
       "phrases": [
-        "Virou recheio cobiçado em sobremesas, churros e panquecas de confeitaria.",
+        "O pote gordo de tampa branca guarda creme denso de cacau e avelã disputado na colher.",
         "Creme italiano de avelãs com cacau que conquistou mesas de café da manhã.",
         "Pote bojudo de vidro com tampa branca que acompanha crepes, pães e colheradas puras."
       ],
@@ -1462,7 +1462,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Virou recheio cobiçado em sobremesas, churros e panquecas de confeitaria."
+          "O pote gordo de tampa branca guarda creme denso de cacau e avelã disputado na colher."
         ],
         "medio": [
           "Creme italiano de avelãs com cacau que conquistou mesas de café da manhã."
@@ -1484,7 +1484,7 @@
         "cafeteria"
       ],
       "phrases": [
-        "Transformou a cafeteria em ponto de encontro com poltronas, mesas e sinal sem fio.",
+        "Uma sereia verde no copo branco acompanha o nome rabiscado de canetão na hora do pedido.",
         "Famosa por anotar nomes dos clientes a caneta nos copos descartáveis no balcão.",
         "Logotipo verde com sereia estampado em bebidas geladas cobertas por chantilly."
       ],
@@ -1504,7 +1504,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Transformou a cafeteria em ponto de encontro com poltronas, mesas e sinal sem fio."
+          "Uma sereia verde no copo branco acompanha o nome rabiscado de canetão na hora do pedido."
         ],
         "medio": [
           "Famosa por anotar nomes dos clientes a caneta nos copos descartáveis no balcão."
@@ -1526,7 +1526,7 @@
         "cola"
       ],
       "phrases": [
-        "Marcou gerações com comerciais musicais e presença forte em grandes estádios.",
+        "Um globo cortado por ondas vermelha, branca e azul trava duelo antigo nas geladeiras.",
         "Adotou o azul vibrante nas latinhas para se destacar imediatamente nas geladeiras.",
         "Histórica rival das colas identificada pelo globo dividido por uma onda branca."
       ],
@@ -1546,7 +1546,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Marcou gerações com comerciais musicais e presença forte em grandes estádios."
+          "Um globo cortado por ondas vermelha, branca e azul trava duelo antigo nas geladeiras."
         ],
         "medio": [
           "Adotou o azul vibrante nas latinhas para se destacar imediatamente nas geladeiras."
@@ -1568,7 +1568,7 @@
         "energético"
       ],
       "phrases": [
-        "Costuma aparecer em madrugadas de estudo, festivais longos e camarotes.",
+        "Dois touros vermelhos frente a frente estampam latas finas azuis e prateadas de cafeína.",
         "Construiu um ecossistema de eventos esportivos, saltos extremos e mídia própria.",
         "Lata estreita de tons frios associada a manobras radicais e pistas de corrida."
       ],
@@ -1588,7 +1588,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Costuma aparecer em madrugadas de estudo, festivais longos e camarotes."
+          "Dois touros vermelhos frente a frente estampam latas finas azuis e prateadas de cafeína."
         ],
         "medio": [
           "Construiu um ecossistema de eventos esportivos, saltos extremos e mídia própria."
@@ -1602,7 +1602,7 @@
       "name": "Doritos",
       "sub": "alimentos_fastfood",
       "word": "triângulo",
-      "phrase": "Presença frequente em sessões de cinema e festas acompanhado de molhos picantes.",
+      "phrase": "O pacote preto ou vermelho disputa atenções com guacamole em noites de filme em casa.",
       "words": [
         "triângulo",
         "laranja",
@@ -1610,8 +1610,8 @@
         "salgadinho"
       ],
       "phrases": [
-        "Aposta em crocância acentuada e sabores marcantes de queijo e pimenta.",
-        "Presença frequente em sessões de cinema e festas acompanhado de molhos picantes.",
+        "Triângulos alaranjados de milho deixam um pó temperado inconfundível na ponta dos dedos.",
+        "O pacote preto ou vermelho disputa atenções com guacamole em noites de filme em casa.",
         "Salgadinho triangular de milho assado cujo tempero intenso deixa os dedos alaranjados."
       ],
       "levels": {
@@ -1630,10 +1630,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Aposta em crocância acentuada e sabores marcantes de queijo e pimenta."
+          "Triângulos alaranjados de milho deixam um pó temperado inconfundível na ponta dos dedos."
         ],
         "medio": [
-          "Presença frequente em sessões de cinema e festas acompanhado de molhos picantes."
+          "O pacote preto ou vermelho disputa atenções com guacamole em noites de filme em casa."
         ],
         "facil": [
           "Salgadinho triangular de milho assado cujo tempero intenso deixa os dedos alaranjados."
@@ -1652,7 +1652,7 @@
         "biscoito"
       ],
       "phrases": [
-        "Ganhou versões de sorvete, tortas e sabores sazonais pelo mundo inteiro.",
+        "Duas bolachas escuras gravadas escondem recheio claro feito para girar antes de mergulhar.",
         "Une duas bolachas escuras de cacau em relevo com uma camada central de creme branco.",
         "Desperta o gesto clássico de separar as metades, provar o recheio e molhar no leite."
       ],
@@ -1672,7 +1672,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ganhou versões de sorvete, tortas e sabores sazonais pelo mundo inteiro."
+          "Duas bolachas escuras gravadas escondem recheio claro feito para girar antes de mergulhar."
         ],
         "medio": [
           "Une duas bolachas escuras de cacau em relevo com uma camada central de creme branco."
@@ -1778,7 +1778,7 @@
         "cerveja"
       ],
       "phrases": [
-        "Conquistou mesas de bar apostando em receita puro malte e leve amargor marcante.",
+        "A garrafa verde gelada exibe uma estrela vermelha bem acima da faixa escura no rótulo.",
         "Patrocina torneios europeus de futebol e leva copos gelados a grandes festivais.",
         "Cervejaria holandesa reconhecida pela garrafa verde brilhante com estrela vermelha."
       ],
@@ -1798,7 +1798,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Conquistou mesas de bar apostando em receita puro malte e leve amargor marcante."
+          "A garrafa verde gelada exibe uma estrela vermelha bem acima da faixa escura no rótulo."
         ],
         "medio": [
           "Patrocina torneios europeus de futebol e leva copos gelados a grandes festivais."
@@ -1820,7 +1820,7 @@
         "refrigerante"
       ],
       "phrases": [
-        "Seu sabor adocicado e cor âmbar clara viraram memória afetiva de celebrações.",
+        "Frutinhas vermelhas desenhadas sobre o rótulo verde lembram o refrigerante de sabor amazônico.",
         "Presença garantida em festas infantis e na dupla inseparável com pipoca salgada.",
         "Refrigerante brasileiro tradicional preparado a partir de um fruto nativo amazônico."
       ],
@@ -1840,7 +1840,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Seu sabor adocicado e cor âmbar clara viraram memória afetiva de celebrações."
+          "Frutinhas vermelhas desenhadas sobre o rótulo verde lembram o refrigerante de sabor amazônico."
         ],
         "medio": [
           "Presença garantida em festas infantis e na dupla inseparável com pipoca salgada."
@@ -1862,7 +1862,7 @@
         "cebola"
       ],
       "phrases": [
-        "Virou destino concorrido para comemorações em torno de costelas com molho agridoce.",
+        "Cebolas douradas em formato de flor e facas de cabo escuro enchem mesas em luz baixa.",
         "Recebe a mesa com pão escuro macio de cortesia e canecas de chope trincando.",
         "Restaurante de ambientação rústica famoso pela enorme cebola empanada aberta em pétalas."
       ],
@@ -1882,7 +1882,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Virou destino concorrido para comemorações em torno de costelas com molho agridoce."
+          "Cebolas douradas em formato de flor e facas de cabo escuro enchem mesas em luz baixa."
         ],
         "medio": [
           "Recebe a mesa com pão escuro macio de cortesia e canecas de chope trincando."
@@ -1904,7 +1904,7 @@
         "empanado"
       ],
       "phrases": [
-        "Conquistou praças de alimentação com tirinhas empanadas, molhos e purê.",
+        "Um senhor sorridente de óculos e cavanhaque branco estampa o balde de frango crocante.",
         "Estampa o rosto de um senhor de terno branco ligado a uma receita secreta de temperos.",
         "Serve pedaços de frango bem crocante dentro de baldes listrados de papelão."
       ],
@@ -1924,7 +1924,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Conquistou praças de alimentação com tirinhas empanadas, molhos e purê."
+          "Um senhor sorridente de óculos e cavanhaque branco estampa o balde de frango crocante."
         ],
         "medio": [
           "Estampa o rosto de um senhor de terno branco ligado a uma receita secreta de temperos."
@@ -1946,7 +1946,7 @@
         "bombom"
       ],
       "phrases": [
-        "Virou presente recorrente em jantares elegantes graças à caixa transparente.",
+        "Esferas cobertas por papel dourado amassado repousam em forminhas marrons na caixa acrílica.",
         "Costuma ser montado em pirâmides brilhantes nas vitrines perto de datas festivas.",
         "Bombom embrulhado em papel dourado escondendo uma avelã inteira no centro cremoso."
       ],
@@ -1966,7 +1966,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Virou presente recorrente em jantares elegantes graças à caixa transparente."
+          "Esferas cobertas por papel dourado amassado repousam em forminhas marrons na caixa acrílica."
         ],
         "medio": [
           "Costuma ser montado em pirâmides brilhantes nas vitrines perto de datas festivas."
@@ -2198,9 +2198,9 @@
         "barra"
       ],
       "phrases": [
-        "Costuma ser escolhido no caixa como lanche rápido e reforçado entre compromissos.",
+        "Embalagem marrom com letras azuis mistura caramelo elástico, amendoim e nougat macio.",
         "Barra densa que combina cobertura de chocolate, caramelo puxento e amendoim torrado.",
-        "Ficou célebre por comerciais mostrando pessoas mal-humoradas quando sentem fome."
+        "Anúncios bem-humorados mostram pessoas irritadas voltando ao normal após morder a barra."
       ],
       "levels": {
         "dificil": [
@@ -2218,13 +2218,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Costuma ser escolhido no caixa como lanche rápido e reforçado entre compromissos."
+          "Embalagem marrom com letras azuis mistura caramelo elástico, amendoim e nougat macio."
         ],
         "medio": [
           "Barra densa que combina cobertura de chocolate, caramelo puxento e amendoim torrado."
         ],
         "facil": [
-          "Ficou célebre por comerciais mostrando pessoas mal-humoradas quando sentem fome."
+          "Anúncios bem-humorados mostram pessoas irritadas voltando ao normal após morder a barra."
         ]
       }
     },
@@ -2324,7 +2324,7 @@
         "achocolatado"
       ],
       "phrases": [
-        "Vive uma rivalidade bem-humorada de décadas com o concorrente na mesa do lanche.",
+        "O raio dourado corta a lata vermelha do pó escuro que vira bolinhas no leite gelado.",
         "Misturado ao leite frio ou quente, forma grumos doces disputados no fundo do copo.",
         "Lata vermelha cortada por um raio dourado, presença fixa nas manhãs brasileiras."
       ],
@@ -2344,7 +2344,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Vive uma rivalidade bem-humorada de décadas com o concorrente na mesa do lanche."
+          "O raio dourado corta a lata vermelha do pó escuro que vira bolinhas no leite gelado."
         ],
         "medio": [
           "Misturado ao leite frio ou quente, forma grumos doces disputados no fundo do copo."
@@ -2366,7 +2366,7 @@
         "achocolatado"
       ],
       "phrases": [
-        "Divide opiniões em família sobre qual pó dissolve melhor no leite gelado.",
+        "Uma vaquinha animada aparece em latas de pó achocolatado muito dissolvido em copos altos.",
         "Conhecido pelas bolinhas de chocolate que boiam no topo antes de mexer o copo.",
         "Ganhou fama na televisão com vacas irreverentes aprontando em anúncios divertidos."
       ],
@@ -2386,7 +2386,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Divide opiniões em família sobre qual pó dissolve melhor no leite gelado."
+          "Uma vaquinha animada aparece em latas de pó achocolatado muito dissolvido em copos altos."
         ],
         "medio": [
           "Conhecido pelas bolinhas de chocolate que boiam no topo antes de mexer o copo."
@@ -2450,9 +2450,9 @@
         "batatas"
       ],
       "phrases": [
-        "Companhia clássica de tardes de futebol, viagens de carro e conversas com amigos.",
+        "Batatas fritas de corte ondulado dividem o saco estufado de ar com o som alto da mordida.",
         "Batatas com ondulações profundas feitas para segurar tempero e estalar na mordida.",
-        "Destaca-se na gôndola pelo pacote azul metálico e versões de cebola ou churrasco."
+        "O pacote azul metálico promete fatias onduladas nos sabores cebola ou churrasco."
       ],
       "levels": {
         "dificil": [
@@ -2470,13 +2470,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Companhia clássica de tardes de futebol, viagens de carro e conversas com amigos."
+          "Batatas fritas de corte ondulado dividem o saco estufado de ar com o som alto da mordida."
         ],
         "medio": [
           "Batatas com ondulações profundas feitas para segurar tempero e estalar na mordida."
         ],
         "facil": [
-          "Destaca-se na gôndola pelo pacote azul metálico e versões de cebola ou churrasco."
+          "O pacote azul metálico promete fatias onduladas nos sabores cebola ou churrasco."
         ]
       }
     },
@@ -2492,7 +2492,7 @@
         "cerveja"
       ],
       "phrases": [
-        "Marcou o mercado nacional com embalagens criativas e eventos musicais populares.",
+        "A embalagem amarela com letras vermelhas ficou ligada a latas finas e rótulos redondos no gelo.",
         "Lata amarela marcante vista com frequência em blocos de rua e churrascos.",
         "Popularizou o bordão de descer redondo em campanhas leves de verão e praia."
       ],
@@ -2512,7 +2512,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Marcou o mercado nacional com embalagens criativas e eventos musicais populares."
+          "A embalagem amarela com letras vermelhas ficou ligada a latas finas e rótulos redondos no gelo."
         ],
         "medio": [
           "Lata amarela marcante vista com frequência em blocos de rua e churrascos."
@@ -2534,7 +2534,7 @@
         "cerveja"
       ],
       "phrases": [
-        "Aposta em sabor suave e refrescante voltado a encontros ao ar livre.",
+        "Uma fatia fresca de limão encaixada no gargalo claro combina com tardes perto do mar.",
         "Garrafa transparente associada a fins de tarde ensolarados e pés na areia.",
         "Cerveja leve mexicana quase sempre servida com uma fatia de limão no gargalo."
       ],
@@ -2554,7 +2554,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Aposta em sabor suave e refrescante voltado a encontros ao ar livre."
+          "Uma fatia fresca de limão encaixada no gargalo claro combina com tardes perto do mar."
         ],
         "medio": [
           "Garrafa transparente associada a fins de tarde ensolarados e pés na areia."
@@ -2576,7 +2576,7 @@
         "esporte"
       ],
       "phrases": [
-        "Mistura engenharia voltada a desempenho esportivo com edições limitadas muito disputadas.",
+        "Um risco curvado minimalista virou assinatura em tênis de corrida, chuteiras e bonés esportivos.",
         "Transformou frases curtas de incentivo em parte fixa da moda de rua e das quadras.",
         "Um traço curvo minimalista basta para estampar tanto pistas olímpicas quanto vitrines urbanas."
       ],
@@ -2596,7 +2596,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mistura engenharia voltada a desempenho esportivo com edições limitadas muito disputadas."
+          "Um risco curvado minimalista virou assinatura em tênis de corrida, chuteiras e bonés esportivos."
         ],
         "medio": [
           "Transformou frases curtas de incentivo em parte fixa da moda de rua e das quadras."
@@ -2618,7 +2618,7 @@
         "chuteiras"
       ],
       "phrases": [
-        "Alterna uniformes técnicos de estádio com modelos retrô que dominam o uso casual.",
+        "Três listras paralelas atravessam mangas de agasalhos esportivos e tênis clássicos de camurça.",
         "Presença histórica nas chuteiras de grandes torneios de futebol e nos palcos de hip-hop.",
         "Identificada mundialmente pelas três listras paralelas em agasalhos, camisas e calçados."
       ],
@@ -2638,7 +2638,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Alterna uniformes técnicos de estádio com modelos retrô que dominam o uso casual."
+          "Três listras paralelas atravessam mangas de agasalhos esportivos e tênis clássicos de camurça."
         ],
         "medio": [
           "Presença histórica nas chuteiras de grandes torneios de futebol e nos palcos de hip-hop."
@@ -2660,7 +2660,7 @@
         "chuteiras"
       ],
       "phrases": [
-        "Nasceu de uma cisão familiar alemã que gerou uma rivalidade esportiva lendária.",
+        "Nascida de uma briga entre dois irmãos alemães, carrega o felino saltando sobre as letras.",
         "Calçou velocistas recordistas nas pistas de atletismo e camisas históricas no futebol.",
         "Estampa um felino selvagem em salto pleno sobre camisas, bonés e chuteiras."
       ],
@@ -2680,7 +2680,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Nasceu de uma cisão familiar alemã que gerou uma rivalidade esportiva lendária."
+          "Nascida de uma briga entre dois irmãos alemães, carrega o felino saltando sobre as letras."
         ],
         "medio": [
           "Calçou velocistas recordistas nas pistas de atletismo e camisas históricas no futebol."
@@ -2702,7 +2702,7 @@
         "basquete"
       ],
       "phrases": [
-        "Saiu das quadras de basquete para se tornar objeto de culto entre colecionadores.",
+        "Cano alto disputado em filas que carrega o ícone do atleta voando rumo à cesta.",
         "Seus lançamentos esgotam em minutos e alcançam valores altos em leilões de revenda.",
         "Colocou no calcanhar a silhueta inconfundível de um salto rumo à enterrada."
       ],
@@ -2722,7 +2722,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Saiu das quadras de basquete para se tornar objeto de culto entre colecionadores."
+          "Cano alto disputado em filas que carrega o ícone do atleta voando rumo à cesta."
         ],
         "medio": [
           "Seus lançamentos esgotam em minutos e alcançam valores altos em leilões de revenda."
@@ -2744,7 +2744,7 @@
         "skate"
       ],
       "phrases": [
-        "Virou uniforme informal de skatistas, bandas independentes e passeios urbanos.",
+        "Uma faixa ondulada clara na lateral e o solado quadriculado definem o tênis de lona.",
         "Conhecida pela estampa quadriculada em preto e branco e pela listra lateral ondulada.",
         "Famosa pelo solado de borracha em relevo de waffle que gruda bem na lixa da prancha."
       ],
@@ -2764,7 +2764,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Virou uniforme informal de skatistas, bandas independentes e passeios urbanos."
+          "Uma faixa ondulada clara na lateral e o solado quadriculado definem o tênis de lona."
         ],
         "medio": [
           "Conhecida pela estampa quadriculada em preto e branco e pela listra lateral ondulada."
@@ -2786,7 +2786,7 @@
         "grife"
       ],
       "phrases": [
-        "Conquistou tanto passarelas clássicas quanto videoclipes e tapetes vermelhos.",
+        "Duas letras entrelaçadas e faixas verdes e vermelhas marcam cintos e mocassins italianos.",
         "Bolsas de couro refinado e mocassins com ferragens douradas que definem o luxo europeu.",
         "Casa italiana de alta moda reconhecida pelas duas letras entrelaçadas e faixas coloridas."
       ],
@@ -2806,7 +2806,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Conquistou tanto passarelas clássicas quanto videoclipes e tapetes vermelhos."
+          "Duas letras entrelaçadas e faixas verdes e vermelhas marcam cintos e mocassins italianos."
         ],
         "medio": [
           "Bolsas de couro refinado e mocassins com ferragens douradas que definem o luxo europeu."
@@ -2828,7 +2828,7 @@
         "sandália"
       ],
       "phrases": [
-        "Em dias quentes, virou sinônimo imediato de verão, praia e descanso despretensioso.",
+        "Tiras coloridas em borracha macia e solado com textura de grãos dominam praias brasileiras.",
         "Conquistou gerações pela durabilidade simples, textura de grãos de arroz e muitas estampas.",
         "Sandália brasileira de borracha que transita da feira popular às passarelas no exterior."
       ],
@@ -2848,7 +2848,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Em dias quentes, virou sinônimo imediato de verão, praia e descanso despretensioso."
+          "Tiras coloridas em borracha macia e solado com textura de grãos dominam praias brasileiras."
         ],
         "medio": [
           "Conquistou gerações pela durabilidade simples, textura de grãos de arroz e muitas estampas."
@@ -2870,7 +2870,7 @@
         "bolsas"
       ],
       "phrases": [
-        "Domina vitrines de luxo com malas rígidas, bolsas cobiçadas e desfiles grandiosos.",
+        "Pequenas flores e monogramas dourados repetem-se sobre lona marrom em malas e bolsas de couro.",
         "Começou fabricando baús impermeáveis de viagem para trens e navios no século dezenove.",
         "Identificada de longe pela lona marrom revestida de flores geométricas e monograma."
       ],
@@ -2890,7 +2890,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Domina vitrines de luxo com malas rígidas, bolsas cobiçadas e desfiles grandiosos."
+          "Pequenas flores e monogramas dourados repetem-se sobre lona marrom em malas e bolsas de couro."
         ],
         "medio": [
           "Começou fabricando baús impermeáveis de viagem para trens e navios no século dezenove."
@@ -2954,7 +2954,7 @@
         "polo"
       ],
       "phrases": [
-        "Expande sua linha clássica entre perfumes, calçados casuais e malhas coloridas.",
+        "As camisas em tecido piquê saíram das quadras francesas com um pequeno jacaré no peito.",
         "Popularizou a camisa polo de tecido piquê com gola de botões e ar esportivo elegante.",
         "Nascida nas quadras de tênis francesas com um pequeno réptil verde bordado no peito."
       ],
@@ -2974,7 +2974,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Expande sua linha clássica entre perfumes, calçados casuais e malhas coloridas."
+          "As camisas em tecido piquê saíram das quadras francesas com um pequeno jacaré no peito."
         ],
         "medio": [
           "Popularizou a camisa polo de tecido piquê com gola de botões e ar esportivo elegante."
@@ -2996,7 +2996,7 @@
         "relógio"
       ],
       "phrases": [
-        "Associada a mergulho profundo, campeonatos de tênis e conquistas de alto padrão.",
+        "Uma coroa metálica de cinco pontas acima dos ponteiros marca caixas verdes e pulseiras de aço.",
         "Peças mecânicas automáticas que dispensam pilha e atravessam décadas mantendo valor.",
         "Fabricante suíça de relógios de pulso reconhecida pela pequena coroa de cinco pontas."
       ],
@@ -3016,7 +3016,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Associada a mergulho profundo, campeonatos de tênis e conquistas de alto padrão."
+          "Uma coroa metálica de cinco pontas acima dos ponteiros marca caixas verdes e pulseiras de aço."
         ],
         "medio": [
           "Peças mecânicas automáticas que dispensam pilha e atravessam décadas mantendo valor."
@@ -3122,7 +3122,7 @@
         "óculos"
       ],
       "phrases": [
-        "Acompanha gerações com lentes escuras clássicas que raramente saem de moda.",
+        "Armações de metal dourado fino e lentes escuras em gota saíram direto da aviação antiga.",
         "Nasceu para proteger a visão de pilotos contra o brilho intenso nas alturas.",
         "Consagrou armações douradas em formato de gota e modelos pretos de acetato no cinema."
       ],
@@ -3142,7 +3142,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Acompanha gerações com lentes escuras clássicas que raramente saem de moda."
+          "Armações de metal dourado fino e lentes escuras em gota saíram direto da aviação antiga."
         ],
         "medio": [
           "Nasceu para proteger a visão de pilotos contra o brilho intenso nas alturas."
@@ -3164,7 +3164,7 @@
         "roupas"
       ],
       "phrases": [
-        "Alterna camisas sociais listradas, malhas náuticas e acessórios despojados.",
+        "Um retângulo dividido em azul-marinho, branco e vermelho identifica polos e moletoms náuticos.",
         "Foi abraçada pela cena urbana dos anos noventa com jaquetas largas e corta-vento.",
         "Combina o visual universitário clássico com um pequeno retângulo tricolor nas peças."
       ],
@@ -3184,7 +3184,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Alterna camisas sociais listradas, malhas náuticas e acessórios despojados."
+          "Um retângulo dividido em azul-marinho, branco e vermelho identifica polos e moletoms náuticos."
         ],
         "medio": [
           "Foi abraçada pela cena urbana dos anos noventa com jaquetas largas e corta-vento."
@@ -3660,7 +3660,7 @@
       "name": "H&M",
       "sub": "moda_luxo",
       "word": "parceria",
-      "phrase": "Ficou conhecida por colaborações pontuais com grifes de luxo a preços populares.",
+      "phrase": "Parcerias relâmpago levam estilistas de luxo às araras de preços populares.",
       "words": [
         "parceria",
         "arara",
@@ -3669,7 +3669,7 @@
       ],
       "phrases": [
         "Oferece coleções variadas para toda a família em lojas amplas de vários andares.",
-        "Ficou conhecida por colaborações pontuais com grifes de luxo a preços populares.",
+        "Parcerias relâmpago levam estilistas de luxo às araras de preços populares.",
         "Rede sueca de moda acessível presente nas grandes avenidas comerciais do mundo."
       ],
       "levels": {
@@ -3691,7 +3691,7 @@
           "Oferece coleções variadas para toda a família em lojas amplas de vários andares."
         ],
         "medio": [
-          "Ficou conhecida por colaborações pontuais com grifes de luxo a preços populares."
+          "Parcerias relâmpago levam estilistas de luxo às araras de preços populares."
         ],
         "facil": [
           "Rede sueca de moda acessível presente nas grandes avenidas comerciais do mundo."
@@ -3836,7 +3836,7 @@
         "pista"
       ],
       "phrases": [
-        "Vende tanto escassez calculada e herança de pista quanto velocidade extrema.",
+        "Um cavalo preto empinado sobre escudo amarelo coroa carrocerias vermelhas nas pistas italianas.",
         "Seu tom vermelho marcante e o ronco agudo do motor atraem até quem não dirige.",
         "Carrega um cavalinho empinado no escudo presente desde corridas clássicas."
       ],
@@ -3856,7 +3856,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Vende tanto escassez calculada e herança de pista quanto velocidade extrema."
+          "Um cavalo preto empinado sobre escudo amarelo coroa carrocerias vermelhas nas pistas italianas."
         ],
         "medio": [
           "Seu tom vermelho marcante e o ronco agudo do motor atraem até quem não dirige."
@@ -3920,7 +3920,7 @@
         "supercarro"
       ],
       "phrases": [
-        "Nasceu da rivalidade de um fabricante de tratores que decidiu construir esportivos.",
+        "Um touro dourado pronto para investir saiu de uma oficina italiana de tratores agrícolas.",
         "Batiza seus modelos mais famosos em homenagem a linhagens de touros bravos.",
         "Carrocerias de ângulos afiados com portas que se erguem para o alto como tesoura."
       ],
@@ -3940,7 +3940,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Nasceu da rivalidade de um fabricante de tratores que decidiu construir esportivos."
+          "Um touro dourado pronto para investir saiu de uma oficina italiana de tratores agrícolas."
         ],
         "medio": [
           "Batiza seus modelos mais famosos em homenagem a linhagens de touros bravos."
@@ -4090,7 +4090,7 @@
       "phrases": [
         "Assina um esportivo clássico com cavalo galopando na grade e picapes robustas.",
         "Revolucionou a indústria ao aperfeiçoar a linha de montagem em série nas fábricas.",
-        "Seu emblema azul oval atravessou mais de um século nas estradas de todo o planeta."
+        "O oval azulado atravessa mais de um século na grade de sedãs, hatches e picapes."
       ],
       "levels": {
         "dificil": [
@@ -4114,7 +4114,7 @@
           "Revolucionou a indústria ao aperfeiçoar a linha de montagem em série nas fábricas."
         ],
         "facil": [
-          "Seu emblema azul oval atravessou mais de um século nas estradas de todo o planeta."
+          "O oval azulado atravessa mais de um século na grade de sedãs, hatches e picapes."
         ]
       }
     },
@@ -4626,7 +4626,7 @@
       "name": "Casas Bahia",
       "sub": "varejo_servicos",
       "word": "chapéu",
-      "phrase": "Marcou a televisão com um mascote de chapéu e anúncios cheios de ofertas barulhentas.",
+      "phrase": "Um mascote de chapéu de palha e ofertas parceladas dominaram os intervalos da TV.",
       "words": [
         "chapéu",
         "eletro",
@@ -4634,8 +4634,8 @@
         "móveis"
       ],
       "phrases": [
-        "Presença tradicional nos centros comerciais vendendo móveis, celulares e eletrodomésticos.",
-        "Marcou a televisão com um mascote de chapéu e anúncios cheios de ofertas barulhentas.",
+        "O antigo carnê de papel e a placa azul e vermelha financiam sofás e geladeiras no bairro.",
+        "Um mascote de chapéu de palha e ofertas parceladas dominaram os intervalos da TV.",
         "Rede brasileira que popularizou a compra de geladeiras e sofás em parcelas no carnê."
       ],
       "levels": {
@@ -4654,10 +4654,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Presença tradicional nos centros comerciais vendendo móveis, celulares e eletrodomésticos."
+          "O antigo carnê de papel e a placa azul e vermelha financiam sofás e geladeiras no bairro."
         ],
         "medio": [
-          "Marcou a televisão com um mascote de chapéu e anúncios cheios de ofertas barulhentas."
+          "Um mascote de chapéu de palha e ofertas parceladas dominaram os intervalos da TV."
         ],
         "facil": [
           "Rede brasileira que popularizou a compra de geladeiras e sofás em parcelas no carnê."
@@ -4762,7 +4762,7 @@
       "phrases": [
         "Combina pistas amarelas e azuis, troca de óleo e lojas de conveniência bem iluminadas.",
         "Parada clássica de beira de estrada para abastecer o tanque e tomar café quente.",
-        "Ficou célebre por comerciais divertidos em que qualquer dúvida tinha a mesma resposta."
+        "Slogans curtos de estrada prometem resposta para qualquer dúvida ao entrar no pátio amarelo."
       ],
       "levels": {
         "dificil": [
@@ -4786,7 +4786,7 @@
           "Parada clássica de beira de estrada para abastecer o tanque e tomar café quente."
         ],
         "facil": [
-          "Ficou célebre por comerciais divertidos em que qualquer dúvida tinha a mesma resposta."
+          "Slogans curtos de estrada prometem resposta para qualquer dúvida ao entrar no pátio amarelo."
         ]
       }
     },
@@ -5602,7 +5602,7 @@
       "phrases": [
         "Reviveu o formato de concha e conquistou espaço forte em smartphones intermediários.",
         "Pioneira da telefonia móvel que lançou os primeiros aparelhos portáteis de mão.",
-        "Ficou marcada por uma saudação sonora eletrônica que tocava ao ligar o aparelho."
+        "Ao ligar a tela, uma saudação eletrônica cumprimenta o dono antes do logo circular metálico."
       ],
       "levels": {
         "dificil": [
@@ -5626,7 +5626,7 @@
           "Pioneira da telefonia móvel que lançou os primeiros aparelhos portáteis de mão."
         ],
         "facil": [
-          "Ficou marcada por uma saudação sonora eletrônica que tocava ao ligar o aparelho."
+          "Ao ligar a tela, uma saudação eletrônica cumprimenta o dono antes do logo circular metálico."
         ]
       }
     },
@@ -6314,7 +6314,7 @@
         "código"
       ],
       "phrases": [
-        "Ficou conhecida por operar com equipe totalmente remota espalhada por vários países.",
+        "A raposa laranja geométrica identifica um serviço mantido por equipe totalmente remota.",
         "Coordena todo o ciclo do software, do controle de versão até a publicação automática.",
         "Identificada pela silhueta geométrica de uma raposa alaranjada no logotipo."
       ],
@@ -6334,7 +6334,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ficou conhecida por operar com equipe totalmente remota espalhada por vários países."
+          "A raposa laranja geométrica identifica um serviço mantido por equipe totalmente remota."
         ],
         "medio": [
           "Coordena todo o ciclo do software, do controle de versão até a publicação automática."
@@ -7188,7 +7188,7 @@
       "name": "Ambev Cervejaria Brasileira",
       "sub": "bebidas_doces",
       "word": "fábricas",
-      "phrase": "Reúne sob o mesmo teto cervejas populares, refrigerantes, chás e águas minerais.",
+      "phrase": "Debaixo do mesmo grupo econômico convivem cervejas geladas, refrigerantes e águas.",
       "words": [
         "fábricas",
         "portfólio",
@@ -7197,7 +7197,7 @@
       ],
       "phrases": [
         "Opera dezenas de fábricas pelo Brasil com cultura corporativa voltada a metas.",
-        "Reúne sob o mesmo teto cervejas populares, refrigerantes, chás e águas minerais.",
+        "Debaixo do mesmo grupo econômico convivem cervejas geladas, refrigerantes e águas.",
         "Nasceu da união histórica de duas grandes fabricantes de malte nacionais em um só grupo."
       ],
       "levels": {
@@ -7219,7 +7219,7 @@
           "Opera dezenas de fábricas pelo Brasil com cultura corporativa voltada a metas."
         ],
         "medio": [
-          "Reúne sob o mesmo teto cervejas populares, refrigerantes, chás e águas minerais."
+          "Debaixo do mesmo grupo econômico convivem cervejas geladas, refrigerantes e águas."
         ],
         "facil": [
           "Nasceu da união histórica de duas grandes fabricantes de malte nacionais em um só grupo."
@@ -7280,7 +7280,7 @@
         "chope"
       ],
       "phrases": [
-        "Oferece sabor leve e refrescante muito pedido em garrafas bem geladas no calor.",
+        "Duas aves de casaca preta brindando sobre fundo azul identificam a gelada de bares antigos.",
         "Ganhou apelido carinhoso nas mesas de botequim e virou sinônimo de roda de samba.",
         "Carrega no rótulo o desenho simpático de duas aves polares sobre uma geleira."
       ],
@@ -7300,7 +7300,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Oferece sabor leve e refrescante muito pedido em garrafas bem geladas no calor."
+          "Duas aves de casaca preta brindando sobre fundo azul identificam a gelada de bares antigos."
         ],
         "medio": [
           "Ganhou apelido carinhoso nas mesas de botequim e virou sinônimo de roda de samba."
@@ -7406,7 +7406,7 @@
         "malte"
       ],
       "phrases": [
-        "Marca presença constante em estádios, festivais internacionais e transmissões esportivas.",
+        "A gravata vermelha no rótulo branco lembra estádios cheios e latas longas bem geladas.",
         "Passa por maturação em contato com lascas de madeira para suavizar o paladar.",
         "Rótulo vermelho e branco adornado por um brasão e associado a grandes palcos musicais."
       ],
@@ -7426,7 +7426,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Marca presença constante em estádios, festivais internacionais e transmissões esportivas."
+          "A gravata vermelha no rótulo branco lembra estádios cheios e latas longas bem geladas."
         ],
         "medio": [
           "Passa por maturação em contato com lascas de madeira para suavizar o paladar."
@@ -7532,7 +7532,7 @@
         "artesanal"
       ],
       "phrases": [
-        "Virou referência nacional em rótulos artesanais com nomes ligados à fauna e à terra.",
+        "Um urso desenhado nos rótulos batiza receitas artesanais com rapadura, café ou mel.",
         "Incorpora ingredientes brasileiros como rapadura, café e mandioca em suas receitas.",
         "Estampa um simpático urso pardo segurando copo nas tampinhas e garrafas."
       ],
@@ -7552,7 +7552,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Virou referência nacional em rótulos artesanais com nomes ligados à fauna e à terra."
+          "Um urso desenhado nos rótulos batiza receitas artesanais com rapadura, café ou mel."
         ],
         "medio": [
           "Incorpora ingredientes brasileiros como rapadura, café e mandioca em suas receitas."
@@ -7576,7 +7576,7 @@
       "phrases": [
         "Conquistou fama de bebida de conversa demorada em mesas de bar tradicionais.",
         "Costuma chegar à mesa em copo americano bem gelado ao lado de pastéis de estufa.",
-        "Preserva há décadas o rótulo amarelo retrô com letras clássicas sem grandes mudanças."
+        "Preserva o rótulo amarelo antigo com letras escuras no tradicional vasilhame âmbar."
       ],
       "levels": {
         "dificil": [
@@ -7600,7 +7600,7 @@
           "Costuma chegar à mesa em copo americano bem gelado ao lado de pastéis de estufa."
         ],
         "facil": [
-          "Preserva há décadas o rótulo amarelo retrô com letras clássicas sem grandes mudanças."
+          "Preserva o rótulo amarelo antigo com letras escuras no tradicional vasilhame âmbar."
         ]
       }
     },
@@ -7616,7 +7616,7 @@
         "gelada"
       ],
       "phrases": [
-        "Aposta em preço competitivo e campanhas ensolaradas voltadas ao clima quente.",
+        "Latas claras e azuis com letras em relevo refrescam tardes quentes de churrasco econômico.",
         "Produzida na região serrana aproveitando nascentes de água leve e cristalina.",
         "Latinhas vermelhas e douradas muito presentes em feiras, praias e churrascos."
       ],
@@ -7636,7 +7636,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Aposta em preço competitivo e campanhas ensolaradas voltadas ao clima quente."
+          "Latas claras e azuis com letras em relevo refrescam tardes quentes de churrasco econômico."
         ],
         "medio": [
           "Produzida na região serrana aproveitando nascentes de água leve e cristalina."
@@ -7660,7 +7660,7 @@
       "phrases": [
         "Patrocinou grandes celebrações de rua e festejos juninos em várias regiões do país.",
         "Conquistou mesas de churrasco e festas de bairro como opção acessível e leve.",
-        "Marcou a televisão brasileira com um bordão curto convidando o público a provar."
+        "Um bordão curto em anúncios de verão convidava todo mundo a experimentar a bebida."
       ],
       "levels": {
         "dificil": [
@@ -7684,7 +7684,7 @@
           "Conquistou mesas de churrasco e festas de bairro como opção acessível e leve."
         ],
         "facil": [
-          "Marcou a televisão brasileira com um bordão curto convidando o público a provar."
+          "Um bordão curto em anúncios de verão convidava todo mundo a experimentar a bebida."
         ]
       }
     },
@@ -7700,7 +7700,7 @@
         "aguardente"
       ],
       "phrases": [
-        "Construiu identidade popular ligada a descontração e celebrações de fim de semana.",
+        "Dois dígitos pretos gigantes no rótulo branco viraram sinônimo da dose barata com limão.",
         "Destilado paulista presente em encontros informais, balcões antigos e caipirinhas.",
         "Seu rótulo claro com numeral em destaque virou ícone imediato da publicidade nacional."
       ],
@@ -7720,7 +7720,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Construiu identidade popular ligada a descontração e celebrações de fim de semana."
+          "Dois dígitos pretos gigantes no rótulo branco viraram sinônimo da dose barata com limão."
         ],
         "medio": [
           "Destilado paulista presente em encontros informais, balcões antigos e caipirinhas."
@@ -7784,7 +7784,7 @@
         "aguardente"
       ],
       "phrases": [
-        "Rótulo simples e clássico muito encontrado em mercearias e bares de bairro.",
+        "O desenho de uma barrica rústica de madeira no papel bege identifica a bebida nas mercearias.",
         "Produz no interior paulista versões envelhecidas premiadas em concursos de destilados.",
         "Apreciada tanto em pequenas doses no balcão quanto em batidas de frutas tropicais."
       ],
@@ -7804,7 +7804,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Rótulo simples e clássico muito encontrado em mercearias e bares de bairro."
+          "O desenho de uma barrica rústica de madeira no papel bege identifica a bebida nas mercearias."
         ],
         "medio": [
           "Produz no interior paulista versões envelhecidas premiadas em concursos de destilados."
@@ -7952,7 +7952,7 @@
         "malte"
       ],
       "phrases": [
-        "Diferencia suas linhas por cores que indicam tempo de maturação e ocasião.",
+        "Um cavalheiro de cartola caminhando inclinado estampa garrafas quadradas de rótulo colorido.",
         "A silhueta de chapéu em passo firme simboliza avanço constante há gerações.",
         "Garrafa quadrada de rótulo inclinado fácil de identificar de longe na prateleira."
       ],
@@ -7972,7 +7972,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Diferencia suas linhas por cores que indicam tempo de maturação e ocasião."
+          "Um cavalheiro de cartola caminhando inclinado estampa garrafas quadradas de rótulo colorido."
         ],
         "medio": [
           "A silhueta de chapéu em passo firme simboliza avanço constante há gerações."
@@ -8120,7 +8120,7 @@
         "bebida"
       ],
       "phrases": [
-        "Divide paladares na primeira prova antes de virar favorito de quem aprecia intensidade.",
+        "O líquido escarlate bem travoso enche taças altas com rodela fresca de laranja no gelo.",
         "Garrafa alta de rótulo limpo associada a fins de tarde sofisticados e casca de laranja.",
         "Líquido rubi vibrante indispensável em coquetéis italianos de perfil seco e marcante."
       ],
@@ -8140,7 +8140,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Divide paladares na primeira prova antes de virar favorito de quem aprecia intensidade."
+          "O líquido escarlate bem travoso enche taças altas com rodela fresca de laranja no gelo."
         ],
         "medio": [
           "Garrafa alta de rótulo limpo associada a fins de tarde sofisticados e casca de laranja."
@@ -8414,7 +8414,7 @@
         "chocolate"
       ],
       "phrases": [
-        "Virou sinônimo de bebida gelada de chocolate pronta para levar no passeio.",
+        "Embalagem cartonada laranja com canudinho preso atrás acompanha recreios infantis.",
         "Item nostálgico de lancheiras escolares estampado com jogos e passatempos no verso.",
         "Traz um aviso clássico na aba pedindo para agitar bem antes de furar com o canudo."
       ],
@@ -8434,7 +8434,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Virou sinônimo de bebida gelada de chocolate pronta para levar no passeio."
+          "Embalagem cartonada laranja com canudinho preso atrás acompanha recreios infantis."
         ],
         "medio": [
           "Item nostálgico de lancheiras escolares estampado com jogos e passatempos no verso."
@@ -8542,7 +8542,7 @@
       "phrases": [
         "Equilibra sobremesas práticas de colher com linhas voltadas ao bem-estar diário.",
         "Multinacional de laticínios com sede europeia muito presente nas geladeiras domésticas.",
-        "Marcou a infância de gerações com potinhos pequenos e campanhas inesquecíveis."
+        "Potinhos coloridos de colher lembram lanches infantis vindos de antiga fábrica francesa."
       ],
       "levels": {
         "dificil": [
@@ -8566,7 +8566,7 @@
           "Multinacional de laticínios com sede europeia muito presente nas geladeiras domésticas."
         ],
         "facil": [
-          "Marcou a infância de gerações com potinhos pequenos e campanhas inesquecíveis."
+          "Potinhos coloridos de colher lembram lanches infantis vindos de antiga fábrica francesa."
         ]
       }
     },
@@ -8574,7 +8574,7 @@
       "name": "Activia Iogurte com Probióticos",
       "sub": "alimentos_fastfood",
       "word": "esmeralda",
-      "phrase": "Ficou marcada por comerciais didáticos sobre o consumo matinal de culturas vivas.",
+      "phrase": "Propagandas matinais ensinavam sobre bactérias benéficas em potinhos esverdeados brilhantes.",
       "words": [
         "esmeralda",
         "manhã",
@@ -8583,7 +8583,7 @@
       ],
       "phrases": [
         "Aparece em versões de colher ou para beber com ameixa, aveia e frutas.",
-        "Ficou marcada por comerciais didáticos sobre o consumo matinal de culturas vivas.",
+        "Propagandas matinais ensinavam sobre bactérias benéficas em potinhos esverdeados brilhantes.",
         "Embalagem verde esmeralda com setas suaves sugerindo bem-estar no sistema digestivo."
       ],
       "levels": {
@@ -8605,7 +8605,7 @@
           "Aparece em versões de colher ou para beber com ameixa, aveia e frutas."
         ],
         "medio": [
-          "Ficou marcada por comerciais didáticos sobre o consumo matinal de culturas vivas."
+          "Propagandas matinais ensinavam sobre bactérias benéficas em potinhos esverdeados brilhantes."
         ],
         "facil": [
           "Embalagem verde esmeralda com setas suaves sugerindo bem-estar no sistema digestivo."
@@ -8794,7 +8794,7 @@
       "phrases": [
         "Nasceu no interior paulista e hoje produz queijos finos, pastas e versões em fatias.",
         "Pequeno e prático para levar na mochila, dispensa geladeira imediata no passeio.",
-        "Ficou inseparável do queijinho portátil embrulhado em papel-alumínio fácil de puxar."
+        "Famosa pelas porções em cunha embrulhadas em folha metálica fácil de puxar."
       ],
       "levels": {
         "dificil": [
@@ -8818,7 +8818,7 @@
           "Pequeno e prático para levar na mochila, dispensa geladeira imediata no passeio."
         ],
         "facil": [
-          "Ficou inseparável do queijinho portátil embrulhado em papel-alumínio fácil de puxar."
+          "Famosa pelas porções em cunha embrulhadas em folha metálica fácil de puxar."
         ]
       }
     },
@@ -8878,7 +8878,7 @@
       "phrases": [
         "Oferece frios fatiados, salsichas, linguiças e pratos prontos no supermercado.",
         "Popularizou uma ave de peito farto que virou prato principal de muitas ceias.",
-        "Logotipo formado por duas aves sobrepostas que desenham a silhueta de um coração."
+        "Duas aves vermelhas estilizadas se cruzam desenhando a forma suave de um coração."
       ],
       "levels": {
         "dificil": [
@@ -8902,7 +8902,7 @@
           "Popularizou uma ave de peito farto que virou prato principal de muitas ceias."
         ],
         "facil": [
-          "Logotipo formado por duas aves sobrepostas que desenham a silhueta de um coração."
+          "Duas aves vermelhas estilizadas se cruzam desenhando a forma suave de um coração."
         ]
       }
     },
@@ -8962,7 +8962,7 @@
       "phrases": [
         "Mudou o varejo brasileiro ao colocar rótulo reconhecível em cortes de açougue.",
         "Oferece peças selecionadas a vácuo voltadas à maciez na grelha do churrasco.",
-        "Marcou a televisão com campanhas que incentivavam perguntar a procedência no balcão."
+        "Campanhas na TV incentivavam perguntar no açougue qual era a procedência do corte."
       ],
       "levels": {
         "dificil": [
@@ -8986,7 +8986,7 @@
           "Oferece peças selecionadas a vácuo voltadas à maciez na grelha do churrasco."
         ],
         "facil": [
-          "Marcou a televisão com campanhas que incentivavam perguntar a procedência no balcão."
+          "Campanhas na TV incentivavam perguntar no açougue qual era a procedência do corte."
         ]
       }
     },
@@ -9036,7 +9036,7 @@
       "name": "Wickbold Pães Integrais e de Forma",
       "sub": "alimentos_fastfood",
       "word": "grãos",
-      "phrase": "Destaca-se na gôndola de padaria com receitas cheias de sementes, grãos e fibras.",
+      "phrase": "Embalagens repletas de grãos, castanhas e sementes ocupam a seção de padaria saudável.",
       "words": [
         "grãos",
         "fatias",
@@ -9045,7 +9045,7 @@
       ],
       "phrases": [
         "Combina linhas voltadas à alimentação equilibrada com versões macias para sanduíche.",
-        "Destaca-se na gôndola de padaria com receitas cheias de sementes, grãos e fibras.",
+        "Embalagens repletas de grãos, castanhas e sementes ocupam a seção de padaria saudável.",
         "Famosa por fatias grossas e rústicas com casca polvilhada de farinha fina."
       ],
       "levels": {
@@ -9067,7 +9067,7 @@
           "Combina linhas voltadas à alimentação equilibrada com versões macias para sanduíche."
         ],
         "medio": [
-          "Destaca-se na gôndola de padaria com receitas cheias de sementes, grãos e fibras."
+          "Embalagens repletas de grãos, castanhas e sementes ocupam a seção de padaria saudável."
         ],
         "facil": [
           "Famosa por fatias grossas e rústicas com casca polvilhada de farinha fina."
@@ -9088,7 +9088,7 @@
       "phrases": [
         "Presença clássica nos cafés da manhã brasileiros com embalagens azuis e brancas.",
         "Miolo fofo e casca fina dourada ideais para preparar queijo quente na frigideira.",
-        "Marcou a infância de gerações com bisnaguinhas macias e bolos prontos de padaria."
+        "Bisnaguinhas fofas e fatias azuis e brancas acompanharam lanches escolares por décadas."
       ],
       "levels": {
         "dificil": [
@@ -9112,7 +9112,7 @@
           "Miolo fofo e casca fina dourada ideais para preparar queijo quente na frigideira."
         ],
         "facil": [
-          "Marcou a infância de gerações com bisnaguinhas macias e bolos prontos de padaria."
+          "Bisnaguinhas fofas e fatias azuis e brancas acompanharam lanches escolares por décadas."
         ]
       }
     },
@@ -9128,7 +9128,7 @@
         "frutas"
       ],
       "phrases": [
-        "Também marca presença o ano todo com pacotes crocantes de padaria e bolinhos.",
+        "Uma caixa amarela acessível divide prateleiras de Natal com fatias crocantes no resto do ano.",
         "Usa fermentação natural para entregar massa úmida com frutas cristalizadas ou gotas.",
         "Presença acessível e querida nas mesas de Natal e no café da tarde brasileiro."
       ],
@@ -9148,7 +9148,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Também marca presença o ano todo com pacotes crocantes de padaria e bolinhos."
+          "Uma caixa amarela acessível divide prateleiras de Natal com fatias crocantes no resto do ano."
         ],
         "medio": [
           "Usa fermentação natural para entregar massa úmida com frutas cristalizadas ou gotas."
@@ -9296,7 +9296,7 @@
         "bolacha"
       ],
       "phrases": [
-        "Virou presença nostálgica nos recreios escolares e nas tardes em frente à televisão.",
+        "Bolachas redondas com rostinhos vazados deixam o recheio aparecer pelos olhos e sorriso.",
         "Testou combinações lúdicas como massa meio a meio e recheios com sensação refrescante.",
         "Bolachas recheadas furadas formando olhos e sorrisos divertidos na tampa da massa."
       ],
@@ -9316,7 +9316,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Virou presença nostálgica nos recreios escolares e nas tardes em frente à televisão."
+          "Bolachas redondas com rostinhos vazados deixam o recheio aparecer pelos olhos e sorriso."
         ],
         "medio": [
           "Testou combinações lúdicas como massa meio a meio e recheios com sensação refrescante."
@@ -9338,7 +9338,7 @@
         "bolacha"
       ],
       "phrases": [
-        "Acompanha gerações tanto na versão sem recheio quanto nas opções de chocolate.",
+        "Desenhos de bichos prensados na massa e um símio mascote enchem mochilas escolares.",
         "Traz sabor lácteo característico na massa estampada com desenhos simpáticos.",
         "Embalagem amarela clássica comprada com frequência para o lanche na saída da escola."
       ],
@@ -9358,7 +9358,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Acompanha gerações tanto na versão sem recheio quanto nas opções de chocolate."
+          "Desenhos de bichos prensados na massa e um símio mascote enchem mochilas escolares."
         ],
         "medio": [
           "Traz sabor lácteo característico na massa estampada com desenhos simpáticos."
@@ -9372,7 +9372,7 @@
       "name": "Bono Biscoito Recheado da Nestlé",
       "sub": "alimentos_fastfood",
       "word": "doce",
-      "phrase": "Presença frequente em potes de cozinha brasileiros há mais de três décadas.",
+      "phrase": "Um dos doces clássicos dos potes de cozinha brasileiros com sabor doce de leite e cacau.",
       "words": [
         "doce",
         "mergulho",
@@ -9381,7 +9381,7 @@
       ],
       "phrases": [
         "Firme na medida certa para mergulhar no leite gelado ou separar as camadas.",
-        "Presença frequente em potes de cozinha brasileiros há mais de três décadas.",
+        "Um dos doces clássicos dos potes de cozinha brasileiros com sabor doce de leite e cacau.",
         "Conhecido especialmente pela versão aromática de doce de leite ao lado de chocolate."
       ],
       "levels": {
@@ -9403,7 +9403,7 @@
           "Firme na medida certa para mergulhar no leite gelado ou separar as camadas."
         ],
         "medio": [
-          "Presença frequente em potes de cozinha brasileiros há mais de três décadas."
+          "Um dos doces clássicos dos potes de cozinha brasileiros com sabor doce de leite e cacau."
         ],
         "facil": [
           "Conhecido especialmente pela versão aromática de doce de leite ao lado de chocolate."
@@ -9422,7 +9422,7 @@
         "caixa"
       ],
       "phrases": [
-        "Carrega forte vínculo afetivo com o litoral capixaba e sabores nostálgicos nacionais.",
+        "A caixa amarela sortida com bombons de castanha e serenata atravessa festas capixabas.",
         "Cada mão que entra na embalagem revela logo quem corre para os bombons favoritos.",
         "Sua caixa amarela sortida vira disputa amigável em reuniões e aniversários."
       ],
@@ -9442,7 +9442,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Carrega forte vínculo afetivo com o litoral capixaba e sabores nostálgicos nacionais."
+          "A caixa amarela sortida com bombons de castanha e serenata atravessa festas capixabas."
         ],
         "medio": [
           "Cada mão que entra na embalagem revela logo quem corre para os bombons favoritos."
@@ -9464,7 +9464,7 @@
         "cacau"
       ],
       "phrases": [
-        "Mantém presença forte nas datas festivas com ovos de Páscoa e tabletes variados.",
+        "Uma caixa azul cheia de bombons variados disputa espaço com barras em datas festivas.",
         "Assina barras crocantes, chocolate branco cremoso e versões cheias de amendoim.",
         "Famosa pela caixa azul sortida que reúne clássicos disputados em qualquer festa."
       ],
@@ -9484,7 +9484,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mantém presença forte nas datas festivas com ovos de Páscoa e tabletes variados."
+          "Uma caixa azul cheia de bombons variados disputa espaço com barras em datas festivas."
         ],
         "medio": [
           "Assina barras crocantes, chocolate branco cremoso e versões cheias de amendoim."
@@ -10054,7 +10054,7 @@
       "phrases": [
         "Nasceu na costa australiana e espalhou moda praiana e de inverno pelo mundo.",
         "Adotou tecidos elásticos feitos com garrafas recicladas para conforto dentro da água.",
-        "Logotipo formado por duas ondas curvas sobrepostas em calções de secagem rápida."
+        "Duas ondas sobrepostas identificam calções leves de secagem rápida vindos do litoral sul."
       ],
       "levels": {
         "dificil": [
@@ -10078,7 +10078,7 @@
           "Adotou tecidos elásticos feitos com garrafas recicladas para conforto dentro da água."
         ],
         "facil": [
-          "Logotipo formado por duas ondas curvas sobrepostas em calções de secagem rápida."
+          "Duas ondas sobrepostas identificam calções leves de secagem rápida vindos do litoral sul."
         ]
       }
     },
@@ -10212,7 +10212,7 @@
       "name": "Hurley Roupas de Surfe e Bonés",
       "sub": "esportes_calcados",
       "word": "chapéu",
-      "phrase": "Ficou conhecida por bermudas ultraleves repelentes de água e acessórios de praia.",
+      "phrase": "Um H estilizado de curvas suaves estampa bermudas que repelem água no mar.",
       "words": [
         "chapéu",
         "elástico",
@@ -10221,7 +10221,7 @@
       ],
       "phrases": [
         "Mistura a cultura californiana das pranchas com música, arte e moda urbana.",
-        "Ficou conhecida por bermudas ultraleves repelentes de água e acessórios de praia.",
+        "Um H estilizado de curvas suaves estampa bermudas que repelem água no mar.",
         "Logotipo minimalista de duas linhas curvas paralelas que sugerem o movimento da maré."
       ],
       "levels": {
@@ -10243,7 +10243,7 @@
           "Mistura a cultura californiana das pranchas com música, arte e moda urbana."
         ],
         "medio": [
-          "Ficou conhecida por bermudas ultraleves repelentes de água e acessórios de praia."
+          "Um H estilizado de curvas suaves estampa bermudas que repelem água no mar."
         ],
         "facil": [
           "Logotipo minimalista de duas linhas curvas paralelas que sugerem o movimento da maré."
@@ -10262,7 +10262,7 @@
         "pistas"
       ],
       "phrases": [
-        "Reúne sob o mesmo teto o universo das pistas urbanas, das ondas e da neve.",
+        "O losango preto assimétrico mistura manobras no concreto, ondas geladas e neve.",
         "Combina jeans reforçados contra atrito com espírito rebelde ligado a música e pranchas.",
         "Identificada por um emblema geométrico facetado muito presente em pistas e praias."
       ],
@@ -10282,7 +10282,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Reúne sob o mesmo teto o universo das pistas urbanas, das ondas e da neve."
+          "O losango preto assimétrico mistura manobras no concreto, ondas geladas e neve."
         ],
         "medio": [
           "Combina jeans reforçados contra atrito com espírito rebelde ligado a música e pranchas."
@@ -10388,7 +10388,7 @@
         "shapes"
       ],
       "phrases": [
-        "Preserva há décadas o visual colorido das pistas californianas em shapes e camisetas.",
+        "Uma mão azul gritando com boca na palma virou ícone colorido de shapes californianos.",
         "Suas artes psicodélicas cheias de monstros e caveiras viraram ícones de adesivos.",
         "Celebrizou a ilustração de uma mão azul com boca gritando bem no centro da palma."
       ],
@@ -10408,7 +10408,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Preserva há décadas o visual colorido das pistas californianas em shapes e camisetas."
+          "Uma mão azul gritando com boca na palma virou ícone colorido de shapes californianos."
         ],
         "medio": [
           "Suas artes psicodélicas cheias de monstros e caveiras viraram ícones de adesivos."
@@ -11228,7 +11228,7 @@
         "flores"
       ],
       "phrases": [
-        "Virou cartão-postal de moda brasileira com vitrines alegres em grandes metrópoles.",
+        "Tubarões, tucanos, folhagens tropicais e vestidos floridos levam o verão carioca às vitrines.",
         "Começou em uma barraca de feira carioca e levou desenhos tropicais para o exterior.",
         "Cobre vestidos leves com folhagens, frutas, flores vibrantes e tons ensolarados."
       ],
@@ -11248,7 +11248,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Virou cartão-postal de moda brasileira com vitrines alegres em grandes metrópoles."
+          "Tubarões, tucanos, folhagens tropicais e vestidos floridos levam o verão carioca às vitrines."
         ],
         "medio": [
           "Começou em uma barraca de feira carioca e levou desenhos tropicais para o exterior."
@@ -11396,7 +11396,7 @@
         "denim"
       ],
       "phrases": [
-        "Aposta em peças ajustadas de denim, vestidos casuais e visual jovem voltado ao verão.",
+        "Etiquetas minimalistas em peças escuras e saias ajustadas ganharam passarelas do sul do país.",
         "Nascida no sul do país, ganhou holofotes com grandes campanhas e passarelas concorridas.",
         "Foi o palco da despedida emocionante de uma supermodelo brasileira nas passarelas."
       ],
@@ -11416,7 +11416,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Aposta em peças ajustadas de denim, vestidos casuais e visual jovem voltado ao verão."
+          "Etiquetas minimalistas em peças escuras e saias ajustadas ganharam passarelas do sul do país."
         ],
         "medio": [
           "Nascida no sul do país, ganhou holofotes com grandes campanhas e passarelas concorridas."
@@ -11430,7 +11430,7 @@
       "name": "Dudalina Camisas Sociais de Botão",
       "sub": "moda_luxo",
       "word": "bordado",
-      "phrase": "Presença frequente em escritórios com tecidos finos, colarinhos firmes e botões polidos.",
+      "phrase": "Colarinhos firmes e botões polidos vestem escritórios em peças de algodão nobre.",
       "words": [
         "bordado",
         "escritório",
@@ -11439,7 +11439,7 @@
       ],
       "phrases": [
         "Expandiu sua fama da linha masculina clássica para modelos femininos acinturados.",
-        "Presença frequente em escritórios com tecidos finos, colarinhos firmes e botões polidos.",
+        "Colarinhos firmes e botões polidos vestem escritórios em peças de algodão nobre.",
         "Tradicional camisaria catarinense identificada pela pequena flor-de-lis bordada."
       ],
       "levels": {
@@ -11461,7 +11461,7 @@
           "Expandiu sua fama da linha masculina clássica para modelos femininos acinturados."
         ],
         "medio": [
-          "Presença frequente em escritórios com tecidos finos, colarinhos firmes e botões polidos."
+          "Colarinhos firmes e botões polidos vestem escritórios em peças de algodão nobre."
         ],
         "facil": [
           "Tradicional camisaria catarinense identificada pela pequena flor-de-lis bordada."
@@ -11556,7 +11556,7 @@
       "name": "Hering Camisetas Básicas de Algodão",
       "sub": "moda_luxo",
       "word": "armário",
-      "phrase": "Virou referência nacional em peças lisas de malha macia presentes em quase todo armário.",
+      "phrase": "Dois peixinhos desenhados na etiqueta identificam blusas lisas presentes em qualquer gaveta.",
       "words": [
         "armário",
         "malha",
@@ -11564,8 +11564,8 @@
         "tecido"
       ],
       "phrases": [
-        "Renova blusas simples em dezenas de cores a cada estação sem perder leveza.",
-        "Virou referência nacional em peças lisas de malha macia presentes em quase todo armário.",
+        "Malhas brancas de fio penteado com dois peixinhos na etiqueta habitam quase todo armário.",
+        "Dois peixinhos desenhados na etiqueta identificam blusas lisas presentes em qualquer gaveta.",
         "Logotipo centenário de dois peixinhos que simbolizam a família fundadora catarinense."
       ],
       "levels": {
@@ -11584,10 +11584,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Renova blusas simples em dezenas de cores a cada estação sem perder leveza."
+          "Malhas brancas de fio penteado com dois peixinhos na etiqueta habitam quase todo armário."
         ],
         "medio": [
-          "Virou referência nacional em peças lisas de malha macia presentes em quase todo armário."
+          "Dois peixinhos desenhados na etiqueta identificam blusas lisas presentes em qualquer gaveta."
         ],
         "facil": [
           "Logotipo centenário de dois peixinhos que simbolizam a família fundadora catarinense."
@@ -11724,7 +11724,7 @@
       "name": "Marisa Moda Feminina e Íntima",
       "sub": "moda_luxo",
       "word": "acessível",
-      "phrase": "Ficou marcada por um bordão de proximidade e vitrines populares nos centros urbanos.",
+      "phrase": "Lojas rosadas nas avenidas apostavam em um bordão curto voltado ao guarda-roupa dela.",
       "words": [
         "acessível",
         "vitrine",
@@ -11732,8 +11732,8 @@
         "pijamas"
       ],
       "phrases": [
-        "Rede varejista brasileira historicamente dedicada ao guarda-roupa cotidiano.",
-        "Ficou marcada por um bordão de proximidade e vitrines populares nos centros urbanos.",
+        "Fachadas cor-de-rosa e slogans diretos ao público feminino ocupam shoppings e calçadões.",
+        "Lojas rosadas nas avenidas apostavam em um bordão curto voltado ao guarda-roupa dela.",
         "Destaca-se especialmente na seção de lingeries, pijamas e peças casuais."
       ],
       "levels": {
@@ -11752,10 +11752,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Rede varejista brasileira historicamente dedicada ao guarda-roupa cotidiano."
+          "Fachadas cor-de-rosa e slogans diretos ao público feminino ocupam shoppings e calçadões."
         ],
         "medio": [
-          "Ficou marcada por um bordão de proximidade e vitrines populares nos centros urbanos."
+          "Lojas rosadas nas avenidas apostavam em um bordão curto voltado ao guarda-roupa dela."
         ],
         "facil": [
           "Destaca-se especialmente na seção de lingeries, pijamas e peças casuais."
@@ -11892,7 +11892,7 @@
       "name": "Citroën Carros com Duplo Chevron",
       "sub": "carros_mobilidade",
       "word": "vanguarda",
-      "phrase": "Ficou célebre por inovações ousadas em conforto de suspensão e tração dianteira.",
+      "phrase": "Suspensão macia e tração dianteira trouxeram desenho francês ousado às ruas europeias.",
       "words": [
         "vanguarda",
         "macio",
@@ -11901,7 +11901,7 @@
       ],
       "phrases": [
         "Aposta em desenho original e cabines amplas para quem busca fugir do óbvio.",
-        "Ficou célebre por inovações ousadas em conforto de suspensão e tração dianteira.",
+        "Suspensão macia e tração dianteira trouxeram desenho francês ousado às ruas europeias.",
         "Seu símbolo de duas setas empilhadas homenageia antigas engrenagens helicoidais."
       ],
       "levels": {
@@ -11923,7 +11923,7 @@
           "Aposta em desenho original e cabines amplas para quem busca fugir do óbvio."
         ],
         "medio": [
-          "Ficou célebre por inovações ousadas em conforto de suspensão e tração dianteira."
+          "Suspensão macia e tração dianteira trouxeram desenho francês ousado às ruas europeias."
         ],
         "facil": [
           "Seu símbolo de duas setas empilhadas homenageia antigas engrenagens helicoidais."
@@ -12028,7 +12028,7 @@
       "phrases": [
         "Defende motores de cilindros opostos e força permanente distribuída em todas as rodas.",
         "Imortalizou a combinação de carroceria azul com rodas douradas nas provas de rali.",
-        "Seu emblema azul exibe um aglomerado de estrelas brilhantes do céu noturno."
+        "Um agrupamento de estrelas brancas brilha dentro do brasão azul sobre a grade dianteira."
       ],
       "levels": {
         "dificil": [
@@ -12052,7 +12052,7 @@
           "Imortalizou a combinação de carroceria azul com rodas douradas nas provas de rali."
         ],
         "facil": [
-          "Seu emblema azul exibe um aglomerado de estrelas brilhantes do céu noturno."
+          "Um agrupamento de estrelas brancas brilha dentro do brasão azul sobre a grade dianteira."
         ]
       }
     },
@@ -12238,7 +12238,7 @@
       "phrases": [
         "Equilibra elegância discreta de gran turismo com engenharia voltada às competições.",
         "Monta veículos artesanais britânicos com emblema alado e ronco encorpado nas pistas.",
-        "Ficou inseparável do cinema de espionagem com um cupê prateado cheio de truques."
+        "Um cupê prateado recheado de truques secretos virou carro do espião britânico nas telas."
       ],
       "levels": {
         "dificil": [
@@ -12262,7 +12262,7 @@
           "Monta veículos artesanais britânicos com emblema alado e ronco encorpado nas pistas."
         ],
         "facil": [
-          "Ficou inseparável do cinema de espionagem com um cupê prateado cheio de truques."
+          "Um cupê prateado recheado de truques secretos virou carro do espião britânico nas telas."
         ]
       }
     },
@@ -12530,7 +12530,7 @@
         "reboque"
       ],
       "phrases": [
-        "Virou símbolo de robustez tanto nas fazendas quanto em avenidas urbanas largas.",
+        "Um animal de chifres cromado na grade dianteira anuncia caminhonetes feitas para reboque.",
         "Utilitários enormes voltados a reboque pesado, torque elevado e cabines espaçosas.",
         "Estampa um carneiro de chifres curvos em grades cromadas que impõem respeito."
       ],
@@ -12550,7 +12550,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Virou símbolo de robustez tanto nas fazendas quanto em avenidas urbanas largas."
+          "Um animal de chifres cromado na grade dianteira anuncia caminhonetes feitas para reboque."
         ],
         "medio": [
           "Utilitários enormes voltados a reboque pesado, torque elevado e cabines espaçosas."
@@ -12606,7 +12606,7 @@
       "name": "Chrysler Carros Clássicos de Família",
       "sub": "carros_mobilidade",
       "word": "espaçosa",
-      "phrase": "Ficou marcada por emblema alado e modelos confortáveis voltados ao uso doméstico.",
+      "phrase": "Asas prateadas abertas no capô identificam seus antigos sedãs americanos espaçosos.",
       "words": [
         "espaçosa",
         "sedã",
@@ -12614,8 +12614,8 @@
         "alado"
       ],
       "phrases": [
-        "Ajudou a moldar a indústria automobilística norte-americana com grandes sedãs antigos.",
-        "Ficou marcada por emblema alado e modelos confortáveis voltados ao uso doméstico.",
+        "Antigos sedãs largos e minivans americanas trazem um emblema prateado em forma de asa.",
+        "Asas prateadas abertas no capô identificam seus antigos sedãs americanos espaçosos.",
         "Pioneira em popularizar minivans espaçosas com portas deslizantes para viagens longas."
       ],
       "levels": {
@@ -12634,10 +12634,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ajudou a moldar a indústria automobilística norte-americana com grandes sedãs antigos."
+          "Antigos sedãs largos e minivans americanas trazem um emblema prateado em forma de asa."
         ],
         "medio": [
-          "Ficou marcada por emblema alado e modelos confortáveis voltados ao uso doméstico."
+          "Asas prateadas abertas no capô identificam seus antigos sedãs americanos espaçosos."
         ],
         "facil": [
           "Pioneira em popularizar minivans espaçosas com portas deslizantes para viagens longas."
@@ -12908,7 +12908,7 @@
         "esportivas"
       ],
       "phrases": [
-        "Constrói de navios e trens a motocicletas recordistas de aceleração.",
+        "Carenagens limão fosforescente dominam pistas rápidas ao lado de trens e navios da marca.",
         "Conglomerado industrial japonês famoso por esportivas velozes de carenagem agressiva.",
         "O tom verde-limão metálico identifica imediatamente seus pilotos nas pistas."
       ],
@@ -12928,7 +12928,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Constrói de navios e trens a motocicletas recordistas de aceleração."
+          "Carenagens limão fosforescente dominam pistas rápidas ao lado de trens e navios da marca."
         ],
         "medio": [
           "Conglomerado industrial japonês famoso por esportivas velozes de carenagem agressiva."
@@ -12950,7 +12950,7 @@
         "superbike"
       ],
       "phrases": [
-        "Desperta adoração em motociclistas pelo som seco da embreagem e pela precisão.",
+        "O ronco seco metálico e o chassi escarlate tubular distinguem suas máquinas de duas rodas.",
         "Suas superbikes esculturais com pequenas asas aerodinâmicas brilham nos circuitos.",
         "Combina vermelho vibrante italiano com engenharia própria de acionamento de válvulas."
       ],
@@ -12970,7 +12970,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Desperta adoração em motociclistas pelo som seco da embreagem e pela precisão."
+          "O ronco seco metálico e o chassi escarlate tubular distinguem suas máquinas de duas rodas."
         ],
         "medio": [
           "Suas superbikes esculturais com pequenas asas aerodinâmicas brilham nos circuitos."
@@ -12992,7 +12992,7 @@
         "guidão"
       ],
       "phrases": [
-        "Formou clubes apaixonados que cruzam rodovias em comboio de jaqueta de couro.",
+        "O brasão laranja e preto em tanques brilhantes acompanha estradeiras de guidão largo.",
         "Motos pesadas cheias de cromados, guidões altos e malas laterais para viagens longas.",
         "Inconfundível ronco cadenciado de dois cilindros em V que virou assinatura na estrada."
       ],
@@ -13012,7 +13012,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Formou clubes apaixonados que cruzam rodovias em comboio de jaqueta de couro."
+          "O brasão laranja e preto em tanques brilhantes acompanha estradeiras de guidão largo."
         ],
         "medio": [
           "Motos pesadas cheias de cromados, guidões altos e malas laterais para viagens longas."
@@ -13160,7 +13160,7 @@
         "rodovias"
       ],
       "phrases": [
-        "Ganha admiração de motoristas pelo conforto da cabine em viagens de vários dias.",
+        "Um leão alado coroado no escudo da grade dianteira guia carretas pelas rodovias.",
         "Motores potentes feitos para puxar composições longas de carga pesada nas rodovias.",
         "Estampa uma criatura alada coroada na grade de grandes veículos rodoviários."
       ],
@@ -13180,7 +13180,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ganha admiração de motoristas pelo conforto da cabine em viagens de vários dias."
+          "Um leão alado coroado no escudo da grade dianteira guia carretas pelas rodovias."
         ],
         "medio": [
           "Motores potentes feitos para puxar composições longas de carga pesada nas rodovias."
@@ -13540,7 +13540,7 @@
       "phrases": [
         "Opera de mercados expressos de esquina a grandes lojas com galeria e estacionamento.",
         "Popularizou no Brasil o modelo de hipermercado que vende de legumes a pneus.",
-        "Seu emblema azul e vermelho esconde uma letra branca no espaço negativo central."
+        "Duas setas coloridas formam em branco a inicial oculta bem no centro do logotipo."
       ],
       "levels": {
         "dificil": [
@@ -13564,7 +13564,7 @@
           "Popularizou no Brasil o modelo de hipermercado que vende de legumes a pneus."
         ],
         "facil": [
-          "Seu emblema azul e vermelho esconde uma letra branca no espaço negativo central."
+          "Duas setas coloridas formam em branco a inicial oculta bem no centro do logotipo."
         ]
       }
     },
@@ -13664,7 +13664,7 @@
         "despensa"
       ],
       "phrases": [
-        "Abastece tanto pequenos restaurantes e mercearias quanto a despensa mensal das casas.",
+        "Corredores altos de paletes metálicos e carrinho laranja abastecem despensas e mercadinhos.",
         "Operação enxuta sem luxo que busca repassar a economia direto nas etiquetas de preço.",
         "Logotipo vermelho e amarelo com carrinho geométrico presente em todas as regiões."
       ],
@@ -13684,7 +13684,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Abastece tanto pequenos restaurantes e mercearias quanto a despensa mensal das casas."
+          "Corredores altos de paletes metálicos e carrinho laranja abastecem despensas e mercadinhos."
         ],
         "medio": [
           "Operação enxuta sem luxo que busca repassar a economia direto nas etiquetas de preço."
@@ -14086,7 +14086,7 @@
       "phrases": [
         "Reúne anúncios de móveis usados, celulares seminovos, carros e aluguel de imóveis.",
         "Trouxe os classificados de jornal para o celular ligando vizinhos em negócios diretos.",
-        "Ficou marcada por um jingle grudento incentivando se livrar do que está parado em casa."
+        "Um jingle chiclete incentivava fotografar e passar adiante o que estava encostado em casa."
       ],
       "levels": {
         "dificil": [
@@ -14110,7 +14110,7 @@
           "Trouxe os classificados de jornal para o celular ligando vizinhos em negócios diretos."
         ],
         "facil": [
-          "Ficou marcada por um jingle grudento incentivando se livrar do que está parado em casa."
+          "Um jingle chiclete incentivava fotografar e passar adiante o que estava encostado em casa."
         ]
       }
     }

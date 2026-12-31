@@ -100,7 +100,7 @@
       "phrases": [
         "Sempre gera debate sobre o ponto da carne e qual acompanhamento merece ir ao lado.",
         "Virou mania tanto em balcões apressados quanto em casas artesanais concorridas.",
-        "Montado em camadas onde molho, temperatura e textura do pão definem o sucesso."
+        "Empilhado entre duas metades de pão macio, junta carne grelhada, salada e molho da casa."
       ],
       "levels": {
         "dificil": [
@@ -124,7 +124,7 @@
           "Virou mania tanto em balcões apressados quanto em casas artesanais concorridas."
         ],
         "facil": [
-          "Montado em camadas onde molho, temperatura e textura do pão definem o sucesso."
+          "Empilhado entre duas metades de pão macio, junta carne grelhada, salada e molho da casa."
         ]
       }
     },
@@ -140,7 +140,7 @@
         "óleo"
       ],
       "phrases": [
-        "Acompanha desde lanches improvisados até pratos inteiros no almoço de domingo.",
+        "Acompanha lanches de madrugada e divide espaço na mesa cheia de domingo.",
         "Dificilmente dura intacta até chegar à mesa quando alguém pede uma porção para dividir.",
         "A diferença entre casquinha crocante e miolo macio decide se foi bem preparada."
       ],
@@ -160,7 +160,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Acompanha desde lanches improvisados até pratos inteiros no almoço de domingo."
+          "Acompanha lanches de madrugada e divide espaço na mesa cheia de domingo."
         ],
         "medio": [
           "Dificilmente dura intacta até chegar à mesa quando alguém pede uma porção para dividir."
@@ -182,7 +182,7 @@
         "ponta"
       ],
       "phrases": [
-        "Todo mundo defende com firmeza se o certo é começar pela ponta ou pela base.",
+        "Sempre rende discussão acalorada se o jeito certo é começar pela pontinha ou pela base.",
         "Presença certa em balcões de esquina e em bandejas disputadas em aniversários.",
         "Une massa leve empanada com recheio cremoso de frango que aquece rápido."
       ],
@@ -202,7 +202,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Todo mundo defende com firmeza se o certo é começar pela ponta ou pela base."
+          "Sempre rende discussão acalorada se o jeito certo é começar pela pontinha ou pela base."
         ],
         "medio": [
           "Presença certa em balcões de esquina e em bandejas disputadas em aniversários."
@@ -342,7 +342,7 @@
       "name": "Nuggets",
       "sub": "salgados_petiscos",
       "word": "molhos",
-      "phrase": "Quase sempre aparece em potinhos práticos disputados ao redor de molhos variados.",
+      "phrase": "Vem em caixinhas ou potinhos práticos para mergulhar em diferentes molhos na mesa.",
       "words": [
         "molhos",
         "casquinha",
@@ -351,7 +351,7 @@
       ],
       "phrases": [
         "Costuma acompanhar sessões de filme em casa e lanches rápidos no sofá.",
-        "Quase sempre aparece em potinhos práticos disputados ao redor de molhos variados.",
+        "Vem em caixinhas ou potinhos práticos para mergulhar em diferentes molhos na mesa.",
         "Tem casquinha uniforme e tamanho pensado para comer com as mãos sem sujeira."
       ],
       "levels": {
@@ -373,7 +373,7 @@
           "Costuma acompanhar sessões de filme em casa e lanches rápidos no sofá."
         ],
         "medio": [
-          "Quase sempre aparece em potinhos práticos disputados ao redor de molhos variados."
+          "Vem em caixinhas ou potinhos práticos para mergulhar em diferentes molhos na mesa."
         ],
         "facil": [
           "Tem casquinha uniforme e tamanho pensado para comer com as mãos sem sujeira."
@@ -394,7 +394,7 @@
       "phrases": [
         "Quando esfria demais, perde metade da graça e fica puxando mais do que devia na mordida.",
         "Acompanha xícaras de café coado em padarias e conversas de fim de tarde.",
-        "Sai quentinho da fornada com casca dourada e interior macio que puxa ao abrir."
+        "Bolinhas douradas recém-saídas do forno com miolo elástico de polvilho e laticínio curado."
       ],
       "levels": {
         "dificil": [
@@ -418,7 +418,7 @@
           "Acompanha xícaras de café coado em padarias e conversas de fim de tarde."
         ],
         "facil": [
-          "Sai quentinho da fornada com casca dourada e interior macio que puxa ao abrir."
+          "Bolinhas douradas recém-saídas do forno com miolo elástico de polvilho e laticínio curado."
         ]
       }
     },
@@ -856,7 +856,7 @@
       "phrases": [
         "A fumaça que sobe ao levantar a tampa perfuma a cozinha inteira por horas depois do almoço.",
         "Cozinha postas de peixe com pimentão colorido, tomate e caldo perfumado.",
-        "Chega à mesa ainda borbulhando na panela de barro com aroma forte de coentro."
+        "Borbulha em panela escura exalando coentro, tomate e pimentão ao redor das postas."
       ],
       "levels": {
         "dificil": [
@@ -880,7 +880,7 @@
           "Cozinha postas de peixe com pimentão colorido, tomate e caldo perfumado."
         ],
         "facil": [
-          "Chega à mesa ainda borbulhando na panela de barro com aroma forte de coentro."
+          "Borbulha em panela escura exalando coentro, tomate e pimentão ao redor das postas."
         ]
       }
     },
@@ -938,7 +938,7 @@
         "creme"
       ],
       "phrases": [
-        "Ninguém admite, mas quase todo mundo briga silenciosamente quando o acompanhamento crocante acaba.",
+        "Muita gente fica sem graça mas corre para raspar as últimas lascas crocantes do acompanhamento.",
         "Pede arroz branco soltinho e uma montanha de batata palha crocante por cima.",
         "Cubos de carne ou frango envolvidos em molho rosado cremoso com cogumelos fatiados."
       ],
@@ -958,7 +958,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ninguém admite, mas quase todo mundo briga silenciosamente quando o acompanhamento crocante acaba."
+          "Muita gente fica sem graça mas corre para raspar as últimas lascas crocantes do acompanhamento."
         ],
         "medio": [
           "Pede arroz branco soltinho e uma montanha de batata palha crocante por cima."
@@ -1066,7 +1066,7 @@
       "phrases": [
         "O barbante apertado marca a cintura quente de quem passou horas no fogo alto da fazenda.",
         "Pode ser servida doce ou salgada com queijo derretido no meio da trouxinha.",
-        "Massa fresca de milho ralado cozida em água fervente dentro da própria palha."
+        "Pasta de milho verde ralado amarrada com barbante e cozida em água fervente na palha."
       ],
       "levels": {
         "dificil": [
@@ -1090,7 +1090,7 @@
           "Pode ser servida doce ou salgada com queijo derretido no meio da trouxinha."
         ],
         "facil": [
-          "Massa fresca de milho ralado cozida em água fervente dentro da própria palha."
+          "Pasta de milho verde ralado amarrada com barbante e cozida em água fervente na palha."
         ]
       }
     },
@@ -1182,7 +1182,7 @@
       "name": "Torresmo",
       "sub": "churrasco_carnes",
       "word": "pururuca",
-      "phrase": "Abre o apetite no boteco com limão espremido ou acompanha feijão tropeiro.",
+      "phrase": "Pede apenas limão espremido no botequim ou acompanha feijão tropeiro no almoço mineiro.",
       "words": [
         "pururuca",
         "frito",
@@ -1190,8 +1190,8 @@
         "porco"
       ],
       "phrases": [
-        "O barulho seco da mordida costuma denunciar de longe quem acabou de pegar um pedaço.",
-        "Abre o apetite no boteco com limão espremido ou acompanha feijão tropeiro.",
+        "O estalo alto da mordida entrega na hora que alguém abriu a porção no balcão do boteco.",
+        "Pede apenas limão espremido no botequim ou acompanha feijão tropeiro no almoço mineiro.",
         "Cubos de barriga de porco fritos até a pele estalar bem crocante no prato."
       ],
       "levels": {
@@ -1210,10 +1210,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O barulho seco da mordida costuma denunciar de longe quem acabou de pegar um pedaço."
+          "O estalo alto da mordida entrega na hora que alguém abriu a porção no balcão do boteco."
         ],
         "medio": [
-          "Abre o apetite no boteco com limão espremido ou acompanha feijão tropeiro."
+          "Pede apenas limão espremido no botequim ou acompanha feijão tropeiro no almoço mineiro."
         ],
         "facil": [
           "Cubos de barriga de porco fritos até a pele estalar bem crocante no prato."
@@ -1518,7 +1518,7 @@
       "name": "Nachos",
       "sub": "salgados_petiscos",
       "word": "triângulo",
-      "phrase": "Petisco ideal para dividir no centro da mesa pegando cada pedaço com a ponta dos dedos.",
+      "phrase": "Divide o centro da mesa com a turma pescando cada lasca direto no molho quente.",
       "words": [
         "triângulo",
         "cheddar",
@@ -1527,8 +1527,8 @@
       ],
       "phrases": [
         "Se ficar parado demais esperando conversa, perde todo o estalo sob a cobertura quente.",
-        "Petisco ideal para dividir no centro da mesa pegando cada pedaço com a ponta dos dedos.",
-        "Triângulos crocantes de milho cobertos por queijo derretido, pimenta e pasta de abacate."
+        "Divide o centro da mesa com a turma pescando cada lasca direto no molho quente.",
+        "Lascas crocantes de milho banhadas em queijo derretido, pimenta e creme de abacate."
       ],
       "levels": {
         "dificil": [
@@ -1549,10 +1549,10 @@
           "Se ficar parado demais esperando conversa, perde todo o estalo sob a cobertura quente."
         ],
         "medio": [
-          "Petisco ideal para dividir no centro da mesa pegando cada pedaço com a ponta dos dedos."
+          "Divide o centro da mesa com a turma pescando cada lasca direto no molho quente."
         ],
         "facil": [
-          "Triângulos crocantes de milho cobertos por queijo derretido, pimenta e pasta de abacate."
+          "Lascas crocantes de milho banhadas em queijo derretido, pimenta e creme de abacate."
         ]
       }
     },
@@ -1696,7 +1696,7 @@
       "phrases": [
         "A textura muda em poucos minutos por causa da acidez que cozinha tudo a frio.",
         "Leva coentro, pimenta fresca e milho cozido em uma entrada leve de origem andina.",
-        "Cubos de peixe branco cru marinados no suco ácido de limão com cebola roxa."
+        "Pescado fresco cortado em pedaços cozinha apenas no caldo cítrico com rodelas de cebola."
       ],
       "levels": {
         "dificil": [
@@ -1720,7 +1720,7 @@
           "Leva coentro, pimenta fresca e milho cozido em uma entrada leve de origem andina."
         ],
         "facil": [
-          "Cubos de peixe branco cru marinados no suco ácido de limão com cebola roxa."
+          "Pescado fresco cortado em pedaços cozinha apenas no caldo cítrico com rodelas de cebola."
         ]
       }
     },
@@ -1904,7 +1904,7 @@
         "cacau"
       ],
       "phrases": [
-        "Basta abrir a tampa do pote na cozinha para todo mundo aparecer querendo um pedaço.",
+        "Basta destampar o refratário na cozinha para a casa inteira aparecer atrás de uma fatia.",
         "Fatia fofa de massa escura que combina com café fresco no lanche da tarde.",
         "Assa no forno perfumando a casa inteira antes de receber cobertura brilhante."
       ],
@@ -1924,7 +1924,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Basta abrir a tampa do pote na cozinha para todo mundo aparecer querendo um pedaço."
+          "Basta destampar o refratário na cozinha para a casa inteira aparecer atrás de uma fatia."
         ],
         "medio": [
           "Fatia fofa de massa escura que combina com café fresco no lanche da tarde."
@@ -1938,7 +1938,7 @@
       "name": "Beijinho",
       "sub": "doces_sobremesas",
       "word": "docinho",
-      "phrase": "Faz dupla inseparável com o primo escuro nas bandejas de aniversário infantil.",
+      "phrase": "O par claro que nunca fica longe da versão de cacau nas forminhas de aniversário.",
       "words": [
         "docinho",
         "cravo",
@@ -1947,7 +1947,7 @@
       ],
       "phrases": [
         "Muita gente tira o pequeno adereço aromático do topo antes de colocar inteiro na boca.",
-        "Faz dupla inseparável com o primo escuro nas bandejas de aniversário infantil.",
+        "O par claro que nunca fica longe da versão de cacau nas forminhas de aniversário.",
         "Enrolado na mão, passado no coco ralado e coroado com um cravo espetado no topo."
       ],
       "levels": {
@@ -1969,7 +1969,7 @@
           "Muita gente tira o pequeno adereço aromático do topo antes de colocar inteiro na boca."
         ],
         "medio": [
-          "Faz dupla inseparável com o primo escuro nas bandejas de aniversário infantil."
+          "O par claro que nunca fica longe da versão de cacau nas forminhas de aniversário."
         ],
         "facil": [
           "Enrolado na mão, passado no coco ralado e coroado com um cravo espetado no topo."
@@ -2106,7 +2106,7 @@
       "name": "Donut",
       "sub": "doces_sobremesas",
       "word": "rosquinha",
-      "phrase": "Chama atenção nas vitrines com glacê brilhante, granulado ou recheio cremoso.",
+      "phrase": "Brilha atrás do vidro das confeitarias com glacê liso, confeitos coloridos ou recheio.",
       "words": [
         "rosquinha",
         "cobertura",
@@ -2115,7 +2115,7 @@
       ],
       "phrases": [
         "A aparência vistosa faz muita gente escolher pelos olhos antes mesmo de saber o recheio.",
-        "Chama atenção nas vitrines com glacê brilhante, granulado ou recheio cremoso.",
+        "Brilha atrás do vidro das confeitarias com glacê liso, confeitos coloridos ou recheio.",
         "Rosquinha frita e fofa com um furo central perfeito e cobertura colorida por cima."
       ],
       "levels": {
@@ -2137,7 +2137,7 @@
           "A aparência vistosa faz muita gente escolher pelos olhos antes mesmo de saber o recheio."
         ],
         "medio": [
-          "Chama atenção nas vitrines com glacê brilhante, granulado ou recheio cremoso."
+          "Brilha atrás do vidro das confeitarias com glacê liso, confeitos coloridos ou recheio."
         ],
         "facil": [
           "Rosquinha frita e fofa com um furo central perfeito e cobertura colorida por cima."
@@ -2198,9 +2198,9 @@
         "azedinho"
       ],
       "phrases": [
-        "O contraste entre o topo levemente queimado e o centro firme pede uma colher delicada.",
+        "O topo tostado no maçarico pede cuidado ao afundar a colher no creme cítrico abaixo.",
         "Refresca o paladar depois do almoço com raspas verdes perfumando o topo.",
-        "Base crocante de biscoito segura um creme azedinho coberto por merengue tostado."
+        "Farofa doce prensada na forma segura creme verde azedinho e espuma branca dourada."
       ],
       "levels": {
         "dificil": [
@@ -2218,13 +2218,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O contraste entre o topo levemente queimado e o centro firme pede uma colher delicada."
+          "O topo tostado no maçarico pede cuidado ao afundar a colher no creme cítrico abaixo."
         ],
         "medio": [
           "Refresca o paladar depois do almoço com raspas verdes perfumando o topo."
         ],
         "facil": [
-          "Base crocante de biscoito segura um creme azedinho coberto por merengue tostado."
+          "Farofa doce prensada na forma segura creme verde azedinho e espuma branca dourada."
         ]
       }
     },
@@ -2274,7 +2274,7 @@
       "name": "Fondue",
       "sub": "doces_sobremesas",
       "word": "panela",
-      "phrase": "Aquece noites frias reunindo amigos ao redor da mesa com morango, uva e banana.",
+      "phrase": "Reúne amigos no frio espetando morangos, uvas e pão dentro da panelinha borbulhante.",
       "words": [
         "panela",
         "morango",
@@ -2283,7 +2283,7 @@
       ],
       "phrases": [
         "Um descuido rápido deixa o pedaço cair dentro do calor no meio das risadas.",
-        "Aquece noites frias reunindo amigos ao redor da mesa com morango, uva e banana.",
+        "Reúne amigos no frio espetando morangos, uvas e pão dentro da panelinha borbulhante.",
         "Mantido quente em pequena panela central para mergulhar frutas frescas no espeto."
       ],
       "levels": {
@@ -2305,7 +2305,7 @@
           "Um descuido rápido deixa o pedaço cair dentro do calor no meio das risadas."
         ],
         "medio": [
-          "Aquece noites frias reunindo amigos ao redor da mesa com morango, uva e banana."
+          "Reúne amigos no frio espetando morangos, uvas e pão dentro da panelinha borbulhante."
         ],
         "facil": [
           "Mantido quente em pequena panela central para mergulhar frutas frescas no espeto."
@@ -2326,7 +2326,7 @@
       "phrases": [
         "Quem tem pressa sempre assopra três vezes e mesmo assim se arrepende na ponta da língua.",
         "Forma parceria imbatível nas manhãs de rua com um copo gelado de caldo de cana.",
-        "Sai borbulhando do tacho de óleo com casquinha fina cheia de bolhas crocantes."
+        "Massa fina e retangular sai borbulhando do óleo coberta de bolhas crocantes."
       ],
       "levels": {
         "dificil": [
@@ -2350,7 +2350,7 @@
           "Forma parceria imbatível nas manhãs de rua com um copo gelado de caldo de cana."
         ],
         "facil": [
-          "Sai borbulhando do tacho de óleo com casquinha fina cheia de bolhas crocantes."
+          "Massa fina e retangular sai borbulhando do óleo coberta de bolhas crocantes."
         ]
       }
     },
@@ -2484,7 +2484,7 @@
       "name": "Empada",
       "sub": "salgados_petiscos",
       "word": "assada",
-      "phrase": "Esconde recheio cremoso e costuma guardar uma azeitona surpresa no centro.",
+      "phrase": "Esconde creme temperado de frango ou palmito e costuma ter uma azeitona com caroço no meio.",
       "words": [
         "assada",
         "tampa",
@@ -2493,8 +2493,8 @@
       ],
       "phrases": [
         "Se a massa for boa de verdade, quebra devagar só de encostar com um pouco mais de força.",
-        "Esconde recheio cremoso e costuma guardar uma azeitona surpresa no centro.",
-        "Assada em forminha frisada de metal com tampa dourada pincelada com gema."
+        "Esconde creme temperado de frango ou palmito e costuma ter uma azeitona com caroço no meio.",
+        "Cestinha dourada de forminha metálica fechada por tampa fina pincelada com gema."
       ],
       "levels": {
         "dificil": [
@@ -2515,10 +2515,10 @@
           "Se a massa for boa de verdade, quebra devagar só de encostar com um pouco mais de força."
         ],
         "medio": [
-          "Esconde recheio cremoso e costuma guardar uma azeitona surpresa no centro."
+          "Esconde creme temperado de frango ou palmito e costuma ter uma azeitona com caroço no meio."
         ],
         "facil": [
-          "Assada em forminha frisada de metal com tampa dourada pincelada com gema."
+          "Cestinha dourada de forminha metálica fechada por tampa fina pincelada com gema."
         ]
       }
     },
@@ -2536,7 +2536,7 @@
       "phrases": [
         "Rende debate simpático no litoral sobre levar ou não o ingrediente mais forte da vizinha.",
         "Dispensa ingredientes baianos pesados para destacar o caldo leve e colorido do litoral.",
-        "Cozida devagar na panela de barro com óleo de urucum, tomate, coentro e peixe."
+        "Cozida devagar em louça de barro com urucum alaranjado, tomate, coentro e postas leves."
       ],
       "levels": {
         "dificil": [
@@ -2560,7 +2560,7 @@
           "Dispensa ingredientes baianos pesados para destacar o caldo leve e colorido do litoral."
         ],
         "facil": [
-          "Cozida devagar na panela de barro com óleo de urucum, tomate, coentro e peixe."
+          "Cozida devagar em louça de barro com urucum alaranjado, tomate, coentro e postas leves."
         ]
       }
     },
@@ -2578,7 +2578,7 @@
       "phrases": [
         "A textura densa engana e sustenta o prato inteiro antes mesmo de terminar cada porção.",
         "Perfuma o almoço praiano com coentro fresco e pede arroz branco ao lado.",
-        "Creme aveludado de mandioca cozido com leite de coco, dendê e frutos do mar."
+        "Purê aveludado de mandioca perfumado com dendê alaranjado e cauda de crustáceos frescos."
       ],
       "levels": {
         "dificil": [
@@ -2602,7 +2602,7 @@
           "Perfuma o almoço praiano com coentro fresco e pede arroz branco ao lado."
         ],
         "facil": [
-          "Creme aveludado de mandioca cozido com leite de coco, dendê e frutos do mar."
+          "Purê aveludado de mandioca perfumado com dendê alaranjado e cauda de crustáceos frescos."
         ]
       }
     },
@@ -2744,7 +2744,7 @@
         "macarrão"
       ],
       "phrases": [
-        "O som discreto de sorver alto na tigela é até bem-vindo onde a receita nasceu.",
+        "Sorver ruidosamente o caldo quente da tigela é elogio silencioso ao cozinheiro no oriente.",
         "Pede colher larga para o caldo e hashi para puxar a massa com cebolinha.",
         "Tigela funda e fumegante de caldo rico com fios de macarrão, carne suína e ovo macio."
       ],
@@ -2764,7 +2764,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O som discreto de sorver alto na tigela é até bem-vindo onde a receita nasceu."
+          "Sorver ruidosamente o caldo quente da tigela é elogio silencioso ao cozinheiro no oriente."
         ],
         "medio": [
           "Pede colher larga para o caldo e hashi para puxar a massa com cebolinha."
@@ -2998,7 +2998,7 @@
       "phrases": [
         "Equilibra doçura discreta e acidez suave sem pesar demais depois de um jantar farto.",
         "Costuma ganhar calda brilhante de frutas vermelhas ou goiabada por cima.",
-        "Base crocante de biscoito triturado coberta por recheio leve e cremoso de queijo."
+        "Fatia gelada de recheio lácteo suave firmada sobre farelo doce amanteigado no fundo."
       ],
       "levels": {
         "dificil": [
@@ -3022,7 +3022,7 @@
           "Costuma ganhar calda brilhante de frutas vermelhas ou goiabada por cima."
         ],
         "facil": [
-          "Base crocante de biscoito triturado coberta por recheio leve e cremoso de queijo."
+          "Fatia gelada de recheio lácteo suave firmada sobre farelo doce amanteigado no fundo."
         ]
       }
     },
@@ -3038,7 +3038,7 @@
       "phrases": [
         "Amassar tudo deixa a embalagem mais firme e evita perder recheio pelo caminho.",
         "Lanche famoso nas saídas noturnas do sul e sudeste com purê ou batata palha.",
-        "Achatado na chapa quente até o pão ficar crocante e o recheio bem derretido."
+        "Achatado entre placas quentes até o pão ficar fino e selar salsicha, queijo e batata palha."
       ],
       "word": "chapa",
       "phrase": "Lanche famoso nas saídas noturnas do sul e sudeste com purê ou batata palha.",
@@ -3064,7 +3064,7 @@
           "Lanche famoso nas saídas noturnas do sul e sudeste com purê ou batata palha."
         ],
         "facil": [
-          "Achatado na chapa quente até o pão ficar crocante e o recheio bem derretido."
+          "Achatado entre placas quentes até o pão ficar fino e selar salsicha, queijo e batata palha."
         ]
       }
     },
@@ -3080,7 +3080,7 @@
       "phrases": [
         "A casquinha uniforme esconde um interior escuro e úmido que aquece muito rápido.",
         "Fica ainda melhor mergulhado em mostarda escura e acompanhado de bebida gelada.",
-        "Salgado em formato de cilindro dourado na fritura que brilha na estufa de boteco."
+        "Rolinho empanado de formato cilíndrico dourado na fritura para comer com mostarda escura."
       ],
       "word": "cilindro",
       "phrase": "Fica ainda melhor mergulhado em mostarda escura e acompanhado de bebida gelada.",
@@ -3106,7 +3106,7 @@
           "Fica ainda melhor mergulhado em mostarda escura e acompanhado de bebida gelada."
         ],
         "facil": [
-          "Salgado em formato de cilindro dourado na fritura que brilha na estufa de boteco."
+          "Rolinho empanado de formato cilíndrico dourado na fritura para comer com mostarda escura."
         ]
       }
     },
@@ -3121,11 +3121,11 @@
       ],
       "phrases": [
         "Em noites frias da capital paranaense, ninguém sai do balcão sem um guardanapo extra.",
-        "Servido quentinho no pão macio com cebolinha fresca perfumando cada mordida.",
+        "Quentinho no pão francês com maionese verde e cebolinha fresca perfumando a mordida.",
         "Clássico de boteco paranaense que une carne temperada frita, queijo e maionese verde."
       ],
       "word": "maionese",
-      "phrase": "Servido quentinho no pão macio com cebolinha fresca perfumando cada mordida.",
+      "phrase": "Quentinho no pão francês com maionese verde e cebolinha fresca perfumando a mordida.",
       "levels": {
         "dificil": [
           "boteco",
@@ -3145,7 +3145,7 @@
           "Em noites frias da capital paranaense, ninguém sai do balcão sem um guardanapo extra."
         ],
         "medio": [
-          "Servido quentinho no pão macio com cebolinha fresca perfumando cada mordida."
+          "Quentinho no pão francês com maionese verde e cebolinha fresca perfumando a mordida."
         ],
         "facil": [
           "Clássico de boteco paranaense que une carne temperada frita, queijo e maionese verde."
@@ -3205,11 +3205,11 @@
       ],
       "phrases": [
         "No fim da travessa sempre sobram migalhas disputadas por quem ainda quer raspar o fundo.",
-        "Suja a ponta dos dedos enquanto a turma disputa o centro da travessa.",
+        "Sujando os dedos de cheddar amarelo, a travessa acaba no centro da roda de amigos.",
         "Tortilhas crocantes de milho banhadas em creme quente e acompanhadas de pimenta."
       ],
       "word": "pimenta",
-      "phrase": "Suja a ponta dos dedos enquanto a turma disputa o centro da travessa.",
+      "phrase": "Sujando os dedos de cheddar amarelo, a travessa acaba no centro da roda de amigos.",
       "levels": {
         "dificil": [
           "cinema",
@@ -3229,7 +3229,7 @@
           "No fim da travessa sempre sobram migalhas disputadas por quem ainda quer raspar o fundo."
         ],
         "medio": [
-          "Suja a ponta dos dedos enquanto a turma disputa o centro da travessa."
+          "Sujando os dedos de cheddar amarelo, a travessa acaba no centro da roda de amigos."
         ],
         "facil": [
           "Tortilhas crocantes de milho banhadas em creme quente e acompanhadas de pimenta."
@@ -3288,12 +3288,12 @@
         "camarão"
       ],
       "phrases": [
-        "A temperatura quente no fim da tarde combina curiosamente bem com o calor amazônico.",
-        "Tomado nas esquinas amazônicas no fim da tarde usando apenas um palito de madeira.",
-        "Servido bem quente em cuia natural com goma de mandioca, camarão seco e pimenta."
+        "Beber caldo fervente com cuia nas mãos mesmo no calor úmido do norte vira ritual curioso.",
+        "Servido em barracas de esquina amazônicas com um palito para pescar jambu e camarão.",
+        "Caldo amazônico amarelo servido quente em cuia com goma, jambu e pimenta cheirosa."
       ],
       "word": "cuia",
-      "phrase": "Tomado nas esquinas amazônicas no fim da tarde usando apenas um palito de madeira.",
+      "phrase": "Servido em barracas de esquina amazônicas com um palito para pescar jambu e camarão.",
       "levels": {
         "dificil": [
           "entardecer",
@@ -3310,13 +3310,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A temperatura quente no fim da tarde combina curiosamente bem com o calor amazônico."
+          "Beber caldo fervente com cuia nas mãos mesmo no calor úmido do norte vira ritual curioso."
         ],
         "medio": [
-          "Tomado nas esquinas amazônicas no fim da tarde usando apenas um palito de madeira."
+          "Servido em barracas de esquina amazônicas com um palito para pescar jambu e camarão."
         ],
         "facil": [
-          "Servido bem quente em cuia natural com goma de mandioca, camarão seco e pimenta."
+          "Caldo amazônico amarelo servido quente em cuia com goma, jambu e pimenta cheirosa."
         ]
       }
     },
@@ -3373,11 +3373,11 @@
       ],
       "phrases": [
         "A panela precisa ficar selada o dia inteiro para que nenhum aroma escape antes da hora.",
-        "Misturado com farinha de mandioca no prato, ganha fama de não cair ao virar de ponta-cabeça.",
+        "Misturado à farinha fina no prato, aguenta até virar de cabeça para baixo sem cair.",
         "Carne cozida lentamente em panela de barro lacrada com massa até desmanchar por completo."
       ],
       "word": "vedada",
-      "phrase": "Misturado com farinha de mandioca no prato, ganha fama de não cair ao virar de ponta-cabeça.",
+      "phrase": "Misturado à farinha fina no prato, aguenta até virar de cabeça para baixo sem cair.",
       "levels": {
         "dificil": [
           "litoral",
@@ -3397,7 +3397,7 @@
           "A panela precisa ficar selada o dia inteiro para que nenhum aroma escape antes da hora."
         ],
         "medio": [
-          "Misturado com farinha de mandioca no prato, ganha fama de não cair ao virar de ponta-cabeça."
+          "Misturado à farinha fina no prato, aguenta até virar de cabeça para baixo sem cair."
         ],
         "facil": [
           "Carne cozida lentamente em panela de barro lacrada com massa até desmanchar por completo."
@@ -3457,11 +3457,11 @@
       ],
       "phrases": [
         "Em noites geladas, bastam poucas colheradas fumegantes para aquecer as mãos na caneca.",
-        "Aquece noites frias e festas juninas servido com fio de azeite e pão fatiado.",
+        "Caneca fumegante muito pedida em festas juninas com azeite extravirgem e pão fatiado.",
         "Creme quente de batata salpicado com fios finíssimos de couve e rodelas de paio."
       ],
       "word": "batata",
-      "phrase": "Aquece noites frias e festas juninas servido com fio de azeite e pão fatiado.",
+      "phrase": "Caneca fumegante muito pedida em festas juninas com azeite extravirgem e pão fatiado.",
       "levels": {
         "dificil": [
           "inverno",
@@ -3481,7 +3481,7 @@
           "Em noites geladas, bastam poucas colheradas fumegantes para aquecer as mãos na caneca."
         ],
         "medio": [
-          "Aquece noites frias e festas juninas servido com fio de azeite e pão fatiado."
+          "Caneca fumegante muito pedida em festas juninas com azeite extravirgem e pão fatiado."
         ],
         "facil": [
           "Creme quente de batata salpicado com fios finíssimos de couve e rodelas de paio."
@@ -3835,11 +3835,11 @@
       ],
       "phrases": [
         "A leveza aerada esconde uma acidez firme que faz salivar antes da primeira colher.",
-        "Chega à mesa na taça decorada com calda brilhante e sementes pretas crocantes.",
+        "Servida na taça gelada sob calda amarela brilhante cheia de sementes pretas crocantes.",
         "Creme aerado e gelado que equilibra o azedinho marcante da fruta com leite condensado."
       ],
       "word": "aerado",
-      "phrase": "Chega à mesa na taça decorada com calda brilhante e sementes pretas crocantes.",
+      "phrase": "Servida na taça gelada sob calda amarela brilhante cheia de sementes pretas crocantes.",
       "levels": {
         "dificil": [
           "geladeira",
@@ -3859,7 +3859,7 @@
           "A leveza aerada esconde uma acidez firme que faz salivar antes da primeira colher."
         ],
         "medio": [
-          "Chega à mesa na taça decorada com calda brilhante e sementes pretas crocantes."
+          "Servida na taça gelada sob calda amarela brilhante cheia de sementes pretas crocantes."
         ],
         "facil": [
           "Creme aerado e gelado que equilibra o azedinho marcante da fruta com leite condensado."
@@ -4080,7 +4080,7 @@
       "name": "Hambúrguer Smash",
       "sub": "lanches_burgers",
       "word": "prensado",
-      "phrase": "Servido simples e suculento no pão macio com queijo derretido e picles.",
+      "phrase": "Vai no pão brioche amanteigado com american cheese derretido e rodelas finas de picles.",
       "words": [
         "prensado",
         "fino",
@@ -4089,8 +4089,8 @@
       ],
       "phrases": [
         "A fumaça sobe alto em poucos segundos quando a espátula encosta no metal escaldante.",
-        "Servido simples e suculento no pão macio com queijo derretido e picles.",
-        "Disco de carne prensado com força na chapa quente até formar rendinha crocante nas bordas."
+        "Vai no pão brioche amanteigado com american cheese derretido e rodelas finas de picles.",
+        "Carne esmagada pela espátula na chapa escaldante até criar borda rendada e crocante."
       ],
       "levels": {
         "dificil": [
@@ -4111,10 +4111,10 @@
           "A fumaça sobe alto em poucos segundos quando a espátula encosta no metal escaldante."
         ],
         "medio": [
-          "Servido simples e suculento no pão macio com queijo derretido e picles."
+          "Vai no pão brioche amanteigado com american cheese derretido e rodelas finas de picles."
         ],
         "facil": [
-          "Disco de carne prensado com força na chapa quente até formar rendinha crocante nas bordas."
+          "Carne esmagada pela espátula na chapa escaldante até criar borda rendada e crocante."
         ]
       }
     },
@@ -4164,7 +4164,7 @@
       "name": "Sanduíche de Pernil",
       "sub": "lanches_burgers",
       "word": "pimentão",
-      "phrase": "Servido no pão francês bem recheado com vinagrete e molho da própria assadeira.",
+      "phrase": "Transborda pão francês com carne desfiada, vinagrete fresco e o molho da assadeira.",
       "words": [
         "pimentão",
         "cebola",
@@ -4173,7 +4173,7 @@
       ],
       "phrases": [
         "A fila na calçada em noite de jogo fica maior justamente por causa do cheiro vindo da assadeira.",
-        "Servido no pão francês bem recheado com vinagrete e molho da própria assadeira.",
+        "Transborda pão francês com carne desfiada, vinagrete fresco e o molho da assadeira.",
         "Perfuma os arredores de estádios em dias de jogo com carne suína assada e acebolada."
       ],
       "levels": {
@@ -4195,7 +4195,7 @@
           "A fila na calçada em noite de jogo fica maior justamente por causa do cheiro vindo da assadeira."
         ],
         "medio": [
-          "Servido no pão francês bem recheado com vinagrete e molho da própria assadeira."
+          "Transborda pão francês com carne desfiada, vinagrete fresco e o molho da assadeira."
         ],
         "facil": [
           "Perfuma os arredores de estádios em dias de jogo com carne suína assada e acebolada."
@@ -4300,7 +4300,7 @@
       "phrases": [
         "O perigo real está no centro quentíssimo que escorre rápido assim que a massa abre.",
         "Divide a mesa entre quem prefere morder pela pontinha ou começar pela base gorda.",
-        "Salgado em formato de gota com casquinha crocante, frango desfiado e requeijão cremoso."
+        "Gota empanada que guarda frango desfiado temperado abraçado por requeijão cremoso."
       ],
       "levels": {
         "dificil": [
@@ -4324,7 +4324,7 @@
           "Divide a mesa entre quem prefere morder pela pontinha ou começar pela base gorda."
         ],
         "facil": [
-          "Salgado em formato de gota com casquinha crocante, frango desfiado e requeijão cremoso."
+          "Gota empanada que guarda frango desfiado temperado abraçado por requeijão cremoso."
         ]
       }
     },
@@ -4332,7 +4332,7 @@
       "name": "Kibe Frito com Hortelã",
       "sub": "salgados_petiscos",
       "word": "limão",
-      "phrase": "Chega fumegante ao prato pedindo gotas de limão fresco espremido na hora.",
+      "phrase": "Dourado por fora, basta espremer um quarto de limão na hora para realçar as especiarias.",
       "words": [
         "limão",
         "trigo",
@@ -4341,7 +4341,7 @@
       ],
       "phrases": [
         "A cor escura por fora não significa queimado; é o ponto clássico pedido por quem conhece.",
-        "Chega fumegante ao prato pedindo gotas de limão fresco espremido na hora.",
+        "Dourado por fora, basta espremer um quarto de limão na hora para realçar as especiarias.",
         "Massa escura de trigo hidratado e carne temperada moldada em pontas e dourada no óleo."
       ],
       "levels": {
@@ -4363,7 +4363,7 @@
           "A cor escura por fora não significa queimado; é o ponto clássico pedido por quem conhece."
         ],
         "medio": [
-          "Chega fumegante ao prato pedindo gotas de limão fresco espremido na hora."
+          "Dourado por fora, basta espremer um quarto de limão na hora para realçar as especiarias."
         ],
         "facil": [
           "Massa escura de trigo hidratado e carne temperada moldada em pontas e dourada no óleo."
@@ -4384,7 +4384,7 @@
       "phrases": [
         "A ponta curva ajuda a reconhecer na estufa mesmo quando a plaquinha está virada.",
         "Divide espaço na estufa de vidro da lanchonete ao lado de salgados tradicionais.",
-        "Salgado frito em formato de meia-lua com casca dourada e recheio derretido que estica."
+        "Meia-lua empanada com casca bem sequinha escondendo frios derretidos e embutido rosado."
       ],
       "levels": {
         "dificil": [
@@ -4408,7 +4408,7 @@
           "Divide espaço na estufa de vidro da lanchonete ao lado de salgados tradicionais."
         ],
         "facil": [
-          "Salgado frito em formato de meia-lua com casca dourada e recheio derretido que estica."
+          "Meia-lua empanada com casca bem sequinha escondendo frios derretidos e embutido rosado."
         ]
       }
     },
@@ -4458,7 +4458,7 @@
       "name": "Folhado de Palmito",
       "sub": "salgados_petiscos",
       "word": "farelos",
-      "phrase": "Esconde recheio macio e cremoso no centro, muito procurado em vitrines de padaria.",
+      "phrase": "Envolve recheio branco macio e suave em camadas douradas disputadas nas padarias.",
       "words": [
         "farelos",
         "forno",
@@ -4467,7 +4467,7 @@
       ],
       "phrases": [
         "Impossível comer discretamente em reunião porque cada camada solta migalhas douradas.",
-        "Esconde recheio macio e cremoso no centro, muito procurado em vitrines de padaria.",
+        "Envolve recheio branco macio e suave em camadas douradas disputadas nas padarias.",
         "Camadas finíssimas de massa amanteigada que soltam farelos crocantes a cada mordida."
       ],
       "levels": {
@@ -4489,7 +4489,7 @@
           "Impossível comer discretamente em reunião porque cada camada solta migalhas douradas."
         ],
         "medio": [
-          "Esconde recheio macio e cremoso no centro, muito procurado em vitrines de padaria."
+          "Envolve recheio branco macio e suave em camadas douradas disputadas nas padarias."
         ],
         "facil": [
           "Camadas finíssimas de massa amanteigada que soltam farelos crocantes a cada mordida."
@@ -4626,7 +4626,7 @@
       "name": "Torta de Palmito de Travessa",
       "sub": "salgados_petiscos",
       "word": "fatia",
-      "phrase": "Cortada em quadrados generosos que costumam acabar depressa no almoço de domingo.",
+      "phrase": "Cortada em quadrados altos que costumam sumir cedo na mesa grande de família.",
       "words": [
         "fatia",
         "azeitona",
@@ -4634,8 +4634,8 @@
         "massa"
       ],
       "phrases": [
-        "No fim de semana em família, uma fatia recém-saída do calor sempre desmancha no caminho.",
-        "Cortada em quadrados generosos que costumam acabar depressa no almoço de domingo.",
+        "Logo ao fatiar quente, o pedaço sempre ameaça desabar entre a assadeira e o prato.",
+        "Cortada em quadrados altos que costumam sumir cedo na mesa grande de família.",
         "Assada em refratário grande com massa dourada envolvendo recheio cremoso e azeitonas."
       ],
       "levels": {
@@ -4654,10 +4654,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "No fim de semana em família, uma fatia recém-saída do calor sempre desmancha no caminho."
+          "Logo ao fatiar quente, o pedaço sempre ameaça desabar entre a assadeira e o prato."
         ],
         "medio": [
-          "Cortada em quadrados generosos que costumam acabar depressa no almoço de domingo."
+          "Cortada em quadrados altos que costumam sumir cedo na mesa grande de família."
         ],
         "facil": [
           "Assada em refratário grande com massa dourada envolvendo recheio cremoso e azeitonas."
@@ -4928,7 +4928,7 @@
         "shoyu"
       ],
       "phrases": [
-        "A graça está no contraste entre um lado bem tostado e o outro macio pelo vapor.",
+        "Um lado sai tostado e crocante enquanto o topo macio termina cozido no próprio vapor.",
         "Chegam quentes à mesa para mergulhar em molho de soja com gotas de óleo de gergelim.",
         "Trouxinhas de massa fina douradas na base e cozidas no vapor com recheio temperado."
       ],
@@ -4948,7 +4948,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A graça está no contraste entre um lado bem tostado e o outro macio pelo vapor."
+          "Um lado sai tostado e crocante enquanto o topo macio termina cozido no próprio vapor."
         ],
         "medio": [
           "Chegam quentes à mesa para mergulhar em molho de soja com gotas de óleo de gergelim."
@@ -4962,7 +4962,7 @@
       "name": "Pão de Alho de Churrasco",
       "sub": "churrasco_carnes",
       "word": "grelha",
-      "phrase": "Abre o apetite na grelha antes mesmo de os cortes principais ficarem prontos.",
+      "phrase": "Primeiro sucesso da grelha, costuma sumir da tábua bem antes da picanha fatiada.",
       "words": [
         "grelha",
         "brasa",
@@ -4971,7 +4971,7 @@
       ],
       "phrases": [
         "Quase sempre vira assunto na mesa quando desaparece antes de qualquer outra coisa.",
-        "Abre o apetite na grelha antes mesmo de os cortes principais ficarem prontos.",
+        "Primeiro sucesso da grelha, costuma sumir da tábua bem antes da picanha fatiada.",
         "A casca tostada nos cortes esconde um creme aromático que derrete rápido no calor."
       ],
       "levels": {
@@ -4993,7 +4993,7 @@
           "Quase sempre vira assunto na mesa quando desaparece antes de qualquer outra coisa."
         ],
         "medio": [
-          "Abre o apetite na grelha antes mesmo de os cortes principais ficarem prontos."
+          "Primeiro sucesso da grelha, costuma sumir da tábua bem antes da picanha fatiada."
         ],
         "facil": [
           "A casca tostada nos cortes esconde um creme aromático que derrete rápido no calor."
@@ -5056,7 +5056,7 @@
       "phrases": [
         "Basta deixar tempo demais parada para a umidade estragar toda a crocância da base.",
         "Recebe cubinhos de tomate maduro temperados com azeite perfumado e manjericão.",
-        "Fatia de pão rústico tostada e esfregada com dente de alho fresco antes de montar."
+        "Pão rústico grelhado esfregado com alho cru para receber tomates frescos picados."
       ],
       "levels": {
         "dificil": [
@@ -5080,7 +5080,7 @@
           "Recebe cubinhos de tomate maduro temperados com azeite perfumado e manjericão."
         ],
         "facil": [
-          "Fatia de pão rústico tostada e esfregada com dente de alho fresco antes de montar."
+          "Pão rústico grelhado esfregado com alho cru para receber tomates frescos picados."
         ]
       }
     },
@@ -5088,7 +5088,7 @@
       "name": "Torresmo de Rolo",
       "sub": "churrasco_carnes",
       "word": "rocambole",
-      "phrase": "Servida em fatias redondas crocantes por fora e macias por dentro com limão.",
+      "phrase": "Fatiado em rodelas grossas que estalam por fora e cedem macias no meio ao morder.",
       "words": [
         "rocambole",
         "panceta",
@@ -5097,7 +5097,7 @@
       ],
       "phrases": [
         "Parece um pedaço comum até você ouvir o estalo seco cortando cada fatia redonda.",
-        "Servida em fatias redondas crocantes por fora e macias por dentro com limão.",
+        "Fatiado em rodelas grossas que estalam por fora e cedem macias no meio ao morder.",
         "Panceta suína enrolada, assada lentamente e finalizada até a pele estalar pururuca."
       ],
       "levels": {
@@ -5119,7 +5119,7 @@
           "Parece um pedaço comum até você ouvir o estalo seco cortando cada fatia redonda."
         ],
         "medio": [
-          "Servida em fatias redondas crocantes por fora e macias por dentro com limão."
+          "Fatiado em rodelas grossas que estalam por fora e cedem macias no meio ao morder."
         ],
         "facil": [
           "Panceta suína enrolada, assada lentamente e finalizada até a pele estalar pururuca."
@@ -5172,7 +5172,7 @@
       "name": "Sarapatel",
       "sub": "brasileira_regional",
       "word": "pimenta",
-      "phrase": "Servido bem quente com farinha de mandioca e pimenta para quem gosta de prato forte.",
+      "phrase": "Sai fumegando da barraca de feira escoltado por farinha seca e pimenta malagueta.",
       "words": [
         "pimenta",
         "miúdos",
@@ -5181,7 +5181,7 @@
       ],
       "phrases": [
         "Não costuma conquistar na primeira olhada, mas ganha fiéis apaixonados no sertão e em feiras.",
-        "Servido bem quente com farinha de mandioca e pimenta para quem gosta de prato forte.",
+        "Sai fumegando da barraca de feira escoltado por farinha seca e pimenta malagueta.",
         "Guisado de sabor marcante preparado com miúdos suínos, especiarias e molho escuro."
       ],
       "levels": {
@@ -5203,7 +5203,7 @@
           "Não costuma conquistar na primeira olhada, mas ganha fiéis apaixonados no sertão e em feiras."
         ],
         "medio": [
-          "Servido bem quente com farinha de mandioca e pimenta para quem gosta de prato forte."
+          "Sai fumegando da barraca de feira escoltado por farinha seca e pimenta malagueta."
         ],
         "facil": [
           "Guisado de sabor marcante preparado com miúdos suínos, especiarias e molho escuro."
@@ -5222,7 +5222,7 @@
         "estômago"
       ],
       "phrases": [
-        "O trabalho minucioso com agulha e calma explica por que sempre aparece em festas grandes.",
+        "O capricho na costura manual com linha grossa revela o cuidado guardado para festas.",
         "Cozida lentamente em caldo temperado, representa a cozinha rústica do sertão nordestino.",
         "Bolsa preparada com o estômago do animal, costurada com linha e recheada de miúdos."
       ],
@@ -5242,7 +5242,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O trabalho minucioso com agulha e calma explica por que sempre aparece em festas grandes."
+          "O capricho na costura manual com linha grossa revela o cuidado guardado para festas."
         ],
         "medio": [
           "Cozida lentamente em caldo temperado, representa a cozinha rústica do sertão nordestino."
@@ -5308,7 +5308,7 @@
       "phrases": [
         "Pede faca bem afiada para tirar sempre a borda caramelizada mais disputada do espeto.",
         "Vai sendo fatiado em lascas fininhas na ponta da faca com farofa e mandioca.",
-        "Corte bovino cheio de gordura entremeada que derrete na boca após horas no calor."
+        "Corte do lombo com gordura entremeada que desfia fácil depois de horas no calor lento."
       ],
       "levels": {
         "dificil": [
@@ -5332,7 +5332,7 @@
           "Vai sendo fatiado em lascas fininhas na ponta da faca com farofa e mandioca."
         ],
         "facil": [
-          "Corte bovino cheio de gordura entremeada que derrete na boca após horas no calor."
+          "Corte do lombo com gordura entremeada que desfia fácil depois de horas no calor lento."
         ]
       }
     },
@@ -5340,7 +5340,7 @@
       "name": "Frango com Quiabo",
       "sub": "brasileira_regional",
       "word": "refogado",
-      "phrase": "Chega à mesa acompanhado de angu cremoso de fubá em almoços típicos mineiros.",
+      "phrase": "Vai direto da panela para a tigela de angu de fubá cremoso nos almoços mineiros.",
       "words": [
         "refogado",
         "alho",
@@ -5349,7 +5349,7 @@
       ],
       "phrases": [
         "O segredo comentado em toda cozinha caipira é cortar a baba sem perder a cor viva.",
-        "Chega à mesa acompanhado de angu cremoso de fubá em almoços típicos mineiros.",
+        "Vai direto da panela para a tigela de angu de fubá cremoso nos almoços mineiros.",
         "Cozido caipira que combina pedaços dourados de ave com legumes verdinhos sem baba."
       ],
       "levels": {
@@ -5371,7 +5371,7 @@
           "O segredo comentado em toda cozinha caipira é cortar a baba sem perder a cor viva."
         ],
         "medio": [
-          "Chega à mesa acompanhado de angu cremoso de fubá em almoços típicos mineiros."
+          "Vai direto da panela para a tigela de angu de fubá cremoso nos almoços mineiros."
         ],
         "facil": [
           "Cozido caipira que combina pedaços dourados de ave com legumes verdinhos sem baba."
@@ -5424,7 +5424,7 @@
       "name": "Caldo de Piranha",
       "sub": "brasileira_regional",
       "word": "peixe",
-      "phrase": "Famoso no centro-oeste por ser servido quente em canecas como entrada revigorante.",
+      "phrase": "No pantanal, costuma abrir o apetite em canecas fumegantes antes do almoço pescador.",
       "words": [
         "peixe",
         "pimenta",
@@ -5433,7 +5433,7 @@
       ],
       "phrases": [
         "Vira tradição depois de uma manhã pescando na beira do rio sob sol forte.",
-        "Famoso no centro-oeste por ser servido quente em canecas como entrada revigorante.",
+        "No pantanal, costuma abrir o apetite em canecas fumegantes antes do almoço pescador.",
         "Cozido apimentado feito com peixe de rio de dentes afiados, legumes e ervas frescas."
       ],
       "levels": {
@@ -5455,7 +5455,7 @@
           "Vira tradição depois de uma manhã pescando na beira do rio sob sol forte."
         ],
         "medio": [
-          "Famoso no centro-oeste por ser servido quente em canecas como entrada revigorante."
+          "No pantanal, costuma abrir o apetite em canecas fumegantes antes do almoço pescador."
         ],
         "facil": [
           "Cozido apimentado feito com peixe de rio de dentes afiados, legumes e ervas frescas."
@@ -5684,7 +5684,7 @@
         "bife"
       ],
       "phrases": [
-        "Ninguém consegue comer com elegância sem deixar cair algum ingrediente no prato ao lado.",
+        "Empilhado tão alto que quase ninguém morde sem derrubar ovo ou pimentão no prato.",
         "Costuma chegar ao prato aberto ou fechado cercado por batatas fritas crocantes.",
         "Lanche farto da fronteira sul recheado com bife macio, queijo, presunto, ovo e bacon."
       ],
@@ -5704,7 +5704,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ninguém consegue comer com elegância sem deixar cair algum ingrediente no prato ao lado."
+          "Empilhado tão alto que quase ninguém morde sem derrubar ovo ou pimentão no prato."
         ],
         "medio": [
           "Costuma chegar ao prato aberto ou fechado cercado por batatas fritas crocantes."
@@ -5718,7 +5718,7 @@
       "name": "Pintado na Brasa",
       "sub": "churrasco_carnes",
       "word": "manchas",
-      "phrase": "Famoso no centro-oeste pela pele marcada por manchas escuras e carne suculenta.",
+      "phrase": "Carne branca e pele pintalgada rendem postas altas grelhadas na beira dos rios pantaneiros.",
       "words": [
         "manchas",
         "postas",
@@ -5727,7 +5727,7 @@
       ],
       "phrases": [
         "O aroma de lenha e rio anuncia o almoço muito antes de a grelha esfriar na margem.",
-        "Famoso no centro-oeste pela pele marcada por manchas escuras e carne suculenta.",
+        "Carne branca e pele pintalgada rendem postas altas grelhadas na beira dos rios pantaneiros.",
         "Postas firmes e brancas de peixe de rio sem espinhos finos douradas sobre a grelha."
       ],
       "levels": {
@@ -5749,7 +5749,7 @@
           "O aroma de lenha e rio anuncia o almoço muito antes de a grelha esfriar na margem."
         ],
         "medio": [
-          "Famoso no centro-oeste pela pele marcada por manchas escuras e carne suculenta."
+          "Carne branca e pele pintalgada rendem postas altas grelhadas na beira dos rios pantaneiros."
         ],
         "facil": [
           "Postas firmes e brancas de peixe de rio sem espinhos finos douradas sobre a grelha."
@@ -5770,7 +5770,7 @@
       "phrases": [
         "O estalo da concha no prato acompanha conversas tranquilas diante da lagoa no calor.",
         "Especialidade das lagoas nordestinas servida quente com farofa amarela e coentro.",
-        "Pequeno molusco cozido dentro da própria casca em caldo perfumado com leite de coco."
+        "Pequeno marisco alagoano cozido dentro da concha em molho rico perfumado com coco."
       ],
       "levels": {
         "dificil": [
@@ -5794,7 +5794,7 @@
           "Especialidade das lagoas nordestinas servida quente com farofa amarela e coentro."
         ],
         "facil": [
-          "Pequeno molusco cozido dentro da própria casca em caldo perfumado com leite de coco."
+          "Pequeno marisco alagoano cozido dentro da concha em molho rico perfumado com coco."
         ]
       }
     },
@@ -5802,7 +5802,7 @@
       "name": "Farofa de Içá (Formiga)",
       "sub": "brasileira_regional",
       "word": "torrada",
-      "phrase": "Frita na manteiga com farinha de mandioca, ganha sabor que lembra castanha torrada.",
+      "phrase": "Salteada na manteiga junto de farinha tostada, ganha aroma surpreendente de castanha.",
       "words": [
         "torrada",
         "manteiga",
@@ -5811,7 +5811,7 @@
       ],
       "phrases": [
         "Basta uma tarde de tempestade na estação certa para lembrar moradores dessa iguaria rara.",
-        "Frita na manteiga com farinha de mandioca, ganha sabor que lembra castanha torrada.",
+        "Salteada na manteiga junto de farinha tostada, ganha aroma surpreendente de castanha.",
         "Receita caipira ligada às chuvas de primavera quando insetos alados saem dos ninhos."
       ],
       "levels": {
@@ -5833,7 +5833,7 @@
           "Basta uma tarde de tempestade na estação certa para lembrar moradores dessa iguaria rara."
         ],
         "medio": [
-          "Frita na manteiga com farinha de mandioca, ganha sabor que lembra castanha torrada."
+          "Salteada na manteiga junto de farinha tostada, ganha aroma surpreendente de castanha."
         ],
         "facil": [
           "Receita caipira ligada às chuvas de primavera quando insetos alados saem dos ninhos."
@@ -5886,7 +5886,7 @@
       "name": "Arroz Negro com Frutos do Mar",
       "sub": "brasileira_regional",
       "word": "escuro",
-      "phrase": "Chama atenção na mesa pelo visual elegante e aroma marcante de mariscos frescos.",
+      "phrase": "Destaca-se na mesa pela cor de tinta de lula e perfume suave de camarões frescos.",
       "words": [
         "escuro",
         "caldo",
@@ -5895,7 +5895,7 @@
       ],
       "phrases": [
         "O contraste escuro no prato branco engana quem espera o sabor comum de sempre.",
-        "Chama atenção na mesa pelo visual elegante e aroma marcante de mariscos frescos.",
+        "Destaca-se na mesa pela cor de tinta de lula e perfume suave de camarões frescos.",
         "Grãos naturalmente escuros e firmes cozidos no caldo perfumado de camarão, lula e mexilhão."
       ],
       "levels": {
@@ -5917,7 +5917,7 @@
           "O contraste escuro no prato branco engana quem espera o sabor comum de sempre."
         ],
         "medio": [
-          "Chama atenção na mesa pelo visual elegante e aroma marcante de mariscos frescos."
+          "Destaca-se na mesa pela cor de tinta de lula e perfume suave de camarões frescos."
         ],
         "facil": [
           "Grãos naturalmente escuros e firmes cozidos no caldo perfumado de camarão, lula e mexilhão."
@@ -6188,7 +6188,7 @@
         "porco"
       ],
       "phrases": [
-        "O choque doce da fruta tostada corta exatamente a gordura do preparo giratório.",
+        "A fatia doce de abacaxi grelhado corta perfeitamente a gordura da carne do espeto vertical.",
         "Servida em tortilhas pequenas de milho com cebola picada, coentro e limão à noite.",
         "Carne suína marinada em especiarias vermelhas fatiada do espeto com pedaço de abacaxi."
       ],
@@ -6208,7 +6208,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O choque doce da fruta tostada corta exatamente a gordura do preparo giratório."
+          "A fatia doce de abacaxi grelhado corta perfeitamente a gordura da carne do espeto vertical."
         ],
         "medio": [
           "Servida em tortilhas pequenas de milho com cebola picada, coentro e limão à noite."
@@ -6390,7 +6390,7 @@
       "name": "Moussaka Grega",
       "sub": "mundo_oriental",
       "word": "gratinada",
-      "phrase": "Sai dourada do forno lembrando uma lasanha, mas trocando a massa por legumes assados.",
+      "phrase": "Lembra uma lasanha ao sair do forno, mas substitui folhas de massa por berinjela assada.",
       "words": [
         "gratinada",
         "bechamel",
@@ -6399,7 +6399,7 @@
       ],
       "phrases": [
         "O perfume discreto de canela e noz-moscada entrega uma origem bem diferente do habitual.",
-        "Sai dourada do forno lembrando uma lasanha, mas trocando a massa por legumes assados.",
+        "Lembra uma lasanha ao sair do forno, mas substitui folhas de massa por berinjela assada.",
         "Camadas mediterrâneas de berinjela e carne temperada cobertas por creme branco gratinado."
       ],
       "levels": {
@@ -6421,7 +6421,7 @@
           "O perfume discreto de canela e noz-moscada entrega uma origem bem diferente do habitual."
         ],
         "medio": [
-          "Sai dourada do forno lembrando uma lasanha, mas trocando a massa por legumes assados."
+          "Lembra uma lasanha ao sair do forno, mas substitui folhas de massa por berinjela assada."
         ],
         "facil": [
           "Camadas mediterrâneas de berinjela e carne temperada cobertas por creme branco gratinado."
@@ -6516,7 +6516,7 @@
       "name": "Cassoulet Francês",
       "sub": "mundo_oriental",
       "word": "crosta",
-      "phrase": "Assa devagar na panela de barro até formar uma crosta dourada que se quebra na colher.",
+      "phrase": "Cozinha devagar na caçarola até formar uma casquinha tostada que se rompe na colher.",
       "words": [
         "crosta",
         "forno",
@@ -6525,7 +6525,7 @@
       ],
       "phrases": [
         "Tradicionalmente a crosta superior é quebrada e misturada várias vezes durante o preparo longo.",
-        "Assa devagar na panela de barro até formar uma crosta dourada que se quebra na colher.",
+        "Cozinha devagar na caçarola até formar uma casquinha tostada que se rompe na colher.",
         "Cozido rústico do sul europeu de feijão branco, linguiça e carne de pato no forno."
       ],
       "levels": {
@@ -6547,7 +6547,7 @@
           "Tradicionalmente a crosta superior é quebrada e misturada várias vezes durante o preparo longo."
         ],
         "medio": [
-          "Assa devagar na panela de barro até formar uma crosta dourada que se quebra na colher."
+          "Cozinha devagar na caçarola até formar uma casquinha tostada que se rompe na colher."
         ],
         "facil": [
           "Cozido rústico do sul europeu de feijão branco, linguiça e carne de pato no forno."
@@ -6862,7 +6862,7 @@
       "phrases": [
         "Às vezes custa bem caro só para repetir o mesmo gesto afetivo da infância com roupa nova.",
         "Circula em forminhas elegantes coberto por raspas ou confeitos crocantes.",
-        "Versão refinada do docinho brasileiro feita com chocolate nobre e manteiga de qualidade."
+        "Releitura sofisticada do docinho enrolado usando cacau nobre e manteiga extra."
       ],
       "levels": {
         "dificil": [
@@ -6886,7 +6886,7 @@
           "Circula em forminhas elegantes coberto por raspas ou confeitos crocantes."
         ],
         "facil": [
-          "Versão refinada do docinho brasileiro feita com chocolate nobre e manteiga de qualidade."
+          "Releitura sofisticada do docinho enrolado usando cacau nobre e manteiga extra."
         ]
       }
     },
@@ -7020,7 +7020,7 @@
       "name": "Manjar Branco com Ameixa",
       "sub": "doces_sobremesas",
       "word": "calda",
-      "phrase": "Presença marcante nas ceias de fim de ano feito com leite de coco e amido.",
+      "phrase": "Tradição de dezembro preparada com amido firme, coco ralado e calda brilhante escura.",
       "words": [
         "calda",
         "gelado",
@@ -7029,7 +7029,7 @@
       ],
       "phrases": [
         "O contraste claro e escuro costuma dividir espaço com a uva-passa nas discussões de dezembro.",
-        "Presença marcante nas ceias de fim de ano feito com leite de coco e amido.",
+        "Tradição de dezembro preparada com amido firme, coco ralado e calda brilhante escura.",
         "Claro e delicado, vai à mesa gelado com calda escura e brilhante escorrendo por cima."
       ],
       "levels": {
@@ -7051,7 +7051,7 @@
           "O contraste claro e escuro costuma dividir espaço com a uva-passa nas discussões de dezembro."
         ],
         "medio": [
-          "Presença marcante nas ceias de fim de ano feito com leite de coco e amido."
+          "Tradição de dezembro preparada com amido firme, coco ralado e calda brilhante escura."
         ],
         "facil": [
           "Claro e delicado, vai à mesa gelado com calda escura e brilhante escorrendo por cima."
@@ -7114,7 +7114,7 @@
       "phrases": [
         "Um carro passando devagar com alto-falante já anuncia a vontade coletiva na rua.",
         "Costuma ser anunciada em carros que passam devagar pelas ruas ainda fumegante.",
-        "Massa cremosa de milho verde cozida em água quente dentro da própria casca amarrada."
+        "Creme adocicado de espigas verdes embrulhado na própria folha e cozido em tacho fundo."
       ],
       "levels": {
         "dificil": [
@@ -7138,7 +7138,7 @@
           "Costuma ser anunciada em carros que passam devagar pelas ruas ainda fumegante."
         ],
         "facil": [
-          "Massa cremosa de milho verde cozida em água quente dentro da própria casca amarrada."
+          "Creme adocicado de espigas verdes embrulhado na própria folha e cozido em tacho fundo."
         ]
       }
     },
@@ -7324,7 +7324,7 @@
       "phrases": [
         "O brilho ácido das frutinhas quebra a sensação cremosa logo na segunda garfada.",
         "Gelado e leve, traz calda brilhante de morango, amora e framboesa escorrendo.",
-        "Combina base crocante de biscoito, recheio cremoso de queijo e cobertura ácida."
+        "Camada fina de biscoito triturado sustenta creme lácteo e geleia rubi brilhante no topo."
       ],
       "levels": {
         "dificil": [
@@ -7348,7 +7348,7 @@
           "Gelado e leve, traz calda brilhante de morango, amora e framboesa escorrendo."
         ],
         "facil": [
-          "Combina base crocante de biscoito, recheio cremoso de queijo e cobertura ácida."
+          "Camada fina de biscoito triturado sustenta creme lácteo e geleia rubi brilhante no topo."
         ]
       }
     },
@@ -7398,7 +7398,7 @@
       "name": "Sonho de Padaria",
       "sub": "bebidas_cafe",
       "word": "frito",
-      "phrase": "Deixa a ponta dos dedos e os lábios polvilhados de açúcar fino a cada mordida.",
+      "phrase": "Salpicado de açúcar refinado por fora, suja os dedos assim que alguém aperta a massa fofa.",
       "words": [
         "frito",
         "açúcar",
@@ -7406,8 +7406,8 @@
         "baunilha"
       ],
       "phrases": [
-        "Quem tenta morder com elegância quase sempre termina com o nariz branco de pó doce.",
-        "Deixa a ponta dos dedos e os lábios polvilhados de açúcar fino a cada mordida.",
+        "Dar uma mordida sem sujar o nariz de pó branco fino é quase um desafio na vitrine.",
+        "Salpicado de açúcar refinado por fora, suja os dedos assim que alguém aperta a massa fofa.",
         "Bola fofa e dourada cortada ao meio para segurar recheio generoso de creme amarelo."
       ],
       "levels": {
@@ -7426,10 +7426,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Quem tenta morder com elegância quase sempre termina com o nariz branco de pó doce."
+          "Dar uma mordida sem sujar o nariz de pó branco fino é quase um desafio na vitrine."
         ],
         "medio": [
-          "Deixa a ponta dos dedos e os lábios polvilhados de açúcar fino a cada mordida."
+          "Salpicado de açúcar refinado por fora, suja os dedos assim que alguém aperta a massa fofa."
         ],
         "facil": [
           "Bola fofa e dourada cortada ao meio para segurar recheio generoso de creme amarelo."
@@ -7608,7 +7608,7 @@
       "name": "Torta de Frango com Catupiry",
       "sub": "salgados_petiscos",
       "word": "fatia",
-      "phrase": "Servida em fatias generosas no lanche da tarde ou em almoços rápidos de balcão.",
+      "phrase": "Vendida em pedaços altos nas lanchonetes para matar a fome rápida no meio da tarde.",
       "words": [
         "fatia",
         "desfiado",
@@ -7617,7 +7617,7 @@
       ],
       "phrases": [
         "O vapor quente que sai da primeira fatia pede espera se não quiser queimar o céu da boca.",
-        "Servida em fatias generosas no lanche da tarde ou em almoços rápidos de balcão.",
+        "Vendida em pedaços altos nas lanchonetes para matar a fome rápida no meio da tarde.",
         "Assada até dourar a superfície, revela recheio cremoso de carne desfiada e requeijão."
       ],
       "levels": {
@@ -7639,7 +7639,7 @@
           "O vapor quente que sai da primeira fatia pede espera se não quiser queimar o céu da boca."
         ],
         "medio": [
-          "Servida em fatias generosas no lanche da tarde ou em almoços rápidos de balcão."
+          "Vendida em pedaços altos nas lanchonetes para matar a fome rápida no meio da tarde."
         ],
         "facil": [
           "Assada até dourar a superfície, revela recheio cremoso de carne desfiada e requeijão."
@@ -7692,7 +7692,7 @@
       "name": "Moqueca Baiana",
       "sub": "brasileira_regional",
       "word": "dendê",
-      "phrase": "Vai à mesa borbulhando na panela de barro preta ao lado de pirão e farofa.",
+      "phrase": "Continua chiando sobre o descanso de madeira acompanhada de pirão e farofa amarela.",
       "words": [
         "dendê",
         "pirão",
@@ -7701,8 +7701,8 @@
       ],
       "phrases": [
         "Mesmo depois de desligar o fogo, a louça escura continua borbulhando alto na mesa.",
-        "Vai à mesa borbulhando na panela de barro preta ao lado de pirão e farofa.",
-        "Cozido aromático de postas de peixe com pimentões, leite de coco e azeite de dendê."
+        "Continua chiando sobre o descanso de madeira acompanhada de pirão e farofa amarela.",
+        "Postas de peixe imersas em caldo perfumado por coentro, dendê e coco fresco."
       ],
       "levels": {
         "dificil": [
@@ -7723,10 +7723,10 @@
           "Mesmo depois de desligar o fogo, a louça escura continua borbulhando alto na mesa."
         ],
         "medio": [
-          "Vai à mesa borbulhando na panela de barro preta ao lado de pirão e farofa."
+          "Continua chiando sobre o descanso de madeira acompanhada de pirão e farofa amarela."
         ],
         "facil": [
-          "Cozido aromático de postas de peixe com pimentões, leite de coco e azeite de dendê."
+          "Postas de peixe imersas em caldo perfumado por coentro, dendê e coco fresco."
         ]
       }
     },
@@ -7776,7 +7776,7 @@
       "name": "Pão com Linguiça na Brasa",
       "sub": "churrasco_carnes",
       "word": "grelha",
-      "phrase": "Abre o apetite nas calçadas e encontros de domingo antes mesmo dos cortes principais.",
+      "phrase": "Perfuma o começo do churrasco nas calçadas antes da tábua principal circular.",
       "words": [
         "grelha",
         "vinagrete",
@@ -7784,8 +7784,8 @@
         "embutido"
       ],
       "phrases": [
-        "Costuma resolver a fome da turma enquanto todo mundo espera a rodada principal sair.",
-        "Abre o apetite nas calçadas e encontros de domingo antes mesmo dos cortes principais.",
+        "Salva a fome dos convidados enquanto os cortes principais ainda estão pegando cor no carvão.",
+        "Perfuma o começo do churrasco nas calçadas antes da tábua principal circular.",
         "Lanche rápido de churrasco montado com embutido assado no carvão, vinagrete e maionese."
       ],
       "levels": {
@@ -7804,10 +7804,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Costuma resolver a fome da turma enquanto todo mundo espera a rodada principal sair."
+          "Salva a fome dos convidados enquanto os cortes principais ainda estão pegando cor no carvão."
         ],
         "medio": [
-          "Abre o apetite nas calçadas e encontros de domingo antes mesmo dos cortes principais."
+          "Perfuma o começo do churrasco nas calçadas antes da tábua principal circular."
         ],
         "facil": [
           "Lanche rápido de churrasco montado com embutido assado no carvão, vinagrete e maionese."
@@ -7818,7 +7818,7 @@
       "name": "Croque Monsieur",
       "sub": "lanches_burgers",
       "word": "gratinado",
-      "phrase": "Versão refinada do misto quente servida dourada e borbulhante no prato.",
+      "phrase": "Misto quente de bistrô gratinado com molho branco e queijo dourado por cima.",
       "words": [
         "gratinado",
         "bechamel",
@@ -7827,7 +7827,7 @@
       ],
       "phrases": [
         "O perfume amanteigado sai do forno chamando para um almoço simples de café europeu.",
-        "Versão refinada do misto quente servida dourada e borbulhante no prato.",
+        "Misto quente de bistrô gratinado com molho branco e queijo dourado por cima.",
         "Clássico dos cafés parisienses coberto por molho branco e queijo gratinado no forno."
       ],
       "levels": {
@@ -7849,7 +7849,7 @@
           "O perfume amanteigado sai do forno chamando para um almoço simples de café europeu."
         ],
         "medio": [
-          "Versão refinada do misto quente servida dourada e borbulhante no prato."
+          "Misto quente de bistrô gratinado com molho branco e queijo dourado por cima."
         ],
         "facil": [
           "Clássico dos cafés parisienses coberto por molho branco e queijo gratinado no forno."
@@ -7902,7 +7902,7 @@
       "name": "Hambúrguer de Costela",
       "sub": "lanches_burgers",
       "word": "brasa",
-      "phrase": "Servido em pão tostado na manteiga com queijo derretido e aroma defumado marcante.",
+      "phrase": "Acomoda-se no pão selado na manteiga com fatia derretida e perfume forte de fumaça.",
       "words": [
         "brasa",
         "manteiga",
@@ -7911,7 +7911,7 @@
       ],
       "phrases": [
         "A suculência intensa exige um pão firme que aguente até o último bocado sem desmanchar.",
-        "Servido em pão tostado na manteiga com queijo derretido e aroma defumado marcante.",
+        "Acomoda-se no pão selado na manteiga com fatia derretida e perfume forte de fumaça.",
         "Disco artesanal feito com corte bovino macio e suculento grelhado sobre a brasa."
       ],
       "levels": {
@@ -7933,7 +7933,7 @@
           "A suculência intensa exige um pão firme que aguente até o último bocado sem desmanchar."
         ],
         "medio": [
-          "Servido em pão tostado na manteiga com queijo derretido e aroma defumado marcante."
+          "Acomoda-se no pão selado na manteiga com fatia derretida e perfume forte de fumaça."
         ],
         "facil": [
           "Disco artesanal feito com corte bovino macio e suculento grelhado sobre a brasa."
@@ -7954,7 +7954,7 @@
       "phrases": [
         "A pressa da chapa alta garante borda escura sem ressecar o meio fino.",
         "Fatias de queijo derretido colam as camadas suculentas dentro do pão macio.",
-        "Dois discos finos de carne prensados com força na chapa quente até dourar as bordas."
+        "Dois discos bem finos prensados contra o metal quente até tostar toda a volta."
       ],
       "levels": {
         "dificil": [
@@ -7978,7 +7978,7 @@
           "Fatias de queijo derretido colam as camadas suculentas dentro do pão macio."
         ],
         "facil": [
-          "Dois discos finos de carne prensados com força na chapa quente até dourar as bordas."
+          "Dois discos bem finos prensados contra o metal quente até tostar toda a volta."
         ]
       }
     },
@@ -7996,7 +7996,7 @@
       "phrases": [
         "Ninguém termina sozinho na primeira visita sem pensar em dividir o pacote enorme.",
         "Atração famosa em mercado público paulistano, servido quente na chapa com laticínio derretido.",
-        "Chama atenção pelo exagero de dezenas de fatias finas empilhadas dentro do pão."
+        "Impossível passar despercebido pelo exagero de camadas rosadas finas dobradas dentro do pão."
       ],
       "levels": {
         "dificil": [
@@ -8020,7 +8020,7 @@
           "Atração famosa em mercado público paulistano, servido quente na chapa com laticínio derretido."
         ],
         "facil": [
-          "Chama atenção pelo exagero de dezenas de fatias finas empilhadas dentro do pão."
+          "Impossível passar despercebido pelo exagero de camadas rosadas finas dobradas dentro do pão."
         ]
       }
     },
@@ -8162,7 +8162,7 @@
         "pão"
       ],
       "phrases": [
-        "As listras escuras na casca e o cheiro de erva fresca fazem sucesso nas cafeterias.",
+        "As marcas escuras da prensa quente e o perfume de manjericão conquistam nas cafeterias.",
         "Une carne macia com molho verde perfumado de ervas, azeite, queijo e castanhas.",
         "Lanche italiano tostado na prensa quente até ganhar marcas escuras de grelha na casca."
       ],
@@ -8182,7 +8182,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "As listras escuras na casca e o cheiro de erva fresca fazem sucesso nas cafeterias."
+          "As marcas escuras da prensa quente e o perfume de manjericão conquistam nas cafeterias."
         ],
         "medio": [
           "Une carne macia com molho verde perfumado de ervas, azeite, queijo e castanhas."
@@ -8196,7 +8196,7 @@
       "name": "Hambúrguer de Grão de Bico",
       "sub": "lanches_burgers",
       "word": "tahine",
-      "phrase": "Servido no pão com folhas frescas, picles crocantes e molho verde cremoso.",
+      "phrase": "Abraçado por pão macio com pasta de gergelim, cebola roxa e folhas crocantes de rúcula.",
       "words": [
         "tahine",
         "cominho",
@@ -8205,7 +8205,7 @@
       ],
       "phrases": [
         "Tempera com notas árabes sutis para entregar textura firme sem depender de nada animal.",
-        "Servido no pão com folhas frescas, picles crocantes e molho verde cremoso.",
+        "Abraçado por pão macio com pasta de gergelim, cebola roxa e folhas crocantes de rúcula.",
         "Alternativa sem carne temperada com cominho e pasta de gergelim, dourada na frigideira."
       ],
       "levels": {
@@ -8227,7 +8227,7 @@
           "Tempera com notas árabes sutis para entregar textura firme sem depender de nada animal."
         ],
         "medio": [
-          "Servido no pão com folhas frescas, picles crocantes e molho verde cremoso."
+          "Abraçado por pão macio com pasta de gergelim, cebola roxa e folhas crocantes de rúcula."
         ],
         "facil": [
           "Alternativa sem carne temperada com cominho e pasta de gergelim, dourada na frigideira."
@@ -8322,7 +8322,7 @@
       "name": "Empada de Camarão",
       "sub": "salgados_petiscos",
       "word": "coentro",
-      "phrase": "Guarda recheio cremoso e perfumado com tomate, cheiro-verde e frutos do mar.",
+      "phrase": "Desmancha na boca liberando refogado cremoso de tomate, cheiro-verde e mariscos.",
       "words": [
         "coentro",
         "tomate",
@@ -8331,8 +8331,8 @@
       ],
       "phrases": [
         "O aroma litorâneo salta assim que a tampa dourada quebra na ponta do garfo.",
-        "Guarda recheio cremoso e perfumado com tomate, cheiro-verde e frutos do mar.",
-        "Assada em forminha frisada de alumínio com massa amanteigada dourada no forno."
+        "Desmancha na boca liberando refogado cremoso de tomate, cheiro-verde e mariscos.",
+        "Moldada em alumínio frisado com massa quebradiça dourada que protege recheio rosado."
       ],
       "levels": {
         "dificil": [
@@ -8353,10 +8353,10 @@
           "O aroma litorâneo salta assim que a tampa dourada quebra na ponta do garfo."
         ],
         "medio": [
-          "Guarda recheio cremoso e perfumado com tomate, cheiro-verde e frutos do mar."
+          "Desmancha na boca liberando refogado cremoso de tomate, cheiro-verde e mariscos."
         ],
         "facil": [
-          "Assada em forminha frisada de alumínio com massa amanteigada dourada no forno."
+          "Moldada em alumínio frisado com massa quebradiça dourada que protege recheio rosado."
         ]
       }
     },
@@ -8448,7 +8448,7 @@
       "name": "Esfiha Folhada de Carne",
       "sub": "salgados_petiscos",
       "word": "camadas",
-      "phrase": "Chega quente do forno pedindo gotas de limão fresco espremido antes da mordida.",
+      "phrase": "Sai escaldante da bandeja e melhora ainda mais com um leve toque ácido de limão.",
       "words": [
         "camadas",
         "limão",
@@ -8456,8 +8456,8 @@
         "massa"
       ],
       "phrases": [
-        "O barulho seco da mordida costuma denunciar as camadas leves antes mesmo de ver o recheio.",
-        "Chega quente do forno pedindo gotas de limão fresco espremido antes da mordida.",
+        "Cada mordida faz ouvir o quebrar delicado das lâminas finas antes do recheio aparecer.",
+        "Sai escaldante da bandeja e melhora ainda mais com um leve toque ácido de limão.",
         "Dezenas de camadas crocantes de massa amanteigada abraçando recheio temperado."
       ],
       "levels": {
@@ -8476,10 +8476,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O barulho seco da mordida costuma denunciar as camadas leves antes mesmo de ver o recheio."
+          "Cada mordida faz ouvir o quebrar delicado das lâminas finas antes do recheio aparecer."
         ],
         "medio": [
-          "Chega quente do forno pedindo gotas de limão fresco espremido antes da mordida."
+          "Sai escaldante da bandeja e melhora ainda mais com um leve toque ácido de limão."
         ],
         "facil": [
           "Dezenas de camadas crocantes de massa amanteigada abraçando recheio temperado."
@@ -8532,7 +8532,7 @@
       "name": "Quibe Recheado com Catupiry",
       "sub": "salgados_petiscos",
       "word": "trigo",
-      "phrase": "Servido bem quente com hortelã e limão para equilibrar a cremosidade do recheio.",
+      "phrase": "Acompanhado de hortelã e limão espremido que cortam a cremosidade do centro derretido.",
       "words": [
         "trigo",
         "frito",
@@ -8541,7 +8541,7 @@
       ],
       "phrases": [
         "Quem morde rápido demais descobre cedo que o recheio interno guarda muito calor.",
-        "Servido bem quente com hortelã e limão para equilibrar a cremosidade do recheio.",
+        "Acompanhado de hortelã e limão espremido que cortam a cremosidade do centro derretido.",
         "Casca escura e crocante de trigo e carne que revela centro cremoso derretido ao morder."
       ],
       "levels": {
@@ -8563,7 +8563,7 @@
           "Quem morde rápido demais descobre cedo que o recheio interno guarda muito calor."
         ],
         "medio": [
-          "Servido bem quente com hortelã e limão para equilibrar a cremosidade do recheio."
+          "Acompanhado de hortelã e limão espremido que cortam a cremosidade do centro derretido."
         ],
         "facil": [
           "Casca escura e crocante de trigo e carne que revela centro cremoso derretido ao morder."
@@ -8624,7 +8624,7 @@
         "fruta"
       ],
       "phrases": [
-        "Quem prova desavisado jura que o recheio desfiado veio de uma panela tradicional de ave.",
+        "Engana facilmente quem morde sem aviso jurando se tratar de frango desfiado caseiro.",
         "Frita em massa crocante sem ingredientes animais, faz sucesso em feiras vegetarianas.",
         "Usa a polpa cozida da fruta ainda verde para criar textura desfiada muito parecida com ave."
       ],
@@ -8644,7 +8644,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Quem prova desavisado jura que o recheio desfiado veio de uma panela tradicional de ave."
+          "Engana facilmente quem morde sem aviso jurando se tratar de frango desfiado caseiro."
         ],
         "medio": [
           "Frita em massa crocante sem ingredientes animais, faz sucesso em feiras vegetarianas."
@@ -8918,9 +8918,9 @@
         "milho"
       ],
       "phrases": [
-        "O colorido vibrante desaparece depressa assim que todo mundo ataca o mesmo centro.",
+        "O colorido da travessa some rápido quando a turma disputa o trecho mais coberto do meio.",
         "Petisco colorido para dividir na bandeja em reuniões de amigos e noites de filme.",
-        "Triângulos crocantes de milho frito cobertos por pasta verde fresca e molho amarelo."
+        "Triângulos de milho cobertos por creme verde de abacate fresco e molho amarelo quente."
       ],
       "levels": {
         "dificil": [
@@ -8938,13 +8938,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O colorido vibrante desaparece depressa assim que todo mundo ataca o mesmo centro."
+          "O colorido da travessa some rápido quando a turma disputa o trecho mais coberto do meio."
         ],
         "medio": [
           "Petisco colorido para dividir na bandeja em reuniões de amigos e noites de filme."
         ],
         "facil": [
-          "Triângulos crocantes de milho frito cobertos por pasta verde fresca e molho amarelo."
+          "Triângulos de milho cobertos por creme verde de abacate fresco e molho amarelo quente."
         ]
       }
     },
@@ -8994,7 +8994,7 @@
       "name": "Quesadilla de Frango com Queijo",
       "sub": "lanches_burgers",
       "word": "frigideira",
-      "phrase": "Cortada em triângulos fáceis de pegar e servida com molho apimentado e creme azedo.",
+      "phrase": "Recortada em fatias triangulares ao lado de guacamole fresco e molho picante vermelho.",
       "words": [
         "frigideira",
         "dobrada",
@@ -9003,8 +9003,8 @@
       ],
       "phrases": [
         "Fica pronta em minutos na frigideira e funciona igual como petisco rápido ou jantar leve.",
-        "Cortada em triângulos fáceis de pegar e servida com molho apimentado e creme azedo.",
-        "Tortilha de trigo dobrada e dourada na frigideira até o recheio ficar bem derretido."
+        "Recortada em fatias triangulares ao lado de guacamole fresco e molho picante vermelho.",
+        "Disco de trigo tostado com ave desfiada bem temperada e recheio lácteo derretido."
       ],
       "levels": {
         "dificil": [
@@ -9025,10 +9025,10 @@
           "Fica pronta em minutos na frigideira e funciona igual como petisco rápido ou jantar leve."
         ],
         "medio": [
-          "Cortada em triângulos fáceis de pegar e servida com molho apimentado e creme azedo."
+          "Recortada em fatias triangulares ao lado de guacamole fresco e molho picante vermelho."
         ],
         "facil": [
-          "Tortilha de trigo dobrada e dourada na frigideira até o recheio ficar bem derretido."
+          "Disco de trigo tostado com ave desfiada bem temperada e recheio lácteo derretido."
         ]
       }
     },
@@ -9046,7 +9046,7 @@
       "phrases": [
         "O perfume marcante da erva verde denuncia o pedido antes mesmo de o prato chegar.",
         "Polvilhada com sal grosso na hora de servir ao lado de carnes e lanches artesanais.",
-        "Cortada em gomos grossos com casca, dourada e perfumada com ervas frescas e alho."
+        "Gomos largos mantendo a casca, polvilhados com sal grosso e ramos verdes aromáticos."
       ],
       "levels": {
         "dificil": [
@@ -9070,7 +9070,7 @@
           "Polvilhada com sal grosso na hora de servir ao lado de carnes e lanches artesanais."
         ],
         "facil": [
-          "Cortada em gomos grossos com casca, dourada e perfumada com ervas frescas e alho."
+          "Gomos largos mantendo a casca, polvilhados com sal grosso e ramos verdes aromáticos."
         ]
       }
     },
@@ -9162,7 +9162,7 @@
       "name": "Mac and Cheese Croquetes",
       "sub": "massas_italiana",
       "word": "bolinho",
-      "phrase": "Ao partir a casquinha dourada, o recheio cremoso e quente escorre na mordida.",
+      "phrase": "Ao quebrar a casquinha dourada, molho espesso de queijo fumegante envolve a massa curta.",
       "words": [
         "bolinho",
         "frito",
@@ -9171,7 +9171,7 @@
       ],
       "phrases": [
         "Parece petisco simples por fora, mas explode cremoso assim que a crosta quebra.",
-        "Ao partir a casquinha dourada, o recheio cremoso e quente escorre na mordida.",
+        "Ao quebrar a casquinha dourada, molho espesso de queijo fumegante envolve a massa curta.",
         "Massa curta envolvida em molho espesso de queijo, moldada em bolinhos e frita crocante."
       ],
       "levels": {
@@ -9193,7 +9193,7 @@
           "Parece petisco simples por fora, mas explode cremoso assim que a crosta quebra."
         ],
         "medio": [
-          "Ao partir a casquinha dourada, o recheio cremoso e quente escorre na mordida."
+          "Ao quebrar a casquinha dourada, molho espesso de queijo fumegante envolve a massa curta."
         ],
         "facil": [
           "Massa curta envolvida em molho espesso de queijo, moldada em bolinhos e frita crocante."
@@ -9214,7 +9214,7 @@
       "phrases": [
         "A doçura sutil do recheio macio combina curiosamente bem com a acidez do molho fresco.",
         "Sucesso nas barracas de feira livre ao lado de vinagrete fresco e garapa gelada.",
-        "Casca fina cheia de bolhas crocantes envolvendo recheio cremoso e levemente adocicado."
+        "Envelope fino e estufado de fritura escondendo creme branco suave levemente doce."
       ],
       "levels": {
         "dificil": [
@@ -9238,7 +9238,7 @@
           "Sucesso nas barracas de feira livre ao lado de vinagrete fresco e garapa gelada."
         ],
         "facil": [
-          "Casca fina cheia de bolhas crocantes envolvendo recheio cremoso e levemente adocicado."
+          "Envelope fino e estufado de fritura escondendo creme branco suave levemente doce."
         ]
       }
     },
@@ -9340,7 +9340,7 @@
       "phrases": [
         "O brilho amarelo espesso que aparece na mordida divide fãs entre clássico e exagerado.",
         "Ao morder quente, o recheio cremoso alaranjado contrasta com a massa crocante.",
-        "Salgado em formato de gota com casquinha dourada envolvendo carne desfiada e queijo amarelo."
+        "Cone empanado que troca o requeijão branco por creme alaranjado forte junto da ave."
       ],
       "levels": {
         "dificil": [
@@ -9364,7 +9364,7 @@
           "Ao morder quente, o recheio cremoso alaranjado contrasta com a massa crocante."
         ],
         "facil": [
-          "Salgado em formato de gota com casquinha dourada envolvendo carne desfiada e queijo amarelo."
+          "Cone empanado que troca o requeijão branco por creme alaranjado forte junto da ave."
         ]
       }
     },
@@ -9540,7 +9540,7 @@
       "name": "Esfiha Aberta de Queijo",
       "sub": "salgados_petiscos",
       "word": "disco",
-      "phrase": "Sai dourada do forno pedindo gotas de limão fresco para equilibrar a cremosidade.",
+      "phrase": "Dourada nas bordas altas no forno, ganha frescor imediato ao receber um toque cítrico.",
       "words": [
         "disco",
         "limão",
@@ -9549,7 +9549,7 @@
       ],
       "phrases": [
         "A borda macia e úmida segura bem a umidade cremosa sem queimar no calor forte.",
-        "Sai dourada do forno pedindo gotas de limão fresco para equilibrar a cremosidade.",
+        "Dourada nas bordas altas no forno, ganha frescor imediato ao receber um toque cítrico.",
         "Disco macio de massa com bordas altas recheado de laticínios derretidos e ervas."
       ],
       "levels": {
@@ -9571,7 +9571,7 @@
           "A borda macia e úmida segura bem a umidade cremosa sem queimar no calor forte."
         ],
         "medio": [
-          "Sai dourada do forno pedindo gotas de limão fresco para equilibrar a cremosidade."
+          "Dourada nas bordas altas no forno, ganha frescor imediato ao receber um toque cítrico."
         ],
         "facil": [
           "Disco macio de massa com bordas altas recheado de laticínios derretidos e ervas."
@@ -9590,7 +9590,7 @@
         "massa"
       ],
       "phrases": [
-        "O brilho dourado da cobertura chama atenção antes mesmo do primeiro estalo crocante.",
+        "A superfície brilhante pincelada com gema atrai olhares na vitrine antes da primeira mordida.",
         "Estala na mordida revelando recheio úmido de carne desfiada com requeijão cremoso.",
         "Camadas leves de massa amanteigada pinceladas com gema para brilhar na vitrine."
       ],
@@ -9610,7 +9610,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O brilho dourado da cobertura chama atenção antes mesmo do primeiro estalo crocante."
+          "A superfície brilhante pincelada com gema atrai olhares na vitrine antes da primeira mordida."
         ],
         "medio": [
           "Estala na mordida revelando recheio úmido de carne desfiada com requeijão cremoso."
@@ -9624,7 +9624,7 @@
       "name": "Hambúrguer de Picanha",
       "sub": "lanches_burgers",
       "word": "brasa",
-      "phrase": "Selado na grelha quente e montado no pão macio com queijo derretido e maionese.",
+      "phrase": "Grelhado sobre fogo forte e posto no pão tostado com maionese temperada e queijo branco.",
       "words": [
         "brasa",
         "maionese",
@@ -9633,7 +9633,7 @@
       ],
       "phrases": [
         "O aroma amanteigado da gordura certa dispensa excesso de tempero na hora da grelha.",
-        "Selado na grelha quente e montado no pão macio com queijo derretido e maionese.",
+        "Grelhado sobre fogo forte e posto no pão tostado com maionese temperada e queijo branco.",
         "Preparado com corte bovino nobre mantendo parte da gordura para garantir suculência."
       ],
       "levels": {
@@ -9655,7 +9655,7 @@
           "O aroma amanteigado da gordura certa dispensa excesso de tempero na hora da grelha."
         ],
         "medio": [
-          "Selado na grelha quente e montado no pão macio com queijo derretido e maionese."
+          "Grelhado sobre fogo forte e posto no pão tostado com maionese temperada e queijo branco."
         ],
         "facil": [
           "Preparado com corte bovino nobre mantendo parte da gordura para garantir suculência."
@@ -9666,7 +9666,7 @@
       "name": "Cheeseburger Clássico com Picles",
       "sub": "lanches_burgers",
       "word": "gergelim",
-      "phrase": "Servido no pão macio com sementes de gergelim, cebola picada e molho suave.",
+      "phrase": "Pão de gergelim macio abriga cebola picadinha, mostarda suave e ketchup brilhante.",
       "words": [
         "gergelim",
         "cheddar",
@@ -9675,7 +9675,7 @@
       ],
       "phrases": [
         "A acidez fina da conserva corta o sabor denso e dá equilíbrio logo no meio da mordida.",
-        "Servido no pão macio com sementes de gergelim, cebola picada e molho suave.",
+        "Pão de gergelim macio abriga cebola picadinha, mostarda suave e ketchup brilhante.",
         "Carne grelhada abraçada por fatia derretida de queijo amarelo e rodelas crocantes ácidas."
       ],
       "levels": {
@@ -9697,7 +9697,7 @@
           "A acidez fina da conserva corta o sabor denso e dá equilíbrio logo no meio da mordida."
         ],
         "medio": [
-          "Servido no pão macio com sementes de gergelim, cebola picada e molho suave."
+          "Pão de gergelim macio abriga cebola picadinha, mostarda suave e ketchup brilhante."
         ],
         "facil": [
           "Carne grelhada abraçada por fatia derretida de queijo amarelo e rodelas crocantes ácidas."
@@ -9708,7 +9708,7 @@
       "name": "Sanduíche de Frango Crispy",
       "sub": "lanches_burgers",
       "word": "empanado",
-      "phrase": "Montado em pão macio com folhas frescas, picles e molho cremoso temperado.",
+      "phrase": "Pão brioche tostado segura alface americana, molho suave e conserva ácida crocante.",
       "words": [
         "empanado",
         "alface",
@@ -9717,7 +9717,7 @@
       ],
       "phrases": [
         "Se esperar demais dentro da embalagem fechada, a crocância sonora evapora depressa.",
-        "Montado em pão macio com folhas frescas, picles e molho cremoso temperado.",
+        "Pão brioche tostado segura alface americana, molho suave e conserva ácida crocante.",
         "Filé de peito marinado e empanado até ganhar casquinha estaladiça que faz barulho ao morder."
       ],
       "levels": {
@@ -9739,7 +9739,7 @@
           "Se esperar demais dentro da embalagem fechada, a crocância sonora evapora depressa."
         ],
         "medio": [
-          "Montado em pão macio com folhas frescas, picles e molho cremoso temperado."
+          "Pão brioche tostado segura alface americana, molho suave e conserva ácida crocante."
         ],
         "facil": [
           "Filé de peito marinado e empanado até ganhar casquinha estaladiça que faz barulho ao morder."
@@ -9760,7 +9760,7 @@
       "phrases": [
         "O perfume adocicado do cozimento lento deixa o azeite quase com textura de molho.",
         "Coroada com frutos pequenos assados lentamente no azeite e folhas de manjericão.",
-        "Fatia de pão rústico tostada e esfregada com dente de alho fresco antes de receber cobertura."
+        "Base tostada de pão artesanal recebe dentes macios de alho assado e frutos vermelhos no azeite."
       ],
       "levels": {
         "dificil": [
@@ -9784,7 +9784,7 @@
           "Coroada com frutos pequenos assados lentamente no azeite e folhas de manjericão."
         ],
         "facil": [
-          "Fatia de pão rústico tostada e esfregada com dente de alho fresco antes de receber cobertura."
+          "Base tostada de pão artesanal recebe dentes macios de alho assado e frutos vermelhos no azeite."
         ]
       }
     },
@@ -9800,9 +9800,9 @@
         "pão"
       ],
       "phrases": [
-        "O som estalado dos cristais grossos faz parte do encanto antes de sentir o azeite quente.",
+        "O estalo salgado dos cristais grossos antecede o azeite aromático correndo na massa quente.",
         "Regado com bastante azeite, ervas aromáticas e cristais grossos que estalam na mordida.",
-        "Pão rústico alto e macio marcado com covinhas feitas com a ponta dos dedos antes de assar."
+        "Pão italiano alto cheio de covinhas fundas marcadas pelos dedos antes de entrar no forno."
       ],
       "levels": {
         "dificil": [
@@ -9820,13 +9820,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O som estalado dos cristais grossos faz parte do encanto antes de sentir o azeite quente."
+          "O estalo salgado dos cristais grossos antecede o azeite aromático correndo na massa quente."
         ],
         "medio": [
           "Regado com bastante azeite, ervas aromáticas e cristais grossos que estalam na mordida."
         ],
         "facil": [
-          "Pão rústico alto e macio marcado com covinhas feitas com a ponta dos dedos antes de assar."
+          "Pão italiano alto cheio de covinhas fundas marcadas pelos dedos antes de entrar no forno."
         ]
       }
     },
@@ -9876,7 +9876,7 @@
       "name": "Empada de Alho Poró com Queijo",
       "sub": "salgados_petiscos",
       "word": "gema",
-      "phrase": "Guarda recheio cremoso e suave de talo refogado com laticínio derretido.",
+      "phrase": "Traz creme aveludado de talo verde refogado unido a laticínio derretido no interior.",
       "words": [
         "gema",
         "assada",
@@ -9884,8 +9884,8 @@
         "massa"
       ],
       "phrases": [
-        "A textura delicada que derrete na boca pede colher leve ou mordida bem cuidadosa.",
-        "Guarda recheio cremoso e suave de talo refogado com laticínio derretido.",
+        "A massa amanteigada se desfaz com delicadeza pedindo garfo leve ou mordida cuidadosa.",
+        "Traz creme aveludado de talo verde refogado unido a laticínio derretido no interior.",
         "Massa amanteigada quebradiça pincelada com gema para brilhar dourada ao sair do forno."
       ],
       "levels": {
@@ -9904,10 +9904,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A textura delicada que derrete na boca pede colher leve ou mordida bem cuidadosa."
+          "A massa amanteigada se desfaz com delicadeza pedindo garfo leve ou mordida cuidadosa."
         ],
         "medio": [
-          "Guarda recheio cremoso e suave de talo refogado com laticínio derretido."
+          "Traz creme aveludado de talo verde refogado unido a laticínio derretido no interior."
         ],
         "facil": [
           "Massa amanteigada quebradiça pincelada com gema para brilhar dourada ao sair do forno."
@@ -9918,7 +9918,7 @@
       "name": "Esfiha Aberta de Frango",
       "sub": "salgados_petiscos",
       "word": "limão",
-      "phrase": "Chega quente em bandejas largas pedindo gotas de limão fresco na mesa árabe.",
+      "phrase": "Assada em assadeiras largas, chega perfumada com toque cítrico e temperos sírios.",
       "words": [
         "limão",
         "forno",
@@ -9927,7 +9927,7 @@
       ],
       "phrases": [
         "Uma leve espremida cítrica desperta o perfume suave escondido no meio da massa quente.",
-        "Chega quente em bandejas largas pedindo gotas de limão fresco na mesa árabe.",
+        "Assada em assadeiras largas, chega perfumada com toque cítrico e temperos sírios.",
         "Disco macio assado em calor intenso com recheio desfiado e toque cremoso por cima."
       ],
       "levels": {
@@ -9949,7 +9949,7 @@
           "Uma leve espremida cítrica desperta o perfume suave escondido no meio da massa quente."
         ],
         "medio": [
-          "Chega quente em bandejas largas pedindo gotas de limão fresco na mesa árabe."
+          "Assada em assadeiras largas, chega perfumada com toque cítrico e temperos sírios."
         ],
         "facil": [
           "Disco macio assado em calor intenso com recheio desfiado e toque cremoso por cima."
@@ -10002,7 +10002,7 @@
       "name": "Croquete de Bacalhau",
       "sub": "salgados_petiscos",
       "word": "alho",
-      "phrase": "Frito até ganhar casquinha estaladiça, muito apreciado como entrada em casas portuguesas.",
+      "phrase": "Frito até ficar bem dourado, abre jantares de tasca junto a azeitonas e azeite.",
       "words": [
         "alho",
         "frito",
@@ -10011,7 +10011,7 @@
       ],
       "phrases": [
         "Pede uma pausa breve ao sair do óleo para não perder a leveza na casquinha.",
-        "Frito até ganhar casquinha estaladiça, muito apreciado como entrada em casas portuguesas.",
+        "Frito até ficar bem dourado, abre jantares de tasca junto a azeitonas e azeite.",
         "Cilindro empanado com lascas de peixe salgado, alho dourado no azeite e salsa fresca."
       ],
       "levels": {
@@ -10033,7 +10033,7 @@
           "Pede uma pausa breve ao sair do óleo para não perder a leveza na casquinha."
         ],
         "medio": [
-          "Frito até ganhar casquinha estaladiça, muito apreciado como entrada em casas portuguesas."
+          "Frito até ficar bem dourado, abre jantares de tasca junto a azeitonas e azeite."
         ],
         "facil": [
           "Cilindro empanado com lascas de peixe salgado, alho dourado no azeite e salsa fresca."
@@ -10094,7 +10094,7 @@
         "vinagreira"
       ],
       "phrases": [
-        "O tom esverdeado e o sabor ácido intenso despertam imediatamente quem prova pela primeira vez.",
+        "O verde intenso e o toque ácido da vinagreira despertam o paladar logo na primeira garfada.",
         "Acompanhamento marcante de peixes grelhados no litoral do nordeste brasileiro.",
         "Combina folhas ácidas de vinagreira fervidas com pasta de gergelim torrado no pilão."
       ],
@@ -10114,7 +10114,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O tom esverdeado e o sabor ácido intenso despertam imediatamente quem prova pela primeira vez."
+          "O verde intenso e o toque ácido da vinagreira despertam o paladar logo na primeira garfada."
         ],
         "medio": [
           "Acompanhamento marcante de peixes grelhados no litoral do nordeste brasileiro."
@@ -10136,7 +10136,7 @@
         "pata"
       ],
       "phrases": [
-        "Nas manhãs frias, o vapor grosso dentro do copo tem fama antiga de devolver o fôlego.",
+        "Em manhãs geladas de feira, o copo fumegante promete recuperar as forças de qualquer um.",
         "Famoso nas manhãs de feira e madrugadas frias pela fama popular de curar ressacas.",
         "Cozimento prolongado de ossos bovinos que rende extrato espesso e gelatinoso."
       ],
@@ -10156,7 +10156,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Nas manhãs frias, o vapor grosso dentro do copo tem fama antiga de devolver o fôlego."
+          "Em manhãs geladas de feira, o copo fumegante promete recuperar as forças de qualquer um."
         ],
         "medio": [
           "Famoso nas manhãs de feira e madrugadas frias pela fama popular de curar ressacas."
@@ -10262,7 +10262,7 @@
         "farinha"
       ],
       "phrases": [
-        "O choque doce da fruta caramelizada conquista até quem geralmente foge dessa mistura.",
+        "A fruta macia e caramelizada conquista até quem torce o nariz para doce com salgado.",
         "Equilibra salgado do toucinho com doçura macia ao lado de carnes assadas.",
         "Fatias da fruta douradas na manteiga até caramelizar e envolvidas em farinha crocante."
       ],
@@ -10282,7 +10282,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O choque doce da fruta caramelizada conquista até quem geralmente foge dessa mistura."
+          "A fruta macia e caramelizada conquista até quem torce o nariz para doce com salgado."
         ],
         "medio": [
           "Equilibra salgado do toucinho com doçura macia ao lado de carnes assadas."
@@ -10422,7 +10422,7 @@
       "name": "Linguiça Cuiabana com Queijo",
       "sub": "churrasco_carnes",
       "word": "grelha",
-      "phrase": "Assada na brasa, libera recheio cremoso e quente a cada corte na tábua.",
+      "phrase": "Fatiada na tábua logo ao sair do fogo, solta creme lácteo quente a cada corte.",
       "words": [
         "grelha",
         "embutido",
@@ -10430,8 +10430,8 @@
         "bovina"
       ],
       "phrases": [
-        "O som discreto de chiado na grelha avisa o instante exato de virar antes de vazar.",
-        "Assada na brasa, libera recheio cremoso e quente a cada corte na tábua.",
+        "O chiado na grelha avisa a hora certa de virar o espeto antes do recheio vazar na brasa.",
+        "Fatiada na tábua logo ao sair do fogo, solta creme lácteo quente a cada corte.",
         "Embutido artesanal do centro-oeste feito com carne bovina picada na faca e temperos."
       ],
       "levels": {
@@ -10450,10 +10450,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O som discreto de chiado na grelha avisa o instante exato de virar antes de vazar."
+          "O chiado na grelha avisa a hora certa de virar o espeto antes do recheio vazar na brasa."
         ],
         "medio": [
-          "Assada na brasa, libera recheio cremoso e quente a cada corte na tábua."
+          "Fatiada na tábua logo ao sair do fogo, solta creme lácteo quente a cada corte."
         ],
         "facil": [
           "Embutido artesanal do centro-oeste feito com carne bovina picada na faca e temperos."
@@ -10558,7 +10558,7 @@
       "phrases": [
         "A doçura sutil da mistura marinha e tropical perfuma a sala toda ao destampar.",
         "Perfuma a mesa com coentro, pimentão e azeite de dendê borbulhando na panela.",
-        "Combina postas altas de peixe branco e frutos do mar em cozimento suave com leite de coco."
+        "Postas nobres e crustáceos cozinham juntos em caldo suave enriquecido com coco ralado."
       ],
       "levels": {
         "dificil": [
@@ -10582,7 +10582,7 @@
           "Perfuma a mesa com coentro, pimentão e azeite de dendê borbulhando na panela."
         ],
         "facil": [
-          "Combina postas altas de peixe branco e frutos do mar em cozimento suave com leite de coco."
+          "Postas nobres e crustáceos cozinham juntos em caldo suave enriquecido com coco ralado."
         ]
       }
     },
@@ -10600,7 +10600,7 @@
       "phrases": [
         "Uma alternativa acolhedora que mantém a textura aveludada sem depender de ingredientes da praia.",
         "Recebe fio dourado de dendê e vai à mesa com arroz soltinho e batata palha.",
-        "Base cremosa de macaxeira batida com leite de coco envolvendo pedaços temperados de ave."
+        "Macaxeira batida bem lisa abraça cubos temperados de ave com aroma suave de coco."
       ],
       "levels": {
         "dificil": [
@@ -10624,7 +10624,7 @@
           "Recebe fio dourado de dendê e vai à mesa com arroz soltinho e batata palha."
         ],
         "facil": [
-          "Base cremosa de macaxeira batida com leite de coco envolvendo pedaços temperados de ave."
+          "Macaxeira batida bem lisa abraça cubos temperados de ave com aroma suave de coco."
         ]
       }
     },
@@ -10632,7 +10632,7 @@
       "name": "Polenta Mole com Caldo de Frango",
       "sub": "brasileira_regional",
       "word": "parmesão",
-      "phrase": "Aquece noites frias da serra coberto por bastante queijo ralado derretendo.",
+      "phrase": "Vem fumegando nas noites serranas coberta de parmesão ralado derretendo na colher.",
       "words": [
         "parmesão",
         "panela",
@@ -10641,7 +10641,7 @@
       ],
       "phrases": [
         "Quando a colher afunda devagar e sobe puxando fios claros, o inverno fica bem mais leve.",
-        "Aquece noites frias da serra coberto por bastante queijo ralado derretendo.",
+        "Vem fumegando nas noites serranas coberta de parmesão ralado derretendo na colher.",
         "Fubá cozido pacientemente em molho saboroso até alcançar textura macia de colher."
       ],
       "levels": {
@@ -10663,7 +10663,7 @@
           "Quando a colher afunda devagar e sobe puxando fios claros, o inverno fica bem mais leve."
         ],
         "medio": [
-          "Aquece noites frias da serra coberto por bastante queijo ralado derretendo."
+          "Vem fumegando nas noites serranas coberta de parmesão ralado derretendo na colher."
         ],
         "facil": [
           "Fubá cozido pacientemente em molho saboroso até alcançar textura macia de colher."
@@ -10758,7 +10758,7 @@
       "name": "Canjiquinha com Costelinha de Porco",
       "sub": "brasileira_regional",
       "word": "couve",
-      "phrase": "Aquece noites frias do interior finalizado com folhas verdes de couve e cheiro-verde.",
+      "phrase": "Receita caipira para dias frios finalizada com folhas verdes de couve e cheiro-verde.",
       "words": [
         "couve",
         "caldo",
@@ -10767,7 +10767,7 @@
       ],
       "phrases": [
         "O cheiro da fumaça de lenha parece deixar cada colherada ainda mais aconchegante no frio.",
-        "Aquece noites frias do interior finalizado com folhas verdes de couve e cheiro-verde.",
+        "Receita caipira para dias frios finalizada com folhas verdes de couve e cheiro-verde.",
         "Cozido espesso de milho quebrado que borbulha lentamente no fogão a lenha."
       ],
       "levels": {
@@ -10789,7 +10789,7 @@
           "O cheiro da fumaça de lenha parece deixar cada colherada ainda mais aconchegante no frio."
         ],
         "medio": [
-          "Aquece noites frias do interior finalizado com folhas verdes de couve e cheiro-verde."
+          "Receita caipira para dias frios finalizada com folhas verdes de couve e cheiro-verde."
         ],
         "facil": [
           "Cozido espesso de milho quebrado que borbulha lentamente no fogão a lenha."
@@ -11104,7 +11104,7 @@
       "phrases": [
         "O frescor intenso lembra imediatamente almoços ensolarados próximos ao oceano pacífico.",
         "Acompanhado de pimenta fresca, grãos grandes de milho cozido e batata-doce.",
-        "Cubos de peixe branco marinados na hora em suco ácido de limão com cebola roxa."
+        "Lâminas frescas de peixe branco ganham cor leitosa na acidez viva do limão com pimenta."
       ],
       "levels": {
         "dificil": [
@@ -11128,7 +11128,7 @@
           "Acompanhado de pimenta fresca, grãos grandes de milho cozido e batata-doce."
         ],
         "facil": [
-          "Cubos de peixe branco marinados na hora em suco ácido de limão com cebola roxa."
+          "Lâminas frescas de peixe branco ganham cor leitosa na acidez viva do limão com pimenta."
         ]
       }
     },
@@ -11346,7 +11346,7 @@
       "name": "Polenta com Ragu de Ossobuco",
       "sub": "massas_italiana",
       "word": "tutano",
-      "phrase": "Servido bem quente sobre creme macio de fubá nas noites frias de inverno.",
+      "phrase": "Pousa sobre creme macio de fubá quente nas noites frias pedindo vinho tinto ao lado.",
       "words": [
         "tutano",
         "vinho",
@@ -11355,7 +11355,7 @@
       ],
       "phrases": [
         "O cheiro profundo do osso cozido por horas convida a raspar o centro com calma.",
-        "Servido bem quente sobre creme macio de fubá nas noites frias de inverno.",
+        "Pousa sobre creme macio de fubá quente nas noites frias pedindo vinho tinto ao lado.",
         "Corte bovino com osso central cheio de tutano cozido lentamente em molho de vinho tinto."
       ],
       "levels": {
@@ -11377,7 +11377,7 @@
           "O cheiro profundo do osso cozido por horas convida a raspar o centro com calma."
         ],
         "medio": [
-          "Servido bem quente sobre creme macio de fubá nas noites frias de inverno."
+          "Pousa sobre creme macio de fubá quente nas noites frias pedindo vinho tinto ao lado."
         ],
         "facil": [
           "Corte bovino com osso central cheio de tutano cozido lentamente em molho de vinho tinto."
@@ -11430,7 +11430,7 @@
       "name": "Gaspacho Andaluz Frio",
       "sub": "mundo_oriental",
       "word": "pepino",
-      "phrase": "Servida bem gelada em tigelas com cubinhos de pão para aliviar tardes quentes ibéricas.",
+      "phrase": "Sopa gelada de tigela acompanhada por cubinhos crocantes de pão nos dias quentes ibéricos.",
       "words": [
         "pepino",
         "gelado",
@@ -11439,7 +11439,7 @@
       ],
       "phrases": [
         "No calor forte do verão, substitui qualquer bebida salgada antes do prato principal.",
-        "Servida bem gelada em tigelas com cubinhos de pão para aliviar tardes quentes ibéricas.",
+        "Sopa gelada de tigela acompanhada por cubinhos crocantes de pão nos dias quentes ibéricos.",
         "Sopa refrescante de tomates maduros, pepino, pimentão e alho batidos com azeite."
       ],
       "levels": {
@@ -11461,7 +11461,7 @@
           "No calor forte do verão, substitui qualquer bebida salgada antes do prato principal."
         ],
         "medio": [
-          "Servida bem gelada em tigelas com cubinhos de pão para aliviar tardes quentes ibéricas."
+          "Sopa gelada de tigela acompanhada por cubinhos crocantes de pão nos dias quentes ibéricos."
         ],
         "facil": [
           "Sopa refrescante de tomates maduros, pepino, pimentão e alho batidos com azeite."
@@ -11472,7 +11472,7 @@
       "name": "Tortilla Espanhola de Batatas",
       "sub": "mundo_oriental",
       "word": "virada",
-      "phrase": "Servida em fatias triangulares como petisco nos balcões de bares espanhóis.",
+      "phrase": "Cortada em cunhas grossas nos balcões de tapas entre copos gelados e conversas.",
       "words": [
         "virada",
         "cebola",
@@ -11481,7 +11481,7 @@
       ],
       "phrases": [
         "O momento mais arriscado no preparo é virar tudo inteiro usando apenas um prato liso.",
-        "Servida em fatias triangulares como petisco nos balcões de bares espanhóis.",
+        "Cortada em cunhas grossas nos balcões de tapas entre copos gelados e conversas.",
         "Omelete alta dourada na frigideira e virada no prato para manter o interior úmido."
       ],
       "levels": {
@@ -11503,7 +11503,7 @@
           "O momento mais arriscado no preparo é virar tudo inteiro usando apenas um prato liso."
         ],
         "medio": [
-          "Servida em fatias triangulares como petisco nos balcões de bares espanhóis."
+          "Cortada em cunhas grossas nos balcões de tapas entre copos gelados e conversas."
         ],
         "facil": [
           "Omelete alta dourada na frigideira e virada no prato para manter o interior úmido."
@@ -11692,7 +11692,7 @@
       "phrases": [
         "O contraste doce e salgado divide a mesa logo na primeira rodada de petiscos.",
         "Finalizada com fio adocicado que suaviza o sabor intenso em mesas de cantina.",
-        "Fatia de pão italiano tostado coberta por queijo azul cremoso e nozes picadas."
+        "Torrada italiana grossa equilibrando queijo azul picante, nozes e fio doce dourado."
       ],
       "levels": {
         "dificil": [
@@ -11716,7 +11716,7 @@
           "Finalizada com fio adocicado que suaviza o sabor intenso em mesas de cantina."
         ],
         "facil": [
-          "Fatia de pão italiano tostado coberta por queijo azul cremoso e nozes picadas."
+          "Torrada italiana grossa equilibrando queijo azul picante, nozes e fio doce dourado."
         ]
       }
     },
@@ -12196,7 +12196,7 @@
       "phrases": [
         "O equilíbrio entre fruta madura e creme suave faz a fatia desaparecer bem depressa.",
         "Finalizada com montanha leve de chantilly e raspas de chocolate ou canela.",
-        "Base crocante de biscoito coberta por doce de leite cremoso e rodelas da fruta."
+        "Fundo doce de biscoito sustenta doce de leite espesso coberto por rodelas maduras."
       ],
       "levels": {
         "dificil": [
@@ -12220,7 +12220,7 @@
           "Finalizada com montanha leve de chantilly e raspas de chocolate ou canela."
         ],
         "facil": [
-          "Base crocante de biscoito coberta por doce de leite cremoso e rodelas da fruta."
+          "Fundo doce de biscoito sustenta doce de leite espesso coberto por rodelas maduras."
         ]
       }
     },
@@ -12270,7 +12270,7 @@
       "name": "Pavê de Doce de Leite com Nozes",
       "sub": "doces_sobremesas",
       "word": "piada",
-      "phrase": "Quase sempre rende o trocadilho clássico quando chega à mesa no almoço de domingo.",
+      "phrase": "Mal entra na sala no almoço de família e alguém já solta o trocadilho clássico.",
       "words": [
         "piada",
         "gelado",
@@ -12279,7 +12279,7 @@
       ],
       "phrases": [
         "A presença na mesa sempre gera suspiros resignados esperando a inevitável piadinha de tio.",
-        "Quase sempre rende o trocadilho clássico quando chega à mesa no almoço de domingo.",
+        "Mal entra na sala no almoço de família e alguém já solta o trocadilho clássico.",
         "Camadas frias de biscoito umedecido, creme caramelizado e pedacinhos crocantes de castanha."
       ],
       "levels": {
@@ -12301,7 +12301,7 @@
           "A presença na mesa sempre gera suspiros resignados esperando a inevitável piadinha de tio."
         ],
         "medio": [
-          "Quase sempre rende o trocadilho clássico quando chega à mesa no almoço de domingo."
+          "Mal entra na sala no almoço de família e alguém já solta o trocadilho clássico."
         ],
         "facil": [
           "Camadas frias de biscoito umedecido, creme caramelizado e pedacinhos crocantes de castanha."
@@ -12406,7 +12406,7 @@
       "phrases": [
         "Mesmo em tom discreto e sem granulado escuro, some rápido das forminhas mais finas.",
         "Presença garantida nas bandejas finas de casamentos e festas contemporâneas.",
-        "Versão refinada do docinho enrolado com tom verde suave e sabor amanteigado de castanha."
+        "Docinho esverdeado de festa fina feito com pasta de castanha e manteiga suave."
       ],
       "levels": {
         "dificil": [
@@ -12430,7 +12430,7 @@
           "Presença garantida nas bandejas finas de casamentos e festas contemporâneas."
         ],
         "facil": [
-          "Versão refinada do docinho enrolado com tom verde suave e sabor amanteigado de castanha."
+          "Docinho esverdeado de festa fina feito com pasta de castanha e manteiga suave."
         ]
       }
     },
@@ -12438,7 +12438,7 @@
       "name": "Beijinho de Coco com Cravo",
       "sub": "doces_sobremesas",
       "word": "cristal",
-      "phrase": "Faz dupla clássica nas bandejas de aniversário infantil ao lado do primo escuro.",
+      "phrase": "Divide espaço na bandeja de festas infantis com seu parceiro escuro de granulado.",
       "words": [
         "cristal",
         "especiaria",
@@ -12447,7 +12447,7 @@
       ],
       "phrases": [
         "O brilho discreto dos cristais doces ajuda a diferenciar rapidamente na bandeja iluminada.",
-        "Faz dupla clássica nas bandejas de aniversário infantil ao lado do primo escuro.",
+        "Divide espaço na bandeja de festas infantis com seu parceiro escuro de granulado.",
         "Docinho claro enrolado na mão, passado em açúcar cristal e coroado com especiaria no topo."
       ],
       "levels": {
@@ -12469,7 +12469,7 @@
           "O brilho discreto dos cristais doces ajuda a diferenciar rapidamente na bandeja iluminada."
         ],
         "medio": [
-          "Faz dupla clássica nas bandejas de aniversário infantil ao lado do primo escuro."
+          "Divide espaço na bandeja de festas infantis com seu parceiro escuro de granulado."
         ],
         "facil": [
           "Docinho claro enrolado na mão, passado em açúcar cristal e coroado com especiaria no topo."
@@ -12480,7 +12480,7 @@
       "name": "Bolo de Laranja com Calda Fervendo",
       "sub": "bebidas_cafe",
       "word": "cítrico",
-      "phrase": "Aroma cítrico que combina com uma xícara de café coado no fim da tarde.",
+      "phrase": "Perfume cítrico que pede café preto fresco nas tardes tranquilas da cozinha.",
       "words": [
         "cítrico",
         "úmido",
@@ -12489,7 +12489,7 @@
       ],
       "phrases": [
         "O furo no meio ajuda o líquido quente a se espalhar bem antes de esfriar no prato.",
-        "Aroma cítrico que combina com uma xícara de café coado no fim da tarde.",
+        "Perfume cítrico que pede café preto fresco nas tardes tranquilas da cozinha.",
         "Recebe suco adocicado bem quente assim que sai do forno, deixando o miolo super úmido."
       ],
       "levels": {
@@ -12511,7 +12511,7 @@
           "O furo no meio ajuda o líquido quente a se espalhar bem antes de esfriar no prato."
         ],
         "medio": [
-          "Aroma cítrico que combina com uma xícara de café coado no fim da tarde."
+          "Perfume cítrico que pede café preto fresco nas tardes tranquilas da cozinha."
         ],
         "facil": [
           "Recebe suco adocicado bem quente assim que sai do forno, deixando o miolo super úmido."
@@ -12564,7 +12564,7 @@
       "name": "Torta Alemã de Bolacha e Chocolate",
       "sub": "doces_sobremesas",
       "word": "camadas",
-      "phrase": "Servida bem gelada em fatias firmes nas vitrines de confeitarias do sul do Brasil.",
+      "phrase": "Sai gelada da vitrine de confeitarias do sul em fatias bem alinhadas e firmes.",
       "words": [
         "camadas",
         "manteiga",
@@ -12573,7 +12573,7 @@
       ],
       "phrases": [
         "Fatia bem firme ao cortar, mas desmancha devagar assim que encontra o calor da boca.",
-        "Servida bem gelada em fatias firmes nas vitrines de confeitarias do sul do Brasil.",
+        "Sai gelada da vitrine de confeitarias do sul em fatias bem alinhadas e firmes.",
         "Alterna camadas de biscoitos umedecidos no leite com creme claro aerado e cobertura escura."
       ],
       "levels": {
@@ -12595,7 +12595,7 @@
           "Fatia bem firme ao cortar, mas desmancha devagar assim que encontra o calor da boca."
         ],
         "medio": [
-          "Servida bem gelada em fatias firmes nas vitrines de confeitarias do sul do Brasil."
+          "Sai gelada da vitrine de confeitarias do sul em fatias bem alinhadas e firmes."
         ],
         "facil": [
           "Alterna camadas de biscoitos umedecidos no leite com creme claro aerado e cobertura escura."
@@ -12774,7 +12774,7 @@
       "name": "Canjica Branca com Amendoim Torrado",
       "sub": "doces_sobremesas",
       "word": "caldo",
-      "phrase": "Aquece noites frias de arraial enriquecida com leite de coco e grãos crocantes por cima.",
+      "phrase": "Tigela doce típica de arraial coberta por canela em pó e grãos crocantes assados.",
       "words": [
         "caldo",
         "coco",
@@ -12783,7 +12783,7 @@
       ],
       "phrases": [
         "Quando esfria na tigela engrossa depressa, mas basta um fogo baixo para voltar ao creme.",
-        "Aquece noites frias de arraial enriquecida com leite de coco e grãos crocantes por cima.",
+        "Tigela doce típica de arraial coberta por canela em pó e grãos crocantes assados.",
         "Grãos claros de milho cozidos na panela de pressão até ficarem macios em caldo doce."
       ],
       "levels": {
@@ -12805,7 +12805,7 @@
           "Quando esfria na tigela engrossa depressa, mas basta um fogo baixo para voltar ao creme."
         ],
         "medio": [
-          "Aquece noites frias de arraial enriquecida com leite de coco e grãos crocantes por cima."
+          "Tigela doce típica de arraial coberta por canela em pó e grãos crocantes assados."
         ],
         "facil": [
           "Grãos claros de milho cozidos na panela de pressão até ficarem macios em caldo doce."
@@ -12907,11 +12907,11 @@
       ],
       "phrases": [
         "O molde metálico frisado quase sempre denuncia o formato clássico antes da tampa abrir.",
-        "Esconde recheio macio e cremoso quase sempre acompanhado de uma azeitona inteira.",
-        "Salgado assado em forminhas frisadas de alumínio com massa quebradiça que derrete na boca."
+        "Sob a tampa dourada esconde creme salgado e quase sempre uma azeitona verde inteira.",
+        "Cestinha individual de alumínio feita de massa amanteigada que quebra fácil ao morder."
       ],
       "word": "alumínio",
-      "phrase": "Esconde recheio macio e cremoso quase sempre acompanhado de uma azeitona inteira.",
+      "phrase": "Sob a tampa dourada esconde creme salgado e quase sempre uma azeitona verde inteira.",
       "levels": {
         "dificil": [
           "vitrine",
@@ -12931,10 +12931,10 @@
           "O molde metálico frisado quase sempre denuncia o formato clássico antes da tampa abrir."
         ],
         "medio": [
-          "Esconde recheio macio e cremoso quase sempre acompanhado de uma azeitona inteira."
+          "Sob a tampa dourada esconde creme salgado e quase sempre uma azeitona verde inteira."
         ],
         "facil": [
-          "Salgado assado em forminhas frisadas de alumínio com massa quebradiça que derrete na boca."
+          "Cestinha individual de alumínio feita de massa amanteigada que quebra fácil ao morder."
         ]
       }
     },
@@ -12949,11 +12949,11 @@
       ],
       "phrases": [
         "Em rodízios e lanchonetes rápidas, costuma ser o sabor inicial pedido para começar.",
-        "Costuma ser saboreada quente pingando gotas de limão fresco antes de morder.",
+        "Perfuma o balcão recém-saída do forno esperando uma espremida rápida de limão fresco.",
         "Disco macio assado com recheio bem temperado de cebola, tomate picado e especiarias sírias."
       ],
       "word": "limão",
-      "phrase": "Costuma ser saboreada quente pingando gotas de limão fresco antes de morder.",
+      "phrase": "Perfuma o balcão recém-saída do forno esperando uma espremida rápida de limão fresco.",
       "levels": {
         "dificil": [
           "balcão",
@@ -12973,7 +12973,7 @@
           "Em rodízios e lanchonetes rápidas, costuma ser o sabor inicial pedido para começar."
         ],
         "medio": [
-          "Costuma ser saboreada quente pingando gotas de limão fresco antes de morder."
+          "Perfuma o balcão recém-saída do forno esperando uma espremida rápida de limão fresco."
         ],
         "facil": [
           "Disco macio assado com recheio bem temperado de cebola, tomate picado e especiarias sírias."
@@ -12991,11 +12991,11 @@
       ],
       "phrases": [
         "A textura aerada que esfarela com facilidade exige sempre um guardanapo logo abaixo.",
-        "Clássico das vitrines de padarias e cafeterias com recheio cremoso e quente no centro.",
+        "Brilha nas estufas das padarias recheado com creme quente temperado no meio da massa.",
         "Assado dourado feito com dezenas de camadas finíssimas que soltam lascas crocantes."
       ],
       "word": "camadas",
-      "phrase": "Clássico das vitrines de padarias e cafeterias com recheio cremoso e quente no centro.",
+      "phrase": "Brilha nas estufas das padarias recheado com creme quente temperado no meio da massa.",
       "levels": {
         "dificil": [
           "padaria",
@@ -13015,7 +13015,7 @@
           "A textura aerada que esfarela com facilidade exige sempre um guardanapo logo abaixo."
         ],
         "medio": [
-          "Clássico das vitrines de padarias e cafeterias com recheio cremoso e quente no centro."
+          "Brilha nas estufas das padarias recheado com creme quente temperado no meio da massa."
         ],
         "facil": [
           "Assado dourado feito com dezenas de camadas finíssimas que soltam lascas crocantes."
@@ -13116,7 +13116,7 @@
         "derretido"
       ],
       "phrases": [
-        "Junta a delicadeza da confeitaria francesa com a praticidade de um lanche quente brasileiro.",
+        "Une a folhagem amanteigada francesa ao recheio clássico das lanchonetes brasileiras.",
         "Escolha prática nas vitrines de confeitaria para acompanhar o café da tarde.",
         "Massa folhada amanteigada em formato curvado assada com recheio salgado derretido."
       ],
@@ -13138,7 +13138,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Junta a delicadeza da confeitaria francesa com a praticidade de um lanche quente brasileiro."
+          "Une a folhagem amanteigada francesa ao recheio clássico das lanchonetes brasileiras."
         ],
         "medio": [
           "Escolha prática nas vitrines de confeitaria para acompanhar o café da tarde."
@@ -13160,7 +13160,7 @@
       "phrases": [
         "A combinação delicada suaviza o calor da fritura sem roubar o protagonismo da casca.",
         "Vendido fumegante nas bancas de feira livre pedindo cuidado com o vapor quente ao morder.",
-        "Massa frita cheia de bolhas crocantes recheada com combinação macia e derretida."
+        "Massa dourada cheia de bolhas leves guarda recheio elástico e talo macio bem temperado."
       ],
       "word": "bolhas",
       "phrase": "Vendido fumegante nas bancas de feira livre pedindo cuidado com o vapor quente ao morder.",
@@ -13186,7 +13186,7 @@
           "Vendido fumegante nas bancas de feira livre pedindo cuidado com o vapor quente ao morder."
         ],
         "facil": [
-          "Massa frita cheia de bolhas crocantes recheada com combinação macia e derretida."
+          "Massa dourada cheia de bolhas leves guarda recheio elástico e talo macio bem temperado."
         ]
       }
     },
@@ -13201,11 +13201,11 @@
       ],
       "phrases": [
         "A textura fina que desmancha na mão entrega rápido o cuidado extra de preparo no forno.",
-        "Especialidade de casas árabes com recheio úmido e temperado que derrete na boca.",
+        "Saída de fornos árabes com recheio úmido e temperado envolvido em massa crocante.",
         "Assada em forno quente até dourar e abrir em finas camadas crocantes de massa leve."
       ],
       "word": "camadas",
-      "phrase": "Especialidade de casas árabes com recheio úmido e temperado que derrete na boca.",
+      "phrase": "Saída de fornos árabes com recheio úmido e temperado envolvido em massa crocante.",
       "levels": {
         "dificil": [
           "árabe",
@@ -13225,7 +13225,7 @@
           "A textura fina que desmancha na mão entrega rápido o cuidado extra de preparo no forno."
         ],
         "medio": [
-          "Especialidade de casas árabes com recheio úmido e temperado que derrete na boca."
+          "Saída de fornos árabes com recheio úmido e temperado envolvido em massa crocante."
         ],
         "facil": [
           "Assada em forno quente até dourar e abrir em finas camadas crocantes de massa leve."
@@ -13326,7 +13326,7 @@
         "farinha"
       ],
       "phrases": [
-        "Chega à mesa como herança das antigas jornadas pelo interior unindo firmeza e perfume.",
+        "Herdado das longas viagens a cavalo pelo interior, combina grãos firmes, farinha e fumaça.",
         "Chega farto nos almoços de domingo com linguiça frita e torresmo estalando por cima.",
         "Receita histórica dos viajantes a cavalo reunindo grãos cozidos, farinha, ovo e couve."
       ],
@@ -13348,7 +13348,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Chega à mesa como herança das antigas jornadas pelo interior unindo firmeza e perfume."
+          "Herdado das longas viagens a cavalo pelo interior, combina grãos firmes, farinha e fumaça."
         ],
         "medio": [
           "Chega farto nos almoços de domingo com linguiça frita e torresmo estalando por cima."
@@ -13621,11 +13621,11 @@
       ],
       "phrases": [
         "Basta uma virada firme na espátula para deixar os dois lados dourados sem vazar.",
-        "Servida em triângulos com potinhos de molho picante de tomate e creme azedo.",
-        "Tortilha dobrada e dourada na chapa até o recheio ficar completamente elástico e quente."
+        "Cortada em quatro pontas fáceis de pegar com potinho de pico de gallo e creme azedo.",
+        "Tortilha dobrada ao meio tostada na frigideira com centro elástico de laticínio."
       ],
       "word": "dobrada",
-      "phrase": "Servida em triângulos com potinhos de molho picante de tomate e creme azedo.",
+      "phrase": "Cortada em quatro pontas fáceis de pegar com potinho de pico de gallo e creme azedo.",
       "levels": {
         "dificil": [
           "mexicana",
@@ -13645,10 +13645,10 @@
           "Basta uma virada firme na espátula para deixar os dois lados dourados sem vazar."
         ],
         "medio": [
-          "Servida em triângulos com potinhos de molho picante de tomate e creme azedo."
+          "Cortada em quatro pontas fáceis de pegar com potinho de pico de gallo e creme azedo."
         ],
         "facil": [
-          "Tortilha dobrada e dourada na chapa até o recheio ficar completamente elástico e quente."
+          "Tortilha dobrada ao meio tostada na frigideira com centro elástico de laticínio."
         ]
       }
     },
@@ -13664,7 +13664,7 @@
       "phrases": [
         "O toque amargo peneirado no final desperta o aroma escuro antes mesmo da primeira colherada.",
         "Leva queijo cremoso delicado e chuva generosa de cacau amargo peneirado por cima.",
-        "Montado em camadas geladas de biscoitos embebidos em café expresso forte e creme suave."
+        "Alterna biscoitos embebidos em café expresso e creme italiano sob névoa de cacau amargo."
       ],
       "word": "licor",
       "phrase": "Leva queijo cremoso delicado e chuva generosa de cacau amargo peneirado por cima.",
@@ -13690,7 +13690,7 @@
           "Leva queijo cremoso delicado e chuva generosa de cacau amargo peneirado por cima."
         ],
         "facil": [
-          "Montado em camadas geladas de biscoitos embebidos em café expresso forte e creme suave."
+          "Alterna biscoitos embebidos em café expresso e creme italiano sob névoa de cacau amargo."
         ]
       }
     },
@@ -13830,7 +13830,7 @@
         "castanha"
       ],
       "phrases": [
-        "A aparência curiosa costuma enganar quem olha rápido pensando em uma fruta escura diferente.",
+        "O formato curioso engana distraídos que imaginam uma fruta escura na bandeja.",
         "Recebe metade de castanha espetada na ponta dividindo a bandeja com brigadeiros.",
         "Docinho escuro de aniversário moldado no formato da fruta e passado no açúcar cristal."
       ],
@@ -13852,7 +13852,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A aparência curiosa costuma enganar quem olha rápido pensando em uma fruta escura diferente."
+          "O formato curioso engana distraídos que imaginam uma fruta escura na bandeja."
         ],
         "medio": [
           "Recebe metade de castanha espetada na ponta dividindo a bandeja com brigadeiros."
@@ -13916,7 +13916,7 @@
       "phrases": [
         "Precisa descansar quietinho no frio por horas para ganhar firmeza antes da primeira colher.",
         "Descansa por horas na geladeira até firmar bem antes de virar piada no almoço.",
-        "Montado em camadas alternadas de biscoito umedecido no leite e creme escuro aveludado."
+        "Intercala biscoitos umedecidos no leite e creme escuro aveludado em travessa funda gelada."
       ],
       "word": "camadas",
       "phrase": "Descansa por horas na geladeira até firmar bem antes de virar piada no almoço.",
@@ -13942,7 +13942,7 @@
           "Descansa por horas na geladeira até firmar bem antes de virar piada no almoço."
         ],
         "facil": [
-          "Montado em camadas alternadas de biscoito umedecido no leite e creme escuro aveludado."
+          "Intercala biscoitos umedecidos no leite e creme escuro aveludado em travessa funda gelada."
         ]
       }
     }

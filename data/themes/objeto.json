@@ -56,7 +56,7 @@
         "vidro"
       ],
       "phrases": [
-        "Mostra quem olha sem nunca dizer uma única palavra.",
+        "Devolve o rosto de manhã exatamente ao contrário do que os outros enxergam.",
         "Fica pendurado no banheiro ou no quarto para conferir o visual antes de sair.",
         "Superfície lisa e brilhante que devolve seu reflexo inteiro na hora de se arrumar."
       ],
@@ -76,7 +76,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mostra quem olha sem nunca dizer uma única palavra."
+          "Devolve o rosto de manhã exatamente ao contrário do que os outros enxergam."
         ],
         "medio": [
           "Fica pendurado no banheiro ou no quarto para conferir o visual antes de sair."
@@ -140,7 +140,7 @@
         "colchão"
       ],
       "phrases": [
-        "O refúgio acolhedor onde todo mundo quer voltar no frio.",
+        "Quando o despertador toca no inverno, sair debaixo dela vira a decisão mais difícil da manhã.",
         "Ocupa o centro do quarto coberta por lençol esticado sobre o colchão.",
         "Móvel grande de madeira ou estrado onde a gente se deita para dormir toda noite."
       ],
@@ -160,7 +160,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O refúgio acolhedor onde todo mundo quer voltar no frio."
+          "Quando o despertador toca no inverno, sair debaixo dela vira a decisão mais difícil da manhã."
         ],
         "medio": [
           "Ocupa o centro do quarto coberta por lençol esticado sobre o colchão."
@@ -224,7 +224,7 @@
         "encosto"
       ],
       "phrases": [
-        "Feita para descansar o corpo ao redor da mesa.",
+        "Vira pilha provisória de casacos e bolsas no canto do quarto quando ninguém está sentado.",
         "Acompanha escrivaninhas e mesas com quatro pés firmes e encosto.",
         "Assento individual presente em salas de aula, escritórios e cozinhas do dia a dia."
       ],
@@ -244,7 +244,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Feita para descansar o corpo ao redor da mesa."
+          "Vira pilha provisória de casacos e bolsas no canto do quarto quando ninguém está sentado."
         ],
         "medio": [
           "Acompanha escrivaninhas e mesas com quatro pés firmes e encosto."
@@ -308,7 +308,7 @@
         "secar"
       ],
       "phrases": [
-        "Fica molhada para que você possa sair seco.",
+        "Quanto mais cumpre sua função depois do chuveiro, mais úmida e pesada ela termina.",
         "Espera pendurada no gancho do banheiro ou estendida na areia da praia.",
         "Retângulo felpudo de algodão usado para enxugar o corpo depois do banho."
       ],
@@ -328,7 +328,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Fica molhada para que você possa sair seco."
+          "Quanto mais cumpre sua função depois do chuveiro, mais úmida e pesada ela termina."
         ],
         "medio": [
           "Espera pendurada no gancho do banheiro ou estendida na areia da praia."
@@ -392,7 +392,7 @@
         "frio"
       ],
       "phrases": [
-        "Puxado até o queixo quando a temperatura cai.",
+        "Basta um pé escapando para fora na madrugada gelada para o frio lembrar por que ele existe.",
         "Sai do fundo do armário no inverno para aquecer a cama nas noites frias.",
         "Peça grossa e macia que cobre o corpo sobre o lençol para espantar o frio."
       ],
@@ -412,7 +412,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Puxado até o queixo quando a temperatura cai."
+          "Basta um pé escapando para fora na madrugada gelada para o frio lembrar por que ele existe."
         ],
         "medio": [
           "Sai do fundo do armário no inverno para aquecer a cama nas noites frias."
@@ -434,7 +434,7 @@
         "gelo"
       ],
       "phrases": [
-        "Porta que todo mundo abre várias vezes sem saber o que quer.",
+        "Muitos abrem a porta várias vezes seguidas torcendo para aparecer um lanche novo lá dentro.",
         "Acende a luz interna na cozinha e conserva alimentos sob temperaturas baixas.",
         "Eletrodoméstico alto com congelador em cima que gela bebidas e guarda compras da semana."
       ],
@@ -454,7 +454,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Porta que todo mundo abre várias vezes sem saber o que quer."
+          "Muitos abrem a porta várias vezes seguidas torcendo para aparecer um lanche novo lá dentro."
         ],
         "medio": [
           "Acende a luz interna na cozinha e conserva alimentos sob temperaturas baixas."
@@ -552,7 +552,7 @@
       "name": "Abajur",
       "sub": "sala_decoracao",
       "word": "leitura",
-      "phrase": "Ilumina suavemente a mesa ao lado da cabeceira.",
+      "phrase": "Lança luz amarelada suave sobre o livro aberto ao lado da cabeceira antes de dormir.",
       "words": [
         "leitura",
         "cabeceira",
@@ -561,7 +561,7 @@
       ],
       "phrases": [
         "Cria uma ilha de calma quando o restante da casa já dormiu.",
-        "Ilumina suavemente a mesa ao lado da cabeceira.",
+        "Lança luz amarelada suave sobre o livro aberto ao lado da cabeceira antes de dormir.",
         "Filtra a luz através de uma cúpula para acompanhar a leitura noturna."
       ],
       "levels": {
@@ -583,7 +583,7 @@
           "Cria uma ilha de calma quando o restante da casa já dormiu."
         ],
         "medio": [
-          "Ilumina suavemente a mesa ao lado da cabeceira."
+          "Lança luz amarelada suave sobre o livro aberto ao lado da cabeceira antes de dormir."
         ],
         "facil": [
           "Filtra a luz através de uma cúpula para acompanhar a leitura noturna."
@@ -644,7 +644,7 @@
         "cozinhar"
       ],
       "phrases": [
-        "Quando sobe aquele aroma pelo corredor, todo mundo corre para perguntar a hora.",
+        "O cheiro de refogado escapando pela tampa logo atrai a família inteira para a cozinha.",
         "Esquenta no fogão borbulhando receitas do almoço.",
         "Solta cheiro bom pela tampa enquanto cozinha o arroz e o feijão."
       ],
@@ -664,7 +664,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Quando sobe aquele aroma pelo corredor, todo mundo corre para perguntar a hora."
+          "O cheiro de refogado escapando pela tampa logo atrai a família inteira para a cozinha."
         ],
         "medio": [
           "Esquenta no fogão borbulhando receitas do almoço."
@@ -678,7 +678,7 @@
       "name": "Garfo",
       "sub": "cozinha_mesa",
       "word": "mesa",
-      "phrase": "Fica posicionado ao lado do prato na mesa como talher indispensável.",
+      "phrase": "Fica repousado à esquerda do prato esperando espetar legumes ou enrolar fios de massa.",
       "words": [
         "mesa",
         "cozinha",
@@ -687,7 +687,7 @@
       ],
       "phrases": [
         "Trabalha em silêncio ao lado do prato até o último bocado sumir.",
-        "Fica posicionado ao lado do prato na mesa como talher indispensável.",
+        "Fica repousado à esquerda do prato esperando espetar legumes ou enrolar fios de massa.",
         "Talher com dentes metálicos usado para espetar a comida e enrolar macarrão."
       ],
       "levels": {
@@ -709,7 +709,7 @@
           "Trabalha em silêncio ao lado do prato até o último bocado sumir."
         ],
         "medio": [
-          "Fica posicionado ao lado do prato na mesa como talher indispensável."
+          "Fica repousado à esquerda do prato esperando espetar legumes ou enrolar fios de massa."
         ],
         "facil": [
           "Talher com dentes metálicos usado para espetar a comida e enrolar macarrão."
@@ -720,7 +720,7 @@
       "name": "Prato",
       "sub": "cozinha_mesa",
       "word": "mesa",
-      "phrase": "Fica embaixo de toda refeição servida à mesa.",
+      "phrase": "Apoia cada garfada do almoço entre o arroz quente e os talheres sobre a toalha.",
       "words": [
         "mesa",
         "pia",
@@ -728,8 +728,8 @@
         "comida"
       ],
       "phrases": [
-        "Reúne a família sem reclamar quando todo mundo repete a porção.",
-        "Fica embaixo de toda refeição servida à mesa.",
+        "Em almoço de domingo cheio, vira peça disputada quando alguém pede para repetir a receita.",
+        "Apoia cada garfada do almoço entre o arroz quente e os talheres sobre a toalha.",
         "Acaba empilhado na pia esperando a esponja depois de servir a comida."
       ],
       "levels": {
@@ -748,10 +748,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Reúne a família sem reclamar quando todo mundo repete a porção."
+          "Em almoço de domingo cheio, vira peça disputada quando alguém pede para repetir a receita."
         ],
         "medio": [
-          "Fica embaixo de toda refeição servida à mesa."
+          "Apoia cada garfada do almoço entre o arroz quente e os talheres sobre a toalha."
         ],
         "facil": [
           "Acaba empilhado na pia esperando a esponja depois de servir a comida."
@@ -772,7 +772,7 @@
       "phrases": [
         "Vive deixando círculos molhados na madeira quando alguém esquece o apoio.",
         "Acompanha refeições na mesa e às vezes nasce de um pote de requeijão.",
-        "Cilindro de vidro cheio de água até a borda."
+        "Recipiente transparente cheio de água gelada ou suco ao lado da refeição na mesa."
       ],
       "levels": {
         "dificil": [
@@ -796,7 +796,7 @@
           "Acompanha refeições na mesa e às vezes nasce de um pote de requeijão."
         ],
         "facil": [
-          "Cilindro de vidro cheio de água até a borda."
+          "Recipiente transparente cheio de água gelada ou suco ao lado da refeição na mesa."
         ]
       }
     },
@@ -804,7 +804,7 @@
       "name": "Vassoura",
       "sub": "quarto_banheiro",
       "word": "bruxa",
-      "phrase": "Empurra a poeira do chão canto por canto.",
+      "phrase": "Varre migalhas e cabelos soltos do piso até formar um montinho pronto para a pá.",
       "words": [
         "bruxa",
         "canto",
@@ -813,7 +813,7 @@
       ],
       "phrases": [
         "Resolve a bagunça antes da visita bater na porta sem gastar energia elétrica.",
-        "Empurra a poeira do chão canto por canto.",
+        "Varre migalhas e cabelos soltos do piso até formar um montinho pronto para a pá.",
         "Descansa atrás da porta esperando a próxima faxina com suas cerdas."
       ],
       "levels": {
@@ -835,7 +835,7 @@
           "Resolve a bagunça antes da visita bater na porta sem gastar energia elétrica."
         ],
         "medio": [
-          "Empurra a poeira do chão canto por canto."
+          "Varre migalhas e cabelos soltos do piso até formar um montinho pronto para a pá."
         ],
         "facil": [
           "Descansa atrás da porta esperando a próxima faxina com suas cerdas."
@@ -888,7 +888,7 @@
       "name": "Notebook",
       "sub": "eletronicos_tech",
       "word": "mochila",
-      "phrase": "Abre como uma pasta mostrando teclado e tela.",
+      "phrase": "Dobrável feito maleta fina, revela teclas planas e monitor em qualquer café ou mesa.",
       "words": [
         "mochila",
         "tela",
@@ -897,8 +897,8 @@
       ],
       "phrases": [
         "Ocupa a mochila de quem prefere trabalhar longe do escritório fixo.",
-        "Abre como uma pasta mostrando teclado e tela.",
-        "Vai na mochila para responder e-mails e editar textos longe da tomada."
+        "Dobrável feito maleta fina, revela teclas planas e monitor em qualquer café ou mesa.",
+        "Acompanha estudantes na mochila para redigir trabalhos e ver aulas longe da tomada."
       ],
       "levels": {
         "dificil": [
@@ -919,10 +919,10 @@
           "Ocupa a mochila de quem prefere trabalhar longe do escritório fixo."
         ],
         "medio": [
-          "Abre como uma pasta mostrando teclado e tela."
+          "Dobrável feito maleta fina, revela teclas planas e monitor em qualquer café ou mesa."
         ],
         "facil": [
-          "Vai na mochila para responder e-mails e editar textos longe da tomada."
+          "Acompanha estudantes na mochila para redigir trabalhos e ver aulas longe da tomada."
         ]
       }
     },
@@ -930,7 +930,7 @@
       "name": "Televisão",
       "sub": "eletronicos_tech",
       "word": "sala",
-      "phrase": "A grande janela iluminada que reúne todo mundo na sala.",
+      "phrase": "Concentra o sofá da sala inteiro durante finais de campeonato e capítulos decisivos.",
       "words": [
         "sala",
         "novela",
@@ -939,7 +939,7 @@
       ],
       "phrases": [
         "Vira fundo sonoro de casa mesmo quando ninguém está prestando atenção.",
-        "A grande janela iluminada que reúne todo mundo na sala.",
+        "Concentra o sofá da sala inteiro durante finais de campeonato e capítulos decisivos.",
         "Fica ligada na novela ou no jogo enquanto as pessoas trocam de canal."
       ],
       "levels": {
@@ -961,7 +961,7 @@
           "Vira fundo sonoro de casa mesmo quando ninguém está prestando atenção."
         ],
         "medio": [
-          "A grande janela iluminada que reúne todo mundo na sala."
+          "Concentra o sofá da sala inteiro durante finais de campeonato e capítulos decisivos."
         ],
         "facil": [
           "Fica ligada na novela ou no jogo enquanto as pessoas trocam de canal."
@@ -1056,7 +1056,7 @@
       "name": "Mouse",
       "sub": "eletronicos_tech",
       "word": "mesa",
-      "phrase": "Desliza sobre a mesa controlando uma setinha na tela.",
+      "phrase": "Acompanha o punho sobre o tapete movendo a setinha branca pelos ícones do monitor.",
       "words": [
         "mesa",
         "rato",
@@ -1065,7 +1065,7 @@
       ],
       "phrases": [
         "Transforma pequenos gestos da mão em escolhas rápidas na tela.",
-        "Desliza sobre a mesa controlando uma setinha na tela.",
+        "Acompanha o punho sobre o tapete movendo a setinha branca pelos ícones do monitor.",
         "Responde ao clique dos dedos e rola páginas inteiras com uma rodinha."
       ],
       "levels": {
@@ -1087,7 +1087,7 @@
           "Transforma pequenos gestos da mão em escolhas rápidas na tela."
         ],
         "medio": [
-          "Desliza sobre a mesa controlando uma setinha na tela."
+          "Acompanha o punho sobre o tapete movendo a setinha branca pelos ícones do monitor."
         ],
         "facil": [
           "Responde ao clique dos dedos e rola páginas inteiras com uma rodinha."
@@ -1140,7 +1140,7 @@
       "name": "Câmera",
       "sub": "lazer_viagem",
       "word": "viagem",
-      "phrase": "Ajuda a reviver sorrisos e paisagens anos depois de voltar para casa.",
+      "phrase": "Guarda viagens e aniversários em cliques nítidos que resistem muito depois de voltar.",
       "words": [
         "viagem",
         "pose",
@@ -1149,7 +1149,7 @@
       ],
       "phrases": [
         "Congela um instante no tempo para ser lembrado depois.",
-        "Ajuda a reviver sorrisos e paisagens anos depois de voltar para casa.",
+        "Guarda viagens e aniversários em cliques nítidos que resistem muito depois de voltar.",
         "Dispara o flash em viagens e festas para guardar cada pose em foto."
       ],
       "levels": {
@@ -1171,7 +1171,7 @@
           "Congela um instante no tempo para ser lembrado depois."
         ],
         "medio": [
-          "Ajuda a reviver sorrisos e paisagens anos depois de voltar para casa."
+          "Guarda viagens e aniversários em cliques nítidos que resistem muito depois de voltar."
         ],
         "facil": [
           "Dispara o flash em viagens e festas para guardar cada pose em foto."
@@ -1812,7 +1812,7 @@
       "name": "Chave",
       "sub": "moda_pessoal",
       "word": "bolso",
-      "phrase": "Pequena lâmina de metal que dá acesso ao lar.",
+      "phrase": "Lâmina dentada de metal que encaixa no miolo da porta para destrancar a entrada.",
       "words": [
         "bolso",
         "porta",
@@ -1821,7 +1821,7 @@
       ],
       "phrases": [
         "Costuma virar caça ao tesouro quando o atraso aperta perto da saída.",
-        "Pequena lâmina de metal que dá acesso ao lar.",
+        "Lâmina dentada de metal que encaixa no miolo da porta para destrancar a entrada.",
         "Gira dentro da fechadura para abrir a porta depois de um dia fora."
       ],
       "levels": {
@@ -1843,7 +1843,7 @@
           "Costuma virar caça ao tesouro quando o atraso aperta perto da saída."
         ],
         "medio": [
-          "Pequena lâmina de metal que dá acesso ao lar."
+          "Lâmina dentada de metal que encaixa no miolo da porta para destrancar a entrada."
         ],
         "facil": [
           "Gira dentro da fechadura para abrir a porta depois de um dia fora."
@@ -1948,7 +1948,7 @@
       "phrases": [
         "Sumiu na saída do trabalho justo no dia em que o céu fechou de vez.",
         "Fica virado pelo vento forte nas varetas e vive esquecido no ônibus.",
-        "Abre como uma cúpula quando as nuvens desabam."
+        "Arma varetas dobráveis com tecido impermeável quando o temporal começa na calçada."
       ],
       "levels": {
         "dificil": [
@@ -1972,7 +1972,7 @@
           "Fica virado pelo vento forte nas varetas e vive esquecido no ônibus."
         ],
         "facil": [
-          "Abre como uma cúpula quando as nuvens desabam."
+          "Arma varetas dobráveis com tecido impermeável quando o temporal começa na calçada."
         ]
       }
     },
@@ -2114,7 +2114,7 @@
         "pasta"
       ],
       "phrases": [
-        "Ganhou fama de primeiro item esquecido na nécessaire de qualquer viagem.",
+        "Costuma ser o item mais esquecido na bolsa quando alguém viaja de última hora.",
         "Trabalha com espuma mentolada após as refeições.",
         "Divide o copinho na pia do banheiro esperando a pasta sobre as cerdas."
       ],
@@ -2134,7 +2134,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ganhou fama de primeiro item esquecido na nécessaire de qualquer viagem."
+          "Costuma ser o item mais esquecido na bolsa quando alguém viaja de última hora."
         ],
         "medio": [
           "Trabalha com espuma mentolada após as refeições."
@@ -2190,7 +2190,7 @@
       "name": "Powerbank",
       "sub": "eletronicos_tech",
       "word": "bolso",
-      "phrase": "Vai na mochila durante viagens longas para carregar tudo longe da parede.",
+      "phrase": "Entra na mochila antes de shows ou viagens para ressuscitar aparelhos sem tomada perto.",
       "words": [
         "bolso",
         "viagem",
@@ -2199,7 +2199,7 @@
       ],
       "phrases": [
         "Tira o aperto no peito de quem está com pouca carga longe de casa.",
-        "Vai na mochila durante viagens longas para carregar tudo longe da parede.",
+        "Entra na mochila antes de shows ou viagens para ressuscitar aparelhos sem tomada perto.",
         "Salva aparelhos eletrônicos da bateria fraca quando não há tomada."
       ],
       "levels": {
@@ -2221,7 +2221,7 @@
           "Tira o aperto no peito de quem está com pouca carga longe de casa."
         ],
         "medio": [
-          "Vai na mochila durante viagens longas para carregar tudo longe da parede."
+          "Entra na mochila antes de shows ou viagens para ressuscitar aparelhos sem tomada perto."
         ],
         "facil": [
           "Salva aparelhos eletrônicos da bateria fraca quando não há tomada."
@@ -2526,7 +2526,7 @@
       "name": "Garrafa Térmica",
       "sub": "lazer_viagem",
       "word": "escola",
-      "phrase": "Vai na mochila em trilhas ou no trabalho sem deixar a bebida perder a temperatura.",
+      "phrase": "Desce na trilha ou para o escritório preservando café quente ou água gelada o dia todo.",
       "words": [
         "escola",
         "trilha",
@@ -2535,7 +2535,7 @@
       ],
       "phrases": [
         "Permite tomar o gole lá fora como se tivesse acabado de sair da cozinha.",
-        "Vai na mochila em trilhas ou no trabalho sem deixar a bebida perder a temperatura.",
+        "Desce na trilha ou para o escritório preservando café quente ou água gelada o dia todo.",
         "Mantém líquidos quentes ou frios por horas graças ao isolamento duplo."
       ],
       "levels": {
@@ -2557,7 +2557,7 @@
           "Permite tomar o gole lá fora como se tivesse acabado de sair da cozinha."
         ],
         "medio": [
-          "Vai na mochila em trilhas ou no trabalho sem deixar a bebida perder a temperatura."
+          "Desce na trilha ou para o escritório preservando café quente ou água gelada o dia todo."
         ],
         "facil": [
           "Mantém líquidos quentes ou frios por horas graças ao isolamento duplo."
@@ -2652,7 +2652,7 @@
       "name": "Chave Phillips",
       "sub": "ferramentas_oficina",
       "word": "gaveta",
-      "phrase": "Sempre aparece na gaveta de ferramentas quando chega um móvel desmontado.",
+      "phrase": "Apoia consertos rápidos de dobradiças, tomadas e eletrodomésticos saindo da maleta.",
       "words": [
         "gaveta",
         "oficina",
@@ -2660,8 +2660,8 @@
         "parafuso"
       ],
       "phrases": [
-        "Nunca parece estar na mesma gaveta quando aparece um móvel desmontado.",
-        "Sempre aparece na gaveta de ferramentas quando chega um móvel desmontado.",
+        "Costuma sumir da maleta justo quando chega uma caixa cheia de tábuas para montar.",
+        "Apoia consertos rápidos de dobradiças, tomadas e eletrodomésticos saindo da maleta.",
         "Sua ponta em formato de cruz aperta ou solta parafusos específicos."
       ],
       "levels": {
@@ -2680,10 +2680,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Nunca parece estar na mesma gaveta quando aparece um móvel desmontado."
+          "Costuma sumir da maleta justo quando chega uma caixa cheia de tábuas para montar."
         ],
         "medio": [
-          "Sempre aparece na gaveta de ferramentas quando chega um móvel desmontado."
+          "Apoia consertos rápidos de dobradiças, tomadas e eletrodomésticos saindo da maleta."
         ],
         "facil": [
           "Sua ponta em formato de cruz aperta ou solta parafusos específicos."
@@ -3248,7 +3248,7 @@
       "phrases": [
         "Vira obstáculo na sala inteira sempre que a chuva aperta de surpresa.",
         "Cheio de varetas finas de metal que dobram para guardar atrás da porta.",
-        "Se abre na área de serviço ou na varanda para secar as roupas ao vento."
+        "Montado na lavanderia ou perto da janela para estender camisas molhadas ao vento."
       ],
       "word": "sol",
       "phrase": "Cheio de varetas finas de metal que dobram para guardar atrás da porta.",
@@ -3274,7 +3274,7 @@
           "Cheio de varetas finas de metal que dobram para guardar atrás da porta."
         ],
         "facil": [
-          "Se abre na área de serviço ou na varanda para secar as roupas ao vento."
+          "Montado na lavanderia ou perto da janela para estender camisas molhadas ao vento."
         ]
       }
     },
@@ -3541,11 +3541,11 @@
       ],
       "phrases": [
         "Facilita disfarçar uma cara de sono depois de uma noite mal dormida.",
-        "Dá um ar charmoso e discreto a quem coloca as lentes escuras no rosto.",
+        "Alivia o incômodo do sol forte ao dirigir e virou acessório frequente em tardes claras.",
         "Protege os olhos da claridade intensa nos dias de praia e direção."
       ],
       "word": "praia",
-      "phrase": "Dá um ar charmoso e discreto a quem coloca as lentes escuras no rosto.",
+      "phrase": "Alivia o incômodo do sol forte ao dirigir e virou acessório frequente em tardes claras.",
       "levels": {
         "dificil": [
           "direção",
@@ -3565,7 +3565,7 @@
           "Facilita disfarçar uma cara de sono depois de uma noite mal dormida."
         ],
         "medio": [
-          "Dá um ar charmoso e discreto a quem coloca as lentes escuras no rosto."
+          "Alivia o incômodo do sol forte ao dirigir e virou acessório frequente em tardes claras."
         ],
         "facil": [
           "Protege os olhos da claridade intensa nos dias de praia e direção."
@@ -3667,11 +3667,11 @@
       ],
       "phrases": [
         "Emite estalos inconfundíveis que denunciam alguém se cuidando no quarto.",
-        "Item indispensável do kit de higiene pessoal no armário do banheiro.",
+        "Pequena peça cromada do armarinho do banheiro que apara as pontas com precisão.",
         "Aperta uma pequena alavanca metálica que estala aparando extremidades."
       ],
       "word": "banheiro",
-      "phrase": "Item indispensável do kit de higiene pessoal no armário do banheiro.",
+      "phrase": "Pequena peça cromada do armarinho do banheiro que apara as pontas com precisão.",
       "levels": {
         "dificil": [
           "cuidado",
@@ -3691,7 +3691,7 @@
           "Emite estalos inconfundíveis que denunciam alguém se cuidando no quarto."
         ],
         "medio": [
-          "Item indispensável do kit de higiene pessoal no armário do banheiro."
+          "Pequena peça cromada do armarinho do banheiro que apara as pontas com precisão."
         ],
         "facil": [
           "Aperta uma pequena alavanca metálica que estala aparando extremidades."
@@ -3709,11 +3709,11 @@
       ],
       "phrases": [
         "Costuma trocar de dono por acidente no fim de qualquer roda de conversa.",
-        "Cabe no bolso da calça e produz fogo num piscar de olhos.",
+        "Desliza no bolso da calça pronto para acender fogão, velas ou churrasqueira em segundos.",
         "Gira a rodinha áspera com o polegar para soltar faísca sobre o gás."
       ],
       "word": "bolso",
-      "phrase": "Cabe no bolso da calça e produz fogo num piscar de olhos.",
+      "phrase": "Desliza no bolso da calça pronto para acender fogão, velas ou churrasqueira em segundos.",
       "levels": {
         "dificil": [
           "dependência",
@@ -3733,7 +3733,7 @@
           "Costuma trocar de dono por acidente no fim de qualquer roda de conversa."
         ],
         "medio": [
-          "Cabe no bolso da calça e produz fogo num piscar de olhos."
+          "Desliza no bolso da calça pronto para acender fogão, velas ou churrasqueira em segundos."
         ],
         "facil": [
           "Gira a rodinha áspera com o polegar para soltar faísca sobre o gás."
@@ -3796,7 +3796,7 @@
       "phrases": [
         "Substituiu os cadernos de papel e as telas de pintura com tinta digital.",
         "Deixa estudantes e ilustradores carregarem folhas infinitas dentro da pasta.",
-        "Reconhece a pressão da ponta para desenhar ou fazer anotações direto na tela."
+        "Une visor amplo sensível ao toque e lápis digital para rabiscar e anotar aulas sem papel."
       ],
       "levels": {
         "dificil": [
@@ -3820,7 +3820,7 @@
           "Deixa estudantes e ilustradores carregarem folhas infinitas dentro da pasta."
         ],
         "facil": [
-          "Reconhece a pressão da ponta para desenhar ou fazer anotações direto na tela."
+          "Une visor amplo sensível ao toque e lápis digital para rabiscar e anotar aulas sem papel."
         ]
       }
     },
@@ -3828,7 +3828,7 @@
       "name": "Roteador Wi-Fi 6",
       "sub": "eletronicos_tech",
       "word": "sala",
-      "phrase": "Quase todo mundo reinicia tirando da tomada quando o sinal da rede cai.",
+      "phrase": "Primeiro suspeito que a família desliga da tomada e religa quando o vídeo começa a travar.",
       "words": [
         "sala",
         "senha",
@@ -3837,7 +3837,7 @@
       ],
       "phrases": [
         "Vira alvo de reclamação geral da casa inteira no segundo em que a página trava.",
-        "Quase todo mundo reinicia tirando da tomada quando o sinal da rede cai.",
+        "Primeiro suspeito que a família desliga da tomada e religa quando o vídeo começa a travar.",
         "Caixinha cheia de antenas pretas que distribui internet pelo ar na casa toda."
       ],
       "levels": {
@@ -3859,7 +3859,7 @@
           "Vira alvo de reclamação geral da casa inteira no segundo em que a página trava."
         ],
         "medio": [
-          "Quase todo mundo reinicia tirando da tomada quando o sinal da rede cai."
+          "Primeiro suspeito que a família desliga da tomada e religa quando o vídeo começa a travar."
         ],
         "facil": [
           "Caixinha cheia de antenas pretas que distribui internet pelo ar na casa toda."
@@ -3962,7 +3962,7 @@
         "grava"
       ],
       "phrases": [
-        "Conquista quem busca leveza na mochila sem abrir mão de visual cinematográfico.",
+        "Permite levar lentes profissionais numa bolsa leve sem o peso das reflex tradicionais.",
         "Troca-se de lente para fotografar aves distantes ou retratos desfocados.",
         "Grava imagens com qualidade de cinema sem o espelho mecânico antigo."
       ],
@@ -3982,7 +3982,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Conquista quem busca leveza na mochila sem abrir mão de visual cinematográfico."
+          "Permite levar lentes profissionais numa bolsa leve sem o peso das reflex tradicionais."
         ],
         "medio": [
           "Troca-se de lente para fotografar aves distantes ou retratos desfocados."
@@ -4130,7 +4130,7 @@
         "segurança"
       ],
       "phrases": [
-        "Cabe fechado na palma da mão e salva projetos inteiros antes de formatar.",
+        "Cabe fechado no bolso e guarda backups pesados antes de qualquer formatação arriscada.",
         "Não tem peças móveis mecânicas, sobrevivendo a quedas no chão sem quebrar.",
         "Menor que um cartão de crédito, transfere gigabytes de arquivos em dois segundos."
       ],
@@ -4150,7 +4150,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cabe fechado na palma da mão e salva projetos inteiros antes de formatar."
+          "Cabe fechado no bolso e guarda backups pesados antes de qualquer formatação arriscada."
         ],
         "medio": [
           "Não tem peças móveis mecânicas, sobrevivendo a quedas no chão sem quebrar."
@@ -4172,7 +4172,7 @@
         "arquivos"
       ],
       "phrases": [
-        "Aposentou de vez os disquetes e CDs cabendo folgado na palma da mão.",
+        "Aposentou disquetes e CDs usando apenas um minúsculo conector encaixado no computador.",
         "Costuma passar de bolso em bolso carregando apresentações e cópias de segurança.",
         "Pendurado no chaveiro de casa guardando documentos, fotos e músicas antigas."
       ],
@@ -4192,7 +4192,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Aposentou de vez os disquetes e CDs cabendo folgado na palma da mão."
+          "Aposentou disquetes e CDs usando apenas um minúsculo conector encaixado no computador."
         ],
         "medio": [
           "Costuma passar de bolso em bolso carregando apresentações e cópias de segurança."
@@ -4298,7 +4298,7 @@
         "botões"
       ],
       "phrases": [
-        "Ganhou fama de primeiro alvo de desculpa quando alguém perde a partida.",
+        "Costuma levar a culpa pela derrota quando alguém reclama que o botão travou na hora certa.",
         "Vibra forte a cada tiro, colisão ou explosão ocorrida no jogo.",
         "Encaixa perfeitamente nas duas mãos com botões de ação e motores de tremor."
       ],
@@ -4318,7 +4318,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ganhou fama de primeiro alvo de desculpa quando alguém perde a partida."
+          "Costuma levar a culpa pela derrota quando alguém reclama que o botão travou na hora certa."
         ],
         "medio": [
           "Vibra forte a cada tiro, colisão ou explosão ocorrida no jogo."
@@ -4332,7 +4332,7 @@
       "name": "Carregador Portátil Solar",
       "sub": "eletronicos_tech",
       "word": "trilha",
-      "phrase": "Indispensável na mochila de quem faz acampamentos longe de tomadas elétricas.",
+      "phrase": "Recarrega celulares em acampamentos remotos onde não existe nenhuma tomada disponível.",
       "words": [
         "trilha",
         "acampamento",
@@ -4341,7 +4341,7 @@
       ],
       "phrases": [
         "Dá sossego a quem acampa longe da rede elétrica quando o dia está aberto.",
-        "Indispensável na mochila de quem faz acampamentos longe de tomadas elétricas.",
+        "Recarrega celulares em acampamentos remotos onde não existe nenhuma tomada disponível.",
         "Bateria externa equipada com pequenas placas que recarregam na luz do sol."
       ],
       "levels": {
@@ -4363,7 +4363,7 @@
           "Dá sossego a quem acampa longe da rede elétrica quando o dia está aberto."
         ],
         "medio": [
-          "Indispensável na mochila de quem faz acampamentos longe de tomadas elétricas."
+          "Recarrega celulares em acampamentos remotos onde não existe nenhuma tomada disponível."
         ],
         "facil": [
           "Bateria externa equipada com pequenas placas que recarregam na luz do sol."
@@ -5088,7 +5088,7 @@
       "name": "Cesto de Roupa Suja",
       "sub": "quarto_banheiro",
       "word": "banheiro",
-      "phrase": "Fica no canto do quarto ou do banheiro acumulando meias e camisetas.",
+      "phrase": "Esconde meias e camisetas usadas num canto do quarto até a próxima lavagem.",
       "words": [
         "banheiro",
         "canto",
@@ -5097,7 +5097,7 @@
       ],
       "phrases": [
         "Cresce devagar durante a semana até lembrar que o domingo de faxina chegou.",
-        "Fica no canto do quarto ou do banheiro acumulando meias e camisetas.",
+        "Esconde meias e camisetas usadas num canto do quarto até a próxima lavagem.",
         "Reúne peças usadas ao longo da semana esperando a hora de entrar na máquina."
       ],
       "levels": {
@@ -5119,7 +5119,7 @@
           "Cresce devagar durante a semana até lembrar que o domingo de faxina chegou."
         ],
         "medio": [
-          "Fica no canto do quarto ou do banheiro acumulando meias e camisetas."
+          "Esconde meias e camisetas usadas num canto do quarto até a próxima lavagem."
         ],
         "facil": [
           "Reúne peças usadas ao longo da semana esperando a hora de entrar na máquina."
@@ -5642,7 +5642,7 @@
         "escorregar"
       ],
       "phrases": [
-        "Item de segurança indispensável especialmente para crianças e idosos.",
+        "Protege crianças e idosos contra quedas graves no piso liso logo ao abrir o chuveiro.",
         "Evita sustos desagradáveis logo após sair do banho com o chão úmido.",
         "Borracha com ventosas coladas no chão do box para ninguém escorregar no sabão."
       ],
@@ -5662,7 +5662,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Item de segurança indispensável especialmente para crianças e idosos."
+          "Protege crianças e idosos contra quedas graves no piso liso logo ao abrir o chuveiro."
         ],
         "medio": [
           "Evita sustos desagradáveis logo após sair do banho com o chão úmido."
@@ -6978,7 +6978,7 @@
       "name": "Cravejador de Rebite (Rebitadeira)",
       "sub": "ferramentas_oficina",
       "word": "metal",
-      "phrase": "Muito usada na instalação de calhas de telhado e funilaria de veículos.",
+      "phrase": "Usado por funileiros e instaladores de calhas para fixar chapas metálicas com firmeza.",
       "words": [
         "metal",
         "oficina",
@@ -6987,7 +6987,7 @@
       ],
       "phrases": [
         "Fecha junções que não aceitam mais desmontagem sem furadeira depois.",
-        "Muito usada na instalação de calhas de telhado e funilaria de veículos.",
+        "Usado por funileiros e instaladores de calhas para fixar chapas metálicas com firmeza.",
         "Une duas chapas finas de metal puxando um pino de alumínio até ele quebrar."
       ],
       "levels": {
@@ -7009,7 +7009,7 @@
           "Fecha junções que não aceitam mais desmontagem sem furadeira depois."
         ],
         "medio": [
-          "Muito usada na instalação de calhas de telhado e funilaria de veículos."
+          "Usado por funileiros e instaladores de calhas para fixar chapas metálicas com firmeza."
         ],
         "facil": [
           "Une duas chapas finas de metal puxando um pino de alumínio até ele quebrar."
@@ -7314,7 +7314,7 @@
       "name": "Chaveiro com Várias Chaves",
       "sub": "moda_pessoal",
       "word": "bolso",
-      "phrase": "Mostra na palma da mão todas as portas sob responsabilidade de uma pessoa.",
+      "phrase": "Reúne o acesso da casa, do carro e do portão numa argola que pesa no bolso da calça.",
       "words": [
         "bolso",
         "argola",
@@ -7323,7 +7323,7 @@
       ],
       "phrases": [
         "O tinir de metais no bolso que avisa que alguém chegou em casa.",
-        "Mostra na palma da mão todas as portas sob responsabilidade de uma pessoa.",
+        "Reúne o acesso da casa, do carro e do portão numa argola que pesa no bolso da calça.",
         "Argola com acesso da porta da frente, do portão e do carro reunidos."
       ],
       "levels": {
@@ -7345,7 +7345,7 @@
           "O tinir de metais no bolso que avisa que alguém chegou em casa."
         ],
         "medio": [
-          "Mostra na palma da mão todas as portas sob responsabilidade de uma pessoa."
+          "Reúne o acesso da casa, do carro e do portão numa argola que pesa no bolso da calça."
         ],
         "facil": [
           "Argola com acesso da porta da frente, do portão e do carro reunidos."
@@ -7482,7 +7482,7 @@
       "name": "Pente de Madeira para Barba",
       "sub": "sala_decoracao",
       "word": "espelho",
-      "phrase": "Cabe no bolso da camisa para alinhar os fios rapidamente diante do espelho.",
+      "phrase": "Dentes finos e polidos alinham os fios do queixo em frente ao espelho antes de sair.",
       "words": [
         "espelho",
         "bolso",
@@ -7491,7 +7491,7 @@
       ],
       "phrases": [
         "Traz um toque de cuidado pessoal rápido antes de entrar numa reunião.",
-        "Cabe no bolso da camisa para alinhar os fios rapidamente diante do espelho.",
+        "Dentes finos e polidos alinham os fios do queixo em frente ao espelho antes de sair.",
         "Seus dentes lisos desembaraçam o bigode sem gerar eletricidade estática."
       ],
       "levels": {
@@ -7513,7 +7513,7 @@
           "Traz um toque de cuidado pessoal rápido antes de entrar numa reunião."
         ],
         "medio": [
-          "Cabe no bolso da camisa para alinhar os fios rapidamente diante do espelho."
+          "Dentes finos e polidos alinham os fios do queixo em frente ao espelho antes de sair."
         ],
         "facil": [
           "Seus dentes lisos desembaraçam o bigode sem gerar eletricidade estática."
@@ -7534,7 +7534,7 @@
       "phrases": [
         "Ajuda a conferir discretamente se está tudo certo antes de sair para o evento.",
         "Usado para retocar o batom ou tirar um cisco incômodo do olho na rua.",
-        "Abre como uma conchinha mostrando uma imagem normal e outra com aumento."
+        "Dobradiça pequena que abre em duas metades, uma comum e outra que amplia os traços."
       ],
       "levels": {
         "dificil": [
@@ -7558,7 +7558,7 @@
           "Usado para retocar o batom ou tirar um cisco incômodo do olho na rua."
         ],
         "facil": [
-          "Abre como uma conchinha mostrando uma imagem normal e outra com aumento."
+          "Dobradiça pequena que abre em duas metades, uma comum e outra que amplia os traços."
         ]
       }
     },
@@ -7994,7 +7994,7 @@
         "calor"
       ],
       "phrases": [
-        "Espalha aroma irresistível de lanchonete pela calçada inteira no fim da tarde.",
+        "Espalha aroma de massa frita pela calçada da lanchonete nos horários de pico.",
         "Cestos com cabos longos que sobem escorrendo o excesso de gordura após dourar coxinhas e pastéis.",
         "Equipamento de aço inox com cubas de óleo fervente usado em lanchonetes para fritar salgados aos montes."
       ],
@@ -8014,7 +8014,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Espalha aroma irresistível de lanchonete pela calçada inteira no fim da tarde."
+          "Espalha aroma de massa frita pela calçada da lanchonete nos horários de pico."
         ],
         "medio": [
           "Cestos com cabos longos que sobem escorrendo o excesso de gordura após dourar coxinhas e pastéis."
@@ -8160,7 +8160,7 @@
         "refeição"
       ],
       "phrases": [
-        "Reúne todo mundo no almoço de domingo dividindo pratos e boas conversas.",
+        "Reúne parentes em almoços longos onde travessas circulam junto de boas histórias.",
         "Testemunha aniversários, planos e debates compridos depois do almoço.",
         "Tampo largo de madeira ou vidro cercado por cadeiras para receber visitas."
       ],
@@ -8182,7 +8182,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Reúne todo mundo no almoço de domingo dividindo pratos e boas conversas."
+          "Reúne parentes em almoços longos onde travessas circulam junto de boas histórias."
         ],
         "medio": [
           "Testemunha aniversários, planos e debates compridos depois do almoço."
@@ -8286,12 +8286,12 @@
         "centrifugar"
       ],
       "phrases": [
-        "Faz barulho ritmado na área de serviço enquanto a família segue o domingo.",
-        "Fica instalada na área de serviço ao lado do tanque e do varal.",
+        "Vibra forte durante a centrifugação avisando da lavanderia que o ciclo vai acabar.",
+        "Ocupa o lugar principal junto ao tanque recebendo sabão em pó e amaciante no dispenser.",
         "Enche de água, bate com sabão, enxágua e centrifuga até quase secar."
       ],
       "word": "tanque",
-      "phrase": "Fica instalada na área de serviço ao lado do tanque e do varal.",
+      "phrase": "Ocupa o lugar principal junto ao tanque recebendo sabão em pó e amaciante no dispenser.",
       "levels": {
         "dificil": [
           "enxágue",
@@ -8308,10 +8308,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Faz barulho ritmado na área de serviço enquanto a família segue o domingo."
+          "Vibra forte durante a centrifugação avisando da lavanderia que o ciclo vai acabar."
         ],
         "medio": [
-          "Fica instalada na área de serviço ao lado do tanque e do varal."
+          "Ocupa o lugar principal junto ao tanque recebendo sabão em pó e amaciante no dispenser."
         ],
         "facil": [
           "Enche de água, bate com sabão, enxágua e centrifuga até quase secar."
@@ -8412,7 +8412,7 @@
         "sossego"
       ],
       "phrases": [
-        "Lugar onde fica o abajur de leitura noturna.",
+        "Fica encostada junto ao travesseiro guardando o livro parado na página da noite anterior.",
         "Possui gavetas pequenas para remédios e óculos de leitura.",
         "Apoia o despertador, o celular carregando e o copo d'água."
       ],
@@ -8434,7 +8434,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Lugar onde fica o abajur de leitura noturna."
+          "Fica encostada junto ao travesseiro guardando o livro parado na página da noite anterior."
         ],
         "medio": [
           "Possui gavetas pequenas para remédios e óculos de leitura."
@@ -8455,11 +8455,11 @@
       ],
       "phrases": [
         "Apoia lembranças no topo enquanto esconde a arrumação do dia a dia abaixo.",
-        "Seu tampo superior serve de apoio para porta-retratos e perfumes no quarto.",
+        "O tampo plano recebe retratos e frascos de perfume enquanto as roupas ficam escondidas abaixo.",
         "Guarda roupas dobradas, toalhas e meias separadas em níveis fáceis de puxar."
       ],
       "word": "quarto",
-      "phrase": "Seu tampo superior serve de apoio para porta-retratos e perfumes no quarto.",
+      "phrase": "O tampo plano recebe retratos e frascos de perfume enquanto as roupas ficam escondidas abaixo.",
       "levels": {
         "dificil": [
           "dobradas",
@@ -8479,7 +8479,7 @@
           "Apoia lembranças no topo enquanto esconde a arrumação do dia a dia abaixo."
         ],
         "medio": [
-          "Seu tampo superior serve de apoio para porta-retratos e perfumes no quarto."
+          "O tampo plano recebe retratos e frascos de perfume enquanto as roupas ficam escondidas abaixo."
         ],
         "facil": [
           "Guarda roupas dobradas, toalhas e meias separadas em níveis fáceis de puxar."
@@ -8539,11 +8539,11 @@
       ],
       "phrases": [
         "Dá um ar sofisticado e nobre aos ambientes residenciais.",
-        "Peça central de elegância na sala de jantar sobre a mesa.",
+        "Pingentes facetados refletem a luz acima da sala de jantar em jantares especiais.",
         "Luminária luxuosa suspensa no teto com dezenas de pingentes."
       ],
       "word": "teto",
-      "phrase": "Peça central de elegância na sala de jantar sobre a mesa.",
+      "phrase": "Pingentes facetados refletem a luz acima da sala de jantar em jantares especiais.",
       "levels": {
         "dificil": [
           "luxo",
@@ -8563,7 +8563,7 @@
           "Dá um ar sofisticado e nobre aos ambientes residenciais."
         ],
         "medio": [
-          "Peça central de elegância na sala de jantar sobre a mesa."
+          "Pingentes facetados refletem a luz acima da sala de jantar em jantares especiais."
         ],
         "facil": [
           "Luminária luxuosa suspensa no teto com dezenas de pingentes."
@@ -8833,11 +8833,11 @@
       ],
       "phrases": [
         "Muitas vezes decorada com velas aromáticas e pequenas bandejas.",
-        "Serve de apoio para copos, controles remotos, livros e petiscos.",
+        "Sustenta xícaras, controles remotos e revistas bem diante das pernas de quem senta no sofá.",
         "Móvel baixo de madeira ou vidro posicionado na frente do sofá."
       ],
       "word": "sala",
-      "phrase": "Serve de apoio para copos, controles remotos, livros e petiscos.",
+      "phrase": "Sustenta xícaras, controles remotos e revistas bem diante das pernas de quem senta no sofá.",
       "levels": {
         "dificil": [
           "convivência",
@@ -8857,7 +8857,7 @@
           "Muitas vezes decorada com velas aromáticas e pequenas bandejas."
         ],
         "medio": [
-          "Serve de apoio para copos, controles remotos, livros e petiscos."
+          "Sustenta xícaras, controles remotos e revistas bem diante das pernas de quem senta no sofá."
         ],
         "facil": [
           "Móvel baixo de madeira ou vidro posicionado na frente do sofá."
@@ -8875,11 +8875,11 @@
       ],
       "phrases": [
         "Resolve viagens longas de carro ou avião quando a distração precisa durar.",
-        "Muito usado no sofá para desenhar, ler apostilas ou distrair crianças em viagens.",
+        "Apoia desenhos digitais, apostilas em PDF e vídeos infantis sem precisar abrir um teclado.",
         "Tela fina sensível ao toque maior que a de um celular comum."
       ],
       "word": "sofá",
-      "phrase": "Muito usado no sofá para desenhar, ler apostilas ou distrair crianças em viagens.",
+      "phrase": "Apoia desenhos digitais, apostilas em PDF e vídeos infantis sem precisar abrir um teclado.",
       "levels": {
         "dificil": [
           "distração",
@@ -8899,7 +8899,7 @@
           "Resolve viagens longas de carro ou avião quando a distração precisa durar."
         ],
         "medio": [
-          "Muito usado no sofá para desenhar, ler apostilas ou distrair crianças em viagens."
+          "Apoia desenhos digitais, apostilas em PDF e vídeos infantis sem precisar abrir um teclado."
         ],
         "facil": [
           "Tela fina sensível ao toque maior que a de um celular comum."
@@ -8916,7 +8916,7 @@
         "cartucho"
       ],
       "phrases": [
-        "Reúne amigos no fim de semana em frente à sala transformando o clima em campeonato.",
+        "Transforma a sala num campeonato entre amigos assim que alguém pega o segundo controle.",
         "Fica ligado à televisão da sala para rodar aventuras e partidas entre amigos.",
         "Usa controles sem fio com gatilhos e analógicos para jogar no sofá."
       ],
@@ -8938,7 +8938,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Reúne amigos no fim de semana em frente à sala transformando o clima em campeonato."
+          "Transforma a sala num campeonato entre amigos assim que alguém pega o segundo controle."
         ],
         "medio": [
           "Fica ligado à televisão da sala para rodar aventuras e partidas entre amigos."
@@ -8960,7 +8960,7 @@
       "phrases": [
         "Liberta o braço sobre a mesa evitando que o fio enrosque na quina da cadeira.",
         "Traz dois botões principais e rodinha central ligada por um receptor minúsculo.",
-        "Desliza livremente sobre a mesa controlando o cursor na tela sem cabos."
+        "Percorre a escrivaninha sem cabo conectado movendo a setinha por sinal de rádio."
       ],
       "word": "mesa",
       "phrase": "Traz dois botões principais e rodinha central ligada por um receptor minúsculo.",
@@ -8986,7 +8986,7 @@
           "Traz dois botões principais e rodinha central ligada por um receptor minúsculo."
         ],
         "facil": [
-          "Desliza livremente sobre a mesa controlando o cursor na tela sem cabos."
+          "Percorre a escrivaninha sem cabo conectado movendo a setinha por sinal de rádio."
         ]
       }
     },
@@ -9883,11 +9883,11 @@
       ],
       "phrases": [
         "Presente afetivo tradicional passado com carinho entre gerações.",
-        "Dá um toque de sofisticação ao decote de vestidos e camisas sociais.",
+        "A corrente fina repousa sobre a clavícula destacando um pequeno berloque junto ao decote.",
         "Joia elegante usada ao redor do pescoço com corrente fina de metal nobre."
       ],
       "word": "joalheria",
-      "phrase": "Dá um toque de sofisticação ao decote de vestidos e camisas sociais.",
+      "phrase": "A corrente fina repousa sobre a clavícula destacando um pequeno berloque junto ao decote.",
       "levels": {
         "dificil": [
           "delicadeza",
@@ -9907,7 +9907,7 @@
           "Presente afetivo tradicional passado com carinho entre gerações."
         ],
         "medio": [
-          "Dá um toque de sofisticação ao decote de vestidos e camisas sociais."
+          "A corrente fina repousa sobre a clavícula destacando um pequeno berloque junto ao decote."
         ],
         "facil": [
           "Joia elegante usada ao redor do pescoço com corrente fina de metal nobre."
@@ -10178,7 +10178,7 @@
         "ritual"
       ],
       "phrases": [
-        "Móvel charmoso voltado para cuidados pessoais.",
+        "Reserva um cantinho do quarto só para escovas, frascos de perfume e maquiagem organizada.",
         "Banqueta acolchoada para sentar enquanto se arruma.",
         "Gavetas pequenas para guardar cosméticos, perfumes e joias."
       ],
@@ -10198,7 +10198,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Móvel charmoso voltado para cuidados pessoais."
+          "Reserva um cantinho do quarto só para escovas, frascos de perfume e maquiagem organizada."
         ],
         "medio": [
           "Banqueta acolchoada para sentar enquanto se arruma."
@@ -10430,9 +10430,9 @@
         "elegância"
       ],
       "phrases": [
-        "Elegância e praticidade na recepção de convidados.",
+        "Facilita jantares em casa acomodando travessas fora da mesa principal sem apertar os convidados.",
         "Armazena toalhas de mesa, faqueiros e guardanapos de pano.",
-        "Serve de apoio para travessas quentes e pratos durante o banquete."
+        "Recebe pratos fundos e travessas quentes apoiadas sobre o tampo durante recepções."
       ],
       "levels": {
         "dificil": [
@@ -10450,13 +10450,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Elegância e praticidade na recepção de convidados."
+          "Facilita jantares em casa acomodando travessas fora da mesa principal sem apertar os convidados."
         ],
         "medio": [
           "Armazena toalhas de mesa, faqueiros e guardanapos de pano."
         ],
         "facil": [
-          "Serve de apoio para travessas quentes e pratos durante o banquete."
+          "Recebe pratos fundos e travessas quentes apoiadas sobre o tampo durante recepções."
         ]
       }
     },
@@ -10472,7 +10472,7 @@
         "preguiça"
       ],
       "phrases": [
-        "A cadeira favorita dos avós na sala.",
+        "Basta puxar a trava lateral para o encosto deitar e convidar a um cochilo depois do almoço.",
         "Ideal para assistir a filmes ou tirar uma soneca após o almoço.",
         "Apoio retrátil para elevar as pernas acionado por alavanca."
       ],
@@ -10492,7 +10492,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A cadeira favorita dos avós na sala."
+          "Basta puxar a trava lateral para o encosto deitar e convidar a um cochilo depois do almoço."
         ],
         "medio": [
           "Ideal para assistir a filmes ou tirar uma soneca após o almoço."
@@ -10548,7 +10548,7 @@
       "name": "Cesto de Roupas de Vime",
       "sub": "quarto_banheiro",
       "word": "banheiro",
-      "phrase": "Fica no canto do banheiro ou da área de serviço escondendo a pilha sob a tampa.",
+      "phrase": "A tampa trançada disfarça a pilha de peças sujas perto do chuveiro ou da lavanderia.",
       "words": [
         "banheiro",
         "canto",
@@ -10557,7 +10557,7 @@
       ],
       "phrases": [
         "Esconde atrás de uma aparência arrumada tudo o que ainda precisa de sabão.",
-        "Fica no canto do banheiro ou da área de serviço escondendo a pilha sob a tampa.",
+        "A tampa trançada disfarça a pilha de peças sujas perto do chuveiro ou da lavanderia.",
         "Armazena peças usadas com forro de tecido interno aguardando o dia de lavar."
       ],
       "levels": {
@@ -10579,7 +10579,7 @@
           "Esconde atrás de uma aparência arrumada tudo o que ainda precisa de sabão."
         ],
         "medio": [
-          "Fica no canto do banheiro ou da área de serviço escondendo a pilha sob a tampa."
+          "A tampa trançada disfarça a pilha de peças sujas perto do chuveiro ou da lavanderia."
         ],
         "facil": [
           "Armazena peças usadas com forro de tecido interno aguardando o dia de lavar."
@@ -10850,7 +10850,7 @@
         "aroma"
       ],
       "phrases": [
-        "Mantém a comida quente durante toda a refeição com elegância.",
+        "Sai do forno direto para a toalha conservando lasanhas e assados quentes por mais tempo.",
         "Ideal para assar tortas, lasanhas e gratinados que vão à mesa.",
         "Travessa esmaltada resistente a altas temperaturas de forno."
       ],
@@ -10870,7 +10870,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mantém a comida quente durante toda a refeição com elegância."
+          "Sai do forno direto para a toalha conservando lasanhas e assados quentes por mais tempo."
         ],
         "medio": [
           "Ideal para assar tortas, lasanhas e gratinados que vão à mesa."
@@ -10892,7 +10892,7 @@
         "recepção"
       ],
       "phrases": [
-        "Presente de casamento tradicional e duradouro.",
+        "Presente clássico em listas de casamento que costuma ficar guardado para datas especiais.",
         "Conjunto completo com dezenas de peças brilhantes polidas.",
         "Facas com bom corte, garfos pesados e colheres de sobremesa."
       ],
@@ -10912,7 +10912,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Presente de casamento tradicional e duradouro."
+          "Presente clássico em listas de casamento que costuma ficar guardado para datas especiais."
         ],
         "medio": [
           "Conjunto completo com dezenas de peças brilhantes polidas."
@@ -10926,7 +10926,7 @@
       "name": "Moedor de Pimenta de Madeira",
       "sub": "cozinha_mesa",
       "word": "mesa",
-      "phrase": "Presença charmosa na mesa de restaurante com ajuste de espessura no parafuso.",
+      "phrase": "Torce o pino metálico superior no restaurante liberando grãos recém-quebrados sobre o prato.",
       "words": [
         "mesa",
         "restaurante",
@@ -10935,7 +10935,7 @@
       ],
       "phrases": [
         "Solta perfume fresco bem no instante em que o prato ainda sobe vapor.",
-        "Presença charmosa na mesa de restaurante com ajuste de espessura no parafuso.",
+        "Torce o pino metálico superior no restaurante liberando grãos recém-quebrados sobre o prato.",
         "Triture grãos secos na hora ao girar o topo, soltando aroma fresco sobre o prato."
       ],
       "levels": {
@@ -10957,7 +10957,7 @@
           "Solta perfume fresco bem no instante em que o prato ainda sobe vapor."
         ],
         "medio": [
-          "Presença charmosa na mesa de restaurante com ajuste de espessura no parafuso."
+          "Torce o pino metálico superior no restaurante liberando grãos recém-quebrados sobre o prato."
         ],
         "facil": [
           "Triture grãos secos na hora ao girar o topo, soltando aroma fresco sobre o prato."
@@ -11186,7 +11186,7 @@
         "capricho"
       ],
       "phrases": [
-        "Peça decorativa e funcional de enxoval.",
+        "Estica a colcha leve sobre o lençol dando acabamento alinhado quando a cama é arrumada.",
         "Acompanha porta-travesseiros coordenados na mesma cor.",
         "Colcha acolchoada leve com padrões geométricos pespontados."
       ],
@@ -11206,7 +11206,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Peça decorativa e funcional de enxoval."
+          "Estica a colcha leve sobre o lençol dando acabamento alinhado quando a cama é arrumada."
         ],
         "medio": [
           "Acompanha porta-travesseiros coordenados na mesma cor."
@@ -11228,7 +11228,7 @@
         "conforto"
       ],
       "phrases": [
-        "Garante noites de sono sem dores musculares.",
+        "Afunda devagar sob o peso da cabeça aliviando a nuca antes de retomar a altura normal.",
         "Retorna suavemente à forma original após o uso prolongado.",
         "Molda-se aos contornos exatos da cabeça e do pescoço sem deformar."
       ],
@@ -11248,7 +11248,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Garante noites de sono sem dores musculares."
+          "Afunda devagar sob o peso da cabeça aliviando a nuca antes de retomar a altura normal."
         ],
         "medio": [
           "Retorna suavemente à forma original após o uso prolongado."
@@ -11354,9 +11354,9 @@
         "vidro"
       ],
       "phrases": [
-        "Traz um ar de palácio antigo para ambientes que buscam sofisticação.",
+        "Molduras espelhadas e recortes florais lembram antigos salões italianos iluminados por velas.",
         "Estilo barroco artesanal de origem europeia que vira destaque na parede da sala.",
-        "Peça decorativa imponente com bordas lapidadas que amplia a luz dos lavabos."
+        "Bordas chanfradas e desenhos gravados ampliam a luminosidade acima da pia do lavabo."
       ],
       "levels": {
         "dificil": [
@@ -11374,13 +11374,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Traz um ar de palácio antigo para ambientes que buscam sofisticação."
+          "Molduras espelhadas e recortes florais lembram antigos salões italianos iluminados por velas."
         ],
         "medio": [
           "Estilo barroco artesanal de origem europeia que vira destaque na parede da sala."
         ],
         "facil": [
-          "Peça decorativa imponente com bordas lapidadas que amplia a luz dos lavabos."
+          "Bordas chanfradas e desenhos gravados ampliam a luminosidade acima da pia do lavabo."
         ]
       }
     },
@@ -11396,7 +11396,7 @@
         "flores"
       ],
       "phrases": [
-        "Chama atenção mesmo vazio pela forma como reparte a luz da tarde.",
+        "Mesmo vazio sobre o aparador, projeta feixes coloridos quando o sol bate no vidro grosso.",
         "Centro de mesa sofisticado que brilha ao sol sozinho ou com flores naturais.",
         "Peça artística pesada moldada à mão com cores profundas e bolhas internas."
       ],
@@ -11416,7 +11416,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Chama atenção mesmo vazio pela forma como reparte a luz da tarde."
+          "Mesmo vazio sobre o aparador, projeta feixes coloridos quando o sol bate no vidro grosso."
         ],
         "medio": [
           "Centro de mesa sofisticado que brilha ao sol sozinho ou com flores naturais."
@@ -11818,7 +11818,7 @@
       "phrases": [
         "Aproxima a firmeza do caderno de desenho da praticidade da tela luminosa.",
         "Gruda magneticamente na lateral do tablet para recarregar sem nenhum cabo.",
-        "Reconhece a inclinação da mão e a pressão da ponta ao desenhar direto na tela."
+        "Capta inclinação e força do traço para sombrear ilustrações como grafite em tela luminosa."
       ],
       "levels": {
         "dificil": [
@@ -11842,7 +11842,7 @@
           "Gruda magneticamente na lateral do tablet para recarregar sem nenhum cabo."
         ],
         "facil": [
-          "Reconhece a inclinação da mão e a pressão da ponta ao desenhar direto na tela."
+          "Capta inclinação e força do traço para sombrear ilustrações como grafite em tela luminosa."
         ]
       }
     },
@@ -12018,7 +12018,7 @@
       "name": "Mouse Vertical Ergonômico",
       "sub": "eletronicos_tech",
       "word": "escritório",
-      "phrase": "Ajuda a prevenir tendinite em quem passa horas dando cliques no escritório.",
+      "phrase": "Evita formigamento no punho de quem trabalha o dia inteiro arrastando planilhas na tela.",
       "words": [
         "escritório",
         "punho",
@@ -12027,7 +12027,7 @@
       ],
       "phrases": [
         "Estranha quem usa pela primeira vez, mas alivia horas seguidas de escritório.",
-        "Ajuda a prevenir tendinite em quem passa horas dando cliques no escritório.",
+        "Evita formigamento no punho de quem trabalha o dia inteiro arrastando planilhas na tela.",
         "Formato inclinado que mantém o antebraço natural evitando torção dolorosa no punho."
       ],
       "levels": {
@@ -12049,7 +12049,7 @@
           "Estranha quem usa pela primeira vez, mas alivia horas seguidas de escritório."
         ],
         "medio": [
-          "Ajuda a prevenir tendinite em quem passa horas dando cliques no escritório."
+          "Evita formigamento no punho de quem trabalha o dia inteiro arrastando planilhas na tela."
         ],
         "facil": [
           "Formato inclinado que mantém o antebraço natural evitando torção dolorosa no punho."
@@ -12522,7 +12522,7 @@
       "name": "Chapéu Panamá de Palha Natural",
       "sub": "moda_pessoal",
       "word": "trançado",
-      "phrase": "Acompanha passeios de verão trazendo frescor leve e elegância artesanal.",
+      "phrase": "Leve e arejado com faixa escura na copa, protege o rosto em manhãs ensolaradas de praia.",
       "words": [
         "trançado",
         "praia",
@@ -12531,7 +12531,7 @@
       ],
       "phrases": [
         "Apesar do nome famoso, sua origem artesanal vem de outro país sul-americano.",
-        "Acompanha passeios de verão trazendo frescor leve e elegância artesanal.",
+        "Leve e arejado com faixa escura na copa, protege o rosto em manhãs ensolaradas de praia.",
         "Fita preta ao redor da copa contrasta com o trançado leve que protege a cabeça do sol."
       ],
       "levels": {
@@ -12553,7 +12553,7 @@
           "Apesar do nome famoso, sua origem artesanal vem de outro país sul-americano."
         ],
         "medio": [
-          "Acompanha passeios de verão trazendo frescor leve e elegância artesanal."
+          "Leve e arejado com faixa escura na copa, protege o rosto em manhãs ensolaradas de praia."
         ],
         "facil": [
           "Fita preta ao redor da copa contrasta com o trançado leve que protege a cabeça do sol."
@@ -12950,7 +12950,7 @@
         "cuidado"
       ],
       "phrases": [
-        "Item indispensável na farmacinha doméstica.",
+        "Sai do congelador para diminuir inchaços ou vai à água quente aliviar cólicas em casa.",
         "Alivia dores musculares, contusões, inchaços e cólicas abdominais.",
         "Pode ser aquecida em água morna ou resfriada no congelador."
       ],
@@ -12970,7 +12970,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Item indispensável na farmacinha doméstica."
+          "Sai do congelador para diminuir inchaços ou vai à água quente aliviar cólicas em casa."
         ],
         "medio": [
           "Alivia dores musculares, contusões, inchaços e cólicas abdominais."

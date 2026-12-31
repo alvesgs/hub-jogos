@@ -1528,7 +1528,7 @@
       "phrases": [
         "O chapéu inclinado sobre os olhos bastava para anunciar silêncio antes do passo.",
         "Jaqueta vermelha, zumbis dançando e falsete agudo redefiniram os videoclipes.",
-        "Deslizava para trás no palco usando chapéu inclinado e uma única luva brilhante."
+        "Ficou famoso pelo grito agudo, pelo giro rápido no pé e por deslizar de costas no piso brilhante."
       ],
       "levels": {
         "dificil": [
@@ -1552,7 +1552,7 @@
           "Jaqueta vermelha, zumbis dançando e falsete agudo redefiniram os videoclipes."
         ],
         "facil": [
-          "Deslizava para trás no palco usando chapéu inclinado e uma única luva brilhante."
+          "Ficou famoso pelo grito agudo, pelo giro rápido no pé e por deslizar de costas no piso brilhante."
         ]
       }
     },
@@ -1644,7 +1644,7 @@
       "name": "Anitta",
       "sub": "funk_pop_br",
       "word": "baile",
-      "phrase": "Famosa por coreografias ousadas no chão e grandes blocos de Carnaval.",
+      "phrase": "Leva trios lotados no feriado de rua e desafia o quadril com coreografias virais no chão.",
       "words": [
         "baile",
         "rebolado",
@@ -1653,7 +1653,7 @@
       ],
       "phrases": [
         "Coreografias ousadas no chão dos bailes viraram passaporte para festivais estrangeiros.",
-        "Famosa por coreografias ousadas no chão e grandes blocos de Carnaval.",
+        "Leva trios lotados no feriado de rua e desafia o quadril com coreografias virais no chão.",
         "Saiu dos bailes cariocas para cantar em três idiomas e dominar paradas globais."
       ],
       "levels": {
@@ -1675,7 +1675,7 @@
           "Coreografias ousadas no chão dos bailes viraram passaporte para festivais estrangeiros."
         ],
         "medio": [
-          "Famosa por coreografias ousadas no chão e grandes blocos de Carnaval."
+          "Leva trios lotados no feriado de rua e desafia o quadril com coreografias virais no chão."
         ],
         "facil": [
           "Saiu dos bailes cariocas para cantar em três idiomas e dominar paradas globais."
@@ -1820,7 +1820,7 @@
         "soul"
       ],
       "phrases": [
-        "Óculos escuros e terno vintage reforçam o ar clássico em coreografias de salão.",
+        "Gira o microfone entre metais dourados e jaquetas retrô em tributo ao funk de salão.",
         "Conquistou carinho imenso no Brasil com simpatia, banda afiada e metais vivos.",
         "Mistura soul retrô, funk dançante e passinhos sincronizados de terno no palco."
       ],
@@ -1840,7 +1840,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Óculos escuros e terno vintage reforçam o ar clássico em coreografias de salão."
+          "Gira o microfone entre metais dourados e jaquetas retrô em tributo ao funk de salão."
         ],
         "medio": [
           "Conquistou carinho imenso no Brasil com simpatia, banda afiada e metais vivos."
@@ -3114,7 +3114,7 @@
       "name": "Luan Santana",
       "sub": "sertanejo_forro",
       "word": "romântico",
-      "phrase": "Mistura estética pop de grandes telões com baladas românticas de violão.",
+      "phrase": "Leva drones e telões de estádio para acompanhar modas românticas nascidas no centro-oeste.",
       "words": [
         "romântico",
         "arena",
@@ -3123,8 +3123,8 @@
       ],
       "phrases": [
         "O topete alto dos primeiros palcos abriu espaço para telas gigantes em estádios.",
-        "Mistura estética pop de grandes telões com baladas românticas de violão.",
-        "Estreou muito jovem com um sucesso sobre meteoro e virou ídolo de multidões."
+        "Leva drones e telões de estádio para acompanhar modas românticas nascidas no centro-oeste.",
+        "Explodiu ainda adolescente com um hit espacial sobre paixão e hoje lota festivais pelo país."
       ],
       "levels": {
         "dificil": [
@@ -3145,10 +3145,10 @@
           "O topete alto dos primeiros palcos abriu espaço para telas gigantes em estádios."
         ],
         "medio": [
-          "Mistura estética pop de grandes telões com baladas românticas de violão."
+          "Leva drones e telões de estádio para acompanhar modas românticas nascidas no centro-oeste."
         ],
         "facil": [
-          "Estreou muito jovem com um sucesso sobre meteoro e virou ídolo de multidões."
+          "Explodiu ainda adolescente com um hit espacial sobre paixão e hoje lota festivais pelo país."
         ]
       }
     },
@@ -3240,7 +3240,7 @@
       "name": "Raça Negra",
       "sub": "samba_pagode",
       "word": "romântico",
-      "phrase": "Seu sucesso sobre alguém cheio de manias faz todo mundo responder junto no bar.",
+      "phrase": "Basta puxar os primeiros versos sobre alguém cheio de manias para o bar inteiro cantar junto.",
       "words": [
         "romântico",
         "cheia",
@@ -3249,7 +3249,7 @@
       ],
       "phrases": [
         "Saxofone suave e teclado abrem o caminho antes de todo mundo gritar o mesmo verso.",
-        "Seu sucesso sobre alguém cheio de manias faz todo mundo responder junto no bar.",
+        "Basta puxar os primeiros versos sobre alguém cheio de manias para o bar inteiro cantar junto.",
         "Colocou teclado e saxofone no pagode romântico dos anos noventa com refrões chiclete."
       ],
       "levels": {
@@ -3271,7 +3271,7 @@
           "Saxofone suave e teclado abrem o caminho antes de todo mundo gritar o mesmo verso."
         ],
         "medio": [
-          "Seu sucesso sobre alguém cheio de manias faz todo mundo responder junto no bar."
+          "Basta puxar os primeiros versos sobre alguém cheio de manias para o bar inteiro cantar junto."
         ],
         "facil": [
           "Colocou teclado e saxofone no pagode romântico dos anos noventa com refrões chiclete."
@@ -3282,7 +3282,7 @@
       "name": "Menos é Mais",
       "sub": "samba_pagode",
       "word": "brasiliense",
-      "phrase": "Resgatou sucessos antigos com arranjos limpos que dominaram churrascos no Brasil.",
+      "phrase": "Emendou potpourris de pagode noventista em mesa de churrasco e bateu bilhões de visualizações.",
       "words": [
         "brasiliense",
         "roda",
@@ -3291,7 +3291,7 @@
       ],
       "phrases": [
         "Potpourris emendados sem pausa transformaram um churrasco simples em febre nacional.",
-        "Resgatou sucessos antigos com arranjos limpos que dominaram churrascos no Brasil.",
+        "Emendou potpourris de pagode noventista em mesa de churrasco e bateu bilhões de visualizações.",
         "Grupo do centro-oeste que estourou gravando medleys animados em volta de uma mesa."
       ],
       "levels": {
@@ -3313,7 +3313,7 @@
           "Potpourris emendados sem pausa transformaram um churrasco simples em febre nacional."
         ],
         "medio": [
-          "Resgatou sucessos antigos com arranjos limpos que dominaram churrascos no Brasil."
+          "Emendou potpourris de pagode noventista em mesa de churrasco e bateu bilhões de visualizações."
         ],
         "facil": [
           "Grupo do centro-oeste que estourou gravando medleys animados em volta de uma mesa."
@@ -3460,7 +3460,7 @@
       "phrases": [
         "Anéis grandes e trompete afiado dão imponência a cada pausa dramática na voz.",
         "Apelidada pelo tom da pele, toca trompete e impõe respeito absoluto no palco.",
-        "Voz grave e poderosa que emociona tanto em sambas de dor quanto em boleros."
+        "Dama maranhense de anéis grandes que une trompete afiado, samba rasgado e boleros dramáticos."
       ],
       "levels": {
         "dificil": [
@@ -3484,7 +3484,7 @@
           "Apelidada pelo tom da pele, toca trompete e impõe respeito absoluto no palco."
         ],
         "facil": [
-          "Voz grave e poderosa que emociona tanto em sambas de dor quanto em boleros."
+          "Dama maranhense de anéis grandes que une trompete afiado, samba rasgado e boleros dramáticos."
         ]
       }
     },
@@ -3702,7 +3702,7 @@
       "name": "Péricles",
       "sub": "samba_pagode",
       "word": "terno",
-      "phrase": "Emociona plateias inteiras em baladas românticas com afinação impressionante.",
+      "phrase": "Saiu de um grupo de pagode paulista para emocionar plateias sozinho com afinação impecável.",
       "words": [
         "terno",
         "romântico",
@@ -3711,8 +3711,8 @@
       ],
       "phrases": [
         "De terno ajustado no palco, sustenta notas longas com calma e veludo na voz.",
-        "Emociona plateias inteiras em baladas românticas com afinação impressionante.",
-        "Voz grave de veludo que brilhou em um grupo gigante antes de seguir solo."
+        "Saiu de um grupo de pagode paulista para emocionar plateias sozinho com afinação impecável.",
+        "Timbre doce e potente em terno ajustado que ficou apelidado de rei da voz pelos fãs."
       ],
       "levels": {
         "dificil": [
@@ -3733,10 +3733,10 @@
           "De terno ajustado no palco, sustenta notas longas com calma e veludo na voz."
         ],
         "medio": [
-          "Emociona plateias inteiras em baladas românticas com afinação impressionante."
+          "Saiu de um grupo de pagode paulista para emocionar plateias sozinho com afinação impecável."
         ],
         "facil": [
-          "Voz grave de veludo que brilhou em um grupo gigante antes de seguir solo."
+          "Timbre doce e potente em terno ajustado que ficou apelidado de rei da voz pelos fãs."
         ]
       }
     },
@@ -4048,7 +4048,7 @@
       "phrases": [
         "Fogo nas metáforas e datas marcadas no calendário acompanham suas rimas mineiras.",
         "Conhecido por versos cortantes de protesto e shows que incendeiam a plateia.",
-        "Rapper mineiro de entrega inflamada que costuma lançar discos sempre no mesmo dia."
+        "Rapper mineiro conhecido pelas rimas cortantes e pelo costume de lançar discos em treze de março."
       ],
       "levels": {
         "dificil": [
@@ -4072,7 +4072,7 @@
           "Conhecido por versos cortantes de protesto e shows que incendeiam a plateia."
         ],
         "facil": [
-          "Rapper mineiro de entrega inflamada que costuma lançar discos sempre no mesmo dia."
+          "Rapper mineiro conhecido pelas rimas cortantes e pelo costume de lançar discos em treze de março."
         ]
       }
     },
@@ -4080,7 +4080,7 @@
       "name": "Filipe Ret",
       "sub": "rap_hiphop_trap",
       "word": "carioca",
-      "phrase": "Mistura filosofia de rua, ostentação e refrões marcantes em grandes festivais.",
+      "phrase": "Nascido nas batalhas cariocas, junta correntes brilhantes, crônica de rua e batida densa de trap.",
       "words": [
         "carioca",
         "poesia",
@@ -4089,7 +4089,7 @@
       ],
       "phrases": [
         "Correntes brilhantes e crônicas de rua se juntam a batidas densas de festivais.",
-        "Mistura filosofia de rua, ostentação e refrões marcantes em grandes festivais.",
+        "Nascido nas batalhas cariocas, junta correntes brilhantes, crônica de rua e batida densa de trap.",
         "Saiu das batalhas cariocas para unir versos existenciais a batidas modernas de trap."
       ],
       "levels": {
@@ -4111,7 +4111,7 @@
           "Correntes brilhantes e crônicas de rua se juntam a batidas densas de festivais."
         ],
         "medio": [
-          "Mistura filosofia de rua, ostentação e refrões marcantes em grandes festivais."
+          "Nascido nas batalhas cariocas, junta correntes brilhantes, crônica de rua e batida densa de trap."
         ],
         "facil": [
           "Saiu das batalhas cariocas para unir versos existenciais a batidas modernas de trap."
@@ -4466,7 +4466,7 @@
         "boemia"
       ],
       "phrases": [
-        "O apelido de síndico combinava com exigências de palco e metais cheios de groove.",
+        "O apelido de síndico combinava com exigências de palco e metais cheios de suingue.",
         "Misturava atrasos lendários, humor irreverente e baladas apaixonadas cheias de metais.",
         "Apelidado de síndico do Brasil, trouxe soul e funk norte-americano com voz monumental."
       ],
@@ -4486,7 +4486,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O apelido de síndico combinava com exigências de palco e metais cheios de groove."
+          "O apelido de síndico combinava com exigências de palco e metais cheios de suingue."
         ],
         "medio": [
           "Misturava atrasos lendários, humor irreverente e baladas apaixonadas cheias de metais."
@@ -4626,7 +4626,7 @@
       "name": "Chico Buarque",
       "sub": "mpb_instrumentos",
       "word": "compositor",
-      "phrase": "Divide seu tempo entre o violão, romances literários e peladas de futebol no Rio.",
+      "phrase": "Alterna livros de ficção, composições refinadas e peladas semanais na zona sul carioca.",
       "words": [
         "compositor",
         "crônica",
@@ -4635,7 +4635,7 @@
       ],
       "phrases": [
         "Os olhos claros e as partidas de futebol dividem tempo com romances e canções.",
-        "Divide seu tempo entre o violão, romances literários e peladas de futebol no Rio.",
+        "Alterna livros de ficção, composições refinadas e peladas semanais na zona sul carioca.",
         "Escreveu sambas sutis que driblaram a censura e letras na voz de personagens femininas."
       ],
       "levels": {
@@ -4657,7 +4657,7 @@
           "Os olhos claros e as partidas de futebol dividem tempo com romances e canções."
         ],
         "medio": [
-          "Divide seu tempo entre o violão, romances literários e peladas de futebol no Rio."
+          "Alterna livros de ficção, composições refinadas e peladas semanais na zona sul carioca."
         ],
         "facil": [
           "Escreveu sambas sutis que driblaram a censura e letras na voz de personagens femininas."
@@ -4752,7 +4752,7 @@
       "name": "Maria Bethânia",
       "sub": "mpb_instrumentos",
       "word": "baiana",
-      "phrase": "Irmã de outro ícone baiano, transforma cada show num rito intenso de literatura.",
+      "phrase": "Irmã do tropicalista baiano, recita poesia de olhos fechados entre cada canção teatral.",
       "words": [
         "baiana",
         "teatral",
@@ -4761,7 +4761,7 @@
       ],
       "phrases": [
         "Pés descalços no palco ampliam o peso literário de poemas lidos em voz grave.",
-        "Irmã de outro ícone baiano, transforma cada show num rito intenso de literatura.",
+        "Irmã do tropicalista baiano, recita poesia de olhos fechados entre cada canção teatral.",
         "Sobe descalça ao palco intercalando poemas declamados com voz grave e dramática."
       ],
       "levels": {
@@ -4783,7 +4783,7 @@
           "Pés descalços no palco ampliam o peso literário de poemas lidos em voz grave."
         ],
         "medio": [
-          "Irmã de outro ícone baiano, transforma cada show num rito intenso de literatura."
+          "Irmã do tropicalista baiano, recita poesia de olhos fechados entre cada canção teatral."
         ],
         "facil": [
           "Sobe descalça ao palco intercalando poemas declamados com voz grave e dramática."
@@ -4804,7 +4804,7 @@
       "phrases": [
         "Acordes cheios de surpresas coloridas testam o ouvido de qualquer aprendiz de violão.",
         "Voz aveludada vinda do nordeste que embala casais e desafia estudantes de violão.",
-        "Conhecido por acordes sofisticados de jazz e metáforas poéticas cheias de cores."
+        "Alagoano que desenha melodias cheias de cores e sílabas raras sobre violão jazzístico."
       ],
       "levels": {
         "dificil": [
@@ -4828,7 +4828,7 @@
           "Voz aveludada vinda do nordeste que embala casais e desafia estudantes de violão."
         ],
         "facil": [
-          "Conhecido por acordes sofisticados de jazz e metáforas poéticas cheias de cores."
+          "Alagoano que desenha melodias cheias de cores e sílabas raras sobre violão jazzístico."
         ]
       }
     },
@@ -4972,7 +4972,7 @@
       "phrases": [
         "Do barítono marcante nas rodas de samba até telas de cinema, leva suingue carioca.",
         "Emplacou hinos bem-humorados sobre amigas da mulher e releituras acústicas no violão.",
-        "Voz grave de barítono que transita entre samba-rock dançante e papéis marcantes no cinema."
+        "Barítono carioca que divide agendas entre releituras acústicas e personagens de cinema."
       ],
       "levels": {
         "dificil": [
@@ -4996,7 +4996,7 @@
           "Emplacou hinos bem-humorados sobre amigas da mulher e releituras acústicas no violão."
         ],
         "facil": [
-          "Voz grave de barítono que transita entre samba-rock dançante e papéis marcantes no cinema."
+          "Barítono carioca que divide agendas entre releituras acústicas e personagens de cinema."
         ]
       }
     },
@@ -5350,7 +5350,7 @@
       "phrases": [
         "Flanelas simples e paixão pelo surfe acompanham shows sem roteiro repetido.",
         "Evita o circuito comercial tradicional e faz shows longos sem repetir o roteiro.",
-        "Voz grave de barítono e letras densas marcaram a cena chuvosa dos anos noventa."
+        "Timbre denso sobre guitarras cruas marcou a cena chuvosa de camisas xadrez nos anos noventa."
       ],
       "levels": {
         "dificil": [
@@ -5374,7 +5374,7 @@
           "Evita o circuito comercial tradicional e faz shows longos sem repetir o roteiro."
         ],
         "facil": [
-          "Voz grave de barítono e letras densas marcaram a cena chuvosa dos anos noventa."
+          "Timbre denso sobre guitarras cruas marcou a cena chuvosa de camisas xadrez nos anos noventa."
         ]
       }
     },
@@ -6222,7 +6222,7 @@
       "name": "Evanescence",
       "sub": "metal_punk",
       "word": "gótico",
-      "phrase": "Estética gótica sombria que virou febre nas rádios no início dos anos dois mil.",
+      "phrase": "Vocal soprano e piano sombrio dominaram os clipes de rock gótico no começo do novo milênio.",
       "words": [
         "gótico",
         "coral",
@@ -6231,7 +6231,7 @@
       ],
       "phrases": [
         "Espartilho escuro e teclas tristes abrem espaço para uma voz lírica cheia de peso.",
-        "Estética gótica sombria que virou febre nas rádios no início dos anos dois mil.",
+        "Vocal soprano e piano sombrio dominaram os clipes de rock gótico no começo do novo milênio.",
         "Piano melancólico e voz lírica encontram guitarras pesadas e versos rap."
       ],
       "levels": {
@@ -6253,7 +6253,7 @@
           "Espartilho escuro e teclas tristes abrem espaço para uma voz lírica cheia de peso."
         ],
         "medio": [
-          "Estética gótica sombria que virou febre nas rádios no início dos anos dois mil."
+          "Vocal soprano e piano sombrio dominaram os clipes de rock gótico no começo do novo milênio."
         ],
         "facil": [
           "Piano melancólico e voz lírica encontram guitarras pesadas e versos rap."
@@ -6778,7 +6778,7 @@
       "phrases": [
         "Nascida no planalto central, enche festivais com refrões simples de pogo e coro.",
         "Refrões diretos sobre juventude e política levantam festivais pelo Brasil.",
-        "Nascida no planalto central, reviveu com força total num disco acústico de sucesso."
+        "Voltou ao topo das paradas com um show desplugado cheio de clássicos sobre juventude e política."
       ],
       "levels": {
         "dificil": [
@@ -6802,7 +6802,7 @@
           "Refrões diretos sobre juventude e política levantam festivais pelo Brasil."
         ],
         "facil": [
-          "Nascida no planalto central, reviveu com força total num disco acústico de sucesso."
+          "Voltou ao topo das paradas com um show desplugado cheio de clássicos sobre juventude e política."
         ]
       }
     },
@@ -7314,7 +7314,7 @@
       "name": "Matanza",
       "sub": "metal_punk",
       "word": "banjo",
-      "phrase": "Voz grave e imponente comanda rodas furiosas com guitarras de afinação baixa.",
+      "phrase": "Timbre rouco e imponente puxa rodas furiosas ao som de banjo e guitarras de afinação baixa.",
       "words": [
         "banjo",
         "metal",
@@ -7323,7 +7323,7 @@
       ],
       "phrases": [
         "Um banjo solto entre histórias de ressaca dá humor seco às guitarras pesadas.",
-        "Voz grave e imponente comanda rodas furiosas com guitarras de afinação baixa.",
+        "Timbre rouco e imponente puxa rodas furiosas ao som de banjo e guitarras de afinação baixa.",
         "Misturou metal veloz com country fora da lei e causos de confusão em boteco."
       ],
       "levels": {
@@ -7345,7 +7345,7 @@
           "Um banjo solto entre histórias de ressaca dá humor seco às guitarras pesadas."
         ],
         "medio": [
-          "Voz grave e imponente comanda rodas furiosas com guitarras de afinação baixa."
+          "Timbre rouco e imponente puxa rodas furiosas ao som de banjo e guitarras de afinação baixa."
         ],
         "facil": [
           "Misturou metal veloz com country fora da lei e causos de confusão em boteco."
@@ -7618,7 +7618,7 @@
       "phrases": [
         "Plumas coloridas e menções a melancia dão leveza retrô às suas apresentações solo.",
         "Mistura rock suave dos anos setenta com refrões solares sobre frutas de verão.",
-        "Saiu de uma boyband britânica para brilhar sozinho com roupas coloridas e plumas."
+        "Deixou um quinteto britânico juvenil para misturar estolas coloridas, pop retrô e rock solar."
       ],
       "levels": {
         "dificil": [
@@ -7642,7 +7642,7 @@
           "Mistura rock suave dos anos setenta com refrões solares sobre frutas de verão."
         ],
         "facil": [
-          "Saiu de uma boyband britânica para brilhar sozinho com roupas coloridas e plumas."
+          "Deixou um quinteto britânico juvenil para misturar estolas coloridas, pop retrô e rock solar."
         ]
       }
     },
@@ -7650,7 +7650,7 @@
       "name": "Ed Sheeran",
       "sub": "pop_internacional",
       "word": "violão",
-      "phrase": "Músico ruivo famoso por baladas românticas de casamento e batidas acústicas.",
+      "phrase": "Britânico ruivo cuja balada lenta embalou milhares de primeiras danças em casamentos.",
       "words": [
         "violão",
         "loop",
@@ -7659,7 +7659,7 @@
       ],
       "phrases": [
         "Os fios ruivos e um pedal pequeno no chão seguram o som acústico de arenas cheias.",
-        "Músico ruivo famoso por baladas românticas de casamento e batidas acústicas.",
+        "Britânico ruivo cuja balada lenta embalou milhares de primeiras danças em casamentos.",
         "Sobe sozinho em estádios lotados apenas com seu violão e um pedal de loop."
       ],
       "levels": {
@@ -7681,7 +7681,7 @@
           "Os fios ruivos e um pedal pequeno no chão seguram o som acústico de arenas cheias."
         ],
         "medio": [
-          "Músico ruivo famoso por baladas românticas de casamento e batidas acústicas."
+          "Britânico ruivo cuja balada lenta embalou milhares de primeiras danças em casamentos."
         ],
         "facil": [
           "Sobe sozinho em estádios lotados apenas com seu violão e um pedal de loop."
@@ -7996,7 +7996,7 @@
       "phrases": [
         "Terno ajustado e passos diante do espelho mostram a transição para o groove solo.",
         "Uniu batidas futuristas de estúdio com elegância de terno e groove dançante.",
-        "Saiu de uma boyband de sucesso para reinar solo com falsete e passos precisos."
+        "Partiu de um quinteto pop americano para dominar pistas solo com falsete e passos de sapateado."
       ],
       "levels": {
         "dificil": [
@@ -8020,7 +8020,7 @@
           "Uniu batidas futuristas de estúdio com elegância de terno e groove dançante."
         ],
         "facil": [
-          "Saiu de uma boyband de sucesso para reinar solo com falsete e passos precisos."
+          "Partiu de um quinteto pop americano para dominar pistas solo com falsete e passos de sapateado."
         ]
       }
     },
@@ -8490,7 +8490,7 @@
       "name": "Lana Del Rey",
       "sub": "pop_internacional",
       "word": "cinema",
-      "phrase": "Voz grave e preguiçosa embala baladas orquestradas sobre estradas e nostalgia.",
+      "phrase": "Canto sussurrado e orquestra melancólica evocam rodovias vazias e verões nostálgicos.",
       "words": [
         "cinema",
         "melancolia",
@@ -8499,7 +8499,7 @@
       ],
       "phrases": [
         "Flores nos fios e filtros de cinema antigo criam saudade mesmo em pleno verão.",
-        "Voz grave e preguiçosa embala baladas orquestradas sobre estradas e nostalgia.",
+        "Canto sussurrado e orquestra melancólica evocam rodovias vazias e verões nostálgicos.",
         "Estética vintage de cinema antigo, coroa de flores e tristeza de verão."
       ],
       "levels": {
@@ -8521,7 +8521,7 @@
           "Flores nos fios e filtros de cinema antigo criam saudade mesmo em pleno verão."
         ],
         "medio": [
-          "Voz grave e preguiçosa embala baladas orquestradas sobre estradas e nostalgia."
+          "Canto sussurrado e orquestra melancólica evocam rodovias vazias e verões nostálgicos."
         ],
         "facil": [
           "Estética vintage de cinema antigo, coroa de flores e tristeza de verão."
@@ -8584,7 +8584,7 @@
       "phrases": [
         "Unhas longas e sapatos de sola vermelha acompanham sua risada e versos diretos.",
         "Saiu de programas de TV para liderar paradas com batidas pesadas e irreverência.",
-        "Unhas compridas, risada escandalosa e rimas diretas sobre sapatos de sola vermelha."
+        "Rimas ácidas em sotaque acelerado e humor sem filtro renderam estatueta do rap feminino."
       ],
       "levels": {
         "dificil": [
@@ -8608,7 +8608,7 @@
           "Saiu de programas de TV para liderar paradas com batidas pesadas e irreverência."
         ],
         "facil": [
-          "Unhas compridas, risada escandalosa e rimas diretas sobre sapatos de sola vermelha."
+          "Rimas ácidas em sotaque acelerado e humor sem filtro renderam estatueta do rap feminino."
         ]
       }
     },
@@ -8708,9 +8708,9 @@
         "paulista"
       ],
       "phrases": [
-        "O apelido de ave e o humor constante ajudaram seus refrões paulistas a explodir.",
+        "A máscara divertida e o apelido de ave ajudaram seus clipes paulistas a viralizar depressa.",
         "Mistura humor, coreografias contagiantes e parcerias fortes no funk paulista.",
-        "Apelidado de falcão, ganhou fama com carisma nas redes e refrões de baile."
+        "Apelidado de falcão, mistura dancinhas engraçadas nas redes com refrões de baile paulista."
       ],
       "levels": {
         "dificil": [
@@ -8728,13 +8728,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O apelido de ave e o humor constante ajudaram seus refrões paulistas a explodir."
+          "A máscara divertida e o apelido de ave ajudaram seus clipes paulistas a viralizar depressa."
         ],
         "medio": [
           "Mistura humor, coreografias contagiantes e parcerias fortes no funk paulista."
         ],
         "facil": [
-          "Apelidado de falcão, ganhou fama com carisma nas redes e refrões de baile."
+          "Apelidado de falcão, mistura dancinhas engraçadas nas redes com refrões de baile paulista."
         ]
       }
     },
@@ -8876,7 +8876,7 @@
         "carioca"
       ],
       "phrases": [
-        "O apelido de cão valente combina com seu jeito espontâneo nos palcos cariocas.",
+        "Saiu do morro da zona oeste carioca usando cordões largos e o apelido de cão valente.",
         "Conhecido pelo jeito espontâneo, apelido de cachorro bravo e carisma popular.",
         "Estouro imediato com refrões cantados em coro sobre a vida na zona oeste carioca."
       ],
@@ -8896,7 +8896,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O apelido de cão valente combina com seu jeito espontâneo nos palcos cariocas."
+          "Saiu do morro da zona oeste carioca usando cordões largos e o apelido de cão valente."
         ],
         "medio": [
           "Conhecido pelo jeito espontâneo, apelido de cachorro bravo e carisma popular."
@@ -8994,7 +8994,7 @@
       "name": "MC Guimê",
       "sub": "funk_pop_br",
       "word": "ostentação",
-      "phrase": "Cantava sobre carros importados, conquistas e superação em clipes luxuosos.",
+      "phrase": "Mostrava relógios dourados, carros esportivos e estâncias paulistas em clipes de ostentação.",
       "words": [
         "ostentação",
         "tatuagem",
@@ -9003,7 +9003,7 @@
       ],
       "phrases": [
         "Correntes douradas e carros luxuosos marcaram a estética ostentação nos clipes.",
-        "Cantava sobre carros importados, conquistas e superação em clipes luxuosos.",
+        "Mostrava relógios dourados, carros esportivos e estâncias paulistas em clipes de ostentação.",
         "Um dos rostos mais conhecidos da onda do funk ostentação paulista nos anos dois mil."
       ],
       "levels": {
@@ -9025,7 +9025,7 @@
           "Correntes douradas e carros luxuosos marcaram a estética ostentação nos clipes."
         ],
         "medio": [
-          "Cantava sobre carros importados, conquistas e superação em clipes luxuosos."
+          "Mostrava relógios dourados, carros esportivos e estâncias paulistas em clipes de ostentação."
         ],
         "facil": [
           "Um dos rostos mais conhecidos da onda do funk ostentação paulista nos anos dois mil."
@@ -9172,7 +9172,7 @@
       "phrases": [
         "O passinho divertido de descer virou febre nas festas do começo dos anos dois mil.",
         "Coreografias simples e refrões divertidos viraram febre em festas e programas.",
-        "Fez o Brasil inteiro descer até o chão no início dos anos dois mil."
+        "Trio carioca que colocou festas inteiras para descer até o chão ao som do cerol fininho."
       ],
       "levels": {
         "dificil": [
@@ -9196,7 +9196,7 @@
           "Coreografias simples e refrões divertidos viraram febre em festas e programas."
         ],
         "facil": [
-          "Fez o Brasil inteiro descer até o chão no início dos anos dois mil."
+          "Trio carioca que colocou festas inteiras para descer até o chão ao som do cerol fininho."
         ]
       }
     },
@@ -9592,7 +9592,7 @@
       "phrases": [
         "Óculos escuros e sorriso largo combinavam com sua voz grave de mensagens positivas.",
         "Ficou querido no país inteiro por letras positivas e batidas contagiantes.",
-        "Voz grave e carisma gigante embalaram festas com refrões sobre andar tranquilo."
+        "Deixou refrões otimistas em timbre fundo que animaram bailes cariocas sobre andar tranquilo."
       ],
       "levels": {
         "dificil": [
@@ -9616,7 +9616,7 @@
           "Ficou querido no país inteiro por letras positivas e batidas contagiantes."
         ],
         "facil": [
-          "Voz grave e carisma gigante embalaram festas com refrões sobre andar tranquilo."
+          "Deixou refrões otimistas em timbre fundo que animaram bailes cariocas sobre andar tranquilo."
         ]
       }
     },
@@ -10220,9 +10220,9 @@
         "modão"
       ],
       "phrases": [
-        "A voz levemente rouca dá frescor atual a modões antigos cantados em mesa de bar.",
+        "O copo na mesa e o timbre levemente rouco renovaram canções raiz em gravações ao vivo.",
         "Mistura sertanejo moderno com toques de rock e grandes composições autorais.",
-        "Voz firme e levemente rouca que resgatou modões antigos em projeto de bar."
+        "Resgatou modões de saudade em uma série de discos gravados ao ar livre diante dos fãs."
       ],
       "levels": {
         "dificil": [
@@ -10240,13 +10240,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A voz levemente rouca dá frescor atual a modões antigos cantados em mesa de bar."
+          "O copo na mesa e o timbre levemente rouco renovaram canções raiz em gravações ao vivo."
         ],
         "medio": [
           "Mistura sertanejo moderno com toques de rock e grandes composições autorais."
         ],
         "facil": [
-          "Voz firme e levemente rouca que resgatou modões antigos em projeto de bar."
+          "Resgatou modões de saudade em uma série de discos gravados ao ar livre diante dos fãs."
         ]
       }
     },
@@ -10264,7 +10264,7 @@
       "phrases": [
         "Mesmo antes da fama nos palcos, já assinava sucessos goianos para outros astros.",
         "Conquistou espaço próprio com voz suave e letras doloridas de sofrência.",
-        "Antes de assumir os vocais, escreveu grandes sucessos para outros astros do gênero."
+        "Compôs hits de dor para grandes duplas goianas antes de subir sozinho ao palco sertanejo."
       ],
       "levels": {
         "dificil": [
@@ -10288,7 +10288,7 @@
           "Conquistou espaço próprio com voz suave e letras doloridas de sofrência."
         ],
         "facil": [
-          "Antes de assumir os vocais, escreveu grandes sucessos para outros astros do gênero."
+          "Compôs hits de dor para grandes duplas goianas antes de subir sozinho ao palco sertanejo."
         ]
       }
     },
@@ -10338,7 +10338,7 @@
       "name": "Zé Neto & Cristiano",
       "sub": "sertanejo_forro",
       "word": "dupla",
-      "phrase": "Um sucesso sobre beber sozinho na mesa virou hino obrigatório de sofrência.",
+      "phrase": "A canção sobre pedir bebida com o garçom em mesa vazia virou marca dos botecos sertanejos.",
       "words": [
         "dupla",
         "sofrência",
@@ -10347,7 +10347,7 @@
       ],
       "phrases": [
         "Histórias de infância no interior inspiram refrões sobre pedir outra no boteco.",
-        "Um sucesso sobre beber sozinho na mesa virou hino obrigatório de sofrência.",
+        "A canção sobre pedir bebida com o garçom em mesa vazia virou marca dos botecos sertanejos.",
         "Amigos de infância do interior paulista que dominaram as rádios com modões de bar."
       ],
       "levels": {
@@ -10369,7 +10369,7 @@
           "Histórias de infância no interior inspiram refrões sobre pedir outra no boteco."
         ],
         "medio": [
-          "Um sucesso sobre beber sozinho na mesa virou hino obrigatório de sofrência."
+          "A canção sobre pedir bebida com o garçom em mesa vazia virou marca dos botecos sertanejos."
         ],
         "facil": [
           "Amigos de infância do interior paulista que dominaram as rádios com modões de bar."
@@ -10514,9 +10514,9 @@
         "dupla"
       ],
       "phrases": [
-        "O ponteio acelerado virou referência obrigatória para todo violeiro que estuda raiz.",
+        "Gravaram dezenas de modas sobre boiadeiros e criaram uma batida veloz própria na viola.",
         "Cantavam sobre a vida no campo, boiadeiros e causos do interior brasileiro.",
-        "Criaram um ponteio acelerado de viola que virou escola para todo violeiro raiz."
+        "Inventores do pagode de viola caipira, viraram leitura obrigatória para todo violeiro raiz."
       ],
       "levels": {
         "dificil": [
@@ -10534,13 +10534,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O ponteio acelerado virou referência obrigatória para todo violeiro que estuda raiz."
+          "Gravaram dezenas de modas sobre boiadeiros e criaram uma batida veloz própria na viola."
         ],
         "medio": [
           "Cantavam sobre a vida no campo, boiadeiros e causos do interior brasileiro."
         ],
         "facil": [
-          "Criaram um ponteio acelerado de viola que virou escola para todo violeiro raiz."
+          "Inventores do pagode de viola caipira, viraram leitura obrigatória para todo violeiro raiz."
         ]
       }
     },
@@ -10768,7 +10768,7 @@
       "phrases": [
         "Um verso antigo sobre insegurança no amor ainda levanta a plateia inteira.",
         "Um refrão sobre insegurança amorosa continua sendo cantado a plenos pulmões.",
-        "Grupo paulista que atravessa décadas embalando casais com pagode romântico."
+        "Turma do cinturão paulista que embalou casais com refrões sobre insegurança e brilho de estrela."
       ],
       "levels": {
         "dificil": [
@@ -10792,7 +10792,7 @@
           "Um refrão sobre insegurança amorosa continua sendo cantado a plenos pulmões."
         ],
         "facil": [
-          "Grupo paulista que atravessa décadas embalando casais com pagode romântico."
+          "Turma do cinturão paulista que embalou casais com refrões sobre insegurança e brilho de estrela."
         ]
       }
     },
@@ -10936,7 +10936,7 @@
       "phrases": [
         "Arranjos suaves sobre perdão abriram caminho para uma voz que o país ama.",
         "Marcou época com arranjos melódicos e letras intensas sobre paixão e perdão.",
-        "Grupo paulistano dos anos noventa que revelou uma das vozes mais queridas do pagode."
+        "Revelou a voz loira romântica mais disputada dos palcos paulistas nos anos noventa."
       ],
       "levels": {
         "dificil": [
@@ -10960,7 +10960,7 @@
           "Marcou época com arranjos melódicos e letras intensas sobre paixão e perdão."
         ],
         "facil": [
-          "Grupo paulistano dos anos noventa que revelou uma das vozes mais queridas do pagode."
+          "Revelou a voz loira romântica mais disputada dos palcos paulistas nos anos noventa."
         ]
       }
     },
@@ -10978,7 +10978,7 @@
       "phrases": [
         "A lua e o balanço lento da madrugada marcam seu som paulista dos anos noventa.",
         "Eternizou canções poéticas sobre a lua e o balanço gostoso da madrugada.",
-        "Grupo paulista que brilhou nos anos noventa com pagode cadenciado e romântico."
+        "Conjunto da zona sul paulistana célebre pelos versos sobre o brilho lunar e a madrugada lenta."
       ],
       "levels": {
         "dificil": [
@@ -11002,7 +11002,7 @@
           "Eternizou canções poéticas sobre a lua e o balanço gostoso da madrugada."
         ],
         "facil": [
-          "Grupo paulista que brilhou nos anos noventa com pagode cadenciado e romântico."
+          "Conjunto da zona sul paulistana célebre pelos versos sobre o brilho lunar e a madrugada lenta."
         ]
       }
     },
@@ -11052,7 +11052,7 @@
       "name": "Molejo",
       "sub": "samba_pagode",
       "word": "brincadeira",
-      "phrase": "Fez o Brasil inteiro dançar segurando a vassoura com um sorriso no rosto.",
+      "phrase": "Colocou o país inteiro para dançar varrendo o chão em festas embaladas pelo bom humor carioca.",
       "words": [
         "brincadeira",
         "carioca",
@@ -11061,7 +11061,7 @@
       ],
       "phrases": [
         "Uma vassoura simples na mão bastava para arrancar risadas em qualquer festa.",
-        "Fez o Brasil inteiro dançar segurando a vassoura com um sorriso no rosto.",
+        "Colocou o país inteiro para dançar varrendo o chão em festas embaladas pelo bom humor carioca.",
         "Trouxe irreverência, piada e coreografias malucas para o pagode carioca."
       ],
       "levels": {
@@ -11083,7 +11083,7 @@
           "Uma vassoura simples na mão bastava para arrancar risadas em qualquer festa."
         ],
         "medio": [
-          "Fez o Brasil inteiro dançar segurando a vassoura com um sorriso no rosto."
+          "Colocou o país inteiro para dançar varrendo o chão em festas embaladas pelo bom humor carioca."
         ],
         "facil": [
           "Trouxe irreverência, piada e coreografias malucas para o pagode carioca."
@@ -11146,7 +11146,7 @@
       "phrases": [
         "O pandeiro suave embalava baladas intensas que dominaram o fim da década.",
         "Ficou marcado por um sucesso apaixonado sobre o prazer de amar sem medida.",
-        "Grupo paulista que conquistou rádios no fim dos anos noventa com pagode melódico."
+        "Conjunto de pandeiro suave famoso pelo hit romântico sobre amar sem medo de sofrer."
       ],
       "levels": {
         "dificil": [
@@ -11170,7 +11170,7 @@
           "Ficou marcado por um sucesso apaixonado sobre o prazer de amar sem medida."
         ],
         "facil": [
-          "Grupo paulista que conquistou rádios no fim dos anos noventa com pagode melódico."
+          "Conjunto de pandeiro suave famoso pelo hit romântico sobre amar sem medo de sofrer."
         ]
       }
     },
@@ -11564,9 +11564,9 @@
         "samba"
       ],
       "phrases": [
-        "Sua presença firme na ala verde e rosa abriu caminhos de luta no samba.",
+        "Primeira mulher na ala de compositores da verde e rosa, une samba de raiz e voz combativa.",
         "Usa sua voz firme no samba para defender causas sociais e a periferia.",
-        "Quebrou barreiras ao entrar na ala de compositores de uma grande escola carioca."
+        "Quebrou barreiras ao entrar numa ala masculina de compositores de uma escola tradicional carioca."
       ],
       "levels": {
         "dificil": [
@@ -11584,13 +11584,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Sua presença firme na ala verde e rosa abriu caminhos de luta no samba."
+          "Primeira mulher na ala de compositores da verde e rosa, une samba de raiz e voz combativa."
         ],
         "medio": [
           "Usa sua voz firme no samba para defender causas sociais e a periferia."
         ],
         "facil": [
-          "Quebrou barreiras ao entrar na ala de compositores de uma grande escola carioca."
+          "Quebrou barreiras ao entrar numa ala masculina de compositores de uma escola tradicional carioca."
         ]
       }
     },
@@ -11766,7 +11766,7 @@
       "name": "Tia Surica da Portela",
       "sub": "samba_pagode",
       "word": "matriarca",
-      "phrase": "Representa a memória viva do samba carioca com sorriso largo e vestido azul.",
+      "phrase": "Guardiã sorridente da velha guarda azul e branca que recebe sambistas em casa com feijoada.",
       "words": [
         "matriarca",
         "velha",
@@ -11775,7 +11775,7 @@
       ],
       "phrases": [
         "O aroma de feijoada no quintal acompanha o azul e branco de sua velha guarda.",
-        "Representa a memória viva do samba carioca com sorriso largo e vestido azul.",
+        "Guardiã sorridente da velha guarda azul e branca que recebe sambistas em casa com feijoada.",
         "Matriarca simpática da velha guarda famosa pela voz firme e pela feijoada de quintal."
       ],
       "levels": {
@@ -11797,7 +11797,7 @@
           "O aroma de feijoada no quintal acompanha o azul e branco de sua velha guarda."
         ],
         "medio": [
-          "Representa a memória viva do samba carioca com sorriso largo e vestido azul."
+          "Guardiã sorridente da velha guarda azul e branca que recebe sambistas em casa com feijoada."
         ],
         "facil": [
           "Matriarca simpática da velha guarda famosa pela voz firme e pela feijoada de quintal."
@@ -12060,7 +12060,7 @@
       "name": "Dr. Dre",
       "sub": "rap_hiphop_trap",
       "word": "produtor",
-      "phrase": "Criou uma marca mundial de fones de ouvido após décadas de batidas impecáveis.",
+      "phrase": "Vendeu uma linha mundial de áudio pessoal depois de produzir álbuns fundadores do rap.",
       "words": [
         "produtor",
         "oeste",
@@ -12069,7 +12069,7 @@
       ],
       "phrases": [
         "Dias longos ajustando graves no estúdio definiram a batida clássica do oeste.",
-        "Criou uma marca mundial de fones de ouvido após décadas de batidas impecáveis.",
+        "Vendeu uma linha mundial de áudio pessoal depois de produzir álbuns fundadores do rap.",
         "Produtor lendário que moldou o som da costa oeste e revelou diversos astros do rap."
       ],
       "levels": {
@@ -12091,7 +12091,7 @@
           "Dias longos ajustando graves no estúdio definiram a batida clássica do oeste."
         ],
         "medio": [
-          "Criou uma marca mundial de fones de ouvido após décadas de batidas impecáveis."
+          "Vendeu uma linha mundial de áudio pessoal depois de produzir álbuns fundadores do rap."
         ],
         "facil": [
           "Produtor lendário que moldou o som da costa oeste e revelou diversos astros do rap."
@@ -12102,7 +12102,7 @@
       "name": "Ice Cube",
       "sub": "rap_hiphop_trap",
       "word": "oeste",
-      "phrase": "Conhecido pela expressão fechada e pela voz firme que marcou o rap dos anos noventa.",
+      "phrase": "Ex-membro de um coletivo da costa oeste que trocou parte dos protestos por papéis engraçados.",
       "words": [
         "oeste",
         "protesto",
@@ -12110,8 +12110,8 @@
         "ator"
       ],
       "phrases": [
-        "A expressão séria virou marca tanto em protestos antigos quanto em comédias.",
-        "Conhecido pela expressão fechada e pela voz firme que marcou o rap dos anos noventa.",
+        "A carranca fechada virou marca tanto nas letras ferozes de protesto quanto em filmes de riso.",
+        "Ex-membro de um coletivo da costa oeste que trocou parte dos protestos por papéis engraçados.",
         "Começou escrevendo versos ferozes de protesto antes de estrelar comédias no cinema."
       ],
       "levels": {
@@ -12130,10 +12130,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A expressão séria virou marca tanto em protestos antigos quanto em comédias."
+          "A carranca fechada virou marca tanto nas letras ferozes de protesto quanto em filmes de riso."
         ],
         "medio": [
-          "Conhecido pela expressão fechada e pela voz firme que marcou o rap dos anos noventa."
+          "Ex-membro de um coletivo da costa oeste que trocou parte dos protestos por papéis engraçados."
         ],
         "facil": [
           "Começou escrevendo versos ferozes de protesto antes de estrelar comédias no cinema."
@@ -12144,7 +12144,7 @@
       "name": "50 Cent",
       "sub": "rap_hiphop_trap",
       "word": "clube",
-      "phrase": "Usa colete à prova de balas na estética e virou produtor de séries famosas na TV.",
+      "phrase": "Fez do colete balístico parte da imagem e hoje produz séries policiais de sucesso na TV.",
       "words": [
         "clube",
         "balas",
@@ -12153,7 +12153,7 @@
       ],
       "phrases": [
         "A referência à moeda pequena convive com coletes pesados e festas de boate.",
-        "Usa colete à prova de balas na estética e virou produtor de séries famosas na TV.",
+        "Fez do colete balístico parte da imagem e hoje produz séries policiais de sucesso na TV.",
         "Sobreviveu a vários tiros antes de estourar no mundo com um hino de festa em boate."
       ],
       "levels": {
@@ -12175,7 +12175,7 @@
           "A referência à moeda pequena convive com coletes pesados e festas de boate."
         ],
         "medio": [
-          "Usa colete à prova de balas na estética e virou produtor de séries famosas na TV."
+          "Fez do colete balístico parte da imagem e hoje produz séries policiais de sucesso na TV."
         ],
         "facil": [
           "Sobreviveu a vários tiros antes de estourar no mundo com um hino de festa em boate."
@@ -12320,9 +12320,9 @@
         "festival"
       ],
       "phrases": [
-        "Tênis disputados e efeitos de parque caótico transformam shows em experiência visual.",
+        "Suas colaborações raras de tênis esgotam em minutos entre shows cheios de chamas e fumaça.",
         "Famoso por parcerias disputadíssimas de tênis e vocais cheios de eco espacial.",
-        "Transformou shows de trap em parques temáticos caóticos com efeitos psicodélicos."
+        "Monta estruturas gigantes de roda-gigante e efeitos espaciais em apresentações de trap."
       ],
       "levels": {
         "dificil": [
@@ -12340,13 +12340,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Tênis disputados e efeitos de parque caótico transformam shows em experiência visual."
+          "Suas colaborações raras de tênis esgotam em minutos entre shows cheios de chamas e fumaça."
         ],
         "medio": [
           "Famoso por parcerias disputadíssimas de tênis e vocais cheios de eco espacial."
         ],
         "facil": [
-          "Transformou shows de trap em parques temáticos caóticos com efeitos psicodélicos."
+          "Monta estruturas gigantes de roda-gigante e efeitos espaciais em apresentações de trap."
         ]
       }
     },
@@ -12522,7 +12522,7 @@
       "name": "Mac Miller",
       "sub": "rap_hiphop_trap",
       "word": "melancólico",
-      "phrase": "Deixou uma obra sincera sobre vulnerabilidade e busca por paz muito querida pelos fãs.",
+      "phrase": "Trocou faixas juvenis festivas por discos honestos de jazz e teclado intimista.",
       "words": [
         "melancólico",
         "sensível",
@@ -12531,7 +12531,7 @@
       ],
       "phrases": [
         "O piano delicado e toques de jazz deram tom íntimo à sua despedida artística.",
-        "Deixou uma obra sincera sobre vulnerabilidade e busca por paz muito querida pelos fãs.",
+        "Trocou faixas juvenis festivas por discos honestos de jazz e teclado intimista.",
         "Evoluiu de faixas festivas juvenis para álbuns íntimos cheios de jazz e piano suave."
       ],
       "levels": {
@@ -12553,7 +12553,7 @@
           "O piano delicado e toques de jazz deram tom íntimo à sua despedida artística."
         ],
         "medio": [
-          "Deixou uma obra sincera sobre vulnerabilidade e busca por paz muito querida pelos fãs."
+          "Trocou faixas juvenis festivas por discos honestos de jazz e teclado intimista."
         ],
         "facil": [
           "Evoluiu de faixas festivas juvenis para álbuns íntimos cheios de jazz e piano suave."
@@ -12698,9 +12698,9 @@
         "pioneiro"
       ],
       "phrases": [
-        "Tênis sem cadarço e chapéus pretos desenharam o visual clássico dos anos oitenta.",
+        "Agasalhos listrados e correntes grossas redefiniram a moda de rua junto aos toca-discos pioneiros.",
         "Derrubou paredes ao juntar batida seca de rap com guitarra pesada de rock.",
-        "Trio pioneiro de chapéu preto, agasalho esportivo e tênis sem cadarço nos anos oitenta."
+        "Trio novaiorquino pioneiro que adotou chapéu preto e tênis branco sem cadarço nas rimas."
       ],
       "levels": {
         "dificil": [
@@ -12718,13 +12718,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Tênis sem cadarço e chapéus pretos desenharam o visual clássico dos anos oitenta."
+          "Agasalhos listrados e correntes grossas redefiniram a moda de rua junto aos toca-discos pioneiros."
         ],
         "medio": [
           "Derrubou paredes ao juntar batida seca de rap com guitarra pesada de rock."
         ],
         "facil": [
-          "Trio pioneiro de chapéu preto, agasalho esportivo e tênis sem cadarço nos anos oitenta."
+          "Trio novaiorquino pioneiro que adotou chapéu preto e tênis branco sem cadarço nas rimas."
         ]
       }
     },
@@ -12984,7 +12984,7 @@
       "name": "Borges",
       "sub": "rap_hiphop_trap",
       "word": "favela",
-      "phrase": "Canta sobre conquistas, superação e cotidiano de rua em clipes milionários.",
+      "phrase": "Mistura retratos diretos do morro carioca com batidas sombrias em clipes de milhões de views.",
       "words": [
         "favela",
         "grave",
@@ -12993,7 +12993,7 @@
       ],
       "phrases": [
         "Correntes discretas e voz grave contam sonhos e desafios da comunidade carioca.",
-        "Canta sobre conquistas, superação e cotidiano de rua em clipes milionários.",
+        "Mistura retratos diretos do morro carioca com batidas sombrias em clipes de milhões de views.",
         "Voz grave vinda das comunidades cariocas que cresceu rápido na cena do trap nacional."
       ],
       "levels": {
@@ -13015,7 +13015,7 @@
           "Correntes discretas e voz grave contam sonhos e desafios da comunidade carioca."
         ],
         "medio": [
-          "Canta sobre conquistas, superação e cotidiano de rua em clipes milionários."
+          "Mistura retratos diretos do morro carioca com batidas sombrias em clipes de milhões de views."
         ],
         "facil": [
           "Voz grave vinda das comunidades cariocas que cresceu rápido na cena do trap nacional."
@@ -13026,7 +13026,7 @@
       "name": "L7NNON",
       "sub": "rap_hiphop_trap",
       "word": "carioca",
-      "phrase": "Conquistou até o público fora do rap com parcerias leves e presença em grandes palcos.",
+      "phrase": "Fez parcerias leves que saíram da bolha do rap e lotaram palcos principais de festivais.",
       "words": [
         "carioca",
         "veloz",
@@ -13035,7 +13035,7 @@
       ],
       "phrases": [
         "Das manobras no skate à dicção limpa, furou a bolha com refrões bem leves.",
-        "Conquistou até o público fora do rap com parcerias leves e presença em grandes palcos.",
+        "Fez parcerias leves que saíram da bolha do rap e lotaram palcos principais de festivais.",
         "Começou andando de skate antes de estourar com dicção limpa e refrões populares."
       ],
       "levels": {
@@ -13057,7 +13057,7 @@
           "Das manobras no skate à dicção limpa, furou a bolha com refrões bem leves."
         ],
         "medio": [
-          "Conquistou até o público fora do rap com parcerias leves e presença em grandes palcos."
+          "Fez parcerias leves que saíram da bolha do rap e lotaram palcos principais de festivais."
         ],
         "facil": [
           "Começou andando de skate antes de estourar com dicção limpa e refrões populares."
@@ -13244,9 +13244,9 @@
         "carioca"
       ],
       "phrases": [
-        "Entre livros escritos e projetos sociais, mantém voz firme de denúncia carioca.",
+        "Fundador de projetos na zona oeste carioca, lançou livro e documentário sobre a realidade local.",
         "Usa o microfone como ferramenta direta de denúncia e reflexão comunitária.",
-        "Voz firme da periferia carioca que também atua em projetos sociais, livros e cinema."
+        "Nascido em uma famosa comunidade carioca, atua no cinema e denuncia abusos nas letras."
       ],
       "levels": {
         "dificil": [
@@ -13264,13 +13264,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Entre livros escritos e projetos sociais, mantém voz firme de denúncia carioca."
+          "Fundador de projetos na zona oeste carioca, lançou livro e documentário sobre a realidade local."
         ],
         "medio": [
           "Usa o microfone como ferramenta direta de denúncia e reflexão comunitária."
         ],
         "facil": [
-          "Voz firme da periferia carioca que também atua em projetos sociais, livros e cinema."
+          "Nascido em uma famosa comunidade carioca, atua no cinema e denuncia abusos nas letras."
         ]
       }
     },
@@ -13582,7 +13582,7 @@
       "phrases": [
         "As cordas de nylon uniam rigor clássico ao pulso profundo ouvido nos terreiros.",
         "Em parceria célebre com um poeta, criou uma série histórica de sambas profundos.",
-        "Violonista virtuoso que uniu técnica erudita aos toques sagrados dos terreiros."
+        "Uniu a partitura erudita às batidas de berimbau e atabaque em discos históricos de violão."
       ],
       "levels": {
         "dificil": [
@@ -13606,7 +13606,7 @@
           "Em parceria célebre com um poeta, criou uma série histórica de sambas profundos."
         ],
         "facil": [
-          "Violonista virtuoso que uniu técnica erudita aos toques sagrados dos terreiros."
+          "Uniu a partitura erudita às batidas de berimbau e atabaque em discos históricos de violão."
         ]
       }
     },
@@ -14128,7 +14128,7 @@
       "phrases": [
         "Versos de cordel sobre chão de giz desafiam todo aprendiz com violão nas mãos.",
         "Todo iniciante de violão tenta tocar seu clássico enigmático sobre chão de giz.",
-        "Voz grave e profética que juntou poesia de cordel nordestino com folk misterioso."
+        "Paraibano de canto profético que juntou viola de cordel nordestino com psicodelia rural."
       ],
       "levels": {
         "dificil": [
@@ -14152,7 +14152,7 @@
           "Todo iniciante de violão tenta tocar seu clássico enigmático sobre chão de giz."
         ],
         "facil": [
-          "Voz grave e profética que juntou poesia de cordel nordestino com folk misterioso."
+          "Paraibano de canto profético que juntou viola de cordel nordestino com psicodelia rural."
         ]
       }
     },

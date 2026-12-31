@@ -308,7 +308,7 @@
         "pasto"
       ],
       "phrases": [
-        "O galo canta antes do sol nascer e o cheiro de café recém-passado alcança quem abre a janela.",
+        "O galo canta ainda no escuro enquanto o café coado no fogão a lenha perfuma a varanda.",
         "O dia começa cedo entre o curral, a lavoura e o café servido na varanda.",
         "Propriedade rural com pasto aberto, porteira de madeira e cheiro de terra molhada."
       ],
@@ -328,7 +328,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O galo canta antes do sol nascer e o cheiro de café recém-passado alcança quem abre a janela."
+          "O galo canta ainda no escuro enquanto o café coado no fogão a lenha perfuma a varanda."
         ],
         "medio": [
           "O dia começa cedo entre o curral, a lavoura e o café servido na varanda."
@@ -560,7 +560,7 @@
         "pão"
       ],
       "phrases": [
-        "A fila anda mais rápido cedo, quando todo mundo passa só para levar um pacote quente debaixo do braço.",
+        "De manhã cedo, a fila anda depressa só com gente saindo com o saquinho de papel quente.",
         "Balcão de vidro cheio de doces, frios e xícaras de café passado na hora.",
         "O aroma de pão quentinho recém-saído da fornada atrai a vizinhança cedo."
       ],
@@ -580,7 +580,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A fila anda mais rápido cedo, quando todo mundo passa só para levar um pacote quente debaixo do braço."
+          "De manhã cedo, a fila anda depressa só com gente saindo com o saquinho de papel quente."
         ],
         "medio": [
           "Balcão de vidro cheio de doces, frios e xícaras de café passado na hora."
@@ -1064,7 +1064,7 @@
         "túmulo"
       ],
       "phrases": [
-        "Uma visita anual em novembro transforma alamedas habitualmente desertas em movimento contínuo.",
+        "Um feriado anual em novembro enche de velas e flores alamedas silenciosas o resto do ano.",
         "Visitantes caminham devagar em homenagem silenciosa a quem já partiu.",
         "Alamedas tranquilas cercadas por lápides, jazigos antigos e flores frescas."
       ],
@@ -1084,7 +1084,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Uma visita anual em novembro transforma alamedas habitualmente desertas em movimento contínuo."
+          "Um feriado anual em novembro enche de velas e flores alamedas silenciosas o resto do ano."
         ],
         "medio": [
           "Visitantes caminham devagar em homenagem silenciosa a quem já partiu."
@@ -1526,7 +1526,7 @@
         "gruta"
       ],
       "phrases": [
-        "A temperatura lá dentro mal acompanha o verão do lado de fora, e o silêncio pesa nos ouvidos.",
+        "Mesmo no auge do verão, o ar interno permanece gelado e abafa qualquer ruído externo.",
         "O facho da lanterna revela salões úmidos onde qualquer passo produz eco.",
         "Galeria subterrânea escura onde gotas moldam estalactites no teto de pedra."
       ],
@@ -1546,7 +1546,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A temperatura lá dentro mal acompanha o verão do lado de fora, e o silêncio pesa nos ouvidos."
+          "Mesmo no auge do verão, o ar interno permanece gelado e abafa qualquer ruído externo."
         ],
         "medio": [
           "O facho da lanterna revela salões úmidos onde qualquer passo produz eco."
@@ -1686,7 +1686,7 @@
       "name": "Floresta Amazônica",
       "sub": "montanhas_florestas",
       "word": "igapó",
-      "phrase": "Chuva forte no fim da tarde alimenta copas altíssimas e fauna exuberante.",
+      "phrase": "Pancadas diárias de chuva alimentam árvores gigantes, rios caudalosos e fauna densa.",
       "words": [
         "igapó",
         "cipó",
@@ -1695,7 +1695,7 @@
       ],
       "phrases": [
         "A umidade constante faz roupa molhada demorar dias para secar mesmo longe da chuva direta.",
-        "Chuva forte no fim da tarde alimenta copas altíssimas e fauna exuberante.",
+        "Pancadas diárias de chuva alimentam árvores gigantes, rios caudalosos e fauna densa.",
         "Selva tropical densa cortada por rios barrentos e igarapés navegados de canoa."
       ],
       "levels": {
@@ -1717,7 +1717,7 @@
           "A umidade constante faz roupa molhada demorar dias para secar mesmo longe da chuva direta."
         ],
         "medio": [
-          "Chuva forte no fim da tarde alimenta copas altíssimas e fauna exuberante."
+          "Pancadas diárias de chuva alimentam árvores gigantes, rios caudalosos e fauna densa."
         ],
         "facil": [
           "Selva tropical densa cortada por rios barrentos e igarapés navegados de canoa."
@@ -1778,7 +1778,7 @@
         "desfiladeiro"
       ],
       "phrases": [
-        "A cor das paredes muda completamente do amanhecer ao entardecer sem uma única nuvem no céu.",
+        "As paredes avermelhadas trocam de tom conforme o sol atravessa o céu limpo até escurecer.",
         "Camadas geológicas coloridas descem em paredões verticais até o fundo do abismo.",
         "Desfiladeiro gigantesco de rochas avermelhadas esculpido por um rio ao longo de eras."
       ],
@@ -1798,7 +1798,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A cor das paredes muda completamente do amanhecer ao entardecer sem uma única nuvem no céu."
+          "As paredes avermelhadas trocam de tom conforme o sol atravessa o céu limpo até escurecer."
         ],
         "medio": [
           "Camadas geológicas coloridas descem em paredões verticais até o fundo do abismo."
@@ -1906,7 +1906,7 @@
       "phrases": [
         "Às três da madrugada continua parecendo meio-dia de tão forte que fica a claridade na rua.",
         "Multidões, artistas de rua e táxis amarelos disputam espaço na avenida vibrante.",
-        "Cruzamento icônico iluminado dia e noite por telões gigantescos e letreiros de neon."
+        "Cruzamento iluminado dia e noite por telões gigantescos e painéis pulsantes de neon."
       ],
       "levels": {
         "dificil": [
@@ -1930,7 +1930,7 @@
           "Multidões, artistas de rua e táxis amarelos disputam espaço na avenida vibrante."
         ],
         "facil": [
-          "Cruzamento icônico iluminado dia e noite por telões gigantescos e letreiros de neon."
+          "Cruzamento iluminado dia e noite por telões gigantescos e painéis pulsantes de neon."
         ]
       }
     },
@@ -2114,7 +2114,7 @@
         "gôndola"
       ],
       "phrases": [
-        "O cheiro de sal sobe da pedra úmida e quem empurra mala pesada sofre em cada degrau curvado.",
+        "Maresia sobe da pedra úmida e quem arrasta mala pesada sofre em cada degrau de arco.",
         "Pequenas pontes de pedra ligam praças antigas enquanto gôndolas deslizam a remo.",
         "Labirinto urbano sem carros onde canais estreitos substituem ruas e avenidas."
       ],
@@ -2134,7 +2134,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O cheiro de sal sobe da pedra úmida e quem empurra mala pesada sofre em cada degrau curvado."
+          "Maresia sobe da pedra úmida e quem arrasta mala pesada sofre em cada degrau de arco."
         ],
         "medio": [
           "Pequenas pontes de pedra ligam praças antigas enquanto gôndolas deslizam a remo."
@@ -2232,7 +2232,7 @@
       "name": "Taj Mahal",
       "sub": "monumentos_mundo",
       "word": "espelho",
-      "phrase": "Um espelho d'água comprido reflete sua simetria perfeita nos jardins geométricos.",
+      "phrase": "Um canal comprido nos jardins geométricos duplica sua fachada simétrica como espelho.",
       "words": [
         "espelho",
         "cúpula",
@@ -2241,7 +2241,7 @@
       ],
       "phrases": [
         "A tonalidade da pedra varia do rosado matinal ao branco frio sob a lua cheia.",
-        "Um espelho d'água comprido reflete sua simetria perfeita nos jardins geométricos.",
+        "Um canal comprido nos jardins geométricos duplica sua fachada simétrica como espelho.",
         "Mausoléu monumental de mármore branco com cúpula central e quatro minaretes."
       ],
       "levels": {
@@ -2263,7 +2263,7 @@
           "A tonalidade da pedra varia do rosado matinal ao branco frio sob a lua cheia."
         ],
         "medio": [
-          "Um espelho d'água comprido reflete sua simetria perfeita nos jardins geométricos."
+          "Um canal comprido nos jardins geométricos duplica sua fachada simétrica como espelho."
         ],
         "facil": [
           "Mausoléu monumental de mármore branco com cúpula central e quatro minaretes."
@@ -2484,7 +2484,7 @@
       "name": "Stonehenge",
       "sub": "historicos_ruinas",
       "word": "círculo",
-      "phrase": "Seus alinhamentos acompanham o nascer do sol no solstício há milênios.",
+      "phrase": "Os blocos gigantes enquadram a chegada do solstício de verão sobre o gramado há milênios.",
       "words": [
         "círculo",
         "planície",
@@ -2493,7 +2493,7 @@
       ],
       "phrases": [
         "O vento aberto da planície inglesa corta o casaco bem antes do amanhecer do dia mais longo.",
-        "Seus alinhamentos acompanham o nascer do sol no solstício há milênios.",
+        "Os blocos gigantes enquadram a chegada do solstício de verão sobre o gramado há milênios.",
         "Círculo pré-histórico de enormes pedras verticais erguidas em uma planície verde."
       ],
       "levels": {
@@ -2515,7 +2515,7 @@
           "O vento aberto da planície inglesa corta o casaco bem antes do amanhecer do dia mais longo."
         ],
         "medio": [
-          "Seus alinhamentos acompanham o nascer do sol no solstício há milênios."
+          "Os blocos gigantes enquadram a chegada do solstício de verão sobre o gramado há milênios."
         ],
         "facil": [
           "Círculo pré-histórico de enormes pedras verticais erguidas em uma planície verde."
@@ -2702,7 +2702,7 @@
         "planície"
       ],
       "phrases": [
-        "No fim da tarde, uma estrada de terra pode desaparecer debaixo d'água antes do próximo verão.",
+        "Uma estrada de terra seca na estiagem pode ficar submersa de barco na temporada seguinte.",
         "Jacarés, capivaras e araras dividem lagoas rasas e corixos sob céu aberto.",
         "Vasta planície alagável sul-americana que muda de cara entre a cheia e a vazante."
       ],
@@ -2722,7 +2722,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "No fim da tarde, uma estrada de terra pode desaparecer debaixo d'água antes do próximo verão."
+          "Uma estrada de terra seca na estiagem pode ficar submersa de barco na temporada seguinte."
         ],
         "medio": [
           "Jacarés, capivaras e araras dividem lagoas rasas e corixos sob céu aberto."
@@ -2736,7 +2736,7 @@
       "name": "Monte Fuji",
       "sub": "montanhas_florestas",
       "word": "cone",
-      "phrase": "Na temporada quente, peregrinos sobem suas trilhas para ver o nascer do sol no cume.",
+      "phrase": "No verão, peregrinos madrugam nas trilhas pedregosas para saudar a alvorada no topo.",
       "words": [
         "cone",
         "vulcão",
@@ -2745,7 +2745,7 @@
       ],
       "phrases": [
         "Pintores antigos e viajantes esperam horas só para vê-lo surgir limpo atrás das nuvens de verão.",
-        "Na temporada quente, peregrinos sobem suas trilhas para ver o nascer do sol no cume.",
+        "No verão, peregrinos madrugam nas trilhas pedregosas para saudar a alvorada no topo.",
         "Vulcão de cone simétrico com topo nevado que domina a paisagem oriental."
       ],
       "levels": {
@@ -2767,7 +2767,7 @@
           "Pintores antigos e viajantes esperam horas só para vê-lo surgir limpo atrás das nuvens de verão."
         ],
         "medio": [
-          "Na temporada quente, peregrinos sobem suas trilhas para ver o nascer do sol no cume."
+          "No verão, peregrinos madrugam nas trilhas pedregosas para saudar a alvorada no topo."
         ],
         "facil": [
           "Vulcão de cone simétrico com topo nevado que domina a paisagem oriental."
@@ -2914,7 +2914,7 @@
       "phrases": [
         "Dentro dos salões climatizados quase não existe relógio nem janela para alguém notar o dia virar.",
         "Fontes musicais, letreiros de neon e espetáculos noturnos nunca desligam por lá.",
-        "Avenida brilhante no meio do deserto ladeada por hotéis temáticos e cassinos."
+        "Avenida cheia de luzes no coração árido cercada por hotéis temáticos e salões de jogo."
       ],
       "levels": {
         "dificil": [
@@ -2938,7 +2938,7 @@
           "Fontes musicais, letreiros de neon e espetáculos noturnos nunca desligam por lá."
         ],
         "facil": [
-          "Avenida brilhante no meio do deserto ladeada por hotéis temáticos e cassinos."
+          "Avenida cheia de luzes no coração árido cercada por hotéis temáticos e salões de jogo."
         ]
       }
     },
@@ -3376,7 +3376,7 @@
       "phrases": [
         "Na estação seca, a cortina vira apenas um véu translúcido que o vento espalha no ar.",
         "A água se desfaz em névoa fina antes mesmo de atingir o rio cercado de selva.",
-        "Queda d'água vertiginosa que despenca em fio contínuo do alto de um platô isolado."
+        "Uma fita vertical interminável despenca do topo de um platô isolado na selva."
       ],
       "levels": {
         "dificil": [
@@ -3400,7 +3400,7 @@
           "A água se desfaz em névoa fina antes mesmo de atingir o rio cercado de selva."
         ],
         "facil": [
-          "Queda d'água vertiginosa que despenca em fio contínuo do alto de um platô isolado."
+          "Uma fita vertical interminável despenca do topo de um platô isolado na selva."
         ]
       }
     },
@@ -3416,7 +3416,7 @@
         "gelo"
       ],
       "phrases": [
-        "Um estalo seco como trovão faz todo mundo apontar a câmera antes mesmo do pedaço cair na água.",
+        "Um estalo seco como trovão faz visitantes erguerem a câmera antes do bloco atingir o lago.",
         "De tempos em tempos, blocos enormes se soltam com estrondo diante das passarelas.",
         "Muralha azulada de gelo em avanço lento sobre um lago glacial da ponta sul do continente."
       ],
@@ -3436,7 +3436,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Um estalo seco como trovão faz todo mundo apontar a câmera antes mesmo do pedaço cair na água."
+          "Um estalo seco como trovão faz visitantes erguerem a câmera antes do bloco atingir o lago."
         ],
         "medio": [
           "De tempos em tempos, blocos enormes se soltam com estrondo diante das passarelas."
@@ -3996,7 +3996,7 @@
       "name": "Paris",
       "sub": "cidades_regioes",
       "word": "café",
-      "phrase": "Museus clássicos, livrarias à beira do rio e uma grande torre metálica dominam o roteiro.",
+      "phrase": "Livrarias verdes nas margens fluviais, galerias célebres e uma torre de ferro guiam o roteiro.",
       "words": [
         "café",
         "ponte",
@@ -4005,7 +4005,7 @@
       ],
       "phrases": [
         "Cadeiras de palhinha viradas para a calçada convidam a ver a tarde passar com calma.",
-        "Museus clássicos, livrarias à beira do rio e uma grande torre metálica dominam o roteiro.",
+        "Livrarias verdes nas margens fluviais, galerias célebres e uma torre de ferro guiam o roteiro.",
         "Capital europeia de bulevares arborizados, cafés voltados para a calçada e pontes românticas."
       ],
       "levels": {
@@ -4027,7 +4027,7 @@
           "Cadeiras de palhinha viradas para a calçada convidam a ver a tarde passar com calma."
         ],
         "medio": [
-          "Museus clássicos, livrarias à beira do rio e uma grande torre metálica dominam o roteiro."
+          "Livrarias verdes nas margens fluviais, galerias célebres e uma torre de ferro guiam o roteiro."
         ],
         "facil": [
           "Capital europeia de bulevares arborizados, cafés voltados para a calçada e pontes românticas."
@@ -4046,7 +4046,7 @@
         "império"
       ],
       "phrases": [
-        "Obra nova no subsolo vive atrasando porque sempre aparece mais um trecho de pedra antiga.",
+        "Qualquer escavação de metrô para por meses quando operários esbarram em mosaicos antigos.",
         "Visitantes jogam moedas na água e caminham entre templos preservados há milênios.",
         "Capital europeia onde ruínas antigas, fontes barrocas e praças vivas dividem cada esquina."
       ],
@@ -4066,7 +4066,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Obra nova no subsolo vive atrasando porque sempre aparece mais um trecho de pedra antiga."
+          "Qualquer escavação de metrô para por meses quando operários esbarram em mosaicos antigos."
         ],
         "medio": [
           "Visitantes jogam moedas na água e caminham entre templos preservados há milênios."
@@ -4088,7 +4088,7 @@
         "pirâmide"
       ],
       "phrases": [
-        "Buzinas constantes e o chamado vindo dos terraços disputam o som quente do fim de tarde.",
+        "Buzinas constantes e o chamado vindo dos minaretes enchem os terraços antes do anoitecer.",
         "Do alto dos terraços já se avistam antigas pirâmides surgindo na borda do deserto.",
         "Metrópole agitada às margens de um grande rio africano, com bazares cheios de especiarias."
       ],
@@ -4108,7 +4108,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Buzinas constantes e o chamado vindo dos terraços disputam o som quente do fim de tarde."
+          "Buzinas constantes e o chamado vindo dos minaretes enchem os terraços antes do anoitecer."
         ],
         "medio": [
           "Do alto dos terraços já se avistam antigas pirâmides surgindo na borda do deserto."
@@ -4172,7 +4172,7 @@
         "mesquita"
       ],
       "phrases": [
-        "Gatos sonolentos ocupam escadas de lojas e o cheiro de chá forte acompanha qualquer barganha.",
+        "Gatos dormem nas escadas das lojas enquanto copos de chá forte acompanham cada barganha.",
         "Cúpulas de mesquitas, minaretes e um grande bazar coberto perfumam suas ladeiras.",
         "Metrópole dividida por um estreito marítimo que liga dois continentes por pontes e balsas."
       ],
@@ -4192,7 +4192,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Gatos sonolentos ocupam escadas de lojas e o cheiro de chá forte acompanha qualquer barganha."
+          "Gatos dormem nas escadas das lojas enquanto copos de chá forte acompanham cada barganha."
         ],
         "medio": [
           "Cúpulas de mesquitas, minaretes e um grande bazar coberto perfumam suas ladeiras."
@@ -4550,7 +4550,7 @@
         "praia"
       ],
       "phrases": [
-        "O contraste entre o calor da praia e a mata vizinha aparece até no vento do fim de tarde.",
+        "Basta subir alguns quarteirões da areia quente para a brisa da mata refrescar o corpo.",
         "Calçadões desenhados, rodas de samba e mirantes panorâmicos definem sua paisagem.",
         "Metrópole litorânea onde morros verdes cercam a baía e descem até praias movimentadas."
       ],
@@ -4570,7 +4570,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O contraste entre o calor da praia e a mata vizinha aparece até no vento do fim de tarde."
+          "Basta subir alguns quarteirões da areia quente para a brisa da mata refrescar o corpo."
         ],
         "medio": [
           "Calçadões desenhados, rodas de samba e mirantes panorâmicos definem sua paisagem."
@@ -4846,7 +4846,7 @@
       "phrases": [
         "O calor úmido convida a procurar sombra nos pátios internos depois de passear pelas muralhas.",
         "Varandas de madeira cheias de flores coloridas enfeitam ruas quentes e animadas.",
-        "Centro colonial caribenho cercado por muralhas de pedra e antigos canhões virados ao mar."
+        "Centro colonial caribenho protegido por fortificações antigas e canhões voltados ao mar."
       ],
       "levels": {
         "dificil": [
@@ -4870,7 +4870,7 @@
           "Varandas de madeira cheias de flores coloridas enfeitam ruas quentes e animadas."
         ],
         "facil": [
-          "Centro colonial caribenho cercado por muralhas de pedra e antigos canhões virados ao mar."
+          "Centro colonial caribenho protegido por fortificações antigas e canhões voltados ao mar."
         ]
       }
     },
@@ -5096,7 +5096,7 @@
         "gótica"
       ],
       "phrases": [
-        "Os sinos graves dominam a ilha fluvial no fim da tarde enquanto pombos giram ao redor das torres.",
+        "Badaladas graves ecoam pela pequena ilha fluvial enquanto pombos circulam as torres gêmeas.",
         "Erguida numa pequena ilha fluvial, atravessou séculos e um incêndio marcante.",
         "Templo gótico famoso pelas torres gêmeas, gárgulas de pedra e grandes rosáceas."
       ],
@@ -5116,7 +5116,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Os sinos graves dominam a ilha fluvial no fim da tarde enquanto pombos giram ao redor das torres."
+          "Badaladas graves ecoam pela pequena ilha fluvial enquanto pombos circulam as torres gêmeas."
         ],
         "medio": [
           "Erguida numa pequena ilha fluvial, atravessou séculos e um incêndio marcante."
@@ -5224,7 +5224,7 @@
       "phrases": [
         "O silêncio da madrugada dá lugar a silhuetas escuras espelhadas na água parada ao amanhecer.",
         "Raízes gigantescas de árvores abraçam muralhas esculpidas ao nascer do sol.",
-        "Vasto complexo de templos antigos de pedra cercado por um fosso largo no meio da selva."
+        "Vasto santuário de pedra esculpida rodeado por um fosso largo entre árvores tropicais."
       ],
       "levels": {
         "dificil": [
@@ -5248,7 +5248,7 @@
           "Raízes gigantescas de árvores abraçam muralhas esculpidas ao nascer do sol."
         ],
         "facil": [
-          "Vasto complexo de templos antigos de pedra cercado por um fosso largo no meio da selva."
+          "Vasto santuário de pedra esculpida rodeado por um fosso largo entre árvores tropicais."
         ]
       }
     },
@@ -5516,7 +5516,7 @@
         "esplanada"
       ],
       "phrases": [
-        "Em manhãs de inverno, o contraste entre tijolos escuros e neve branca deixa tudo cinematográfico.",
+        "Nas manhãs nevadas, os tijolos escuros se destacam com força sob o céu branco.",
         "Numa extremidade destaca-se uma igreja colorida com cúpulas retorcidas em espiral.",
         "Ampla esplanada de paralelepípedos cercada por muralhas de tijolo e grandes lojas antigas."
       ],
@@ -5536,7 +5536,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Em manhãs de inverno, o contraste entre tijolos escuros e neve branca deixa tudo cinematográfico."
+          "Nas manhãs nevadas, os tijolos escuros se destacam com força sob o céu branco."
         ],
         "medio": [
           "Numa extremidade destaca-se uma igreja colorida com cúpulas retorcidas em espiral."
@@ -5686,7 +5686,7 @@
       "phrases": [
         "Mesmo sem nenhuma prova concreta, vendedores de lembrancinha agradecem o mistério até hoje.",
         "Barcos com sonar e turistas de binóculo vigiam a superfície à procura de alguma silhueta.",
-        "Espelho d'água longo e escuro cercado de colinas frias, famoso por supostos avistamentos."
+        "Águas profundas e escuras cercadas por colinas frias alimentam relatos de uma criatura."
       ],
       "levels": {
         "dificil": [
@@ -5710,7 +5710,7 @@
           "Barcos com sonar e turistas de binóculo vigiam a superfície à procura de alguma silhueta."
         ],
         "facil": [
-          "Espelho d'água longo e escuro cercado de colinas frias, famoso por supostos avistamentos."
+          "Águas profundas e escuras cercadas por colinas frias alimentam relatos de uma criatura."
         ]
       }
     },
@@ -5726,7 +5726,7 @@
         "bosque"
       ],
       "phrases": [
-        "O cheiro de pinho molhado e o silêncio da clareira deixam até grupos barulhentos meio quietos.",
+        "Aroma de pinho úmido e silêncio pesado na clareira fazem até grupos animados baixarem a voz.",
         "Relatos de bússolas desreguladas e luzes estranhas alimentam a fama assombrada do bosque.",
         "Mata fechada europeia conhecida por troncos retorcidos e uma clareira circular sem vegetação."
       ],
@@ -5746,7 +5746,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O cheiro de pinho molhado e o silêncio da clareira deixam até grupos barulhentos meio quietos."
+          "Aroma de pinho úmido e silêncio pesado na clareira fazem até grupos animados baixarem a voz."
         ],
         "medio": [
           "Relatos de bússolas desreguladas e luzes estranhas alimentam a fama assombrada do bosque."
@@ -5852,7 +5852,7 @@
         "fortaleza"
       ],
       "phrases": [
-        "Quem visita pensando em ficção descobre mais história monárquica do que qualquer lenda sombria.",
+        "Turistas atrás de histórias sombrias costumam achar mais mobília real do que mitos de terror.",
         "Suas torres escuras e escadas estreitas ficaram ligadas no imaginário a lendas de vampiros.",
         "Fortaleza medieval empoleirada num penhasco rochoso cercado de montanhas e neblina."
       ],
@@ -5872,7 +5872,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Quem visita pensando em ficção descobre mais história monárquica do que qualquer lenda sombria."
+          "Turistas atrás de histórias sombrias costumam achar mais mobília real do que mitos de terror."
         ],
         "medio": [
           "Suas torres escuras e escadas estreitas ficaram ligadas no imaginário a lendas de vampiros."
@@ -5980,7 +5980,7 @@
       "phrases": [
         "O que era para acabar em poucos dias continua brilhando sozinho há décadas no horizonte seco.",
         "À noite, o brilho alaranjado da abertura ilumina quilômetros de areia silenciosa.",
-        "Grande buraco no meio do deserto onde chamas alimentadas por gás natural ardem sem parar."
+        "Grande abertura em solo árido onde chamas de gás natural ardem sem parar há décadas."
       ],
       "levels": {
         "dificil": [
@@ -6004,7 +6004,7 @@
           "À noite, o brilho alaranjado da abertura ilumina quilômetros de areia silenciosa."
         ],
         "facil": [
-          "Grande buraco no meio do deserto onde chamas alimentadas por gás natural ardem sem parar."
+          "Grande abertura em solo árido onde chamas de gás natural ardem sem parar há décadas."
         ]
       }
     },
@@ -6818,7 +6818,7 @@
         "maciço"
       ],
       "phrases": [
-        "Mesmo sendo um lugar real de trilhas frias, quase todo mundo pensa primeiro em mitos antigos.",
+        "Apesar das trilhas geladas reais, a maioria associa imediatamente seu topo a lendas antigas.",
         "Lendas clássicas descreviam seu topo alto como a morada sagrada de divindades antigas.",
         "Maciço rochoso mediterrâneo coroado de nuvens, celebremente ligado a mitos antigos."
       ],
@@ -6838,7 +6838,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mesmo sendo um lugar real de trilhas frias, quase todo mundo pensa primeiro em mitos antigos."
+          "Apesar das trilhas geladas reais, a maioria associa imediatamente seu topo a lendas antigas."
         ],
         "medio": [
           "Lendas clássicas descreviam seu topo alto como a morada sagrada de divindades antigas."
@@ -7072,7 +7072,7 @@
       "phrases": [
         "Ao caminhar poucos metros, o idioma das placas e o aroma das bancas mudam quase por inteiro.",
         "Beco após beco mistura bazares aromáticos, sinos, cantos e locais de oração.",
-        "Núcleo milenar cercado por muralhas de pedra clara, venerado por diferentes tradições."
+        "Núcleo milenar cercado por muros altos de calcário claro, sagrado para três religiões."
       ],
       "levels": {
         "dificil": [
@@ -7096,7 +7096,7 @@
           "Beco após beco mistura bazares aromáticos, sinos, cantos e locais de oração."
         ],
         "facil": [
-          "Núcleo milenar cercado por muralhas de pedra clara, venerado por diferentes tradições."
+          "Núcleo milenar cercado por muros altos de calcário claro, sagrado para três religiões."
         ]
       }
     },
@@ -7608,7 +7608,7 @@
       "name": "Praia do Espelho na Bahia",
       "sub": "praias_ilhas",
       "word": "falésia",
-      "phrase": "Na maré baixa, piscinas naturais refletem a luz do sol com nitidez impressionante.",
+      "phrase": "Quando a água recua, piscinas rasas refletem nuvens e coqueiros com rara nitidez.",
       "words": [
         "falésia",
         "enseada",
@@ -7617,7 +7617,7 @@
       ],
       "phrases": [
         "A graça inteira muda conforme a tábua de marés; no horário errado, a faixa quase desaparece.",
-        "Na maré baixa, piscinas naturais refletem a luz do sol com nitidez impressionante.",
+        "Quando a água recua, piscinas rasas refletem nuvens e coqueiros com rara nitidez.",
         "Enseada tranquila do litoral nordestino cercada por coqueiros e falésias claras e avermelhadas."
       ],
       "levels": {
@@ -7639,7 +7639,7 @@
           "A graça inteira muda conforme a tábua de marés; no horário errado, a faixa quase desaparece."
         ],
         "medio": [
-          "Na maré baixa, piscinas naturais refletem a luz do sol com nitidez impressionante."
+          "Quando a água recua, piscinas rasas refletem nuvens e coqueiros com rara nitidez."
         ],
         "facil": [
           "Enseada tranquila do litoral nordestino cercada por coqueiros e falésias claras e avermelhadas."
@@ -7784,7 +7784,7 @@
         "garganta"
       ],
       "phrases": [
-        "O contraste entre o calor sertanejo e a água esverdeada surpreende quem desce até o atracadouro.",
+        "Saída do sertão árido para mergulhar em água esverdeada costuma surpreender no atracadouro.",
         "Catamarãs navegam pelas águas esverdeadas até fendas estreitas acessíveis só a nado.",
         "Garganta profunda inundada por represa entre paredões alaranjados de rocha esculpida."
       ],
@@ -7804,7 +7804,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O contraste entre o calor sertanejo e a água esverdeada surpreende quem desce até o atracadouro."
+          "Saída do sertão árido para mergulhar em água esverdeada costuma surpreender no atracadouro."
         ],
         "medio": [
           "Catamarãs navegam pelas águas esverdeadas até fendas estreitas acessíveis só a nado."
@@ -8206,7 +8206,7 @@
       "phrases": [
         "O silêncio lá embaixo quebra só com o pingar lento e ocasional vindo das pontas do teto.",
         "Raios de sol entram pela boca da caverna iluminando estalactites e águas imóveis.",
-        "Caverna calcária onde uma longa escadaria desce até um espelho d'água de tom cobalto intenso."
+        "Caverna calcária onde longa escadaria desce até uma água imóvel de tom cobalto intenso."
       ],
       "levels": {
         "dificil": [
@@ -8230,7 +8230,7 @@
           "Raios de sol entram pela boca da caverna iluminando estalactites e águas imóveis."
         ],
         "facil": [
-          "Caverna calcária onde uma longa escadaria desce até um espelho d'água de tom cobalto intenso."
+          "Caverna calcária onde longa escadaria desce até uma água imóvel de tom cobalto intenso."
         ]
       }
     },
@@ -8364,7 +8364,7 @@
       "name": "Serra do Rio do Rastro",
       "sub": "montanhas_florestas",
       "word": "curva",
-      "phrase": "Do mirante no alto, a visão acompanha zigue-zagues iluminados descendo rumo ao vale.",
+      "phrase": "Lá do mirante superior, postes acesos desenham zigue-zagues descendo pelo paredão escuro.",
       "words": [
         "curva",
         "estrada",
@@ -8373,7 +8373,7 @@
       ],
       "phrases": [
         "Quem sofre de enjoo em viagem já sente o desafio antes mesmo de alcançar a metade do trajeto.",
-        "Do mirante no alto, a visão acompanha zigue-zagues iluminados descendo rumo ao vale.",
+        "Lá do mirante superior, postes acesos desenham zigue-zagues descendo pelo paredão escuro.",
         "Estrada pavimentada cheia de curvas fechadas que vence um paredão íngreme no sul brasileiro."
       ],
       "levels": {
@@ -8395,7 +8395,7 @@
           "Quem sofre de enjoo em viagem já sente o desafio antes mesmo de alcançar a metade do trajeto."
         ],
         "medio": [
-          "Do mirante no alto, a visão acompanha zigue-zagues iluminados descendo rumo ao vale."
+          "Lá do mirante superior, postes acesos desenham zigue-zagues descendo pelo paredão escuro."
         ],
         "facil": [
           "Estrada pavimentada cheia de curvas fechadas que vence um paredão íngreme no sul brasileiro."
@@ -8574,7 +8574,7 @@
       "name": "Rio Ganges na Índia",
       "sub": "praias_ilhas",
       "word": "peregrino",
-      "phrase": "Ao entardecer, peregrinos acendem velas e fazem cerimônias de banho nas margens.",
+      "phrase": "Ao cair da noite, fiéis acendem lamparinas flutuantes em rituais de banho nas escadarias.",
       "words": [
         "peregrino",
         "banho",
@@ -8583,7 +8583,7 @@
       ],
       "phrases": [
         "Sininhos discretos e fumaça de incenso acompanham as manhãs frias junto à água corrente.",
-        "Ao entardecer, peregrinos acendem velas e fazem cerimônias de banho nas margens.",
+        "Ao cair da noite, fiéis acendem lamparinas flutuantes em rituais de banho nas escadarias.",
         "Rio asiático venerado onde escadarias de pedra descem direto para a água cheia de barquinhos."
       ],
       "levels": {
@@ -8605,7 +8605,7 @@
           "Sininhos discretos e fumaça de incenso acompanham as manhãs frias junto à água corrente."
         ],
         "medio": [
-          "Ao entardecer, peregrinos acendem velas e fazem cerimônias de banho nas margens."
+          "Ao cair da noite, fiéis acendem lamparinas flutuantes em rituais de banho nas escadarias."
         ],
         "facil": [
           "Rio asiático venerado onde escadarias de pedra descem direto para a água cheia de barquinhos."
@@ -8876,7 +8876,7 @@
         "flor"
       ],
       "phrases": [
-        "No fim de semana frio, casacos pesados dominam a caminhada curta pelos canteiros simétricos.",
+        "Em dias gelados de inverno, casacos pesados enchem o passeio reto entre canteiros simétricos.",
         "Alamedas floridas e trilhas curtas atraem visitantes para fotos em qualquer estação.",
         "Parque paranaense famoso pela estufa de ferro e vidro branco cercada de canteiros geométricos."
       ],
@@ -8896,7 +8896,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "No fim de semana frio, casacos pesados dominam a caminhada curta pelos canteiros simétricos."
+          "Em dias gelados de inverno, casacos pesados enchem o passeio reto entre canteiros simétricos."
         ],
         "medio": [
           "Alamedas floridas e trilhas curtas atraem visitantes para fotos em qualquer estação."
@@ -8952,7 +8952,7 @@
       "name": "Usina Hidrelétrica de Itaipu",
       "sub": "rotina_servicos",
       "word": "barragem",
-      "phrase": "Quando o vertedouro se abre, enormes cortinas de água saltam com estrondo impressionante.",
+      "phrase": "Quando abrem as comportas do vertedouro, muralhas brancas de água rugem sobre o concreto.",
       "words": [
         "barragem",
         "fronteira",
@@ -8961,7 +8961,7 @@
       ],
       "phrases": [
         "Um passeio guiado pelo paredão mostra o contraste silencioso entre engenharia pesada e lago amplo.",
-        "Quando o vertedouro se abre, enormes cortinas de água saltam com estrondo impressionante.",
+        "Quando abrem as comportas do vertedouro, muralhas brancas de água rugem sobre o concreto.",
         "Imensa barragem binacional de concreto construída sobre um grande rio para gerar eletricidade."
       ],
       "levels": {
@@ -8983,7 +8983,7 @@
           "Um passeio guiado pelo paredão mostra o contraste silencioso entre engenharia pesada e lago amplo."
         ],
         "medio": [
-          "Quando o vertedouro se abre, enormes cortinas de água saltam com estrondo impressionante."
+          "Quando abrem as comportas do vertedouro, muralhas brancas de água rugem sobre o concreto."
         ],
         "facil": [
           "Imensa barragem binacional de concreto construída sobre um grande rio para gerar eletricidade."
@@ -9246,7 +9246,7 @@
       "name": "Farol da Barra em Salvador",
       "sub": "rotina_servicos",
       "word": "poente",
-      "phrase": "No fim da tarde, moradores e turistas sentam no gramado para aplaudir o pôr do sol.",
+      "phrase": "Moradores e turistas estendem cangas na encosta para aplaudir o horizonte alaranjado.",
       "words": [
         "poente",
         "gramado",
@@ -9254,8 +9254,8 @@
         "torre"
       ],
       "phrases": [
-        "No fim da tarde quente, uma salva de palmas espontânea costuma saudar o horizonte alaranjado.",
-        "No fim da tarde, moradores e turistas sentam no gramado para aplaudir o pôr do sol.",
+        "Uma salva de palmas espontânea rompe o gramado assim que o sol mergulha no oceano.",
+        "Moradores e turistas estendem cangas na encosta para aplaudir o horizonte alaranjado.",
         "Antigo forte costeiro com torre listrada em preto e branco no encontro entre baía e oceano."
       ],
       "levels": {
@@ -9274,10 +9274,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "No fim da tarde quente, uma salva de palmas espontânea costuma saudar o horizonte alaranjado."
+          "Uma salva de palmas espontânea rompe o gramado assim que o sol mergulha no oceano."
         ],
         "medio": [
-          "No fim da tarde, moradores e turistas sentam no gramado para aplaudir o pôr do sol."
+          "Moradores e turistas estendem cangas na encosta para aplaudir o horizonte alaranjado."
         ],
         "facil": [
           "Antigo forte costeiro com torre listrada em preto e branco no encontro entre baía e oceano."
@@ -9296,7 +9296,7 @@
         "coluna"
       ],
       "phrases": [
-        "Do lado de fora lembra uma coroa branca; lá dentro, anjos suspensos parecem flutuar no azul.",
+        "Por fora lembra uma coroa aberta; lá dentro, anjos suspensos parecem planar sobre os bancos.",
         "Os visitantes descem uma rampa escura antes de entrar no salão claro sob vitrais azuis.",
         "Templo modernista circular sustentado por colunas brancas curvas que se abrem para o céu."
       ],
@@ -9316,7 +9316,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Do lado de fora lembra uma coroa branca; lá dentro, anjos suspensos parecem flutuar no azul."
+          "Por fora lembra uma coroa aberta; lá dentro, anjos suspensos parecem planar sobre os bancos."
         ],
         "medio": [
           "Os visitantes descem uma rampa escura antes de entrar no salão claro sob vitrais azuis."
@@ -9338,7 +9338,7 @@
         "água"
       ],
       "phrases": [
-        "Quem passa cedo demais vê funcionários recolhendo o brilho metálico acumulado sob a água limpa.",
+        "Logo após a madrugada, funcionários recolhem milhares de moedinhas brilhando sob a água.",
         "Viajantes viram de costas e jogam uma moeda no chafariz de água clara fazendo pedido de retorno.",
         "Escultura barroca monumental encostada na fachada de um palácio numa pequena praça movimentada."
       ],
@@ -9358,7 +9358,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Quem passa cedo demais vê funcionários recolhendo o brilho metálico acumulado sob a água limpa."
+          "Logo após a madrugada, funcionários recolhem milhares de moedinhas brilhando sob a água."
         ],
         "medio": [
           "Viajantes viram de costas e jogam uma moeda no chafariz de água clara fazendo pedido de retorno."
@@ -9424,7 +9424,7 @@
       "phrases": [
         "Mesmo no meio do trânsito londrino, o grave do sino atravessa pontes e praças com nitidez.",
         "As badaladas graves do grande sino interno marcam as horas sobre o centro governamental.",
-        "Complexo legislativo neogótico à beira do rio coroado por uma famosa torre de relógio."
+        "Complexo legislativo neogótico junto à margem fluvial coroado por uma torre de relógio."
       ],
       "levels": {
         "dificil": [
@@ -9448,7 +9448,7 @@
           "As badaladas graves do grande sino interno marcam as horas sobre o centro governamental."
         ],
         "facil": [
-          "Complexo legislativo neogótico à beira do rio coroado por uma famosa torre de relógio."
+          "Complexo legislativo neogótico junto à margem fluvial coroado por uma torre de relógio."
         ]
       }
     },
@@ -9466,7 +9466,7 @@
       "phrases": [
         "O movimento é tão lento que dá para embarcar e desembarcar sem a cápsula precisar parar.",
         "O giro lento oferece vista panorâmica completa de pontes, cúpulas e edifícios históricos.",
-        "Enorme roda de observação à beira do rio com cápsulas de vidro fechadas e climatizadas."
+        "Roda de observação com cápsulas climatizadas de vidro erguida sobre o rio londrino."
       ],
       "levels": {
         "dificil": [
@@ -9490,7 +9490,7 @@
           "O giro lento oferece vista panorâmica completa de pontes, cúpulas e edifícios históricos."
         ],
         "facil": [
-          "Enorme roda de observação à beira do rio com cápsulas de vidro fechadas e climatizadas."
+          "Roda de observação com cápsulas climatizadas de vidro erguida sobre o rio londrino."
         ]
       }
     },
@@ -9884,7 +9884,7 @@
         "gravidade"
       ],
       "phrases": [
-        "Lá dentro não existe cima nem baixo, e quem olha pela janela vê o nascer do sol muitas vezes ao dia.",
+        "Sem chão nem teto fixos, astronautas testemunham vários amanheceres pela escotilha por dia.",
         "Grandes painéis solares captam luz enquanto a estrutura completa várias voltas no planeta por dia.",
         "Laboratório modular em órbita terrestre onde astronautas vivem e pesquisam em microgravidade."
       ],
@@ -9904,7 +9904,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Lá dentro não existe cima nem baixo, e quem olha pela janela vê o nascer do sol muitas vezes ao dia."
+          "Sem chão nem teto fixos, astronautas testemunham vários amanheceres pela escotilha por dia."
         ],
         "medio": [
           "Grandes painéis solares captam luz enquanto a estrutura completa várias voltas no planeta por dia."
@@ -9970,7 +9970,7 @@
       "phrases": [
         "Por respeito às tradições locais, caminhar sobre a rocha sagrada deixou de ser permitido.",
         "Suas paredes mudam de cor ao amanhecer e ao pôr do sol, sendo local sagrado para povos nativos.",
-        "Imenso bloco solitário de arenito avermelhado que se ergue no meio do deserto árido."
+        "Bloco imenso e solitário de arenito avermelhado surgindo em meio à planície desértica."
       ],
       "levels": {
         "dificil": [
@@ -9994,7 +9994,7 @@
           "Suas paredes mudam de cor ao amanhecer e ao pôr do sol, sendo local sagrado para povos nativos."
         ],
         "facil": [
-          "Imenso bloco solitário de arenito avermelhado que se ergue no meio do deserto árido."
+          "Bloco imenso e solitário de arenito avermelhado surgindo em meio à planície desértica."
         ]
       }
     },
@@ -10054,7 +10054,7 @@
       "phrases": [
         "A caminhada só abre no horário certo; se o mar subir antes, é preciso voltar pelo alto.",
         "Banhistas costumam avistar mamíferos marinhos saltando bem perto da arrebentação.",
-        "Enseada tranquila cercada por falésias avermelhadas acessada a pé quando a maré recua."
+        "Enseada cercada por paredões avermelhados acessada a pé somente quando o mar recua."
       ],
       "levels": {
         "dificil": [
@@ -10078,7 +10078,7 @@
           "Banhistas costumam avistar mamíferos marinhos saltando bem perto da arrebentação."
         ],
         "facil": [
-          "Enseada tranquila cercada por falésias avermelhadas acessada a pé quando a maré recua."
+          "Enseada cercada por paredões avermelhados acessada a pé somente quando o mar recua."
         ]
       }
     },
@@ -10306,7 +10306,7 @@
       "phrases": [
         "No inverno serrano, a neblina esconde a água caindo e deixa só o barulho ecoando entre pinheiros.",
         "Um parque arborizado oferece mirante, teleférico e longa escadaria cercada de araucárias.",
-        "Queda d'água imponente que despenca em fio livre de um paredão escuro na serra gaúcha."
+        "Um fio branco imponente despenca de paredão escuro cercado por pinheiros na serra gaúcha."
       ],
       "levels": {
         "dificil": [
@@ -10330,7 +10330,7 @@
           "Um parque arborizado oferece mirante, teleférico e longa escadaria cercada de araucárias."
         ],
         "facil": [
-          "Queda d'água imponente que despenca em fio livre de um paredão escuro na serra gaúcha."
+          "Um fio branco imponente despenca de paredão escuro cercado por pinheiros na serra gaúcha."
         ]
       }
     },
@@ -10422,7 +10422,7 @@
       "name": "Praia de Maragogi em Alagoas",
       "sub": "praias_ilhas",
       "word": "arrecife",
-      "phrase": "Na maré baixa, catamarãs levam banhistas até bancos de areia e piscinas entre arrecifes.",
+      "phrase": "Com o recuo das ondas, catamarãs levam banhistas até bancos claros e piscinas de coral.",
       "words": [
         "arrecife",
         "galé",
@@ -10431,7 +10431,7 @@
       ],
       "phrases": [
         "A cor da água parece editada em foto quando o sol alto ilumina o fundo raso de areia clara.",
-        "Na maré baixa, catamarãs levam banhistas até bancos de areia e piscinas entre arrecifes.",
+        "Com o recuo das ondas, catamarãs levam banhistas até bancos claros e piscinas de coral.",
         "Faixa litorânea nordestina famosa pelas águas mornas e transparentes de tom turquesa."
       ],
       "levels": {
@@ -10453,7 +10453,7 @@
           "A cor da água parece editada em foto quando o sol alto ilumina o fundo raso de areia clara."
         ],
         "medio": [
-          "Na maré baixa, catamarãs levam banhistas até bancos de areia e piscinas entre arrecifes."
+          "Com o recuo das ondas, catamarãs levam banhistas até bancos claros e piscinas de coral."
         ],
         "facil": [
           "Faixa litorânea nordestina famosa pelas águas mornas e transparentes de tom turquesa."
@@ -10600,7 +10600,7 @@
       "phrases": [
         "Pouca gente no país já pisou nesse topo frio escondido no extremo norte coberto por nuvens.",
         "Chegar ao cume exige dias de navegação fluvial e caminhada guiada por terras indígenas.",
-        "Montanha remota coberta por nuvens densas erguida no meio da selva no extremo norte brasileiro."
+        "Cume remoto envolvido por nuvens densas dentro da floresta fechada no extremo norte."
       ],
       "levels": {
         "dificil": [
@@ -10624,7 +10624,7 @@
           "Chegar ao cume exige dias de navegação fluvial e caminhada guiada por terras indígenas."
         ],
         "facil": [
-          "Montanha remota coberta por nuvens densas erguida no meio da selva no extremo norte brasileiro."
+          "Cume remoto envolvido por nuvens densas dentro da floresta fechada no extremo norte."
         ]
       }
     },
@@ -10632,7 +10632,7 @@
       "name": "Delta do Parnaíba no Piauí",
       "sub": "praias_ilhas",
       "word": "mangue",
-      "phrase": "No fim da tarde, passeios de lancha acompanham a revoada vermelha dos guarás nos galhos.",
+      "phrase": "Passeios de lancha acompanham dezenas de guarás vermelhos pousando juntos no manguezal.",
       "words": [
         "mangue",
         "lancha",
@@ -10640,8 +10640,8 @@
         "ilha"
       ],
       "phrases": [
-        "No cair da tarde, uma mancha vermelha viva cobre os galhos escuros sobre a água parada.",
-        "No fim da tarde, passeios de lancha acompanham a revoada vermelha dos guarás nos galhos.",
+        "Antes de escurecer, uma mancha escarlate viva colore os galhos escuros acima da maré.",
+        "Passeios de lancha acompanham dezenas de guarás vermelhos pousando juntos no manguezal.",
         "Labirinto costeiro de ilhas, manguezais, rios e dunas que deságua em mar aberto."
       ],
       "levels": {
@@ -10660,10 +10660,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "No cair da tarde, uma mancha vermelha viva cobre os galhos escuros sobre a água parada."
+          "Antes de escurecer, uma mancha escarlate viva colore os galhos escuros acima da maré."
         ],
         "medio": [
-          "No fim da tarde, passeios de lancha acompanham a revoada vermelha dos guarás nos galhos."
+          "Passeios de lancha acompanham dezenas de guarás vermelhos pousando juntos no manguezal."
         ],
         "facil": [
           "Labirinto costeiro de ilhas, manguezais, rios e dunas que deságua em mar aberto."
@@ -10682,7 +10682,7 @@
         "cachoeira"
       ],
       "phrases": [
-        "O contraste entre a secura da estrada e o mergulho frio no poço pega qualquer viajante de surpresa.",
+        "A poeira quente da estrada dá lugar ao mergulho gelado em poços azuis entre fendas.",
         "Cachoeiras de águas límpidas brotam entre fendas rochosas sob o calor do interior.",
         "Região do cerrado nordestino marcada por platôs de arenito, trilhas curtas e poços azulados."
       ],
@@ -10702,7 +10702,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O contraste entre a secura da estrada e o mergulho frio no poço pega qualquer viajante de surpresa."
+          "A poeira quente da estrada dá lugar ao mergulho gelado em poços azuis entre fendas."
         ],
         "medio": [
           "Cachoeiras de águas límpidas brotam entre fendas rochosas sob o calor do interior."
@@ -10842,7 +10842,7 @@
       "name": "Praia do Forno em Arraial do Cabo",
       "sub": "praias_ilhas",
       "word": "enseada",
-      "phrase": "Do mirante no alto da subida, a água translúcida exibe tons de verde e azul profundo.",
+      "phrase": "Ao chegar no alto da trilha, a enseada translúcida revela tons de verde e azul fundos.",
       "words": [
         "enseada",
         "barco",
@@ -10851,7 +10851,7 @@
       ],
       "phrases": [
         "O esforço curto na subida quente é recompensado antes mesmo da descida pela vista do alto.",
-        "Do mirante no alto da subida, a água translúcida exibe tons de verde e azul profundo.",
+        "Ao chegar no alto da trilha, a enseada translúcida revela tons de verde e azul fundos.",
         "Pequena enseada cercada por morros verdes acessada por trilha curta ou barco de pescador."
       ],
       "levels": {
@@ -10873,7 +10873,7 @@
           "O esforço curto na subida quente é recompensado antes mesmo da descida pela vista do alto."
         ],
         "medio": [
-          "Do mirante no alto da subida, a água translúcida exibe tons de verde e azul profundo."
+          "Ao chegar no alto da trilha, a enseada translúcida revela tons de verde e azul fundos."
         ],
         "facil": [
           "Pequena enseada cercada por morros verdes acessada por trilha curta ou barco de pescador."
@@ -10934,7 +10934,7 @@
         "areia"
       ],
       "phrases": [
-        "A faixa pequena enche rápido no fim de semana, mas a sombra da encosta refresca a tarde toda.",
+        "A areia curta lota nos dias de folga, mas a sombra do morro refresca os banhistas.",
         "Cercada por morros íngremes e pista de caminhada à beira da rocha, tem águas mansas.",
         "Pequena enseada carioca de areia grossa aninhada exatamente na base de um famoso bondinho."
       ],
@@ -10954,7 +10954,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A faixa pequena enche rápido no fim de semana, mas a sombra da encosta refresca a tarde toda."
+          "A areia curta lota nos dias de folga, mas a sombra do morro refresca os banhistas."
         ],
         "medio": [
           "Cercada por morros íngremes e pista de caminhada à beira da rocha, tem águas mansas."
@@ -10978,7 +10978,7 @@
       "phrases": [
         "Nadar devagar em silêncio no corredor escuro dá a sensação de entrar em outro cenário escondido.",
         "Para vê-la de frente, visitantes flutuam com colete pelas águas cor de chá entre rochas altas.",
-        "Queda d'água escondida no fundo de um cânion sinuoso de paredes escuras no interior baiano."
+        "Cortina d'água escondida no fundo de um cânion sinuoso escuro no interior baiano."
       ],
       "levels": {
         "dificil": [
@@ -11002,7 +11002,7 @@
           "Para vê-la de frente, visitantes flutuam com colete pelas águas cor de chá entre rochas altas."
         ],
         "facil": [
-          "Queda d'água escondida no fundo de um cânion sinuoso de paredes escuras no interior baiano."
+          "Cortina d'água escondida no fundo de um cânion sinuoso escuro no interior baiano."
         ]
       }
     },
@@ -11020,7 +11020,7 @@
       "phrases": [
         "O limite de permanência no banho ajuda a manter o fundo arenoso sempre parado e limpinho.",
         "O acesso controlado parte de uma comunidade quilombola vizinha por trilhas curtas na mata.",
-        "Queda d'água do cerrado cujo poço raso brilha em azul-turquesa intenso quando o sol bate."
+        "Água do cerrado que cai em poço raso brilhando em azul-turquesa sob sol a pino."
       ],
       "levels": {
         "dificil": [
@@ -11044,7 +11044,7 @@
           "O acesso controlado parte de uma comunidade quilombola vizinha por trilhas curtas na mata."
         ],
         "facil": [
-          "Queda d'água do cerrado cujo poço raso brilha em azul-turquesa intenso quando o sol bate."
+          "Água do cerrado que cai em poço raso brilhando em azul-turquesa sob sol a pino."
         ]
       }
     },
@@ -11094,7 +11094,7 @@
       "name": "Pico da Bandeira no Caparaó",
       "sub": "montanhas_florestas",
       "word": "amanhecer",
-      "phrase": "No topo gelado, visitantes aguardam o nascer do sol acima de um mar de nuvens.",
+      "phrase": "Bem agasalhados no frio, trilheiros esperam os primeiros raios acima das nuvens brancas.",
       "words": [
         "amanhecer",
         "trilha",
@@ -11103,7 +11103,7 @@
       ],
       "phrases": [
         "Muitos saem do acampamento de madrugada bem agasalhados, torcendo para o céu abrir na chegada.",
-        "No topo gelado, visitantes aguardam o nascer do sol acima de um mar de nuvens.",
+        "Bem agasalhados no frio, trilheiros esperam os primeiros raios acima das nuvens brancas.",
         "Montanha elevada na divisa mineira e capixaba vencida por caminhada noturna com lanternas."
       ],
       "levels": {
@@ -11125,7 +11125,7 @@
           "Muitos saem do acampamento de madrugada bem agasalhados, torcendo para o céu abrir na chegada."
         ],
         "medio": [
-          "No topo gelado, visitantes aguardam o nascer do sol acima de um mar de nuvens."
+          "Bem agasalhados no frio, trilheiros esperam os primeiros raios acima das nuvens brancas."
         ],
         "facil": [
           "Montanha elevada na divisa mineira e capixaba vencida por caminhada noturna com lanternas."
@@ -11144,7 +11144,7 @@
         "museu"
       ],
       "phrases": [
-        "O cheiro de café mineiro sai dos prédios históricos restaurados nos finais de tarde tranquilos.",
+        "Aroma de café mineiro escapa dos casarões restaurados enquanto moradores cruzam a alameda.",
         "Os edifícios ao redor foram transformados em circuito de museus e centros culturais.",
         "Conjunto urbano mineiro cercado por palmeiras imperiais, fontes e antigos prédios públicos."
       ],
@@ -11164,7 +11164,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O cheiro de café mineiro sai dos prédios históricos restaurados nos finais de tarde tranquilos."
+          "Aroma de café mineiro escapa dos casarões restaurados enquanto moradores cruzam a alameda."
         ],
         "medio": [
           "Os edifícios ao redor foram transformados em circuito de museus e centros culturais."
@@ -11230,7 +11230,7 @@
       "phrases": [
         "Aos domingos cedo, corredores contornam as curvas modernistas sob a brisa vinda da água.",
         "Uma igrejinha de abóbadas revestida de painéis azuis é o cartão-postal mais famoso da orla.",
-        "Espelho d'água urbano mineiro cercado por ciclovia e obras curvilíneas da arquitetura moderna."
+        "Orla urbana mineira cercada por ciclovia e obras curvas da arquitetura moderna."
       ],
       "levels": {
         "dificil": [
@@ -11254,7 +11254,7 @@
           "Uma igrejinha de abóbadas revestida de painéis azuis é o cartão-postal mais famoso da orla."
         ],
         "facil": [
-          "Espelho d'água urbano mineiro cercado por ciclovia e obras curvilíneas da arquitetura moderna."
+          "Orla urbana mineira cercada por ciclovia e obras curvas da arquitetura moderna."
         ]
       }
     },
@@ -11312,7 +11312,7 @@
         "calçadão"
       ],
       "phrases": [
-        "No fim da tarde útil, violões e vendedores disputam espaço em frente aos bancos floridos.",
+        "Violões e ambulantes animam o calçadão junto aos bancos floridos após o expediente.",
         "Cafés antigos, livrarias e artistas de rua animam o movimento diário no centro.",
         "Largo calçadão paranaense exclusivo para pedestres, enfeitado por grandes vasos e canteiros."
       ],
@@ -11332,7 +11332,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "No fim da tarde útil, violões e vendedores disputam espaço em frente aos bancos floridos."
+          "Violões e ambulantes animam o calçadão junto aos bancos floridos após o expediente."
         ],
         "medio": [
           "Cafés antigos, livrarias e artistas de rua animam o movimento diário no centro."
@@ -11482,7 +11482,7 @@
       "phrases": [
         "Bichos nativos atravessam a grama sem pressa diante de famílias tomando tereré no fim do dia.",
         "Capivaras e quatis passeiam tranquilos pelos gramados enquanto o sol se põe no horizonte.",
-        "Extensa área verde sul-mato-grossense com lagos amplos, museus e pistas de corrida."
+        "Extensa área verde centro-oestina com lagos amplos, museus e pistas de corrida."
       ],
       "levels": {
         "dificil": [
@@ -11506,7 +11506,7 @@
           "Capivaras e quatis passeiam tranquilos pelos gramados enquanto o sol se põe no horizonte."
         ],
         "facil": [
-          "Extensa área verde sul-mato-grossense com lagos amplos, museus e pistas de corrida."
+          "Extensa área verde centro-oestina com lagos amplos, museus e pistas de corrida."
         ]
       }
     },
@@ -11564,7 +11564,7 @@
         "avenida"
       ],
       "phrases": [
-        "O cheiro de castanha assada acompanha o vai e vem de famílias sob as luzes do calçadão.",
+        "Castanhas recém-assadas perfumam o passeio das famílias sob os postes acesos da orla.",
         "Jangadas coloridas ancoram na areia enquanto corredores e turistas movimentam a orla.",
         "Extensa avenida costeira cearense ladeada por hotéis, calçadão largo e barracas de artesanato."
       ],
@@ -11584,7 +11584,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O cheiro de castanha assada acompanha o vai e vem de famílias sob as luzes do calçadão."
+          "Castanhas recém-assadas perfumam o passeio das famílias sob os postes acesos da orla."
         ],
         "medio": [
           "Jangadas coloridas ancoram na areia enquanto corredores e turistas movimentam a orla."
@@ -11598,7 +11598,7 @@
       "name": "Marco Zero de Recife",
       "sub": "monumentos_mundo",
       "word": "porto",
-      "phrase": "Fica em frente a antigos armazéns restaurados e a um parque de esculturas sobre corais.",
+      "phrase": "Abre-se para antigos armazéns restaurados e um parque de esculturas sobre os corais.",
       "words": [
         "porto",
         "praça",
@@ -11607,7 +11607,7 @@
       ],
       "phrases": [
         "Passos animam o chão desenhado enquanto músicos ensaiam perto da água na boca da noite.",
-        "Fica em frente a antigos armazéns restaurados e a um parque de esculturas sobre corais.",
+        "Abre-se para antigos armazéns restaurados e um parque de esculturas sobre os corais.",
         "Praça portuária pernambucana com grande painel circular no chão marcando o início das estradas."
       ],
       "levels": {
@@ -11629,7 +11629,7 @@
           "Passos animam o chão desenhado enquanto músicos ensaiam perto da água na boca da noite."
         ],
         "medio": [
-          "Fica em frente a antigos armazéns restaurados e a um parque de esculturas sobre corais."
+          "Abre-se para antigos armazéns restaurados e um parque de esculturas sobre os corais."
         ],
         "facil": [
           "Praça portuária pernambucana com grande painel circular no chão marcando o início das estradas."
@@ -11858,7 +11858,7 @@
         "mármore"
       ],
       "phrases": [
-        "O vento aberto do eixo central deixa a escultura curva ainda mais solene ao entardecer.",
+        "O vento constante do eixo central realça a silhueta curva da estátua contra o céu seco.",
         "Reúne acervo pessoal, biblioteca e uma escultura erguida no topo de um pedestal curvo.",
         "Monumento de mármore branco erguido num ponto alto da capital em homenagem ao seu fundador."
       ],
@@ -11878,7 +11878,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O vento aberto do eixo central deixa a escultura curva ainda mais solene ao entardecer."
+          "O vento constante do eixo central realça a silhueta curva da estátua contra o céu seco."
         ],
         "medio": [
           "Reúne acervo pessoal, biblioteca e uma escultura erguida no topo de um pedestal curvo."
@@ -11984,7 +11984,7 @@
         "disco"
       ],
       "phrases": [
-        "Do lado de fora muita gente jura que acabou de pousar uma nave branca sobre a encosta.",
+        "Quem olha da avenida imagina uma nave branca recém-pousada sobre a ponta da encosta.",
         "Uma rampa vermelha sinuosa leva à galeria panorâmica com janelas voltadas para o mar.",
         "Edifício branco circular em formato de cálice pousado num rochedo sobre a baía fluminense."
       ],
@@ -12004,7 +12004,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Do lado de fora muita gente jura que acabou de pousar uma nave branca sobre a encosta."
+          "Quem olha da avenida imagina uma nave branca recém-pousada sobre a ponta da encosta."
         ],
         "medio": [
           "Uma rampa vermelha sinuosa leva à galeria panorâmica com janelas voltadas para o mar."
@@ -12028,7 +12028,7 @@
       "phrases": [
         "Dá para fazer um pedido silencioso ao dar três nós e esperar o pano se desfazer sozinho.",
         "Todo verão, baianas sobem em cortejo para lavar suas escadarias em celebração popular.",
-        "Templo branco no alto de uma colina baiana cercado por grades cobertas de fitinhas coloridas."
+        "Templo branco no alto baiano com grades inteiramente cobertas por fitinhas coloridas."
       ],
       "levels": {
         "dificil": [
@@ -12052,7 +12052,7 @@
           "Todo verão, baianas sobem em cortejo para lavar suas escadarias em celebração popular."
         ],
         "facil": [
-          "Templo branco no alto de uma colina baiana cercado por grades cobertas de fitinhas coloridas."
+          "Templo branco no alto baiano com grades inteiramente cobertas por fitinhas coloridas."
         ]
       }
     },
@@ -12068,9 +12068,9 @@
         "lagoa"
       ],
       "phrases": [
-        "Quem passa de carro à noite nota primeiro o reflexo iluminado das figuras no meio da água.",
+        "Motoristas notam à noite o reflexo colorido das esculturas flutuando sobre a água calma.",
         "Grandes esculturas flutuantes de divindades afro-brasileiras emergem no meio da lagoa.",
-        "Espelho d'água natural cercado por pistas de caminhada e palmeiras no centro baiano."
+        "Lago natural urbano cercado por pistas de corrida e palmeiras no coração baiano."
       ],
       "levels": {
         "dificil": [
@@ -12088,13 +12088,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Quem passa de carro à noite nota primeiro o reflexo iluminado das figuras no meio da água."
+          "Motoristas notam à noite o reflexo colorido das esculturas flutuando sobre a água calma."
         ],
         "medio": [
           "Grandes esculturas flutuantes de divindades afro-brasileiras emergem no meio da lagoa."
         ],
         "facil": [
-          "Espelho d'água natural cercado por pistas de caminhada e palmeiras no centro baiano."
+          "Lago natural urbano cercado por pistas de corrida e palmeiras no coração baiano."
         ]
       }
     },
@@ -12102,7 +12102,7 @@
       "name": "Farol de Itapuã em Salvador",
       "sub": "rotina_servicos",
       "word": "pedra",
-      "phrase": "Na maré baixa, piscinas rasas e coqueiros convidam a passar a tarde inteira à beira-mar.",
+      "phrase": "Com a água baixa, arrecifes formam piscinas mornas junto aos coqueiros balançando na praia.",
       "words": [
         "pedra",
         "poente",
@@ -12111,7 +12111,7 @@
       ],
       "phrases": [
         "Cantarolar versos antigos sobre areia e coqueiros surge naturalmente ao ver aquelas listras.",
-        "Na maré baixa, piscinas rasas e coqueiros convidam a passar a tarde inteira à beira-mar.",
+        "Com a água baixa, arrecifes formam piscinas mornas junto aos coqueiros balançando na praia.",
         "Torre listrada de vermelho e branco erguida sobre pedras numa praia baiana famosa em canções."
       ],
       "levels": {
@@ -12133,7 +12133,7 @@
           "Cantarolar versos antigos sobre areia e coqueiros surge naturalmente ao ver aquelas listras."
         ],
         "medio": [
-          "Na maré baixa, piscinas rasas e coqueiros convidam a passar a tarde inteira à beira-mar."
+          "Com a água baixa, arrecifes formam piscinas mornas junto aos coqueiros balançando na praia."
         ],
         "facil": [
           "Torre listrada de vermelho e branco erguida sobre pedras numa praia baiana famosa em canções."
@@ -12186,7 +12186,7 @@
       "name": "Solar do Unhão em Salvador",
       "sub": "historicos_ruinas",
       "word": "colonial",
-      "phrase": "As pedras junto ao píer lotam no fim da tarde para ver o pôr do sol e ouvir jazz.",
+      "phrase": "O cais de pedra enche com gente ouvindo saxofone diante do sol mergulhando na baía.",
       "words": [
         "colonial",
         "baía",
@@ -12195,7 +12195,7 @@
       ],
       "phrases": [
         "Som de saxofone misturado ao cheiro de mar transforma o entardecer antigo num programa disputado.",
-        "As pedras junto ao píer lotam no fim da tarde para ver o pôr do sol e ouvir jazz.",
+        "O cais de pedra enche com gente ouvindo saxofone diante do sol mergulhando na baía.",
         "Conjunto colonial de casarões e antiga senzala à beira-mar transformado em museu de arte moderna."
       ],
       "levels": {
@@ -12217,7 +12217,7 @@
           "Som de saxofone misturado ao cheiro de mar transforma o entardecer antigo num programa disputado."
         ],
         "medio": [
-          "As pedras junto ao píer lotam no fim da tarde para ver o pôr do sol e ouvir jazz."
+          "O cais de pedra enche com gente ouvindo saxofone diante do sol mergulhando na baía."
         ],
         "facil": [
           "Conjunto colonial de casarões e antiga senzala à beira-mar transformado em museu de arte moderna."
@@ -12228,7 +12228,7 @@
       "name": "Posto 9 de Ipanema",
       "sub": "praias_ilhas",
       "word": "areia",
-      "phrase": "Fica em frente a ruas arborizadas e reúne rodas animadas de sol até o entardecer.",
+      "phrase": "Diante de quadras arborizadas, junta rodas animadas de amigos da manhã até anoitecer.",
       "words": [
         "areia",
         "orla",
@@ -12237,7 +12237,7 @@
       ],
       "phrases": [
         "Uma bola voando baixo entre amigos anuncia que a tarde vai esticar até a lua aparecer.",
-        "Fica em frente a ruas arborizadas e reúne rodas animadas de sol até o entardecer.",
+        "Diante de quadras arborizadas, junta rodas animadas de amigos da manhã até anoitecer.",
         "Trecho vibrante da areia carioca frequentado por artistas, jovens e jogadores de futevôlei."
       ],
       "levels": {
@@ -12259,7 +12259,7 @@
           "Uma bola voando baixo entre amigos anuncia que a tarde vai esticar até a lua aparecer."
         ],
         "medio": [
-          "Fica em frente a ruas arborizadas e reúne rodas animadas de sol até o entardecer."
+          "Diante de quadras arborizadas, junta rodas animadas de amigos da manhã até anoitecer."
         ],
         "facil": [
           "Trecho vibrante da areia carioca frequentado por artistas, jovens e jogadores de futevôlei."
@@ -12362,7 +12362,7 @@
         "salão"
       ],
       "phrases": [
-        "O cheiro antigo de papel e verniz faz todo mundo falar baixo assim que entra no salão alto.",
+        "Perfume de livros antigos e madeira envernizada convida visitantes ao silêncio no salão.",
         "Uma claraboia de vitral colorido ilumina milhares de obras raras dispostas em três andares.",
         "Biblioteca histórica de estilo manuelino no centro carioca com estantes de madeira até o teto."
       ],
@@ -12382,7 +12382,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O cheiro antigo de papel e verniz faz todo mundo falar baixo assim que entra no salão alto."
+          "Perfume de livros antigos e madeira envernizada convida visitantes ao silêncio no salão."
         ],
         "medio": [
           "Uma claraboia de vitral colorido ilumina milhares de obras raras dispostas em três andares."
@@ -12446,7 +12446,7 @@
         "arranhacéu"
       ],
       "phrases": [
-        "No meio da selva cinza de concreto, a fachada rosada lembra uma era antiga de ousadia urbana.",
+        "Entre prédios cinzentos do centro, a fachada rosada recorda o início da verticalização.",
         "Do seu terraço panorâmico, cercado por uma antiga mansão no topo, vê-se toda a metrópole.",
         "Prédio histórico de fachada rosada no centro paulistano que foi pioneiro em altura no país."
       ],
@@ -12466,7 +12466,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "No meio da selva cinza de concreto, a fachada rosada lembra uma era antiga de ousadia urbana."
+          "Entre prédios cinzentos do centro, a fachada rosada recorda o início da verticalização."
         ],
         "medio": [
           "Do seu terraço panorâmico, cercado por uma antiga mansão no topo, vê-se toda a metrópole."
@@ -12530,7 +12530,7 @@
         "areia"
       ],
       "phrases": [
-        "No cair da tarde, a silhueta escura do morro vira fundo garantido para cada foto na areia.",
+        "Antes de anoitecer, o contorno escuro do morro vira fundo certo para retratos na areia.",
         "Bares à beira-mar, águas mornas e passeios de jangada movimentam toda a enseada.",
         "Orla urbana potiguar emoldurada por uma enorme duna costeira cercada de vegetação nativa."
       ],
@@ -12550,7 +12550,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "No cair da tarde, a silhueta escura do morro vira fundo garantido para cada foto na areia."
+          "Antes de anoitecer, o contorno escuro do morro vira fundo certo para retratos na areia."
         ],
         "medio": [
           "Bares à beira-mar, águas mornas e passeios de jangada movimentam toda a enseada."
@@ -12740,7 +12740,7 @@
         "catedral"
       ],
       "phrases": [
-        "O sol claro do fim de tarde tinge cada ponta branca de rosa suave acima da praça cheia.",
+        "A luz inclinada tinge cada agulha clara de rosado suave sobre a esplanada lotada.",
         "Visitantes sobem até o telhado de pedra para caminhar entre torres sobre a praça central.",
         "Imensa catedral gótica de mármore claro coberta por centenas de agulhas e estátuas."
       ],
@@ -12760,7 +12760,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O sol claro do fim de tarde tinge cada ponta branca de rosa suave acima da praça cheia."
+          "A luz inclinada tinge cada agulha clara de rosado suave sobre a esplanada lotada."
         ],
         "medio": [
           "Visitantes sobem até o telhado de pedra para caminhar entre torres sobre a praça central."
@@ -12992,7 +12992,7 @@
         "coluna"
       ],
       "phrases": [
-        "Quem olha rápido desconfia de obra humana de tão certinho que parece o encaixe na costa.",
+        "De longe parece obra de engenharia humana de tão certinho que é o encaixe das pedras.",
         "Resultado de lava resfriada rapidamente, inspirou antigas histórias folclóricas sobre o mar.",
         "Trecho costeiro formado por milhares de colunas hexagonais de basalto encaixadas como degraus."
       ],
@@ -13012,7 +13012,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Quem olha rápido desconfia de obra humana de tão certinho que parece o encaixe na costa."
+          "De longe parece obra de engenharia humana de tão certinho que é o encaixe das pedras."
         ],
         "medio": [
           "Resultado de lava resfriada rapidamente, inspirou antigas histórias folclóricas sobre o mar."
@@ -13036,7 +13036,7 @@
       "phrases": [
         "Mesmo com salas cheias de história, continua sendo endereço ativo com guardas atentos nos portões.",
         "Abriga salões de cerimônia, jardins amplos e uma capela gótica ligada a casamentos reais.",
-        "Antiga fortaleza medieval cercada por muralhas de pedra que serve de residência real há séculos."
+        "Antiga fortaleza real cercada por blocos espessos de pedra ainda usada como residência."
       ],
       "levels": {
         "dificil": [
@@ -13060,7 +13060,7 @@
           "Abriga salões de cerimônia, jardins amplos e uma capela gótica ligada a casamentos reais."
         ],
         "facil": [
-          "Antiga fortaleza medieval cercada por muralhas de pedra que serve de residência real há séculos."
+          "Antiga fortaleza real cercada por blocos espessos de pedra ainda usada como residência."
         ]
       }
     },
@@ -13118,9 +13118,9 @@
         "igreja"
       ],
       "phrases": [
-        "Músicos de rua ocupam os degraus no fim da tarde enquanto a cidade inteira acende lá embaixo.",
+        "Músicos ocupam os degraus claros enquanto as luzes do bairro acendem lá embaixo.",
         "Visitantes sobem longas escadarias ou funicular para sentar nos degraus diante da vista.",
-        "Igreja de cúpulas brancas erguida no alto de uma colina boêmia famosa por retratistas."
+        "Igreja de cúpulas brancas erguida no topo de um bairro boêmio cheio de retratistas."
       ],
       "levels": {
         "dificil": [
@@ -13138,13 +13138,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Músicos de rua ocupam os degraus no fim da tarde enquanto a cidade inteira acende lá embaixo."
+          "Músicos ocupam os degraus claros enquanto as luzes do bairro acendem lá embaixo."
         ],
         "medio": [
           "Visitantes sobem longas escadarias ou funicular para sentar nos degraus diante da vista."
         ],
         "facil": [
-          "Igreja de cúpulas brancas erguida no alto de uma colina boêmia famosa por retratistas."
+          "Igreja de cúpulas brancas erguida no topo de um bairro boêmio cheio de retratistas."
         ]
       }
     },
@@ -13288,7 +13288,7 @@
       "phrases": [
         "O barulho sereno de pratos metálicos lembra que ali ninguém sai com fome, qualquer que seja a origem.",
         "Sua cozinha comunitária serve refeições gratuitas a milhares de visitantes todos os dias.",
-        "Santuário revestido de lâminas metálicas brilhantes cercado por um espelho d'água tranquilo."
+        "Santuário revestido de lâminas metálicas douradas rodeado por uma lagoa retangular serena."
       ],
       "levels": {
         "dificil": [
@@ -13312,7 +13312,7 @@
           "Sua cozinha comunitária serve refeições gratuitas a milhares de visitantes todos os dias."
         ],
         "facil": [
-          "Santuário revestido de lâminas metálicas brilhantes cercado por um espelho d'água tranquilo."
+          "Santuário revestido de lâminas metálicas douradas rodeado por uma lagoa retangular serena."
         ]
       }
     },
@@ -13488,7 +13488,7 @@
       "name": "Fortaleza Inca de Sacsayhuamán",
       "sub": "historicos_ruinas",
       "word": "muralha",
-      "phrase": "O encaixe preciso das rochas pesadas resiste a terremotos no alto de uma colina andina.",
+      "phrase": "O encaixe seco das rochas pesadas resiste a abalos no topo pedregoso andino.",
       "words": [
         "muralha",
         "bloco",
@@ -13497,7 +13497,7 @@
       ],
       "phrases": [
         "Nem uma folha de papel consegue entrar entre as juntas secas das enormes lajes talhadas.",
-        "O encaixe preciso das rochas pesadas resiste a terremotos no alto de uma colina andina.",
+        "O encaixe seco das rochas pesadas resiste a abalos no topo pedregoso andino.",
         "Conjunto megalítico de muralhas em ziguezague feitas com blocos imensos sem argamassa."
       ],
       "levels": {
@@ -13519,7 +13519,7 @@
           "Nem uma folha de papel consegue entrar entre as juntas secas das enormes lajes talhadas."
         ],
         "medio": [
-          "O encaixe preciso das rochas pesadas resiste a terremotos no alto de uma colina andina."
+          "O encaixe seco das rochas pesadas resiste a abalos no topo pedregoso andino."
         ],
         "facil": [
           "Conjunto megalítico de muralhas em ziguezague feitas com blocos imensos sem argamassa."

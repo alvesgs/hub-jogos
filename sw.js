@@ -1,5 +1,5 @@
 /**
- * HUB DE JOGOS - SERVICE WORKER (PWA OFFLINE-FIRST v15)
+ * HUB DE JOGOS - SERVICE WORKER (PWA OFFLINE-FIRST v16)
  * Habilita instalação na tela inicial (Android/iOS/Desktop) e uso 100% offline.
  * - Network-First com timeout de 2,5s para HTML/CSS/JS (rápido em 4G fraco).
  * - Cache-First para ícones, imagens e JSONs versionados de temas em data/.
@@ -7,31 +7,31 @@
  * - Ignora requisições externas (Supabase, PeerJS, fontes) para não interferir no Online.
  */
 
-const CACHE_NAME = "hub-jogos-pwa-v15";
+const CACHE_NAME = "hub-jogos-pwa-v16";
 
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./css/style.css?v=15",
-  "./css/animations.css?v=15",
-  "./css/tour.css?v=15",
-  "./css/online.css?v=15",
-  "./js/data.js?v=15",
-  "./js/qr.js?v=15",
-  "./js/ui-modal.js?v=15",
-  "./js/supabase.js?v=15",
-  "./js/filters.js?v=15",
-  "./js/animations.js?v=15",
-  "./js/online.js?v=15",
-  "./js/online-chat.js?v=15",
-  "./js/online-timer.js?v=15",
-  "./js/online-voting.js?v=15",
-  "./js/game-online-ui.js?v=15",
-  "./js/game-round.js?v=15",
-  "./js/tour.js?v=15",
-  "./js/game.js?v=15",
-  "./data/modes.json?v=15",
+  "./css/style.css?v=16",
+  "./css/animations.css?v=16",
+  "./css/tour.css?v=16",
+  "./css/online.css?v=16",
+  "./js/data.js?v=16",
+  "./js/qr.js?v=16",
+  "./js/ui-modal.js?v=16",
+  "./js/supabase.js?v=16",
+  "./js/filters.js?v=16",
+  "./js/animations.js?v=16",
+  "./js/online.js?v=16",
+  "./js/online-chat.js?v=16",
+  "./js/online-timer.js?v=16",
+  "./js/online-voting.js?v=16",
+  "./js/game-online-ui.js?v=16",
+  "./js/game-round.js?v=16",
+  "./js/tour.js?v=16",
+  "./js/game.js?v=16",
+  "./data/modes.json?v=16",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/apple-touch-icon.png"
@@ -58,7 +58,7 @@ const THEME_SLUGS = [
 
 const OPTIONAL_ASSETS = [
   "./og-preview.png",
-  ...THEME_SLUGS.map((s) => `./data/themes/${s}.json?v=15`)
+  ...THEME_SLUGS.map((s) => `./data/themes/${s}.json?v=16`)
 ];
 
 self.addEventListener("install", (event) => {
@@ -95,7 +95,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Cache-First para ícones, imagens estáticas e pacotes JSON de temas (versionados com ?v=15)
+  // Cache-First para ícones, imagens estáticas e pacotes JSON de temas (versionados com ?v=16)
   if (url.pathname.includes("/icons/") || url.pathname.endsWith(".png") || url.pathname.startsWith("/data/") || url.pathname.includes("/data/")) {
     event.respondWith(
       caches.match(req).then((cached) => {

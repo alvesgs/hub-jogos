@@ -224,7 +224,7 @@
         "goleiro"
       ],
       "phrases": [
-        "Recompensa quem pensa depressa no espaço curto antes que a marcação feche o ângulo.",
+        "A bola pesada quase não quica na quadra dura e favorece quem domina pisando com a sola.",
         "O domínio com a sola do tênis e a entrada do goleiro linha mudam o placar em instantes.",
         "Piso liso e tabelas rápidas de pé em pé em um espaço reduzido onde ninguém fica parado."
       ],
@@ -244,7 +244,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Recompensa quem pensa depressa no espaço curto antes que a marcação feche o ângulo."
+          "A bola pesada quase não quica na quadra dura e favorece quem domina pisando com a sola."
         ],
         "medio": [
           "O domínio com a sola do tênis e a entrada do goleiro linha mudam o placar em instantes."
@@ -266,7 +266,7 @@
         "oval"
       ],
       "phrases": [
-        "Cada conquista de terreno vira disputa tensa antes de o cronômetro interromper a estratégia.",
+        "Quatro tentativas para ganhar jardas com capacete de grade e relógio parando a cada lance.",
         "Combina jogadas ensaiadas de ataque aéreo com trombadas fortes protegidas por capacete e ombreira.",
         "Avançar pelo gramado com a bola oval tentando cruzar a linha de fundo adversária."
       ],
@@ -286,7 +286,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cada conquista de terreno vira disputa tensa antes de o cronômetro interromper a estratégia."
+          "Quatro tentativas para ganhar jardas com capacete de grade e relógio parando a cada lance."
         ],
         "medio": [
           "Combina jogadas ensaiadas de ataque aéreo com trombadas fortes protegidas por capacete e ombreira."
@@ -308,7 +308,7 @@
         "tackle"
       ],
       "phrases": [
-        "Valoriza a lealdade coletiva na lama onde ninguém avança sem cobertura de perto.",
+        "A bola oval só pode ser passada para trás enquanto o time avança empurrando na lama.",
         "Disputa física intensa no gramado onde derrubar o portador exige coragem e apoio imediato.",
         "Formação compacta sem armaduras rígidas em que a bola oval só pode ser passada para trás."
       ],
@@ -328,7 +328,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Valoriza a lealdade coletiva na lama onde ninguém avança sem cobertura de perto."
+          "A bola oval só pode ser passada para trás enquanto o time avança empurrando na lama."
         ],
         "medio": [
           "Disputa física intensa no gramado onde derrubar o portador exige coragem e apoio imediato."
@@ -518,7 +518,7 @@
         "jaula"
       ],
       "phrases": [
-        "Deixa claro em poucos segundos quem sobra em pé e quem tenta levar o rival ao chão.",
+        "Luvas leves de dedos livres dentro de um cercado onde troca em pé e chão se misturam.",
         "Transita em segundos de joelhadas no clinche até o trabalho de solo em busca do cinturão.",
         "Dois competidores fechados na grade combinando trocação em pé, quedas e chaves na lona."
       ],
@@ -538,7 +538,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Deixa claro em poucos segundos quem sobra em pé e quem tenta levar o rival ao chão."
+          "Luvas leves de dedos livres dentro de um cercado onde troca em pé e chão se misturam."
         ],
         "medio": [
           "Transita em segundos de joelhadas no clinche até o trabalho de solo em busca do cinturão."
@@ -1106,7 +1106,7 @@
         "chave"
       ],
       "phrases": [
-        "Vence a impaciência e prova que calma sob pressão supera músculos em poucos segundos.",
+        "Puxar o pano grosso da gola no tatame prepara alavancas até a batidinha encerrar tudo.",
         "Raspar da guarda para montar por cima e fechar uma chave exige calma e pressão constante.",
         "A arte suave que neutraliza adversários maiores com alavancas e estrangulamentos no tatame."
       ],
@@ -1126,7 +1126,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Vence a impaciência e prova que calma sob pressão supera músculos em poucos segundos."
+          "Puxar o pano grosso da gola no tatame prepara alavancas até a batidinha encerrar tudo."
         ],
         "medio": [
           "Raspar da guarda para montar por cima e fechar uma chave exige calma e pressão constante."
@@ -1148,7 +1148,7 @@
         "joelho"
       ],
       "phrases": [
-        "Mistura respeito ritual no início com desgaste bruto quando o tempo avança.",
+        "Faixas nos braços e na cabeça antecedem joelhadas e cotoveladas duras no clinche.",
         "No clinche agarrado pelo pescoço, cada joelhada no tronco mina o fôlego do oponente.",
         "Trocação intensa no ringue combinando punhos, cotovelos, joelhos e chutes secos com a canela."
       ],
@@ -1168,7 +1168,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mistura respeito ritual no início com desgaste bruto quando o tempo avança."
+          "Faixas nos braços e na cabeça antecedem joelhadas e cotoveladas duras no clinche."
         ],
         "medio": [
           "No clinche agarrado pelo pescoço, cada joelhada no tronco mina o fôlego do oponente."
@@ -1190,7 +1190,7 @@
         "chute"
       ],
       "phrases": [
-        "Mantém os braços inquietos enquanto os olhos vigiam qualquer abertura lá em cima.",
+        "Protetor eletrônico no peito e meias com sensor registram giros rápidos em direção ao alto.",
         "Saltos ágeis no tatame mantêm a distância curta até o instante de acertar o capacete.",
         "Chutes giratórios altos que registram pontos em sensores eletrônicos presos ao colete."
       ],
@@ -1210,7 +1210,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mantém os braços inquietos enquanto os olhos vigiam qualquer abertura lá em cima."
+          "Protetor eletrônico no peito e meias com sensor registram giros rápidos em direção ao alto."
         ],
         "medio": [
           "Saltos ágeis no tatame mantêm a distância curta até o instante de acertar o capacete."
@@ -1400,7 +1400,7 @@
         "pedal"
       ],
       "phrases": [
-        "Pede coragem para soltar o corpo no ar sabendo que a recepção acontece no chão duro.",
+        "Bicicletas de aro pequeno sobem em rampas de madeira ou pista cheia de lombadas de terra.",
         "Bicicletas compactas de aro pequeno aguentam impactos secos enquanto os pés colam no pedal.",
         "Saltos altos em rampas de terra ou madeira executando giros completos com o guidão."
       ],
@@ -1420,7 +1420,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Pede coragem para soltar o corpo no ar sabendo que a recepção acontece no chão duro."
+          "Bicicletas de aro pequeno sobem em rampas de madeira ou pista cheia de lombadas de terra."
         ],
         "medio": [
           "Bicicletas compactas de aro pequeno aguentam impactos secos enquanto os pés colam no pedal."
@@ -1526,7 +1526,7 @@
         "ponta"
       ],
       "phrases": [
-        "Cobra punho estável e matemática rápida de cabeça sob os olhares atentos do salão.",
+        "A uma distância fixa da linha, cada seta fincada na cortiça desconta até zerar o placar.",
         "Basta desviar poucos milímetros na mira para sair da pontuação tripla e complicar o placar.",
         "Três pequenos projéteis lançados em sequência contra um alvo circular dividido em fatias."
       ],
@@ -1546,7 +1546,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cobra punho estável e matemática rápida de cabeça sob os olhares atentos do salão."
+          "A uma distância fixa da linha, cada seta fincada na cortiça desconta até zerar o placar."
         ],
         "medio": [
           "Basta desviar poucos milímetros na mira para sair da pontuação tripla e complicar o placar."
@@ -1610,7 +1610,7 @@
         "arremesso"
       ],
       "phrases": [
-        "Exige resistência mental para atravessar tardes inteiras sob o sol sem perder o foco.",
+        "Três estacas de madeira protegidas atrás do rebatedor resistem a tardes longas sob sol.",
         "Após rebater a bola dura com taco plano, a dupla corre trocando de lado para somar pontos.",
         "Partidas longas em gramado oval onde rebatedores protegem três estacas de madeira alinhadas."
       ],
@@ -1630,7 +1630,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Exige resistência mental para atravessar tardes inteiras sob o sol sem perder o foco."
+          "Três estacas de madeira protegidas atrás do rebatedor resistem a tardes longas sob sol."
         ],
         "medio": [
           "Após rebater a bola dura com taco plano, a dupla corre trocando de lado para somar pontos."
@@ -1652,7 +1652,7 @@
         "goleiro"
       ],
       "phrases": [
-        "Cansa as panturrilhas bem mais rápido do que qualquer piso firme sob o sol quente.",
+        "Descalços no sol, levantam montinho fofo para cobrar faltas e arriscam bicicletas aéreas.",
         "Como a bola quica irregular, os atletas preferem erguer jogadas no ar e finalizar de voleio.",
         "Chutes acrobáticos de bicicleta com os pés descalços em piso fofo sob a brisa do litoral."
       ],
@@ -1672,7 +1672,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cansa as panturrilhas bem mais rápido do que qualquer piso firme sob o sol quente."
+          "Descalços no sol, levantam montinho fofo para cobrar faltas e arriscam bicicletas aéreas."
         ],
         "medio": [
           "Como a bola quica irregular, os atletas preferem erguer jogadas no ar e finalizar de voleio."
@@ -1694,7 +1694,7 @@
         "lâmina"
       ],
       "phrases": [
-        "Transforma duelos relâmpago em leitura quase invisível de intenção e distância.",
+        "Máscara telada, cabo ligado ao fio elétrico e estocadas velozes sobre pista metálica estreita.",
         "Avançar e recuar em linha reta pela pista exige finta curta antes de estender o braço.",
         "Duelo de lâminas finas com roupa branca acolchoada, máscara metálica e toque elétrico."
       ],
@@ -1714,7 +1714,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Transforma duelos relâmpago em leitura quase invisível de intenção e distância."
+          "Máscara telada, cabo ligado ao fio elétrico e estocadas velozes sobre pista metálica estreita."
         ],
         "medio": [
           "Avançar e recuar em linha reta pela pista exige finta curta antes de estender o braço."
@@ -2156,7 +2156,7 @@
         "goleiro"
       ],
       "phrases": [
-        "Obriga a manter a coluna baixa em corridas intensas com domínio técnico muito apurado.",
+        "O bastão curvado só tem um lado plano válido para conduzir a bolinha rígida no sintético.",
         "Jogadas rasteiras velozes sobre o piso sintético exigem postura baixa e passe preciso.",
         "Onze atletas conduzem uma bola rígida usando o lado plano de tacos com ponta curvada."
       ],
@@ -2176,7 +2176,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Obriga a manter a coluna baixa em corridas intensas com domínio técnico muito apurado."
+          "O bastão curvado só tem um lado plano válido para conduzir a bolinha rígida no sintético."
         ],
         "medio": [
           "Jogadas rasteiras velozes sobre o piso sintético exigem postura baixa e passe preciso."
@@ -2282,7 +2282,7 @@
         "salto"
       ],
       "phrases": [
-        "Transforma disputas aéreas em saltos espetaculares diante de arquibancadas lotadas.",
+        "Em campo oval gigante, quatro postes no fundo marcam pontos de chutes aéreos e corridas.",
         "Atletas saltam apoiando o joelho nas costas do rival para agarrar a bola no ar antes do chute.",
         "Disputado em gramado oval gigantesco com quatro postes em cada ponta para somar pontos."
       ],
@@ -2302,7 +2302,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Transforma disputas aéreas em saltos espetaculares diante de arquibancadas lotadas."
+          "Em campo oval gigante, quatro postes no fundo marcam pontos de chutes aéreos e corridas."
         ],
         "medio": [
           "Atletas saltam apoiando o joelho nas costas do rival para agarrar a bola no ar antes do chute."
@@ -2324,7 +2324,7 @@
         "bola"
       ],
       "phrases": [
-        "Combina corridas velozes, contato firme e lançamentos rápidos que mal dão tempo de piscar.",
+        "A bolinha viaja presa numa redinha na ponta do bastão antes de sair disparada ao gol.",
         "Jogo veloz e físico com capacete de grade onde chutes cruzam a área em altíssima velocidade.",
         "Atletas carregam e arremessam uma bola maciça usando a pequena rede na ponta do bastão."
       ],
@@ -2344,7 +2344,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Combina corridas velozes, contato firme e lançamentos rápidos que mal dão tempo de piscar."
+          "A bolinha viaja presa numa redinha na ponta do bastão antes de sair disparada ao gol."
         ],
         "medio": [
           "Jogo veloz e físico com capacete de grade onde chutes cruzam a área em altíssima velocidade."
@@ -2400,7 +2400,7 @@
       "name": "Pólo Equestre",
       "sub": "atletismo_forca",
       "word": "taco",
-      "phrase": "Exige sintonia fina entre o giro rápido do cavalo e a tacada certeira rumo às balizas.",
+      "phrase": "Parceria exata entre o galope rápido do cavalo e a tacada certeira rumo às balizas.",
       "words": [
         "taco",
         "sela",
@@ -2409,7 +2409,7 @@
       ],
       "phrases": [
         "Pede coragem para ler o campo inteiro enquanto o chão treme sob cascos em disparada.",
-        "Exige sintonia fina entre o giro rápido do cavalo e a tacada certeira rumo às balizas.",
+        "Parceria exata entre o galope rápido do cavalo e a tacada certeira rumo às balizas.",
         "Cavaleiros a galope conduzem uma pequena bola pelo gramado extenso usando tacos compridos."
       ],
       "levels": {
@@ -2431,7 +2431,7 @@
           "Pede coragem para ler o campo inteiro enquanto o chão treme sob cascos em disparada."
         ],
         "medio": [
-          "Exige sintonia fina entre o giro rápido do cavalo e a tacada certeira rumo às balizas."
+          "Parceria exata entre o galope rápido do cavalo e a tacada certeira rumo às balizas."
         ],
         "facil": [
           "Cavaleiros a galope conduzem uma pequena bola pelo gramado extenso usando tacos compridos."
@@ -2450,7 +2450,7 @@
         "arremesso"
       ],
       "phrases": [
-        "Deixa pouco espaço para piscar porque a distância curta acelera cada reação na defesa.",
+        "O arremesso sai de baixo para cima bem perto do bastão, com bola maior que na versão irmã.",
         "A corrida entre as bases acontece em segundos enquanto a defesa fecha o cerco com a luva.",
         "Bola maior lançada por baixo do quadril em direção ao rebatedor em um diamante mais curto."
       ],
@@ -2470,7 +2470,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Deixa pouco espaço para piscar porque a distância curta acelera cada reação na defesa."
+          "O arremesso sai de baixo para cima bem perto do bastão, com bola maior que na versão irmã."
         ],
         "medio": [
           "A corrida entre as bases acontece em segundos enquanto a defesa fecha o cerco com a luva."
@@ -2744,7 +2744,7 @@
         "chute"
       ],
       "phrases": [
-        "Pune quem baixa a guarda por um instante ao misturar volume de mãos e pernas.",
+        "Luvas acolchoadas e caneleiras liberam combinações secas de punho e perna sem cotovelada.",
         "Combinações rápidas de jab, cruzado e chute baixo na coxa para abrir a guarda rival.",
         "Fusão de golpes de punho com chutes pesados em combates de contato pleno no ringue."
       ],
@@ -2764,7 +2764,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Pune quem baixa a guarda por um instante ao misturar volume de mãos e pernas."
+          "Luvas acolchoadas e caneleiras liberam combinações secas de punho e perna sem cotovelada."
         ],
         "medio": [
           "Combinações rápidas de jab, cruzado e chute baixo na coxa para abrir a guarda rival."
@@ -2786,7 +2786,7 @@
         "defesa"
       ],
       "phrases": [
-        "Troca medalhas e aplausos por atenção constante ao ambiente e resposta imediata ao risco.",
+        "Nasceu para defesa urbana sem medalhas nem regras de ringue, reagindo rápido a agarrões.",
         "Técnicas diretas sem regras esportivas que priorizam desarme rápido e fuga segura.",
         "Método de defesa pessoal focado na neutralização imediata de ameaças reais fora do ringue."
       ],
@@ -2806,7 +2806,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Troca medalhas e aplausos por atenção constante ao ambiente e resposta imediata ao risco."
+          "Nasceu para defesa urbana sem medalhas nem regras de ringue, reagindo rápido a agarrões."
         ],
         "medio": [
           "Técnicas diretas sem regras esportivas que priorizam desarme rápido e fuga segura."
@@ -2870,7 +2870,7 @@
         "queda"
       ],
       "phrases": [
-        "Mantém postura ereta no contato próximo sabendo que um descuido embaixo decide rápido.",
+        "Jaqueta grossa amarrada por cinto e sapatilhas leves embalam quedas e chaves de perna.",
         "Atletas vestem jaqueta vermelha ou azul com ombreiras grossas e sapatilhas de couro macio.",
         "Sistema de combate criado para tropas que combina quedas potentes com chaves de perna."
       ],
@@ -2890,7 +2890,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mantém postura ereta no contato próximo sabendo que um descuido embaixo decide rápido."
+          "Jaqueta grossa amarrada por cinto e sapatilhas leves embalam quedas e chaves de perna."
         ],
         "medio": [
           "Atletas vestem jaqueta vermelha ou azul com ombreiras grossas e sapatilhas de couro macio."
@@ -2954,7 +2954,7 @@
         "katana"
       ],
       "phrases": [
-        "Exige respiração serena e foco total em um único gesto limpo do começo ao fim.",
+        "A lâmina oriental corta bambus molhados e apaga velas no ar com um gesto fluido.",
         "Sequências amplas com katana tradicional executando múltiplos cortes limpos no ar.",
         "Treinamento focado no manejo de lâminas cortando alvos móveis e apagando chamas de velas."
       ],
@@ -2974,7 +2974,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Exige respiração serena e foco total em um único gesto limpo do começo ao fim."
+          "A lâmina oriental corta bambus molhados e apaga velas no ar com um gesto fluido."
         ],
         "medio": [
           "Sequências amplas com katana tradicional executando múltiplos cortes limpos no ar."
@@ -3038,7 +3038,7 @@
         "chute"
       ],
       "phrases": [
-        "Aposta em elegância geométrica e precisão cirúrgica antes de procurar força bruta.",
+        "Sapatilhas rígidas de bico fino ajudam a disparar golpes secos somados ao jogo de punhos.",
         "Combina sequências de punho com ataques mirados no tronco e na cabeça pela ponta do calçado.",
         "Estilo europeu de trocação em que chutes precisos são aplicados usando sapatos de sola firme."
       ],
@@ -3058,7 +3058,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Aposta em elegância geométrica e precisão cirúrgica antes de procurar força bruta."
+          "Sapatilhas rígidas de bico fino ajudam a disparar golpes secos somados ao jogo de punhos."
         ],
         "medio": [
           "Combina sequências de punho com ataques mirados no tronco e na cabeça pela ponta do calçado."
@@ -3080,7 +3080,7 @@
         "salto"
       ],
       "phrases": [
-        "Encanta plateias misturando rigor atlético com fluidez cênica em cada apresentação.",
+        "Coreografias acrobáticas avaliadas por nota alternam leques, bastões e lâminas flexíveis.",
         "Exibições com lâminas flexíveis que estalam no ar e lanças enfeitadas com tufos vermelhos.",
         "Vertente acrobática das artes chinesas com saltos giratórios e apresentações velozes."
       ],
@@ -3100,7 +3100,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Encanta plateias misturando rigor atlético com fluidez cênica em cada apresentação."
+          "Coreografias acrobáticas avaliadas por nota alternam leques, bastões e lâminas flexíveis."
         ],
         "medio": [
           "Exibições com lâminas flexíveis que estalam no ar e lanças enfeitadas com tufos vermelhos."
@@ -3164,7 +3164,7 @@
         "haste"
       ],
       "phrases": [
-        "Exige leitura fina de espaço para impedir que alguém chegue perto demais no confronto.",
+        "Uma vara comprida de madeira desliza entre as mãos para varrer pernas e manter distância.",
         "Alterna estocadas curtas e varreduras amplas usando toda a extensão da haste.",
         "Gira uma vara longa de madeira criando uma barreira contínua contra ataques próximos."
       ],
@@ -3184,7 +3184,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Exige leitura fina de espaço para impedir que alguém chegue perto demais no confronto."
+          "Uma vara comprida de madeira desliza entre as mãos para varrer pernas e manter distância."
         ],
         "medio": [
           "Alterna estocadas curtas e varreduras amplas usando toda a extensão da haste."
@@ -3206,7 +3206,7 @@
         "chute"
       ],
       "phrases": [
-        "Mistura distância longa com soluções curtas quando o adversário tenta encurtar o espaço.",
+        "Usa torções de punho e alavancas curtas para redirecionar quem tenta agarrar a roupa.",
         "Controla o agressor pressionando pontos sensíveis e fechando alavancas firmes no punho.",
         "Combate coreano que combina chutes altos giratórios com torções dolorosas nas articulações."
       ],
@@ -3226,7 +3226,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mistura distância longa com soluções curtas quando o adversário tenta encurtar o espaço."
+          "Usa torções de punho e alavancas curtas para redirecionar quem tenta agarrar a roupa."
         ],
         "medio": [
           "Controla o agressor pressionando pontos sensíveis e fechando alavancas firmes no punho."
@@ -3290,7 +3290,7 @@
         "nocaute"
       ],
       "phrases": [
-        "Impõe respeito imediato pela dureza bruta e pela quase ausência de margem para descanso.",
+        "Apenas ataduras envolvem os punhos e até cabeçadas entram no arsenal desse ringue duro.",
         "Cabeçadas são válidas no ringue e o combate costuma ser decidido apenas por nocaute.",
         "Trocação extrema sem luvas acolchoadas, apenas com gazes enroladas nos punhos."
       ],
@@ -3310,7 +3310,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Impõe respeito imediato pela dureza bruta e pela quase ausência de margem para descanso."
+          "Apenas ataduras envolvem os punhos e até cabeçadas entram no arsenal desse ringue duro."
         ],
         "medio": [
           "Cabeçadas são válidas no ringue e o combate costuma ser decidido apenas por nocaute."
@@ -3332,7 +3332,7 @@
         "chute"
       ],
       "phrases": [
-        "Cobra resistência silenciosa no corpo quando a troca perto não permite recuar.",
+        "Trocas duras no tronco e na coxa acontecem de mãos limpas, sem acertar o rosto com soco.",
         "Inclui provas clássicas de quebra de tábuas grossas e blocos maciços de gelo.",
         "Contato pleno sem luvas onde socos no peito e chutes pesados testam a resistência física."
       ],
@@ -3352,7 +3352,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cobra resistência silenciosa no corpo quando a troca perto não permite recuar."
+          "Trocas duras no tronco e na coxa acontecem de mãos limpas, sem acertar o rosto com soco."
         ],
         "medio": [
           "Inclui provas clássicas de quebra de tábuas grossas e blocos maciços de gelo."
@@ -3374,7 +3374,7 @@
         "garra"
       ],
       "phrases": [
-        "Acompanha tradições antigas do sudeste asiático unindo astúcia baixa e rapidez súbita.",
+        "Base baixa com gestos fluidos prioriza varridas de pé e chaves curtas de curta distância.",
         "Movimentação rasteira que ataca tendões e articulações com rapidez em espaços fechados.",
         "Combate do sudeste asiático com posturas baixas, esquivas fluidas e lâminas curvas."
       ],
@@ -3394,7 +3394,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Acompanha tradições antigas do sudeste asiático unindo astúcia baixa e rapidez súbita."
+          "Base baixa com gestos fluidos prioriza varridas de pé e chaves curtas de curta distância."
         ],
         "medio": [
           "Movimentação rasteira que ataca tendões e articulações com rapidez em espaços fechados."
@@ -3418,7 +3418,7 @@
       "phrases": [
         "Sem tecido grosso para segurar, qualquer distração vira chance de encerrar lá embaixo.",
         "Chaves de pé, joelho e pescoço decidem a disputa quando o rival cede espaço no tatame.",
-        "Combate agarrado sem quimono focado em quedas rápidas e finalizações incisivas no solo."
+        "Disputa de agarramento sem quimono focada em quedas rápidas e finalizações no solo."
       ],
       "levels": {
         "dificil": [
@@ -3442,7 +3442,7 @@
           "Chaves de pé, joelho e pescoço decidem a disputa quando o rival cede espaço no tatame."
         ],
         "facil": [
-          "Combate agarrado sem quimono focado em quedas rápidas e finalizações incisivas no solo."
+          "Disputa de agarramento sem quimono focada em quedas rápidas e finalizações no solo."
         ]
       }
     },
@@ -3458,7 +3458,7 @@
         "espuma"
       ],
       "phrases": [
-        "Pede respeito absoluto ao oceano quando a força da água faz o atleta parecer minúsculo.",
+        "Colete inflável e apoio de moto aquática ajudam a alcançar paredes d'água gigantescas.",
         "Despencam por paredões de água salgada onde uma queda significa pressão colossal de espuma.",
         "Surfistas são rebocados por motos aquáticas para descer muralhas líquidas gigantescas."
       ],
@@ -3478,7 +3478,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Pede respeito absoluto ao oceano quando a força da água faz o atleta parecer minúsculo."
+          "Colete inflável e apoio de moto aquática ajudam a alcançar paredes d'água gigantescas."
         ],
         "medio": [
           "Despencam por paredões de água salgada onde uma queda significa pressão colossal de espuma."
@@ -3500,7 +3500,7 @@
         "planagem"
       ],
       "phrases": [
-        "Troca o chão firme por uma linha fina de voo raspando a paisagem de tirar o fôlego.",
+        "Um macacão com asas de pano ligando braços e pernas transforma a queda em planeio rápido.",
         "Plana em altíssima velocidade raspando encostas rochosas antes de abrir o paraquedas.",
         "Salto de montanhas íngremes vestindo um traje com abas de tecido entre braços e pernas."
       ],
@@ -3520,7 +3520,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Troca o chão firme por uma linha fina de voo raspando a paisagem de tirar o fôlego."
+          "Um macacão com asas de pano ligando braços e pernas transforma a queda em planeio rápido."
         ],
         "medio": [
           "Plana em altíssima velocidade raspando encostas rochosas antes de abrir o paraquedas."
@@ -3542,7 +3542,7 @@
         "salto"
       ],
       "phrases": [
-        "Reduz drasticamente a margem de erro onde qualquer segundo hesitante custa tudo.",
+        "O salto sai direto de prédios, antenas ou paredões rochosos contando só com uma velatura.",
         "Pouquíssimos segundos de reação obrigam uma abertura limpa sem margem para reserva.",
         "Saltos de paraquedas feitos a partir de pontos fixos baixos como pontes, prédios e antenas."
       ],
@@ -3562,7 +3562,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Reduz drasticamente a margem de erro onde qualquer segundo hesitante custa tudo."
+          "O salto sai direto de prédios, antenas ou paredões rochosos contando só com uma velatura."
         ],
         "medio": [
           "Pouquíssimos segundos de reação obrigam uma abertura limpa sem margem para reserva."
@@ -3668,7 +3668,7 @@
         "pedal"
       ],
       "phrases": [
-        "Mostra domínio fino no ar quando o controle do quadro vira continuação do próprio corpo.",
+        "O quadro compacto permite girar o guidão inteiro no ar sobre rampas e obstáculos urbanos.",
         "Saltos em rampas de madeira com giros no ar mantendo os pés firmes sobre o pedal.",
         "Manobras acrobáticas em bicicletas compactas girando o guidão e deslizando em canos."
       ],
@@ -3688,7 +3688,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mostra domínio fino no ar quando o controle do quadro vira continuação do próprio corpo."
+          "O quadro compacto permite girar o guidão inteiro no ar sobre rampas e obstáculos urbanos."
         ],
         "medio": [
           "Saltos em rampas de madeira com giros no ar mantendo os pés firmes sobre o pedal."
@@ -3752,7 +3752,7 @@
         "vela"
       ],
       "phrases": [
-        "Pede braços resistentes e leitura constante da direção do ar perto da arrebentação.",
+        "Uma vela articulada sobre a prancha obriga os braços a segurar firme a retranca no vento.",
         "Plana sobre cristas do mar aproveitando rajadas costeiras para acelerar no litoral.",
         "Navegação veloz em pé sobre uma prancha com mastro articulado segurando a vela nas mãos."
       ],
@@ -3772,7 +3772,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Pede braços resistentes e leitura constante da direção do ar perto da arrebentação."
+          "Uma vela articulada sobre a prancha obriga os braços a segurar firme a retranca no vento."
         ],
         "medio": [
           "Plana sobre cristas do mar aproveitando rajadas costeiras para acelerar no litoral."
@@ -3836,7 +3836,7 @@
         "encosta"
       ],
       "phrases": [
-        "Troca o frio da neve pelo sol ardente, mas guarda a mesma sensação livre de descer voando.",
+        "Prancha encerada desce dunas íngremes de areia quente no lugar de encostas geladas.",
         "Curvas fechadas nas cristas ensolaradas levantam nuvens douradas de areia.",
         "Descida veloz por encostas íngremes de dunas sobre uma prancha polida com parafina."
       ],
@@ -3856,7 +3856,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Troca o frio da neve pelo sol ardente, mas guarda a mesma sensação livre de descer voando."
+          "Prancha encerada desce dunas íngremes de areia quente no lugar de encostas geladas."
         ],
         "medio": [
           "Curvas fechadas nas cristas ensolaradas levantam nuvens douradas de areia."
@@ -4004,7 +4004,7 @@
         "onda"
       ],
       "phrases": [
-        "Sente cada curva da parede de água muito de perto rente à superfície salgada.",
+        "Deitado de barriga sobre a prancha curta, o atleta usa nadadeiras curtas para acelerar.",
         "Encara tubos cavados de ondas que quebram sobre bancadas rasas de coral.",
         "Desliza deitado ou de joelho sobre uma prancha flexível usando nadadeiras curtas."
       ],
@@ -4024,7 +4024,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Sente cada curva da parede de água muito de perto rente à superfície salgada."
+          "Deitado de barriga sobre a prancha curta, o atleta usa nadadeiras curtas para acelerar."
         ],
         "medio": [
           "Encara tubos cavados de ondas que quebram sobre bancadas rasas de coral."
@@ -4046,7 +4046,7 @@
         "carrinho"
       ],
       "phrases": [
-        "Amplia a sensação de velocidade porque os olhos passam quase raspando o chão cinza.",
+        "De costas sobre um trenó de rodinhas, o piloto vê o asfalto passar a centímetros do capacete.",
         "Freia nas curvas usando solas reforçadas de borracha enquanto acelera pela rodovia.",
         "Descida em declive deitado de costas em um carrinho baixo a centímetros do asfalto."
       ],
@@ -4066,7 +4066,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Amplia a sensação de velocidade porque os olhos passam quase raspando o chão cinza."
+          "De costas sobre um trenó de rodinhas, o piloto vê o asfalto passar a centímetros do capacete."
         ],
         "medio": [
           "Freia nas curvas usando solas reforçadas de borracha enquanto acelera pela rodovia."
@@ -4172,7 +4172,7 @@
         "equipe"
       ],
       "phrases": [
-        "Testa cooperação real quando o sono aperta no meio do nada e o mapa não perdoa erros.",
+        "Equipes alternam caiaque, bicicleta e trilha por dias guiadas só por mapa e bússola.",
         "Navegam por mapa topográfico e bússola gerenciando poucas horas de descanso sob estrelas.",
         "Equipes cruzam centenas de quilômetros de mata alternando trilha, pedal e remo sem parar."
       ],
@@ -4192,7 +4192,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Testa cooperação real quando o sono aperta no meio do nada e o mapa não perdoa erros."
+          "Equipes alternam caiaque, bicicleta e trilha por dias guiadas só por mapa e bússola."
         ],
         "medio": [
           "Navegam por mapa topográfico e bússola gerenciando poucas horas de descanso sob estrelas."
@@ -4298,7 +4298,7 @@
         "rifle"
       ],
       "phrases": [
-        "Tenta dominar até as batidas do próprio coração antes de decidir o momento exato.",
+        "Jaqueta rígida e luva grossa ajudam a travar o corpo enquanto o dedo aperta o gatilho leve.",
         "Busca acertar alvos minúsculos de papel à distância com estabilidade quase imóvel.",
         "Atirador veste casaco pesado de lona para estabilizar o corpo e dispara entre batimentos."
       ],
@@ -4318,7 +4318,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Tenta dominar até as batidas do próprio coração antes de decidir o momento exato."
+          "Jaqueta rígida e luva grossa ajudam a travar o corpo enquanto o dedo aperta o gatilho leve."
         ],
         "medio": [
           "Busca acertar alvos minúsculos de papel à distância com estabilidade quase imóvel."
@@ -4466,7 +4466,7 @@
         "disco"
       ],
       "phrases": [
-        "Dá apenas um piscar de olhos entre enxergar o movimento no alto e reagir sem hesitar.",
+        "A espingarda de cano duplo busca discos escuros que cruzam o céu assim que saem da casa.",
         "O atirador acompanha o voo rápido com a espingarda e aperta o gatilho em frações de segundo.",
         "Discos de argila são lançados no céu em ângulos variados para serem estilhaçados no ar."
       ],
@@ -4486,7 +4486,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Dá apenas um piscar de olhos entre enxergar o movimento no alto e reagir sem hesitar."
+          "A espingarda de cano duplo busca discos escuros que cruzam o céu assim que saem da casa."
         ],
         "medio": [
           "O atirador acompanha o voo rápido com a espingarda e aperta o gatilho em frações de segundo."
@@ -4550,7 +4550,7 @@
         "pistola"
       ],
       "phrases": [
-        "Equilibra pressa sob o relógio com frieza suficiente para acertar em pleno deslocamento.",
+        "Cronômetro apita no início e quem derruba alvos de papel correndo entre biombos vence.",
         "Pontuação e cronômetro caminham juntos, premiando recarga ágil e disparos certeiros.",
         "Atiradores percorrem cenários com barricadas sacando do coldre e acertando alvos em corrida."
       ],
@@ -4570,7 +4570,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Equilibra pressa sob o relógio com frieza suficiente para acertar em pleno deslocamento."
+          "Cronômetro apita no início e quem derruba alvos de papel correndo entre biombos vence."
         ],
         "medio": [
           "Pontuação e cronômetro caminham juntos, premiando recarga ágil e disparos certeiros."
@@ -4594,7 +4594,7 @@
       "phrases": [
         "Troca o impulso das pernas por uma projeção precisa sem perder a linha no instante final.",
         "A ponta precisa cravar primeiro no solo sem o atleta queimar a linha de arremesso.",
-        "Corrida acelerada pela pista antes de arremessar uma haste longa de metal pelo gramado."
+        "Acelera pela pista lateral até o limite da faixa e dispara uma haste metálica pelo gramado."
       ],
       "levels": {
         "dificil": [
@@ -4618,7 +4618,7 @@
           "A ponta precisa cravar primeiro no solo sem o atleta queimar a linha de arremesso."
         ],
         "facil": [
-          "Corrida acelerada pela pista antes de arremessar uma haste longa de metal pelo gramado."
+          "Acelera pela pista lateral até o limite da faixa e dispara uma haste metálica pelo gramado."
         ]
       }
     },
@@ -4676,7 +4676,7 @@
         "galope"
       ],
       "phrases": [
-        "Transforma cada segundo de hesitação diante da altura em desconto duro no resultado.",
+        "Barreiras coloridas caem ao menor esbarrão enquanto o relógio corre entre curvas fechadas.",
         "Qualquer refugo ou toque no obstáculo acrescenta penalidades no cronômetro da pista.",
         "Exige sintonia fina entre cavaleiro e montaria para vencer cada muro sem derrubar varas."
       ],
@@ -4696,7 +4696,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Transforma cada segundo de hesitação diante da altura em desconto duro no resultado."
+          "Barreiras coloridas caem ao menor esbarrão enquanto o relógio corre entre curvas fechadas."
         ],
         "medio": [
           "Qualquer refugo ou toque no obstáculo acrescenta penalidades no cronômetro da pista."
@@ -4718,7 +4718,7 @@
         "pirueta"
       ],
       "phrases": [
-        "Esconde o frio e a dureza da queda atrás de leveza, postura e expressão musical.",
+        "Lâminas finas desenham curvas no rinque gelado enquanto saltos duplos buscam nota alta.",
         "Juízes avaliam tanto a altura das aterrissagens quanto a elegância do figurino e do deslize.",
         "Saltos giratórios e piruetas sobre lâminas finas acompanhando a música na pista gelada."
       ],
@@ -4738,7 +4738,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Esconde o frio e a dureza da queda atrás de leveza, postura e expressão musical."
+          "Lâminas finas desenham curvas no rinque gelado enquanto saltos duplos buscam nota alta."
         ],
         "medio": [
           "Juízes avaliam tanto a altura das aterrissagens quanto a elegância do figurino e do deslize."
@@ -4760,7 +4760,7 @@
         "fita"
       ],
       "phrases": [
-        "Exige graça no olhar e coordenação absoluta com objetos inquietos voando no compasso.",
+        "Fita longa, arco, bola e maças voam no compasso da trilha sem tocar o tapete fora de hora.",
         "Lançamentos altos seguidos de giros acrobáticos exigem pegar o aparelho sem perder a música.",
         "Coreografias expressivas no tapete manipulando fita, arco, bola, corda ou maças no ar."
       ],
@@ -4780,7 +4780,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Exige graça no olhar e coordenação absoluta com objetos inquietos voando no compasso."
+          "Fita longa, arco, bola e maças voam no compasso da trilha sem tocar o tapete fora de hora."
         ],
         "medio": [
           "Lançamentos altos seguidos de giros acrobáticos exigem pegar o aparelho sem perder a música."
@@ -4928,7 +4928,7 @@
         "raquete"
       ],
       "phrases": [
-        "Transforma o erro aparente do rival em nova chance graças ao contorno transparente.",
+        "As paredes de vidro devolvem bolas perdidas e a raquete perfurada dispensa encordoamento.",
         "Raquetes sólidas com furos permitem usar o rebote no vidro para prolongar cada ponto.",
         "Jogado em duplas dentro de uma quadra cercada por paredes de vidro e telas metálicas."
       ],
@@ -4948,7 +4948,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Transforma o erro aparente do rival em nova chance graças ao contorno transparente."
+          "As paredes de vidro devolvem bolas perdidas e a raquete perfurada dispensa encordoamento."
         ],
         "medio": [
           "Raquetes sólidas com furos permitem usar o rebote no vidro para prolongar cada ponto."
@@ -4970,7 +4970,7 @@
         "raquete"
       ],
       "phrases": [
-        "Conquista gerações inteiras por ser acessível sem abrir mão de trocas rápidas e estratégicas.",
+        "Uma faixa proibida colada à rede impede voleios com raquete maciça e bolinha furada.",
         "Uma faixa chamada cozinha proíbe voleios no ar, premiando toques curtos na quadra.",
         "Combina raquetes leves e bola plástica perfurada em trocas rápidas perto da rede."
       ],
@@ -4990,7 +4990,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Conquista gerações inteiras por ser acessível sem abrir mão de trocas rápidas e estratégicas."
+          "Uma faixa proibida colada à rede impede voleios com raquete maciça e bolinha furada."
         ],
         "medio": [
           "Uma faixa chamada cozinha proíbe voleios no ar, premiando toques curtos na quadra."
@@ -5180,7 +5180,7 @@
         "corrida"
       ],
       "phrases": [
-        "Vira batalha longa contra a própria cabeça muito antes de cruzar a faixa final.",
+        "Emenda travessia no mar, estrada de bicicleta e corrida longa sob relógio sem intervalo.",
         "Horas seguidas de esforço exigem nutrição calculada e transições rápidas entre modalidades.",
         "Prova extrema de resistência que emenda travessia no mar, longo pedal e corrida até o pórtico."
       ],
@@ -5200,7 +5200,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Vira batalha longa contra a própria cabeça muito antes de cruzar a faixa final."
+          "Emenda travessia no mar, estrada de bicicleta e corrida longa sob relógio sem intervalo."
         ],
         "medio": [
           "Horas seguidas de esforço exigem nutrição calculada e transições rápidas entre modalidades."
@@ -5222,7 +5222,7 @@
         "corrida"
       ],
       "phrases": [
-        "Ensina a respeitar o próprio ritmo quando o cansaço bate firme no último trecho.",
+        "Postos de copinho marcam o asfalto longo até o cansaço bater duro nos quilômetros finais.",
         "Superar o desgaste muscular nos quilômetros finais mantendo passada firme até a chegada.",
         "Longa corrida de rua que testa resistência física e cabeça fria ao longo de avenidas."
       ],
@@ -5242,7 +5242,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ensina a respeitar o próprio ritmo quando o cansaço bate firme no último trecho."
+          "Postos de copinho marcam o asfalto longo até o cansaço bater duro nos quilômetros finais."
         ],
         "medio": [
           "Superar o desgaste muscular nos quilômetros finais mantendo passada firme até a chegada."
@@ -5894,7 +5894,7 @@
         "patins"
       ],
       "phrases": [
-        "Troca o frio da pista por velocidade seca sobre rodas em pisos rígidos e lisos.",
+        "Quatro rodas em fila substituem as lâminas no piso seco enquanto tacos leves conduzem o disco.",
         "O disco desliza sobre pinos leves que reduzem o atrito e aceleram os passes com o taco.",
         "Disputado em quadras secas de cimento ou piso plástico usando patins de rodas em fila."
       ],
@@ -5914,7 +5914,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Troca o frio da pista por velocidade seca sobre rodas em pisos rígidos e lisos."
+          "Quatro rodas em fila substituem as lâminas no piso seco enquanto tacos leves conduzem o disco."
         ],
         "medio": [
           "O disco desliza sobre pinos leves que reduzem o atrito e aceleram os passes com o taco."
@@ -6440,7 +6440,7 @@
         "cortada"
       ],
       "phrases": [
-        "Exige comunicação constante para cobrir brechas sem atrapalhar quem está ao lado.",
+        "Quartetos de homens e mulheres dividem a quadra coberta sem depender de líbero fixo.",
         "Alterna levantamento preciso, cortada forte na rede e bloqueio coordenado no meio.",
         "Quartetos com homens e mulheres dividem o lado reduzindo vazios e esticando os ralis."
       ],
@@ -6460,7 +6460,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Exige comunicação constante para cobrir brechas sem atrapalhar quem está ao lado."
+          "Quartetos de homens e mulheres dividem a quadra coberta sem depender de líbero fixo."
         ],
         "medio": [
           "Alterna levantamento preciso, cortada forte na rede e bloqueio coordenado no meio."
@@ -6944,7 +6944,7 @@
         "contato"
       ],
       "phrases": [
-        "Substitui o olhar de longe pela leitura imediata do equilíbrio através das mãos.",
+        "Os dois competidores já começam de mãos firmes na gola e na manga sobre o tatame.",
         "Exige sensibilidade apurada no contato direto sobre o tatame para projetar o adversário.",
         "Os combatentes iniciam já segurando a gola pelo tato antes do comando de início."
       ],
@@ -6964,7 +6964,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Substitui o olhar de longe pela leitura imediata do equilíbrio através das mãos."
+          "Os dois competidores já começam de mãos firmes na gola e na manga sobre o tatame."
         ],
         "medio": [
           "Exige sensibilidade apurada no contato direto sobre o tatame para projetar o adversário."
@@ -6978,7 +6978,7 @@
       "name": "Luta Livre Olímpica Freestyle",
       "sub": "combate_ringue",
       "word": "pernas",
-      "phrase": "Fixar os dois ombros do rival no chão encerra o combate antes mesmo do cronômetro zerar.",
+      "phrase": "Derrubar de costas ou imobilizar as escápulas no tapete garante triunfo antes do apito final.",
       "words": [
         "pernas",
         "pegada",
@@ -6987,7 +6987,7 @@
       ],
       "phrases": [
         "Cobra agilidade baixa para defender investidas constantes sem perder a postura.",
-        "Fixar os dois ombros do rival no chão encerra o combate antes mesmo do cronômetro zerar.",
+        "Derrubar de costas ou imobilizar as escápulas no tapete garante triunfo antes do apito final.",
         "Permite atacar e segurar as pernas do adversário para aplicar quedas velozes no tapete."
       ],
       "levels": {
@@ -7009,7 +7009,7 @@
           "Cobra agilidade baixa para defender investidas constantes sem perder a postura."
         ],
         "medio": [
-          "Fixar os dois ombros do rival no chão encerra o combate antes mesmo do cronômetro zerar."
+          "Derrubar de costas ou imobilizar as escápulas no tapete garante triunfo antes do apito final."
         ],
         "facil": [
           "Permite atacar e segurar as pernas do adversário para aplicar quedas velozes no tapete."
@@ -7028,7 +7028,7 @@
         "trocação"
       ],
       "phrases": [
-        "Reduz a duração de muitas disputas porque a precisão seca cobra preço imediato.",
+        "Os pulsos recebem ataduras simples mas os nós dos dedos ficam livres no ringue circular.",
         "Golpes secos de punho nu exigem guarda fechada e precisão para evitar cortes rápidos.",
         "Combate em ringue circular onde apenas bandagens finas protegem os pulsos sem acolchoamento."
       ],
@@ -7048,7 +7048,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Reduz a duração de muitas disputas porque a precisão seca cobra preço imediato."
+          "Os pulsos recebem ataduras simples mas os nós dos dedos ficam livres no ringue circular."
         ],
         "medio": [
           "Golpes secos de punho nu exigem guarda fechada e precisão para evitar cortes rápidos."
@@ -7070,7 +7070,7 @@
         "espada"
       ],
       "phrases": [
-        "Trata o silêncio antes e depois do gesto com tanto peso quanto o movimento em si.",
+        "O aço sai da bainha em um só arco limpo e volta guardado com gesto solene diante do salão.",
         "Exige postura serena e firmeza absoluta ao conduzir a espada imaginando ataques reais.",
         "Sequências solitárias que treinam sacar a lâmina, cortar em um gesto e recolher na bainha."
       ],
@@ -7090,7 +7090,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Trata o silêncio antes e depois do gesto com tanto peso quanto o movimento em si."
+          "O aço sai da bainha em um só arco limpo e volta guardado com gesto solene diante do salão."
         ],
         "medio": [
           "Exige postura serena e firmeza absoluta ao conduzir a espada imaginando ataques reais."
@@ -7112,7 +7112,7 @@
         "furtivo"
       ],
       "phrases": [
-        "Valoriza discrição e adaptação rápida ao ambiente em vez de confronto frontal ruidoso.",
+        "Rolamentos silenciosos, disfarces e ferramentas antigas refletem técnicas noturnas de esquiva.",
         "Combina esquiva curta, uso de armas tradicionais e aproveitamento do ambiente ao redor.",
         "Sistema tradicional voltado a deslocamento furtivo, rolamentos silenciosos e defesa variada."
       ],
@@ -7132,7 +7132,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Valoriza discrição e adaptação rápida ao ambiente em vez de confronto frontal ruidoso."
+          "Rolamentos silenciosos, disfarces e ferramentas antigas refletem técnicas noturnas de esquiva."
         ],
         "medio": [
           "Combina esquiva curta, uso de armas tradicionais e aproveitamento do ambiente ao redor."
@@ -7154,7 +7154,7 @@
         "chute"
       ],
       "phrases": [
-        "Acelera a cadência tradicional com energia firme e organização clara de graduações.",
+        "O berimbau dita batidas ágeis em sequências numeradas marcadas por cordas na cintura.",
         "Mistura ginga ágil, chutes giratórios altos e acrobacias embaladas pelo toque acelerado.",
         "Estilo mais alto e veloz na roda, estruturado com sequências didáticas e graduação de cordéis."
       ],
@@ -7174,7 +7174,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Acelera a cadência tradicional com energia firme e organização clara de graduações."
+          "O berimbau dita batidas ágeis em sequências numeradas marcadas por cordas na cintura."
         ],
         "medio": [
           "Mistura ginga ágil, chutes giratórios altos e acrobacias embaladas pelo toque acelerado."
@@ -7238,7 +7238,7 @@
         "queda"
       ],
       "phrases": [
-        "Une força bruta e respeito ritual em círculo tradicional no coração da aldeia.",
+        "Os atletas começam ajoelhados na terra batida tentando agarrar a perna e levantar o oponente.",
         "Vence quem ergue o rival do solo ou derruba segurando firme atrás da perna.",
         "Combate ritual em que os atletas começam de joelhos girando até agarrar o oponente."
       ],
@@ -7258,7 +7258,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Une força bruta e respeito ritual em círculo tradicional no coração da aldeia."
+          "Os atletas começam ajoelhados na terra batida tentando agarrar a perna e levantar o oponente."
         ],
         "medio": [
           "Vence quem ergue o rival do solo ou derruba segurando firme atrás da perna."
@@ -7280,7 +7280,7 @@
         "queda"
       ],
       "phrases": [
-        "Transforma paciência ao ar livre em celebração simbólica quando o rival finalmente cede.",
+        "Colete curto aberto no peito e botas bicudas abrem o duelo com a dança ritual da águia.",
         "O vencedor celebra imitando o voo de uma águia após derrubar o rival pelos ombros.",
         "Disputada ao ar livre com colete aberto no peito e botas altas, sem limite de tempo."
       ],
@@ -7300,7 +7300,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Transforma paciência ao ar livre em celebração simbólica quando o rival finalmente cede."
+          "Colete curto aberto no peito e botas bicudas abrem o duelo com a dança ritual da águia."
         ],
         "medio": [
           "O vencedor celebra imitando o voo de uma águia após derrubar o rival pelos ombros."
@@ -7322,7 +7322,7 @@
         "soco"
       ],
       "phrases": [
-        "Mistura música vibrante, tradição popular e tensão imediata diante de grandes públicos.",
+        "Tambores frenéticos cercam a areia onde empurrões de palma aberta abrem espaço para quedas.",
         "Mistura socos potentes com derrubadas definitivas em que encostar os joelhos sela a derrota.",
         "Reúne multidões em estádios ao som de tambores para duelos intensos sobre a areia."
       ],
@@ -7342,7 +7342,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mistura música vibrante, tradição popular e tensão imediata diante de grandes públicos."
+          "Tambores frenéticos cercam a areia onde empurrões de palma aberta abrem espaço para quedas."
         ],
         "medio": [
           "Mistura socos potentes com derrubadas definitivas em que encostar os joelhos sela a derrota."
@@ -7364,7 +7364,7 @@
         "pegada"
       ],
       "phrases": [
-        "Testa a criatividade de agarrar alguém onde o suor comum virou obstáculo extremo.",
+        "O corpo coberto de azeite escorrega tanto que as mãos buscam dentro da calça grossa de couro.",
         "Com a pele escorregadia, a pegada por dentro da calça vira chave para conseguir a queda.",
         "Competidores cobrem o corpo de azeite e vestem calças pesadas de couro sobre o gramado."
       ],
@@ -7384,7 +7384,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Testa a criatividade de agarrar alguém onde o suor comum virou obstáculo extremo."
+          "O corpo coberto de azeite escorrega tanto que as mãos buscam dentro da calça grossa de couro."
         ],
         "medio": [
           "Com a pele escorregadia, a pegada por dentro da calça vira chave para conseguir a queda."
@@ -7490,7 +7490,7 @@
         "chute"
       ],
       "phrases": [
-        "Chama atenção pela amplitude atlética e pelos deslocamentos largos pelo pátio inteiro.",
+        "Chutes altíssimos e saltos amplos percorrem todo o pátio com bastões e espadas leves.",
         "Alterna combate desarmado com manejo veloz de bastão e armas tradicionais no pátio.",
         "Conhecido por bases amplas, chutes altos estendidos e saltos acrobáticos vistosos."
       ],
@@ -7510,7 +7510,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Chama atenção pela amplitude atlética e pelos deslocamentos largos pelo pátio inteiro."
+          "Chutes altíssimos e saltos amplos percorrem todo o pátio com bastões e espadas leves."
         ],
         "medio": [
           "Alterna combate desarmado com manejo veloz de bastão e armas tradicionais no pátio."
@@ -7532,7 +7532,7 @@
         "punho"
       ],
       "phrases": [
-        "Contrasta solidez enraizada no chão com respostas leves inspiradas na natureza.",
+        "Base bem baixa e antebraços firmes alternam ataques diretos inspirados no tigre e na garça.",
         "Alterna ataques ferozes inspirados no tigre com defesas leves e precisas da garça.",
         "Bases muito baixas e enraizadas no chão dão firmeza a bloqueios pesados de antebraço."
       ],
@@ -7552,7 +7552,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Contrasta solidez enraizada no chão com respostas leves inspiradas na natureza."
+          "Base bem baixa e antebraços firmes alternam ataques diretos inspirados no tigre e na garça."
         ],
         "medio": [
           "Alterna ataques ferozes inspirados no tigre com defesas leves e precisas da garça."
@@ -7616,7 +7616,7 @@
         "golpe"
       ],
       "phrases": [
-        "Une expressão cultural vibrante com esquivas baixas que surpreendem no espaço curto.",
+        "Tambores tradicionais acompanham passos triangulares baixos cheios de esquivas e varridas.",
         "Reconhecido pela riqueza cultural que une golpes precisos, rasteiras e uso de lâminas.",
         "Combina dança marcial, posturas baixas e esquivas rápidas em sequências fluidas."
       ],
@@ -7636,7 +7636,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Une expressão cultural vibrante com esquivas baixas que surpreendem no espaço curto."
+          "Tambores tradicionais acompanham passos triangulares baixos cheios de esquivas e varridas."
         ],
         "medio": [
           "Reconhecido pela riqueza cultural que une golpes precisos, rasteiras e uso de lâminas."
@@ -7700,7 +7700,7 @@
         "joelho"
       ],
       "phrases": [
-        "Preserva traços antigos duros e acrobáticos muito antes da padronização moderna.",
+        "Antes das luvas acolchoadas, cordas enroladas nas mãos protegiam punhos em saltos duros.",
         "Emprega joelhadas voadoras, cotoveladas descendentes e golpes acrobáticos de alto impacto.",
         "Raiz antiga do combate tailandês com mãos enroladas em cordas grossas sem luvas."
       ],
@@ -7720,7 +7720,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Preserva traços antigos duros e acrobáticos muito antes da padronização moderna."
+          "Antes das luvas acolchoadas, cordas enroladas nas mãos protegiam punhos em saltos duros."
         ],
         "medio": [
           "Emprega joelhadas voadoras, cotoveladas descendentes e golpes acrobáticos de alto impacto."
@@ -7784,7 +7784,7 @@
         "lâmina"
       ],
       "phrases": [
-        "Valoriza alcance amplo para manter rivais à distância com fluidez e firmeza.",
+        "Uma haste comprida terminada em ponta curva mantém distância usando armadura acolchoada.",
         "Golpes amplos na canela e no capacete exigem giros suaves de punho e armadura protetora.",
         "Emprega uma lâmina curva presa à ponta de uma haste longa para varrer a média distância."
       ],
@@ -7804,7 +7804,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Valoriza alcance amplo para manter rivais à distância com fluidez e firmeza."
+          "Uma haste comprida terminada em ponta curva mantém distância usando armadura acolchoada."
         ],
         "medio": [
           "Golpes amplos na canela e no capacete exigem giros suaves de punho e armadura protetora."
@@ -7868,7 +7868,7 @@
         "lâmina"
       ],
       "phrases": [
-        "Exige paciência gelada porque até o menor erro no pé pode render ponto na hora.",
+        "Qualquer ponto do tronco ao sapato vale toque, inclusive acertos simultâneos no visor.",
         "Duelo cauteloso na pista em que ambos podem pontuar juntos se tocarem no mesmo instante.",
         "Todo o corpo, da máscara até a ponta do pé, vale como alvo sem regra de prioridade."
       ],
@@ -7888,7 +7888,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Exige paciência gelada porque até o menor erro no pé pode render ponto na hora."
+          "Qualquer ponto do tronco ao sapato vale toque, inclusive acertos simultâneos no visor."
         ],
         "medio": [
           "Duelo cauteloso na pista em que ambos podem pontuar juntos se tocarem no mesmo instante."
@@ -7910,7 +7910,7 @@
         "lâmina"
       ],
       "phrases": [
-        "Decide disputas em um piscar deixando pouco tempo para pensar depois da largada.",
+        "Apenas a região da cintura para cima pontua, premiando cortes velozes com prioridade.",
         "Avanços explosivos na pista transformam cada ponto em um relâmpago decidido em segundos.",
         "Permite pontuar tanto com a ponta quanto com o fio da lâmina da cintura para cima."
       ],
@@ -7930,7 +7930,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Decide disputas em um piscar deixando pouco tempo para pensar depois da largada."
+          "Apenas a região da cintura para cima pontua, premiando cortes velozes com prioridade."
         ],
         "medio": [
           "Avanços explosivos na pista transformam cada ponto em um relâmpago decidido em segundos."
@@ -7994,7 +7994,7 @@
         "chave"
       ],
       "phrases": [
-        "Abriu caminho para uma era moderna misturando estilos diferentes sem rede de proteção.",
+        "Noites antigas de ringue colocavam estilos opostos frente a frente com pouquíssimas proibições.",
         "Duelos longos no ringue que pavimentaram o caminho das artes marciais mistas modernas.",
         "Combates históricos entre escolas de luta sem categorias de peso e quase sem limitações."
       ],
@@ -8014,7 +8014,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Abriu caminho para uma era moderna misturando estilos diferentes sem rede de proteção."
+          "Noites antigas de ringue colocavam estilos opostos frente a frente com pouquíssimas proibições."
         ],
         "medio": [
           "Duelos longos no ringue que pavimentaram o caminho das artes marciais mistas modernas."
@@ -8036,7 +8036,7 @@
         "luvas"
       ],
       "phrases": [
-        "Premia ritmo constante e leitura rápida porque não há tempo longo para estudar o rival.",
+        "Regata colorida e poucos assaltos curtos aceleram a busca por toques limpos aos jurados.",
         "Ritmo acelerado busca somar golpes limpos na pontuação dos juízes logo após o gongo inicial.",
         "Combates de três assaltos curtos no ringue vestindo regata e luvas acolchoadas."
       ],
@@ -8056,7 +8056,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Premia ritmo constante e leitura rápida porque não há tempo longo para estudar o rival."
+          "Regata colorida e poucos assaltos curtos aceleram a busca por toques limpos aos jurados."
         ],
         "medio": [
           "Ritmo acelerado busca somar golpes limpos na pontuação dos juízes logo após o gongo inicial."
@@ -8078,7 +8078,7 @@
         "chute"
       ],
       "phrases": [
-        "Exige equilíbrio elástico constante mantendo o jogo concentrado sempre da linha média acima.",
+        "A calça comprida acompanha uma regra rígida proibindo qualquer chute abaixo da cintura.",
         "Combina boxe limpo de luvas com chutes altos elásticos no ringue sob regras rígidas.",
         "Lutadores vestem calças compridas e protetor nos pés, aplicando chutes só acima da cintura."
       ],
@@ -8098,7 +8098,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Exige equilíbrio elástico constante mantendo o jogo concentrado sempre da linha média acima."
+          "A calça comprida acompanha uma regra rígida proibindo qualquer chute abaixo da cintura."
         ],
         "medio": [
           "Combina boxe limpo de luvas com chutes altos elásticos no ringue sob regras rígidas."
@@ -8204,7 +8204,7 @@
         "queda"
       ],
       "phrases": [
-        "Resolve disputas por equilíbrio sutil sem recorrer a impactos duros no rosto.",
+        "Na roda de areia, a barra da bermuda dobrada vira apoio para desequilibrar sem dar golpes.",
         "Sem golpes traumáticos, perde quem encostar qualquer parte além dos pés no chão.",
         "Dois competidores se encaram em círculo de areia segurando a barra da bermuda adversária."
       ],
@@ -8224,7 +8224,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Resolve disputas por equilíbrio sutil sem recorrer a impactos duros no rosto."
+          "Na roda de areia, a barra da bermuda dobrada vira apoio para desequilibrar sem dar golpes."
         ],
         "medio": [
           "Sem golpes traumáticos, perde quem encostar qualquer parte além dos pés no chão."
@@ -8246,7 +8246,7 @@
         "queda"
       ],
       "phrases": [
-        "Busca equilibrar a amplitude do corpo a corpo antigo com cuidado esportivo atual.",
+        "Une quedas clássicas e trocação em pé sob versão moderna com protetores e pontuação.",
         "Resgata raízes clássicas de combate total sobre o tatame preservando a integridade física.",
         "Versão esportiva atualizada que une trocação controlada, quedas rápidas e chaves no solo."
       ],
@@ -8266,7 +8266,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Busca equilibrar a amplitude do corpo a corpo antigo com cuidado esportivo atual."
+          "Une quedas clássicas e trocação em pé sob versão moderna com protetores e pontuação."
         ],
         "medio": [
           "Resgata raízes clássicas de combate total sobre o tatame preservando a integridade física."
@@ -8330,7 +8330,7 @@
         "queda"
       ],
       "phrases": [
-        "Deixa poucos espaços seguros quando ritmo duro em pé e domínio de solo se misturam.",
+        "Jaqueta grossa, capacete aberto e luva pequena juntam chutes, socos e chaves no solo.",
         "Une projeções fortes sobre o tatame com chaves de braço e perna em ritmo intenso.",
         "Vertente com jaqueta que admite socos, chutes, cabeçadas e finalizações rápidas."
       ],
@@ -8350,7 +8350,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Deixa poucos espaços seguros quando ritmo duro em pé e domínio de solo se misturam."
+          "Jaqueta grossa, capacete aberto e luva pequena juntam chutes, socos e chaves no solo."
         ],
         "medio": [
           "Une projeções fortes sobre o tatame com chaves de braço e perna em ritmo intenso."
@@ -8414,7 +8414,7 @@
         "golpe"
       ],
       "phrases": [
-        "Traduz instintos naturais de esquiva e bote repentino em movimentos econômicos.",
+        "Seus padrões copiam javalis, serpentes e aves em movimentos secos e rápidos de perto.",
         "Alterna esquivas suaves e contra-ataques rápidos lembrando o bote de uma cobra.",
         "Sistema tradicional desarmado que estuda posturas defensivas inspiradas em animais."
       ],
@@ -8434,7 +8434,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Traduz instintos naturais de esquiva e bote repentino em movimentos econômicos."
+          "Seus padrões copiam javalis, serpentes e aves em movimentos secos e rápidos de perto."
         ],
         "medio": [
           "Alterna esquivas suaves e contra-ataques rápidos lembrando o bote de uma cobra."
@@ -8456,7 +8456,7 @@
         "chute"
       ],
       "phrases": [
-        "Mantém viva uma herança antiga gravada em pedra em cada golpe curto de perto.",
+        "Faixas nos braços lembram relevos antigos de templos ao lado de cotoveladas e joelhadas.",
         "Preserva sequências antigas esculpidas em templos e golpes curtos de altíssima eficiência.",
         "Combate ancestral com lenços amarrados na cintura usando joelhos, cotovelos e quedas."
       ],
@@ -8476,7 +8476,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mantém viva uma herança antiga gravada em pedra em cada golpe curto de perto."
+          "Faixas nos braços lembram relevos antigos de templos ao lado de cotoveladas e joelhadas."
         ],
         "medio": [
           "Preserva sequências antigas esculpidas em templos e golpes curtos de altíssima eficiência."
@@ -8498,7 +8498,7 @@
         "calmo"
       ],
       "phrases": [
-        "Convida a desacelerar em contato calmo com a água logo nas primeiras horas da manhã.",
+        "Em pé sobre uma prancha larga e firme, o praticante rema devagar com pá longa simples.",
         "Cada remada longa alterna os lados trabalhando o abdômen enquanto aprecia a paisagem.",
         "Navegação tranquila em pé sobre uma prancha larga deslizando por lagoas ou mar calmo."
       ],
@@ -8518,7 +8518,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Convida a desacelerar em contato calmo com a água logo nas primeiras horas da manhã."
+          "Em pé sobre uma prancha larga e firme, o praticante rema devagar com pá longa simples."
         ],
         "medio": [
           "Cada remada longa alterna os lados trabalhando o abdômen enquanto aprecia a paisagem."
@@ -8540,7 +8540,7 @@
         "corda"
       ],
       "phrases": [
-        "Troca o puxão constante por uma sensação livre de deslizar sem fim atrás da embarcação.",
+        "Ao ganhar embalo atrás da lancha, o praticante larga o cabo e desliza livre na esteira.",
         "Dispensa botas presas na prancha, permitindo manobras suaves e deslize contínuo.",
         "Após ganhar embalo perto da popa, solta a corda e surfa livremente a onda infinita."
       ],
@@ -8560,7 +8560,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Troca o puxão constante por uma sensação livre de deslizar sem fim atrás da embarcação."
+          "Ao ganhar embalo atrás da lancha, o praticante larga o cabo e desliza livre na esteira."
         ],
         "medio": [
           "Dispensa botas presas na prancha, permitindo manobras suaves e deslize contínuo."
@@ -8750,7 +8750,7 @@
         "tanque"
       ],
       "phrases": [
-        "Troca o barulho da superfície pelo próprio compasso calmo da respiração submersa.",
+        "Um tanque metálico preso às costas alimenta o bocal e estende o tempo entre corais.",
         "Colete equilibrador, máscara e nadadeira controlam a flutuação em meio às bolhas.",
         "Permite explorar recifes de coral e naufrágios respirando ar comprimido sob a água."
       ],
@@ -8770,7 +8770,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Troca o barulho da superfície pelo próprio compasso calmo da respiração submersa."
+          "Um tanque metálico preso às costas alimenta o bocal e estende o tempo entre corais."
         ],
         "medio": [
           "Colete equilibrador, máscara e nadadeira controlam a flutuação em meio às bolhas."
@@ -8918,7 +8918,7 @@
         "alvo"
       ],
       "phrases": [
-        "Mostra calma colorida ao amanhecer escondendo cálculos sutis com camadas de ar.",
+        "Chamas fortes aquecem o envelope gigante enquanto cestos voam atrás de marcas no solo.",
         "Provas de precisão desafiam a jogar marcadores do cesto sobre um alvo estendido no chão.",
         "Pilotos controlam apenas a altitude com o maçarico buscando ventos favoráveis em camadas."
       ],
@@ -8938,7 +8938,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mostra calma colorida ao amanhecer escondendo cálculos sutis com camadas de ar."
+          "Chamas fortes aquecem o envelope gigante enquanto cestos voam atrás de marcas no solo."
         ],
         "medio": [
           "Provas de precisão desafiam a jogar marcadores do cesto sobre um alvo estendido no chão."
@@ -9212,7 +9212,7 @@
         "oval"
       ],
       "phrases": [
-        "Transforma cada passada inclinada em busca silenciosa por menos arrasto no frio.",
+        "Macacão colado com capuz reduz atrito enquanto a lâmina articulada abre no oval gelado.",
         "As mãos atrás das costas reduzem arrasto enquanto as lâminas cantam nas curvas.",
         "Atletas em trajes colados rasgam a pista oval gelada com passadas longas e inclinadas."
       ],
@@ -9232,7 +9232,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Transforma cada passada inclinada em busca silenciosa por menos arrasto no frio."
+          "Macacão colado com capuz reduz atrito enquanto a lâmina articulada abre no oval gelado."
         ],
         "medio": [
           "As mãos atrás das costas reduzem arrasto enquanto as lâminas cantam nas curvas."
@@ -9380,7 +9380,7 @@
         "descida"
       ],
       "phrases": [
-        "Pede precisão quase invisível no corpo deitado enquanto as curvas passam em borrão.",
+        "Deitado de costas com os calcanhares apontando a descida, guia o veículo baixo pelos ombros.",
         "A menor pressão das panturrilhas nas lâminas decide centésimos em cada curva gelada.",
         "Piloto deitado de costas com viseira baixa dispara por uma calha sinuosa em alta velocidade."
       ],
@@ -9400,7 +9400,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Pede precisão quase invisível no corpo deitado enquanto as curvas passam em borrão."
+          "Deitado de costas com os calcanhares apontando a descida, guia o veículo baixo pelos ombros."
         ],
         "medio": [
           "A menor pressão das panturrilhas nas lâminas decide centésimos em cada curva gelada."
@@ -9422,7 +9422,7 @@
         "descida"
       ],
       "phrases": [
-        "Exige coragem pura para manter postura baixa quando a velocidade assusta qualquer olhar.",
+        "Bandeiras largas abrem o traçado gelado para bastões curvos e velocidade de tirar o fôlego.",
         "Saltos longos sobre ressaltos da montanha testam pernas firmes e leitura de pista.",
         "Descida vertiginosa por encostas congeladas cruzando portões a mais de cem por hora."
       ],
@@ -9442,7 +9442,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Exige coragem pura para manter postura baixa quando a velocidade assusta qualquer olhar."
+          "Bandeiras largas abrem o traçado gelado para bastões curvos e velocidade de tirar o fôlego."
         ],
         "medio": [
           "Saltos longos sobre ressaltos da montanha testam pernas firmes e leitura de pista."
@@ -9464,7 +9464,7 @@
         "salto"
       ],
       "phrases": [
-        "Castiga os joelhos em ritmo intenso antes de premiar o controle fino suspenso no ar.",
+        "Joelhos absorvem dezenas de lombadas seguidas antes do salto acrobático na rampa nevada.",
         "Joelhos absorvem o terreno irregular como molas antes de decolar na rampa inclinada.",
         "Combina descida veloz sobre lombadas sequenciais com saltos altos e giros no ar."
       ],
@@ -9484,7 +9484,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Castiga os joelhos em ritmo intenso antes de premiar o controle fino suspenso no ar."
+          "Joelhos absorvem dezenas de lombadas seguidas antes do salto acrobático na rampa nevada."
         ],
         "medio": [
           "Joelhos absorvem o terreno irregular como molas antes de decolar na rampa inclinada."
@@ -9632,7 +9632,7 @@
         "guidão"
       ],
       "phrases": [
-        "Abre trilhas brancas remotas unindo ronco forte no frio com saltos cheios de ousadia.",
+        "Esteira traseira larga e dois esquis frontais levam o veículo roncando por trilhas brancas.",
         "Inclui provas velozes em circuitos fechados com rampas e manobras aéreas no frio.",
         "Veículos com esteira traseira e esquis dianteiros rasgam trilhas congeladas e encostas."
       ],
@@ -9652,7 +9652,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Abre trilhas brancas remotas unindo ronco forte no frio com saltos cheios de ousadia."
+          "Esteira traseira larga e dois esquis frontais levam o veículo roncando por trilhas brancas."
         ],
         "medio": [
           "Inclui provas velozes em circuitos fechados com rampas e manobras aéreas no frio."
@@ -9716,7 +9716,7 @@
         "moto"
       ],
       "phrases": [
-        "Leva o barulho e a lama das pistas abertas para perto das arquibancadas iluminadas.",
+        "Pilotos cruzam costelas de barro e saltos triplos sob refletores dentro de estádios fechados.",
         "Costelas rápidas e saltos triplos em sequência testam cada moto diante da arquibancada.",
         "Toneladas de barro montam uma pista técnica sob holofotes dentro de estádios fechados."
       ],
@@ -9736,7 +9736,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Leva o barulho e a lama das pistas abertas para perto das arquibancadas iluminadas."
+          "Pilotos cruzam costelas de barro e saltos triplos sob refletores dentro de estádios fechados."
         ],
         "medio": [
           "Costelas rápidas e saltos triplos em sequência testam cada moto diante da arquibancada."
@@ -9842,7 +9842,7 @@
         "mortal"
       ],
       "phrases": [
-        "Conquista multidões pelo espetáculo ousado onde equilíbrio no alto vale tanto quanto pouso.",
+        "Pilotos saltam de rampas metálicas altas e largam guidão ou banco antes de voltar ao assento.",
         "Juízes avaliam altura, extensão do salto e limpeza ao cravar mortais de costas na moto.",
         "Pilotos decolam em rampas metálicas soltando guidão e pedaleiras em pleno voo."
       ],
@@ -9862,7 +9862,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Conquista multidões pelo espetáculo ousado onde equilíbrio no alto vale tanto quanto pouso."
+          "Pilotos saltam de rampas metálicas altas e largam guidão ou banco antes de voltar ao assento."
         ],
         "medio": [
           "Juízes avaliam altura, extensão do salto e limpeza ao cravar mortais de costas na moto."
@@ -10136,7 +10136,7 @@
         "troféu"
       ],
       "phrases": [
-        "Mantém viva uma tradição célebre na comemoração logo depois de desafiar o limite.",
+        "Uma garrafa de leite fresco celebra o vencedor que atravessa o trecho de tijolos no oval.",
         "O vencedor ergue o troféu tradicional e celebra bebendo uma garrafa de leite gelado.",
         "Monopostos voam em alta velocidade sobre um oval histórico marcado por uma faixa de tijolos."
       ],
@@ -10156,7 +10156,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mantém viva uma tradição célebre na comemoração logo depois de desafiar o limite."
+          "Uma garrafa de leite fresco celebra o vencedor que atravessa o trecho de tijolos no oval."
         ],
         "medio": [
           "O vencedor ergue o troféu tradicional e celebra bebendo uma garrafa de leite gelado."
@@ -10178,7 +10178,7 @@
         "revezamento"
       ],
       "phrases": [
-        "Cobra foco coletivo na madrugada quando o cansaço ameaça tanto piloto quanto equipe.",
+        "Três pilotos revezam o mesmo protótipo atravessando madrugada, chuva e sol na pista francesa.",
         "Faróis cortam a escuridão na longa reta enquanto mecânicos lutam contra o cansaço no boxe.",
         "Três pilotos se revezam ao volante do mesmo carro cruzando o dia inteiro e a madrugada."
       ],
@@ -10198,7 +10198,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cobra foco coletivo na madrugada quando o cansaço ameaça tanto piloto quanto equipe."
+          "Três pilotos revezam o mesmo protótipo atravessando madrugada, chuva e sol na pista francesa."
         ],
         "medio": [
           "Faróis cortam a escuridão na longa reta enquanto mecânicos lutam contra o cansaço no boxe."
@@ -10304,7 +10304,7 @@
         "braço"
       ],
       "phrases": [
-        "Testa quietude absoluta nos nervos enquanto um dedo decide tudo silenciosamente.",
+        "Um pequeno projétil de chumbo busca o centro quase invisível a poucos metros no salão.",
         "Pressionar o gatilho entre respirações define cada décimo de ponto no painel eletrônico.",
         "Disparos feitos com apenas um braço estendido buscando o centro minúsculo do alvo."
       ],
@@ -10324,7 +10324,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Testa quietude absoluta nos nervos enquanto um dedo decide tudo silenciosamente."
+          "Um pequeno projétil de chumbo busca o centro quase invisível a poucos metros no salão."
         ],
         "medio": [
           "Pressionar o gatilho entre respirações define cada décimo de ponto no painel eletrônico."
@@ -10346,7 +10346,7 @@
         "joelho"
       ],
       "phrases": [
-        "Cobra disciplina para alternar posturas seguidas sem perder a calma diante do alvo.",
+        "Deitado, ajoelhado e em pé exigem ajustes rápidos de mira e postura na mesma prova.",
         "Cada mudança de postura exige recalibrar a mira e a respiração antes do disparo.",
         "Atiradores alternam séries deitado, de joelho e em pé vestindo casaco rígido de lona."
       ],
@@ -10366,7 +10366,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cobra disciplina para alternar posturas seguidas sem perder a calma diante do alvo."
+          "Deitado, ajoelhado e em pé exigem ajustes rápidos de mira e postura na mesma prova."
         ],
         "medio": [
           "Cada mudança de postura exige recalibrar a mira e a respiração antes do disparo."
@@ -10388,7 +10388,7 @@
         "gatilho"
       ],
       "phrases": [
-        "Dá zero tempo para hesitar quando o tempo curto corre contra cada ajuste de braço.",
+        "Cinco placas giram de frente por instantes curtos exigindo acertos velozes com uma mão.",
         "A transição suave do braço entre os centros testa velocidade de gatilho sem perder a mira.",
         "Cinco alvos giratórios surgem de uma vez exigindo disparos sequenciais em poucos segundos."
       ],
@@ -10408,7 +10408,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Dá zero tempo para hesitar quando o tempo curto corre contra cada ajuste de braço."
+          "Cinco placas giram de frente por instantes curtos exigindo acertos velozes com uma mão."
         ],
         "medio": [
           "A transição suave do braço entre os centros testa velocidade de gatilho sem perder a mira."
@@ -10422,7 +10422,7 @@
       "name": "Tiro ao Prato Fossa Olímpica",
       "sub": "precisao_mente",
       "word": "espingarda",
-      "phrase": "O atirador acompanha o voo afastando-se e tenta estilhaçar o alvo com até dois disparos.",
+      "phrase": "A espingarda segue o disco escapando da trincheira e dispõe de até dois disparos.",
       "words": [
         "espingarda",
         "céu",
@@ -10431,7 +10431,7 @@
       ],
       "phrases": [
         "Premia instinto rápido porque o objeto já ganha distância no instante em que surge.",
-        "O atirador acompanha o voo afastando-se e tenta estilhaçar o alvo com até dois disparos.",
+        "A espingarda segue o disco escapando da trincheira e dispõe de até dois disparos.",
         "Discos de argila saltam de uma trincheira à frente em ângulos surpresa contra o céu."
       ],
       "levels": {
@@ -10453,7 +10453,7 @@
           "Premia instinto rápido porque o objeto já ganha distância no instante em que surge."
         ],
         "medio": [
-          "O atirador acompanha o voo afastando-se e tenta estilhaçar o alvo com até dois disparos."
+          "A espingarda segue o disco escapando da trincheira e dispõe de até dois disparos."
         ],
         "facil": [
           "Discos de argila saltam de uma trincheira à frente em ângulos surpresa contra o céu."
@@ -10682,7 +10682,7 @@
         "placar"
       ],
       "phrases": [
-        "Anima encontros em salões deixando a disputa leve sem ninguém precisar somar no papel.",
+        "Microfuros plásticos no painel acendem luzes e atualizam a soma sem precisar de papel.",
         "O placar automático evita contas manuais e facilita modos variados de arremesso.",
         "Hastes flexíveis de plástico encaixam em microfuros que registram o valor direto no painel."
       ],
@@ -10702,7 +10702,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Anima encontros em salões deixando a disputa leve sem ninguém precisar somar no papel."
+          "Microfuros plásticos no painel acendem luzes e atualizam a soma sem precisar de papel."
         ],
         "medio": [
           "O placar automático evita contas manuais e facilita modos variados de arremesso."
@@ -10892,7 +10892,7 @@
         "xeque"
       ],
       "phrases": [
-        "Leva a memória visual humana ao limite sem qualquer apoio físico à frente.",
+        "As jogadas são cantadas em letras e números enquanto os rivais confiam só na memória.",
         "Visualizar dezenas de casas sem ver nada transforma cada xeque em feito mental raro.",
         "Jogadores anunciam cada lance em voz alta usando notação, guardando todas as peças na memória."
       ],
@@ -10912,7 +10912,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Leva a memória visual humana ao limite sem qualquer apoio físico à frente."
+          "As jogadas são cantadas em letras e números enquanto os rivais confiam só na memória."
         ],
         "medio": [
           "Visualizar dezenas de casas sem ver nada transforma cada xeque em feito mental raro."
@@ -10976,7 +10976,7 @@
         "preta"
       ],
       "phrases": [
-        "Esconde complexidade infinita por trás de uma aparência minimalista e silenciosa.",
+        "Peças redondas escuras e claras ocupam os cruzamentos da grade para cercar áreas vazias.",
         "Cercar grupos adversários retirando todas as liberdades captura peças e vira o placar.",
         "Pedras pretas e brancas ocupam cruzamentos de uma grade ampla disputando território vazio."
       ],
@@ -10996,7 +10996,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Esconde complexidade infinita por trás de uma aparência minimalista e silenciosa."
+          "Peças redondas escuras e claras ocupam os cruzamentos da grade para cercar áreas vazias."
         ],
         "medio": [
           "Cercar grupos adversários retirando todas as liberdades captura peças e vira o placar."
@@ -11186,7 +11186,7 @@
         "mortal"
       ],
       "phrases": [
-        "Cobra consciência corporal absoluta no ar para não sair da zona certa no pouso.",
+        "Uma malha tensionada lança o atleta bem alto para encadear piruetas controladas no ar.",
         "Mortais múltiplos e piruetas precisam pousar exatamente no centro marcado da lona.",
         "Atletas alcançam grande altura sobre a rede tensionada emendando dez saltos sem pausa."
       ],
@@ -11206,7 +11206,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cobra consciência corporal absoluta no ar para não sair da zona certa no pouso."
+          "Uma malha tensionada lança o atleta bem alto para encadear piruetas controladas no ar."
         ],
         "medio": [
           "Mortais múltiplos e piruetas precisam pousar exatamente no centro marcado da lona."
@@ -11270,7 +11270,7 @@
         "coreografia"
       ],
       "phrases": [
-        "Esconde esforço cardíaco extremo atrás de ritmo vibrante e sorriso constante.",
+        "Coreografias aceleradas no tablado combinam giros velozes, flexões e poses sincronizadas.",
         "Manter sorriso e limpeza de coreografia sob fôlego acelerado impressiona a banca.",
         "Rotinas intensas no tablado misturam passos rápidos, flexões explosivas e saltos no ar."
       ],
@@ -11290,7 +11290,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Esconde esforço cardíaco extremo atrás de ritmo vibrante e sorriso constante."
+          "Coreografias aceleradas no tablado combinam giros velozes, flexões e poses sincronizadas."
         ],
         "medio": [
           "Manter sorriso e limpeza de coreografia sob fôlego acelerado impressiona a banca."
@@ -11312,7 +11312,7 @@
         "mortal"
       ],
       "phrases": [
-        "Une silêncio tenso lá em cima com a busca obcecada por não levantar espuma.",
+        "Lá do alto da torre fixa, o mergulho vertical procura cortar a piscina quase sem espuma.",
         "A entrada vertical quase sem respingo é o segredo para arrancar notas máximas dos juízes.",
         "Decolagem de uma torre rígida altíssima com múltiplos mortais antes de furar a piscina."
       ],
@@ -11332,7 +11332,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Une silêncio tenso lá em cima com a busca obcecada por não levantar espuma."
+          "Lá do alto da torre fixa, o mergulho vertical procura cortar a piscina quase sem espuma."
         ],
         "medio": [
           "A entrada vertical quase sem respingo é o segredo para arrancar notas máximas dos juízes."
@@ -11732,7 +11732,7 @@
         "esfera"
       ],
       "phrases": [
-        "Transforma um segundo explosivo de corpo inteiro na maior distância possível no campo.",
+        "A bola metálica pesada encosta no pescoço antes do giro seco dentro do anel de concreto.",
         "O giro explosivo de quadril e ombro lança a peça longe sem cruzar a borda frontal.",
         "Empurra uma esfera maciça apoiada junto ao pescoço a partir de um círculo de concreto."
       ],
@@ -11752,7 +11752,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Transforma um segundo explosivo de corpo inteiro na maior distância possível no campo."
+          "A bola metálica pesada encosta no pescoço antes do giro seco dentro do anel de concreto."
         ],
         "medio": [
           "O giro explosivo de quadril e ombro lança a peça longe sem cruzar a borda frontal."

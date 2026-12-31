@@ -147,7 +147,7 @@
         "aliança"
       ],
       "phrases": [
-        "Criaturas pequenas provam que o destino de reinos inteiros cabe em passos simples.",
+        "Uma joia gravada com fogo corrompe quem a usa e cabe a seres baixinhos destruí-la.",
         "Uma comitiva improvável atravessa montanhas e pântanos carregando um fardo oculto.",
         "Um objeto forjado nas sombras tenta corromper quem o carrega até o vulcão."
       ],
@@ -167,7 +167,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Criaturas pequenas provam que o destino de reinos inteiros cabe em passos simples."
+          "Uma joia gravada com fogo corrompe quem a usa e cabe a seres baixinhos destruí-la."
         ],
         "medio": [
           "Uma comitiva improvável atravessa montanhas e pântanos carregando um fardo oculto."
@@ -1179,7 +1179,7 @@
         "colegas"
       ],
       "phrases": [
-        "Conversas cotidianas sobre empregos e encontros desastrosos rendem risadas leves.",
+        "Seis moradores de dois apartamentos vizinhos dividem sofá laranja, café e namoros caóticos.",
         "Dois apartamentos frente a frente concentram namoros, mudanças e jantares caóticos.",
         "Seis colegas dividem segredos e canecas gigantes num sofá laranja de cafeteria."
       ],
@@ -1199,7 +1199,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Conversas cotidianas sobre empregos e encontros desastrosos rendem risadas leves."
+          "Seis moradores de dois apartamentos vizinhos dividem sofá laranja, café e namoros caóticos."
         ],
         "medio": [
           "Dois apartamentos frente a frente concentram namoros, mudanças e jantares caóticos."
@@ -1222,7 +1222,7 @@
         "irmão"
       ],
       "phrases": [
-        "Um narrador adulto comenta com ironia os perrengues de crescer no bairro.",
+        "A mãe brava, o pai econômico e as piadas na escola dos anos oitenta embalam cada episódio.",
         "O pai econômico calcula até o centavo da mesada enquanto a mãe impõe autoridade.",
         "Um adolescente pega dois ônibus até um colégio distante onde vira alvo constante."
       ],
@@ -1242,7 +1242,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Um narrador adulto comenta com ironia os perrengues de crescer no bairro."
+          "A mãe brava, o pai econômico e as piadas na escola dos anos oitenta embalam cada episódio."
         ],
         "medio": [
           "O pai econômico calcula até o centavo da mesada enquanto a mãe impõe autoridade."
@@ -1652,7 +1652,7 @@
         "capa"
       ],
       "phrases": [
-        "Campanhas de marketing tentam encobrir os estragos causados por ídolos arrogantes.",
+        "Uma megacorporação usa propaganda brilhante para esconder crimes dos seus ídolos de capa.",
         "Por trás da torre corporativa e das capas sorridentes, um composto cria monstros.",
         "Heróis corruptos tratados como celebridade são caçados por vigilantes sem poderes."
       ],
@@ -1672,7 +1672,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Campanhas de marketing tentam encobrir os estragos causados por ídolos arrogantes."
+          "Uma megacorporação usa propaganda brilhante para esconder crimes dos seus ídolos de capa."
         ],
         "medio": [
           "Por trás da torre corporativa e das capas sorridentes, um composto cria monstros."
@@ -1781,7 +1781,7 @@
         "detetives"
       ],
       "phrases": [
-        "Brincadeiras infantis convivem com investigações sérias e orgulho pelo distintivo.",
+        "Detetives de uma delegacia excêntrica competem por prisões enquanto um capitão sério lidera.",
         "Disputas anuais no halloween testam quem consegue roubar o troféu dos colegas.",
         "Detetives excêntricos resolvem casos numa delegacia sob o olhar de um capitão sério."
       ],
@@ -1801,7 +1801,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Brincadeiras infantis convivem com investigações sérias e orgulho pelo distintivo."
+          "Detetives de uma delegacia excêntrica competem por prisões enquanto um capitão sério lidera."
         ],
         "medio": [
           "Disputas anuais no halloween testam quem consegue roubar o troféu dos colegas."
@@ -1910,7 +1910,7 @@
         "símios"
       ],
       "phrases": [
-        "Preso numa jaula, o viajante tenta provar sua inteligência diante de cientistas locais.",
+        "A praia deserta no fim revela que a terra dominada por símios sempre foi nosso lar.",
         "Astronautas caem num mundo hostil onde símios montados a cavalo dominam humanos.",
         "Uma caminhada pela praia revela uma estátua semienterrada que muda tudo."
       ],
@@ -1930,7 +1930,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Preso numa jaula, o viajante tenta provar sua inteligência diante de cientistas locais."
+          "A praia deserta no fim revela que a terra dominada por símios sempre foi nosso lar."
         ],
         "medio": [
           "Astronautas caem num mundo hostil onde símios montados a cavalo dominam humanos."
@@ -1953,7 +1953,7 @@
         "combustível"
       ],
       "phrases": [
-        "Uma fuga desesperada da cidadela vira meia-volta ousada pela sobrevivência.",
+        "Um guitarrista cego soltando chamas no caminhão embala a fuga frenética no deserto.",
         "Um caminhão blindado rasga o deserto fugindo de um tirano que controla a água.",
         "Comboios cobertos de poeira lutam por combustível ao som de uma guitarra flamejante."
       ],
@@ -1973,7 +1973,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Uma fuga desesperada da cidadela vira meia-volta ousada pela sobrevivência."
+          "Um guitarrista cego soltando chamas no caminhão embala a fuga frenética no deserto."
         ],
         "medio": [
           "Um caminhão blindado rasga o deserto fugindo de um tirano que controla a água."
@@ -2469,7 +2469,7 @@
         "ciborgue"
       ],
       "phrases": [
-        "A despedida numa fundição escaldante mostra que até uma máquina aprende a chorar.",
+        "O polegar erguido enquanto afunda na fundição quente encerra a despedida da máquina protetora.",
         "Caixas de rosas escondem uma espingarda antes da perseguição de caminhão nos canais.",
         "Um ciborgue de moto protege um garoto de um perseguidor feito de metal líquido."
       ],
@@ -2489,7 +2489,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A despedida numa fundição escaldante mostra que até uma máquina aprende a chorar."
+          "O polegar erguido enquanto afunda na fundição quente encerra a despedida da máquina protetora."
         ],
         "medio": [
           "Caixas de rosas escondem uma espingarda antes da perseguição de caminhão nos canais."
@@ -2727,7 +2727,7 @@
         "mestre"
       ],
       "phrases": [
-        "Um pergaminho dourado revela que o ingrediente secreto nunca esteve escrito ali.",
+        "Um pergaminho dourado em branco ensina ao urso trapalhão que não existe ingrediente secreto.",
         "Disputando bolinhos com o mestre, descobre que sua barriga vira golpe imbatível.",
         "Um aprendiz guloso de restaurante de macarrão é escolhido por acaso no templo."
       ],
@@ -2747,7 +2747,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Um pergaminho dourado revela que o ingrediente secreto nunca esteve escrito ali."
+          "Um pergaminho dourado em branco ensina ao urso trapalhão que não existe ingrediente secreto."
         ],
         "medio": [
           "Disputando bolinhos com o mestre, descobre que sua barriga vira golpe imbatível."
@@ -3157,7 +3157,7 @@
         "distopia"
       ],
       "phrases": [
-        "O futuro próximo parece confortável até o aparelho virar prisão psicológica.",
+        "Cada episódio independente expõe o lado sinistro de implantes, redes sociais e telas modernas.",
         "Telas brilhantes, chips na memória e notas sociais expõem obsessões modernas.",
         "Cada episódio independente imagina uma distopia nascida de hábitos comuns com tecnologia."
       ],
@@ -3177,7 +3177,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O futuro próximo parece confortável até o aparelho virar prisão psicológica."
+          "Cada episódio independente expõe o lado sinistro de implantes, redes sociais e telas modernas."
         ],
         "medio": [
           "Telas brilhantes, chips na memória e notas sociais expõem obsessões modernas."
@@ -3200,7 +3200,7 @@
         "agentes"
       ],
       "phrases": [
-        "Lanternas cortam florestas nebulosas em busca de provas que sempre desaparecem.",
+        "Dois agentes opostos do porão investigam casos paranormais sob um pôster que pede para crer.",
         "Dossiês arquivados num porão ligam sumiços estranhos a uma conspiração do governo.",
         "Um crente teimoso e uma médica cética investigam ovnis e fenômenos sem explicação."
       ],
@@ -3220,7 +3220,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Lanternas cortam florestas nebulosas em busca de provas que sempre desaparecem."
+          "Dois agentes opostos do porão investigam casos paranormais sob um pôster que pede para crer."
         ],
         "medio": [
           "Dossiês arquivados num porão ligam sumiços estranhos a uma conspiração do governo."
@@ -3372,7 +3372,7 @@
         "viajante"
       ],
       "phrases": [
-        "Quando ferido mortalmente, passa por regeneração e ganha novo rosto e temperamento.",
+        "Um viajante espacial regenera em novo corpo quando ferido e pilota uma cabine azul de polícia.",
         "Armado apenas com uma chave sônica, ele salva mundos ao lado de uma companheira.",
         "Um viajante excêntrico cruza galáxias e séculos numa cabine azul maior por dentro."
       ],
@@ -3392,7 +3392,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Quando ferido mortalmente, passa por regeneração e ganha novo rosto e temperamento."
+          "Um viajante espacial regenera em novo corpo quando ferido e pilota uma cabine azul de polícia."
         ],
         "medio": [
           "Armado apenas com uma chave sônica, ele salva mundos ao lado de uma companheira."
@@ -4009,7 +4009,7 @@
       "sub": "animacoes",
       "platform": "paramount",
       "word": "capa",
-      "phrase": "Com ajuda de um peixe robótico, ele decide fabricar um novo herói, mas o plano sai do rumo.",
+      "phrase": "Ajudado por um peixe robótico, tenta fabricar um novo herói até o plano sair do controle.",
       "words": [
         "capa",
         "rival",
@@ -4018,7 +4018,7 @@
       ],
       "phrases": [
         "Uma repórter esperta descobre que por baixo da capa exagerada existe alguém querendo mudar.",
-        "Com ajuda de um peixe robótico, ele decide fabricar um novo herói, mas o plano sai do rumo.",
+        "Ajudado por um peixe robótico, tenta fabricar um novo herói até o plano sair do controle.",
         "Um vilão teatral de cabeça azul finalmente vence o rival e mergulha no tédio total."
       ],
       "levels": {
@@ -4040,7 +4040,7 @@
           "Uma repórter esperta descobre que por baixo da capa exagerada existe alguém querendo mudar."
         ],
         "medio": [
-          "Com ajuda de um peixe robótico, ele decide fabricar um novo herói, mas o plano sai do rumo."
+          "Ajudado por um peixe robótico, tenta fabricar um novo herói até o plano sair do controle."
         ],
         "facil": [
           "Um vilão teatral de cabeça azul finalmente vence o rival e mergulha no tédio total."
@@ -4060,7 +4060,7 @@
         "madeira"
       ],
       "phrases": [
-        "A busca pelo pai desaparecido termina dentro da barriga de uma baleia gigante.",
+        "Procurar o velho carpinteiro desaparecido termina dentro da barriga de uma baleia gigante.",
         "Um carpinteiro solitário entalha uma marionete de madeira que ganha vida durante a noite.",
         "Um grilo falante tenta servir de consciência enquanto o nariz cresce a cada mentira."
       ],
@@ -4080,7 +4080,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A busca pelo pai desaparecido termina dentro da barriga de uma baleia gigante."
+          "Procurar o velho carpinteiro desaparecido termina dentro da barriga de uma baleia gigante."
         ],
         "medio": [
           "Um carpinteiro solitário entalha uma marionete de madeira que ganha vida durante a noite."
@@ -4361,7 +4361,7 @@
         "cartas"
       ],
       "phrases": [
-        "A busca pelo pai desconhecido amolece a casca dura de quem já não confiava em ninguém.",
+        "Cruzar o sertão atrás de um pai desconhecido amolece a escrevedora de cartas da estação.",
         "Envelopes guardados na gaveta dão lugar a uma viagem de ônibus e caminhão pelo sertão.",
         "Uma aposentada escreve cartas numa estação movimentada até cruzar o caminho de um menino."
       ],
@@ -4381,7 +4381,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A busca pelo pai desconhecido amolece a casca dura de quem já não confiava em ninguém."
+          "Cruzar o sertão atrás de um pai desconhecido amolece a escrevedora de cartas da estação."
         ],
         "medio": [
           "Envelopes guardados na gaveta dão lugar a uma viagem de ônibus e caminhão pelo sertão."
@@ -5178,7 +5178,7 @@
         "amigos"
       ],
       "phrases": [
-        "Um jogo perigoso com flecha para cima mostra que nenhum deles amadureceu de verdade.",
+        "Uma flecha disparada para o céu testa a maturidade de pais reunidos numa casa de lago.",
         "Entre provocações no parque aquático e partidas de basquete, revivem piadas antigas.",
         "Cinco amigos de infância se reencontram num chalé à beira do lago após décadas."
       ],
@@ -5198,7 +5198,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Um jogo perigoso com flecha para cima mostra que nenhum deles amadureceu de verdade."
+          "Uma flecha disparada para o céu testa a maturidade de pais reunidos numa casa de lago."
         ],
         "medio": [
           "Entre provocações no parque aquático e partidas de basquete, revivem piadas antigas."
@@ -5471,7 +5471,7 @@
       "sub": "filmes_comedia",
       "platform": "disney",
       "word": "peruca",
-      "phrase": "O disfarce quase desmorona num jantar onde precisa trocar de roupa várias vezes no banheiro.",
+      "phrase": "O disfarce por pouco desmorona num jantar onde precisa trocar de roupa várias vezes no banheiro.",
       "words": [
         "peruca",
         "governanta",
@@ -5480,7 +5480,7 @@
       ],
       "phrases": [
         "Entre lições de casa e bolo queimado, ele aprende a ser pai presente sem truques.",
-        "O disfarce quase desmorona num jantar onde precisa trocar de roupa várias vezes no banheiro.",
+        "O disfarce por pouco desmorona num jantar onde precisa trocar de roupa várias vezes no banheiro.",
         "Após o divórcio, um dublador usa peruca e maquiagem para virar governanta dos próprios filhos."
       ],
       "levels": {
@@ -5502,7 +5502,7 @@
           "Entre lições de casa e bolo queimado, ele aprende a ser pai presente sem truques."
         ],
         "medio": [
-          "O disfarce quase desmorona num jantar onde precisa trocar de roupa várias vezes no banheiro."
+          "O disfarce por pouco desmorona num jantar onde precisa trocar de roupa várias vezes no banheiro."
         ],
         "facil": [
           "Após o divórcio, um dublador usa peruca e maquiagem para virar governanta dos próprios filhos."
@@ -5608,7 +5608,7 @@
         "paródia"
       ],
       "phrases": [
-        "A paródia debocha de missões secretas, armadilhas lentas e sedução exagerada.",
+        "Espionagem clássica vira galhofa com dentes tortos, armadilhas lentas e ternos de veludo.",
         "Seu vilão careca acaricia um gato e pede resgates absurdos com o mindinho na boca.",
         "Um espião espalhafatoso sai da criogenia décadas depois com roupas coloridas e gírias velhas."
       ],
@@ -5628,7 +5628,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A paródia debocha de missões secretas, armadilhas lentas e sedução exagerada."
+          "Espionagem clássica vira galhofa com dentes tortos, armadilhas lentas e ternos de veludo."
         ],
         "medio": [
           "Seu vilão careca acaricia um gato e pede resgates absurdos com o mindinho na boca."
@@ -6083,7 +6083,7 @@
       "phrases": [
         "Uma lista de qualidades escrita numa carta volta à tona quando o divórcio já machucou.",
         "Advogados afiados transformam a guarda do filho numa disputa custosa entre duas costas.",
-        "Um diretor de teatro e uma atriz atravessam uma separação que começa amigável e azeda."
+        "Um encenador e uma atriz atravessam uma separação que começa amigável e vira briga judicial."
       ],
       "levels": {
         "dificil": [
@@ -6107,7 +6107,7 @@
           "Advogados afiados transformam a guarda do filho numa disputa custosa entre duas costas."
         ],
         "facil": [
-          "Um diretor de teatro e uma atriz atravessam uma separação que começa amigável e azeda."
+          "Um encenador e uma atriz atravessam uma separação que começa amigável e vira briga judicial."
         ]
       }
     },
@@ -6599,7 +6599,7 @@
       "phrases": [
         "Uma montanha de pó branco na mesa antecede o cerco final na escadaria de casa.",
         "Cercado por luxo exagerado na mansão, perde a confiança nos aliados e enfrenta o cartel.",
-        "Um imigrante recém-chegado constrói um império do crime movido por ambição sem freios."
+        "Um imigrante recém-chegado ergue um império ilegal na costa sul movido por ambição sem limites."
       ],
       "levels": {
         "dificil": [
@@ -6623,7 +6623,7 @@
           "Cercado por luxo exagerado na mansão, perde a confiança nos aliados e enfrenta o cartel."
         ],
         "facil": [
-          "Um imigrante recém-chegado constrói um império do crime movido por ambição sem freios."
+          "Um imigrante recém-chegado ergue um império ilegal na costa sul movido por ambição sem limites."
         ]
       }
     },
@@ -7027,7 +7027,7 @@
         "trem"
       ],
       "phrases": [
-        "Olhar no espelho do vagão revela que o experimento esconde muito mais do que uma investigação.",
+        "Acordar repetidas vezes nos oito minutos finais de um trem ajuda a descobrir o atentado.",
         "A cada falha, volta a uma cápsula fria com ordens de achar a bomba antes do atentado.",
         "Um militar acorda repetidamente no corpo de outro passageiro dentro de um trem prestes a explodir."
       ],
@@ -7047,7 +7047,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Olhar no espelho do vagão revela que o experimento esconde muito mais do que uma investigação."
+          "Acordar repetidas vezes nos oito minutos finais de um trem ajuda a descobrir o atentado."
         ],
         "medio": [
           "A cada falha, volta a uma cápsula fria com ordens de achar a bomba antes do atentado."
@@ -7285,7 +7285,7 @@
         "demônios"
       ],
       "phrases": [
-        "Ao lado de uma detetive cética, impede um pacto sombrio usando espingarda e água benta.",
+        "Junto de uma detetive cética, impede um pacto sombrio usando espingarda e água benta.",
         "Usando uma banheira com água e um gato, ele atravessa para o outro plano em busca de pistas.",
         "Um exorcista cínico e fumante caça demônios disfarçados para tentar limpar sua própria alma."
       ],
@@ -7305,7 +7305,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ao lado de uma detetive cética, impede um pacto sombrio usando espingarda e água benta."
+          "Junto de uma detetive cética, impede um pacto sombrio usando espingarda e água benta."
         ],
         "medio": [
           "Usando uma banheira com água e um gato, ele atravessa para o outro plano em busca de pistas."
@@ -8448,7 +8448,7 @@
       "phrases": [
         "O rastro de destruição e bolhas no oceano obriga um país ferido a lutar unido.",
         "Sem apoio militar, civis reúnem barcos pesqueiros, minas e cilindros para uma armadilha.",
-        "Um piloto traumatizado busca redenção quando um monstro surge no mar durante a reconstrução."
+        "Um piloto traumatizado enfrenta o monstro saído do mar para reconstruir o pós-guerra japonês."
       ],
       "levels": {
         "dificil": [
@@ -8472,7 +8472,7 @@
           "Sem apoio militar, civis reúnem barcos pesqueiros, minas e cilindros para uma armadilha."
         ],
         "facil": [
-          "Um piloto traumatizado busca redenção quando um monstro surge no mar durante a reconstrução."
+          "Um piloto traumatizado enfrenta o monstro saído do mar para reconstruir o pós-guerra japonês."
         ]
       }
     },
@@ -8696,7 +8696,7 @@
       "sub": "animacoes",
       "platform": "paramount",
       "word": "geleia",
-      "phrase": "Ao lado de uma geleia azul e de um inseto cientista, precisa deter um invasor espacial.",
+      "phrase": "Acompanhada por uma geleia azul e um inseto cientista, detém um invasor espacial.",
       "words": [
         "geleia",
         "noiva",
@@ -8705,7 +8705,7 @@
       ],
       "phrases": [
         "Uma batalha sobre uma ponte suspensa testa o time improvisado de excluídos.",
-        "Ao lado de uma geleia azul e de um inseto cientista, precisa deter um invasor espacial.",
+        "Acompanhada por uma geleia azul e um inseto cientista, detém um invasor espacial.",
         "Atingida por um meteoro no dia do casamento, uma noiva vira gigante e acaba numa base secreta."
       ],
       "levels": {
@@ -8727,7 +8727,7 @@
           "Uma batalha sobre uma ponte suspensa testa o time improvisado de excluídos."
         ],
         "medio": [
-          "Ao lado de uma geleia azul e de um inseto cientista, precisa deter um invasor espacial."
+          "Acompanhada por uma geleia azul e um inseto cientista, detém um invasor espacial."
         ],
         "facil": [
           "Atingida por um meteoro no dia do casamento, uma noiva vira gigante e acaba numa base secreta."
@@ -8954,7 +8954,7 @@
       "sub": "animacoes",
       "platform": "disney",
       "word": "inflável",
-      "phrase": "Microbôs magnéticos roubados caem nas mãos de um mascarado movido por vingança.",
+      "phrase": "Um mascarado de quimono rouba robôs magnéticos para vingar uma tragédia ligada à universidade.",
       "words": [
         "inflável",
         "microbôs",
@@ -8963,7 +8963,7 @@
       ],
       "phrases": [
         "Um abraço macio e um chip de cuidados lembram que ajudar vale mais do que retaliação.",
-        "Microbôs magnéticos roubados caem nas mãos de um mascarado movido por vingança.",
+        "Um mascarado de quimono rouba robôs magnéticos para vingar uma tragédia ligada à universidade.",
         "Um prodígio da robótica transforma um robô enfermeiro inflável em defensor de armadura."
       ],
       "levels": {
@@ -8985,7 +8985,7 @@
           "Um abraço macio e um chip de cuidados lembram que ajudar vale mais do que retaliação."
         ],
         "medio": [
-          "Microbôs magnéticos roubados caem nas mãos de um mascarado movido por vingança."
+          "Um mascarado de quimono rouba robôs magnéticos para vingar uma tragédia ligada à universidade."
         ],
         "facil": [
           "Um prodígio da robótica transforma um robô enfermeiro inflável em defensor de armadura."
@@ -9857,7 +9857,7 @@
       "sub": "animacoes",
       "platform": "disney",
       "word": "circo",
-      "phrase": "Com ajuda de um ratinho fiel e de uma pena supostamente mágica, ele descobre que pode voar.",
+      "phrase": "Guiado por um ratinho fiel e uma pena mágica, descobre que consegue voar no circo.",
       "words": [
         "circo",
         "orelhas",
@@ -9866,7 +9866,7 @@
       ],
       "phrases": [
         "Separado da mãe acorrentada, encontra coragem no picadeiro para surpreender a plateia.",
-        "Com ajuda de um ratinho fiel e de uma pena supostamente mágica, ele descobre que pode voar.",
+        "Guiado por um ratinho fiel e uma pena mágica, descobre que consegue voar no circo.",
         "Um filhote de elefante zombado pelas orelhas enormes vira atração de palhaços no circo."
       ],
       "levels": {
@@ -9888,7 +9888,7 @@
           "Separado da mãe acorrentada, encontra coragem no picadeiro para surpreender a plateia."
         ],
         "medio": [
-          "Com ajuda de um ratinho fiel e de uma pena supostamente mágica, ele descobre que pode voar."
+          "Guiado por um ratinho fiel e uma pena mágica, descobre que consegue voar no circo."
         ],
         "facil": [
           "Um filhote de elefante zombado pelas orelhas enormes vira atração de palhaços no circo."
@@ -10856,7 +10856,7 @@
       "phrases": [
         "Longos trajetos até a balsa transformam silêncios pesados em confissões libertadoras.",
         "Fitas cassete com a voz da esposa acompanham cada ensaio de uma peça multilíngue.",
-        "Um diretor de teatro viúvo ganha uma motorista calada para levá-lo de estrada até o festival."
+        "Um encenador viúvo aceita uma motorista calada no carro vermelho durante o festival."
       ],
       "levels": {
         "dificil": [
@@ -10880,7 +10880,7 @@
           "Fitas cassete com a voz da esposa acompanham cada ensaio de uma peça multilíngue."
         ],
         "facil": [
-          "Um diretor de teatro viúvo ganha uma motorista calada para levá-lo de estrada até o festival."
+          "Um encenador viúvo aceita uma motorista calada no carro vermelho durante o festival."
         ]
       }
     },
@@ -11276,7 +11276,7 @@
       "sub": "filmes_acao",
       "platform": "disney",
       "word": "ursa",
-      "phrase": "Arrastando-se pela neve e abrigando-se até num cavalo, ele sobrevive movido por vingança.",
+      "phrase": "Largado para morrer após perder o filho, sobrevive a um urso e dorme dentro de um cavalo.",
       "words": [
         "ursa",
         "neve",
@@ -11285,7 +11285,7 @@
       ],
       "phrases": [
         "Rios congelados e flechas constantes testam sua resistência até o acerto final.",
-        "Arrastando-se pela neve e abrigando-se até num cavalo, ele sobrevive movido por vingança.",
+        "Largado para morrer após perder o filho, sobrevive a um urso e dorme dentro de um cavalo.",
         "Atacado por uma ursa na mata gelada, um caçador é abandonado à morte por um colega traidor."
       ],
       "levels": {
@@ -11307,7 +11307,7 @@
           "Rios congelados e flechas constantes testam sua resistência até o acerto final."
         ],
         "medio": [
-          "Arrastando-se pela neve e abrigando-se até num cavalo, ele sobrevive movido por vingança."
+          "Largado para morrer após perder o filho, sobrevive a um urso e dorme dentro de um cavalo."
         ],
         "facil": [
           "Atacado por uma ursa na mata gelada, um caçador é abandonado à morte por um colega traidor."
@@ -11327,7 +11327,7 @@
         "audição"
       ],
       "phrases": [
-        "A busca por um implante cirúrgico mostra que recuperar o som nem sempre devolve a paz.",
+        "O implante metálico traz som distorcido e mostra ao baterista que a paz pede outra escuta.",
         "Acolhido por uma comunidade que usa sinais, descobre calma longe do barulho dos palcos.",
         "Um baterista de turnê em trailer perde a audição de repente e vê sua rotina desabar."
       ],
@@ -11347,7 +11347,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A busca por um implante cirúrgico mostra que recuperar o som nem sempre devolve a paz."
+          "O implante metálico traz som distorcido e mostra ao baterista que a paz pede outra escuta."
         ],
         "medio": [
           "Acolhido por uma comunidade que usa sinais, descobre calma longe do barulho dos palcos."
@@ -11671,7 +11671,7 @@
         "capitão"
       ],
       "phrases": [
-        "Operações no morro e uma narração direta viraram bordões repetidos pelo país inteiro.",
+        "Um capitão de farda preta e treinamento na lama vira símbolo duro contra o crime no morro.",
         "O curso severo na lama testa recrutas enquanto a corrupção corrói a polícia convencional.",
         "Um capitão exausto procura um substituto confiável para comandar o batalhão de farda preta."
       ],
@@ -11691,7 +11691,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Operações no morro e uma narração direta viraram bordões repetidos pelo país inteiro."
+          "Um capitão de farda preta e treinamento na lama vira símbolo duro contra o crime no morro."
         ],
         "medio": [
           "O curso severo na lama testa recrutas enquanto a corrupção corrói a polícia convencional."
@@ -11800,7 +11800,7 @@
         "presídio"
       ],
       "phrases": [
-        "Uma briga aparentemente pequena desencadeia uma invasão policial que marca o país.",
+        "A visita semanal de um médico aos pavilhões retrata amizades e a invasão brutal no presídio.",
         "Entre histórias de amor, futebol no pátio e rivalidades, revela a rotina de cada pavilhão.",
         "Um médico voluntário inicia um trabalho de prevenção entre detentos de um enorme presídio."
       ],
@@ -11820,7 +11820,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Uma briga aparentemente pequena desencadeia uma invasão policial que marca o país."
+          "A visita semanal de um médico aos pavilhões retrata amizades e a invasão brutal no presídio."
         ],
         "medio": [
           "Entre histórias de amor, futebol no pátio e rivalidades, revela a rotina de cada pavilhão."
@@ -11843,7 +11843,7 @@
         "pai"
       ],
       "phrases": [
-        "A denúncia contundente escancara os abusos escondidos atrás de muros psiquiátricos.",
+        "O flagrante de um cigarro em casa leva o pai rígido a internar o filho num manicômio cruel.",
         "Jogado num manicômio desumano, o adolescente enfrenta remédios pesados e tratamento cruel.",
         "Ao achar um cigarro no casaco do filho, um pai autoritário decide pela internação forçada."
       ],
@@ -11863,7 +11863,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A denúncia contundente escancara os abusos escondidos atrás de muros psiquiátricos."
+          "O flagrante de um cigarro em casa leva o pai rígido a internar o filho num manicômio cruel."
         ],
         "medio": [
           "Jogado num manicômio desumano, o adolescente enfrenta remédios pesados e tratamento cruel."
@@ -11886,7 +11886,7 @@
         "bando"
       ],
       "phrases": [
-        "A lealdade ao líder testa a esperança de um futuro diferente longe das ruas.",
+        "Meninos órfãos dormem num trapiche abandonado na beira do mar sob a liderança do mais velho.",
         "Entre corridas pelo litoral, paixões juvenis e um carrossel iluminado, o bando se protege.",
         "Meninos órfãos vivem num trapiche abandonado à beira da praia sobrevivendo de pequenos furtos."
       ],
@@ -11906,7 +11906,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A lealdade ao líder testa a esperança de um futuro diferente longe das ruas."
+          "Meninos órfãos dormem num trapiche abandonado na beira do mar sob a liderança do mais velho."
         ],
         "medio": [
           "Entre corridas pelo litoral, paixões juvenis e um carrossel iluminado, o bando se protege."
@@ -12316,7 +12316,7 @@
         "pai"
       ],
       "phrases": [
-        "Mágoas antigas se desfazem quando ambos finalmente se escutam na estrada.",
+        "A sanfona e o chapéu de couro ligam um músico famoso do sertão ao herdeiro que canta nas rádios.",
         "Entre lembranças do sertão, chapéu de couro e sucesso no rádio, o baião vira ponte entre gerações.",
         "Uma viagem de carro reúne um cantor famoso da sanfona e o herdeiro criado longe de casa."
       ],
@@ -12336,7 +12336,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mágoas antigas se desfazem quando ambos finalmente se escutam na estrada."
+          "A sanfona e o chapéu de couro ligam um músico famoso do sertão ao herdeiro que canta nas rádios."
         ],
         "medio": [
           "Entre lembranças do sertão, chapéu de couro e sucesso no rádio, o baião vira ponte entre gerações."
@@ -12359,7 +12359,7 @@
         "cantor"
       ],
       "phrases": [
-        "Mesmo imprevisível nos bastidores, incendeia qualquer palco assim que a banda começa.",
+        "O cantor de voz grave alterna atrasos caóticos e suingue contagiante ao comandar a banda.",
         "Faltas a shows, brigas no microfone e uma fase mística em seita marcam sua vida turbulenta.",
         "De entregador de marmita a dono de voz potente no soul, um cantor irreverente conquista o país."
       ],
@@ -12379,7 +12379,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mesmo imprevisível nos bastidores, incendeia qualquer palco assim que a banda começa."
+          "O cantor de voz grave alterna atrasos caóticos e suingue contagiante ao comandar a banda."
         ],
         "medio": [
           "Faltas a shows, brigas no microfone e uma fase mística em seita marcam sua vida turbulenta."
@@ -12402,7 +12402,7 @@
         "rock"
       ],
       "phrases": [
-        "A carreira solo consagra sua voz mesmo diante da fragilidade enfrentada nos últimos anos.",
+        "O vocalista rebelde cria letras urgentes e consagra carreira solo antes da morte precoce.",
         "Versos rabiscados no caderno e noites intensas transformam seus shows em catarse coletiva.",
         "Um jovem rebelde troca a rotina burguesa pela poesia e vira vocalista de uma banda de rock."
       ],
@@ -12422,7 +12422,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A carreira solo consagra sua voz mesmo diante da fragilidade enfrentada nos últimos anos."
+          "O vocalista rebelde cria letras urgentes e consagra carreira solo antes da morte precoce."
         ],
         "medio": [
           "Versos rabiscados no caderno e noites intensas transformam seus shows em catarse coletiva."
@@ -12445,7 +12445,7 @@
         "cantora"
       ],
       "phrases": [
-        "A entrega absoluta no microfone consagra uma estrela intensa diante da censura e dos amores.",
+        "A cantora de voz intensa e braços erguidos no festival enfrenta a censura e amores difíceis.",
         "Braços abertos no festival e temperamento forte rendem embates na gravadora e nos estúdios.",
         "Uma jovem gaúcha de voz arrebatadora chega à capital e revoluciona os palcos da mpb."
       ],
@@ -12465,7 +12465,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A entrega absoluta no microfone consagra uma estrela intensa diante da censura e dos amores."
+          "A cantora de voz intensa e braços erguidos no festival enfrenta a censura e amores difíceis."
         ],
         "medio": [
           "Braços abertos no festival e temperamento forte rendem embates na gravadora e nos estúdios."
@@ -12488,7 +12488,7 @@
         "choro"
       ],
       "phrases": [
-        "Entre partituras geniais e dificuldades financeiras, constrói um legado afetivo e popular.",
+        "O mestre da flauta e do saxofone junta choro e arranjos de orquestra sem deixar a humildade.",
         "Arranjos inovadores para orquestra levam a música brasileira a turnês internacionais inéditas.",
         "Um compositor prodígio encanta rodas de choro com sua flauta antes de brilhar também no saxofone."
       ],
@@ -12508,7 +12508,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Entre partituras geniais e dificuldades financeiras, constrói um legado afetivo e popular."
+          "O mestre da flauta e do saxofone junta choro e arranjos de orquestra sem deixar a humildade."
         ],
         "medio": [
           "Arranjos inovadores para orquestra levam a música brasileira a turnês internacionais inéditas."
@@ -12875,7 +12875,7 @@
         "médico"
       ],
       "phrases": [
-        "Concursos de dança e ciúmes inesperados transformam a atuação em sentimento real.",
+        "O médico pede à recepcionista que finja ser sua ex numa viagem cheia de mentiras à ilha.",
         "Os filhos dela entram no plano e toda a turma acaba numa viagem ensolarada de praia.",
         "Um cirurgião usa aliança falsa para conquistar romances até precisar da assistente na farsa."
       ],
@@ -12895,7 +12895,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Concursos de dança e ciúmes inesperados transformam a atuação em sentimento real."
+          "O médico pede à recepcionista que finja ser sua ex numa viagem cheia de mentiras à ilha."
         ],
         "medio": [
           "Os filhos dela entram no plano e toda a turma acaba numa viagem ensolarada de praia."
@@ -12953,7 +12953,7 @@
       "sub": "filmes_comedia",
       "platform": "cinema_classicos",
       "word": "caças",
-      "phrase": "A paródia debocha de romances aéreos com acidentes bobos no convés do navio.",
+      "phrase": "Aviões disparando galinhas e tombos no convés zombam dos dramas românticos de pilotos.",
       "words": [
         "caças",
         "porta",
@@ -12962,7 +12962,7 @@
       ],
       "phrases": [
         "Um almirante cheio de próteses e uma cena culinária absurda roubam as risadas.",
-        "A paródia debocha de romances aéreos com acidentes bobos no convés do navio.",
+        "Aviões disparando galinhas e tombos no convés zombam dos dramas românticos de pilotos.",
         "Pilotos de caças traumatizados participam de uma missão secreta cheia de piadas visuais."
       ],
       "levels": {
@@ -12984,7 +12984,7 @@
           "Um almirante cheio de próteses e uma cena culinária absurda roubam as risadas."
         ],
         "medio": [
-          "A paródia debocha de romances aéreos com acidentes bobos no convés do navio."
+          "Aviões disparando galinhas e tombos no convés zombam dos dramas românticos de pilotos."
         ],
         "facil": [
           "Pilotos de caças traumatizados participam de uma missão secreta cheia de piadas visuais."
@@ -13434,7 +13434,7 @@
         "fazendeiro"
       ],
       "phrases": [
-        "Com ajuda de um espadachim fanfarrão, o herói improvável cruza montanhas nevadas.",
+        "Apoiado por um espadachim fanfarrão, cruza montanhas nevadas protegendo o bebê.",
         "A criança carrega uma marca temida por uma bruxa tirana que domina o castelo sombrio.",
         "Um fazendeiro pequeno e aprendiz de feitiços acolhe um bebê encontrado descendo o rio."
       ],
@@ -13454,7 +13454,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Com ajuda de um espadachim fanfarrão, o herói improvável cruza montanhas nevadas."
+          "Apoiado por um espadachim fanfarrão, cruza montanhas nevadas protegendo o bebê."
         ],
         "medio": [
           "A criança carrega uma marca temida por uma bruxa tirana que domina o castelo sombrio."
@@ -13649,7 +13649,7 @@
         "guerreiro"
       ],
       "phrases": [
-        "Ao lado de uma ladra ágil e um arqueiro, invade o templo guardado por uma serpente gigante.",
+        "Unindo forças com uma ladra ágil e um arqueiro, invade o templo da serpente gigante.",
         "Empunhando uma espada forjada no aço, parte em vingança contra o líder de um culto.",
         "Após ver sua aldeia destruída, um órfão cresce empurrando uma roda pesada até virar guerreiro."
       ],
@@ -13669,7 +13669,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ao lado de uma ladra ágil e um arqueiro, invade o templo guardado por uma serpente gigante."
+          "Unindo forças com uma ladra ágil e um arqueiro, invade o templo da serpente gigante."
         ],
         "medio": [
           "Empunhando uma espada forjada no aço, parte em vingança contra o líder de um culto."
@@ -13727,7 +13727,7 @@
       "sub": "filmes_acao",
       "platform": "cinema_classicos",
       "word": "rainha",
-      "phrase": "Dividido entre o juramento ao rei da távola e o amor pela rainha, testa sua lealdade.",
+      "phrase": "O guerreiro errante se apaixona pela rainha prometida ao rei da távola durante o cerco.",
       "words": [
         "rainha",
         "espada",
@@ -13736,7 +13736,7 @@
       ],
       "phrases": [
         "A invasão de um senhor da guerra exige união sob a armadura antes que o reino caia.",
-        "Dividido entre o juramento ao rei da távola e o amor pela rainha, testa sua lealdade.",
+        "O guerreiro errante se apaixona pela rainha prometida ao rei da távola durante o cerco.",
         "Um espadachim errante conquista admiração ao resgatar uma jovem nobre numa emboscada."
       ],
       "levels": {
@@ -13758,7 +13758,7 @@
           "A invasão de um senhor da guerra exige união sob a armadura antes que o reino caia."
         ],
         "medio": [
-          "Dividido entre o juramento ao rei da távola e o amor pela rainha, testa sua lealdade."
+          "O guerreiro errante se apaixona pela rainha prometida ao rei da távola durante o cerco."
         ],
         "facil": [
           "Um espadachim errante conquista admiração ao resgatar uma jovem nobre numa emboscada."
@@ -13821,7 +13821,7 @@
         "prisioneiro"
       ],
       "phrases": [
-        "A troca arriscada no baile do palácio termina num confronto final de espadas.",
+        "Os velhos mosqueteiros planejam trocar o rei vaidoso pelo irmão gêmeo trancado no baile.",
         "Numa masmorra isolada, resgatam um prisioneiro misterioso que é o irmão gêmeo do rei.",
         "Quatro mosqueteiros veteranos se reúnem em segredo para derrubar um monarca cruel e vaidoso."
       ],
@@ -13841,7 +13841,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A troca arriscada no baile do palácio termina num confronto final de espadas."
+          "Os velhos mosqueteiros planejam trocar o rei vaidoso pelo irmão gêmeo trancado no baile."
         ],
         "medio": [
           "Numa masmorra isolada, resgatam um prisioneiro misterioso que é o irmão gêmeo do rei."
@@ -13907,7 +13907,7 @@
         "deserto"
       ],
       "phrases": [
-        "Quando o cerco começa, lidera cidadãos comuns na defesa desesperada da muralha.",
+        "Um ferreiro jovem recebe terras e protege uma cidade sitiada durante a trégua no deserto.",
         "Entre intrigas de cavaleiros radicais e um rei doente, tenta preservar uma trégua frágil.",
         "Um ferreiro em luto herda o título do pai e cruza o mar até cidades muradas no deserto."
       ],
@@ -13927,7 +13927,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Quando o cerco começa, lidera cidadãos comuns na defesa desesperada da muralha."
+          "Um ferreiro jovem recebe terras e protege uma cidade sitiada durante a trégua no deserto."
         ],
         "medio": [
           "Entre intrigas de cavaleiros radicais e um rei doente, tenta preservar uma trégua frágil."
@@ -13950,7 +13950,7 @@
         "escocês"
       ],
       "phrases": [
-        "Mesmo traído por nobres gananciosos, seu grito final na praça ecoa pela independência.",
+        "Um rebelde de rosto pintado em azul une clãs escoceses contra a coroa inglesa após luto.",
         "Após perder a esposa em segredo, um rebelde escocês incendeia uma revolta contra a coroa.",
         "Com rosto pintado de tinta azul e kilt, une clãs rivais usando estacas contra a cavalaria."
       ],
@@ -13970,7 +13970,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mesmo traído por nobres gananciosos, seu grito final na praça ecoa pela independência."
+          "Um rebelde de rosto pintado em azul une clãs escoceses contra a coroa inglesa após luto."
         ],
         "medio": [
           "Após perder a esposa em segredo, um rebelde escocês incendeia uma revolta contra a coroa."
@@ -14036,7 +14036,7 @@
         "cerco"
       ],
       "phrases": [
-        "Um guerreiro invencível de fama lendária duela diante da muralha em busca de glória eterna.",
+        "O guerreiro de calcanhar frágil desafia o príncipe inimigo diante da muralha pelo nome eterno.",
         "A fuga de uma rainha leva mil navios a cruzar o mar para montar um cerco gigantesco.",
         "Um presente colossal de madeira deixado na praia decide a queda da cidade fortificada."
       ],
@@ -14056,7 +14056,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Um guerreiro invencível de fama lendária duela diante da muralha em busca de glória eterna."
+          "O guerreiro de calcanhar frágil desafia o príncipe inimigo diante da muralha pelo nome eterno."
         ],
         "medio": [
           "A fuga de uma rainha leva mil navios a cruzar o mar para montar um cerco gigantesco."
@@ -14079,7 +14079,7 @@
         "conquistador"
       ],
       "phrases": [
-        "A ambição de alcançar o fim do mapa desgasta generais exaustos de anos longe de casa.",
+        "O jovem estrategista macedônio cruza reinos ao lado do cavalo negro até cansar seus generais.",
         "Montado em seu cavalo negro fiel, avança por desertos até enfrentar elefantes na selva.",
         "Um jovem conquistador lidera sua falange armada para derrubar um império colossal no oriente."
       ],
@@ -14099,7 +14099,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A ambição de alcançar o fim do mapa desgasta generais exaustos de anos longe de casa."
+          "O jovem estrategista macedônio cruza reinos ao lado do cavalo negro até cansar seus generais."
         ],
         "medio": [
           "Montado em seu cavalo negro fiel, avança por desertos até enfrentar elefantes na selva."
@@ -14294,7 +14294,7 @@
         "detetives"
       ],
       "phrases": [
-        "Mostra como burocracia, estatísticas maquiadas e corrupção travam qualquer mudança fácil.",
+        "Grampos telefônicos, tráfico nas esquinas e chefes presos às estatísticas travam a cidade.",
         "Cada temporada amplia o retrato urbano passando pelo porto, prefeitura, escolas e redação.",
         "Detetives teimosos montam grampos em orelhões para seguir o dinheiro do tráfico nas esquinas."
       ],
@@ -14314,7 +14314,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mostra como burocracia, estatísticas maquiadas e corrupção travam qualquer mudança fácil."
+          "Grampos telefônicos, tráfico nas esquinas e chefes presos às estatísticas travam a cidade."
         ],
         "medio": [
           "Cada temporada amplia o retrato urbano passando pelo porto, prefeitura, escolas e redação."
@@ -14337,7 +14337,7 @@
         "advogado"
       ],
       "phrases": [
-        "Aos poucos, comerciais espalhafatosos e celulares descartáveis o aproximam de cartéis perigosos.",
+        "Um advogado trambiqueiro irmão de um gênio do direito se aproxima do cartel com comerciais bregas.",
         "A rivalidade amarga com o irmão brilhante o afasta dos grandes escritórios de tribunal.",
         "Um advogado esforçado trabalha nos fundos de um salão aplicando golpes criativos por clientes."
       ],
@@ -14357,7 +14357,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Aos poucos, comerciais espalhafatosos e celulares descartáveis o aproximam de cartéis perigosos."
+          "Um advogado trambiqueiro irmão de um gênio do direito se aproxima do cartel com comerciais bregas."
         ],
         "medio": [
           "A rivalidade amarga com o irmão brilhante o afasta dos grandes escritórios de tribunal."
@@ -14552,7 +14552,7 @@
         "rebelião"
       ],
       "phrases": [
-        "Trabalhadores comuns descobrem que a opressão cotidiana é a faísca que acende a rebelião.",
+        "Um ladrão cínico vira peça-chave da resistência sem magia ao organizar uma fuga de prisão fabril.",
         "Sem sabres nem profecias, mostra espionagem tensa e uma fuga desesperada numa prisão industrial.",
         "Um ladrão cínico é recrutado para um assalto ousado contra um cofre vigiado pelo império."
       ],
@@ -14572,7 +14572,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Trabalhadores comuns descobrem que a opressão cotidiana é a faísca que acende a rebelião."
+          "Um ladrão cínico vira peça-chave da resistência sem magia ao organizar uma fuga de prisão fabril."
         ],
         "medio": [
           "Sem sabres nem profecias, mostra espionagem tensa e uma fuga desesperada numa prisão industrial."
@@ -14681,7 +14681,7 @@
         "detetive"
       ],
       "phrases": [
-        "Cada vizinho parece esconder algo até uma reviravolta dolorosa revelar quem estava por trás.",
+        "Uma detetive avó de bairro pequeno investiga o sumiço de uma jovem entre vizinhos desconfiados.",
         "Celebrada por um arremesso antigo de basquete, ela carrega o luto familiar enquanto busca pistas.",
         "Uma detetive exausta e avó investiga o assassinato de uma jovem mãe num subúrbio operário."
       ],
@@ -14701,7 +14701,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cada vizinho parece esconder algo até uma reviravolta dolorosa revelar quem estava por trás."
+          "Uma detetive avó de bairro pequeno investiga o sumiço de uma jovem entre vizinhos desconfiados."
         ],
         "medio": [
           "Celebrada por um arremesso antigo de basquete, ela carrega o luto familiar enquanto busca pistas."
@@ -14724,7 +14724,7 @@
         "investigadores"
       ],
       "phrases": [
-        "Enquanto um parceiro filosofa com pessimismo, o caso consome casamentos e carreiras.",
+        "Dois detetives opostos reconstroem um homicídio ritualístico no pântano entre interrogatórios longos.",
         "Símbolos em espiral e galhos de chifres num pântano úmido apontam para um culto escondido.",
         "Dois investigadores opostos relembram em depoimento uma caçada sombria iniciada anos antes."
       ],
@@ -14744,7 +14744,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Enquanto um parceiro filosofa com pessimismo, o caso consome casamentos e carreiras."
+          "Dois detetives opostos reconstroem um homicídio ritualístico no pântano entre interrogatórios longos."
         ],
         "medio": [
           "Símbolos em espiral e galhos de chifres num pântano úmido apontam para um culto escondido."
@@ -14767,7 +14767,7 @@
         "psicologia"
       ],
       "phrases": [
-        "Trabalhando num porão subestimado, transformam conversas geladas em método investigativo.",
+        "Agentes pioneiros entrevistam presos perigosos no porão para batizar um novo termo criminal.",
         "Com um gravador na mesa, criam perfis comportamentais para entender mentes criminosas.",
         "Dois agentes e uma professora de psicologia viajam a prisões para gravar entrevistas tensas."
       ],
@@ -14787,7 +14787,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Trabalhando num porão subestimado, transformam conversas geladas em método investigativo."
+          "Agentes pioneiros entrevistam presos perigosos no porão para batizar um novo termo criminal."
         ],
         "medio": [
           "Com um gravador na mesa, criam perfis comportamentais para entender mentes criminosas."
@@ -14810,7 +14810,7 @@
         "cartel"
       ],
       "phrases": [
-        "Criminosos locais e uma jovem astuta transformam o refúgio calmo em campo minado.",
+        "Um contador e a esposa mudam os filhos para a beira do lago para lavar dinheiro de um cartel.",
         "Para sobreviver, precisa fazer lavagem de fortunas usando pousadas, igrejas e um barco cassino.",
         "Ameaçado por um cartel após um desvio, um contador foge com os filhos para um lago turístico."
       ],
@@ -14830,7 +14830,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Criminosos locais e uma jovem astuta transformam o refúgio calmo em campo minado."
+          "Um contador e a esposa mudam os filhos para a beira do lago para lavar dinheiro de um cartel."
         ],
         "medio": [
           "Para sobreviver, precisa fazer lavagem de fortunas usando pousadas, igrejas e um barco cassino."
@@ -14853,7 +14853,7 @@
         "agentes"
       ],
       "phrases": [
-        "A narração ácida acompanha traições, bombas nas ruas e a caçada pelos telhados.",
+        "Agentes federais caçam o chefe do cartel colombiano entre atentados urbanos e fugas nos telhados.",
         "De uma fazenda luxuosa com zoológico particular até a política, o cartel desafia o estado.",
         "Agentes estrangeiros e policiais locais perseguem o traficante que ergueu um império da cocaína."
       ],
@@ -14873,7 +14873,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A narração ácida acompanha traições, bombas nas ruas e a caçada pelos telhados."
+          "Agentes federais caçam o chefe do cartel colombiano entre atentados urbanos e fugas nos telhados."
         ],
         "medio": [
           "De uma fazenda luxuosa com zoológico particular até a política, o cartel desafia o estado."
@@ -14982,7 +14982,7 @@
         "núcleos"
       ],
       "phrases": [
-        "Férias caóticas e almoços de domingo mostram que cada choque de gerações termina em abraço.",
+        "Três núcleos familiares ligados ao patriarca teimoso encaram câmeras e choques culturais cômicos.",
         "Do degrau quebrado na escada às manias competitivas dos casais, o cotidiano vira comédia.",
         "Três núcleos de parentes muito diferentes comentam suas trapalhadas em formato de entrevista."
       ],
@@ -15002,7 +15002,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Férias caóticas e almoços de domingo mostram que cada choque de gerações termina em abraço."
+          "Três núcleos familiares ligados ao patriarca teimoso encaram câmeras e choques culturais cômicos."
         ],
         "medio": [
           "Do degrau quebrado na escada às manias competitivas dos casais, o cotidiano vira comédia."
@@ -15111,7 +15111,7 @@
         "roteirista"
       ],
       "phrases": [
-        "Diálogos improvisados e olhares desconfiados elevam o desconforto social ao limite do riso.",
+        "Um roteirista rabugento e milionário arruma briga em cafés e festas por qualquer etiqueta boba.",
         "Entre partidas de golfe, jantares chiques e gafes sem filtro, acumula inimigos na vizinhança.",
         "Um roteirista rico e rabugento transforma pequenas regras de etiqueta em brigas gigantescas."
       ],
@@ -15131,7 +15131,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Diálogos improvisados e olhares desconfiados elevam o desconforto social ao limite do riso."
+          "Um roteirista rabugento e milionário arruma briga em cafés e festas por qualquer etiqueta boba."
         ],
         "medio": [
           "Entre partidas de golfe, jantares chiques e gafes sem filtro, acumula inimigos na vizinhança."
@@ -15154,7 +15154,7 @@
         "herdeiros"
       ],
       "phrases": [
-        "Um narrador irônico desmente em voz alta cada mentira contada pelos herdeiros egocêntricos.",
+        "O filho sensato tenta salvar a construtora da família enquanto irmãos mimados aprontam farsas.",
         "Parentes mimados, um irmão metido a mágica e uma barraca de banana geram caos constante.",
         "Após o patriarca ser preso por fraude, o filho sensato tenta salvar a empresa quebrada."
       ],
@@ -15174,7 +15174,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Um narrador irônico desmente em voz alta cada mentira contada pelos herdeiros egocêntricos."
+          "O filho sensato tenta salvar a construtora da família enquanto irmãos mimados aprontam farsas."
         ],
         "medio": [
           "Parentes mimados, um irmão metido a mágica e uma barraca de banana geram caos constante."
@@ -15197,7 +15197,7 @@
         "advogado"
       ],
       "phrases": [
-        "Guerras de paintball no campus e paródias de cinema transformam provas comuns em épicos.",
+        "Um ex-advogado forma grupo falso de estudos na faculdade comunitária e vira paródia de cinema.",
         "Ao redor de uma mesa de estudos, colegas excêntricos viram amigos leais em episódios criativos.",
         "Com diploma cassado, um advogado malandro entra numa faculdade pública e monta um grupo falso."
       ],
@@ -15217,7 +15217,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Guerras de paintball no campus e paródias de cinema transformam provas comuns em épicos."
+          "Um ex-advogado forma grupo falso de estudos na faculdade comunitária e vira paródia de cinema."
         ],
         "medio": [
           "Ao redor de uma mesa de estudos, colegas excêntricos viram amigos leais em episódios criativos."
@@ -15275,7 +15275,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "asma",
-      "phrase": "Divide o turno numa clínica de animais com os treinos do colégio e sua moto.",
+      "phrase": "Filho da enfermeira do hospital e melhor amigo do jovem sarcástico do jipe azul.",
       "words": [
         "asma",
         "alcateia",
@@ -15283,9 +15283,9 @@
         "clínica"
       ],
       "phrases": [
-        "Descobriu na mata noturna que o instinto mais forte pode ser guiado pela compaixão.",
-        "Divide o turno numa clínica de animais com os treinos do colégio e sua moto.",
-        "Carrega uma bombinha de asma no bolso antes de liderar uma jovem alcateia."
+        "Adolescente asmático mordido na floresta que vira o protagonista alfa de coração gentil.",
+        "Filho da enfermeira do hospital e melhor amigo do jovem sarcástico do jipe azul.",
+        "Carrega bombinha de asma, trabalha na clínica animal e lidera a jovem alcateia."
       ],
       "levels": {
         "dificil": [
@@ -15303,13 +15303,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Descobriu na mata noturna que o instinto mais forte pode ser guiado pela compaixão."
+          "Adolescente asmático mordido na floresta que vira o protagonista alfa de coração gentil."
         ],
         "medio": [
-          "Divide o turno numa clínica de animais com os treinos do colégio e sua moto."
+          "Filho da enfermeira do hospital e melhor amigo do jovem sarcástico do jipe azul."
         ],
         "facil": [
-          "Carrega uma bombinha de asma no bolso antes de liderar uma jovem alcateia."
+          "Carrega bombinha de asma, trabalha na clínica animal e lidera a jovem alcateia."
         ]
       }
     },
@@ -15318,7 +15318,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "bastão",
-      "phrase": "Liga pistas com barbante vermelho num quadro gigante cheio de recortes.",
+      "phrase": "Liga pistas com barbante vermelho num quadro cheio de recortes tentando proteger o bando.",
       "words": [
         "bastão",
         "quadro",
@@ -15326,9 +15326,9 @@
         "lanterna"
       ],
       "phrases": [
-        "O sarcasmo acelerado costuma esconder o medo constante de perder quem ama.",
-        "Liga pistas com barbante vermelho num quadro gigante cheio de recortes.",
-        "Dirige um jipe azul barulhento usando um bastão de beisebol contra monstros."
+        "Melhor amigo humano e sarcástico do lobisomem protagonista, filho único do xerife local.",
+        "Liga pistas com barbante vermelho num quadro cheio de recortes tentando proteger o bando.",
+        "Dirige um jipe azul barulhento e encara monstros armado apenas com um bastão de beisebol."
       ],
       "levels": {
         "dificil": [
@@ -15346,13 +15346,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O sarcasmo acelerado costuma esconder o medo constante de perder quem ama."
+          "Melhor amigo humano e sarcástico do lobisomem protagonista, filho único do xerife local."
         ],
         "medio": [
-          "Liga pistas com barbante vermelho num quadro gigante cheio de recortes."
+          "Liga pistas com barbante vermelho num quadro cheio de recortes tentando proteger o bando."
         ],
         "facil": [
-          "Dirige um jipe azul barulhento usando um bastão de beisebol contra monstros."
+          "Dirige um jipe azul barulhento e encara monstros armado apenas com um bastão de beisebol."
         ]
       }
     },
@@ -15361,7 +15361,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "jaqueta",
-      "phrase": "Vive isolado num galpão de ferro após fugir dos escombros da casa queimada.",
+      "phrase": "Irmão da lobisomem fugitiva e pai de um adolescente tímido que veste a camisa de goleiro.",
       "words": [
         "jaqueta",
         "galpão",
@@ -15369,9 +15369,9 @@
         "couro"
       ],
       "phrases": [
-        "Carrega o peso da culpa antiga e quase nunca demonstra confiança logo de cara.",
-        "Vive isolado num galpão de ferro após fugir dos escombros da casa queimada.",
-        "Usa jaqueta de couro preta e exibe uma tatuagem em espiral nas costas."
+        "Sobrinho sombrio do tio psicopata e mentor casca-grossa que perdeu a família no incêndio.",
+        "Irmão da lobisomem fugitiva e pai de um adolescente tímido que veste a camisa de goleiro.",
+        "Usa jaqueta de couro preta, mora num galpão e exibe tatuagem em espiral nas costas."
       ],
       "levels": {
         "dificil": [
@@ -15389,13 +15389,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Carrega o peso da culpa antiga e quase nunca demonstra confiança logo de cara."
+          "Sobrinho sombrio do tio psicopata e mentor casca-grossa que perdeu a família no incêndio."
         ],
         "medio": [
-          "Vive isolado num galpão de ferro após fugir dos escombros da casa queimada."
+          "Irmão da lobisomem fugitiva e pai de um adolescente tímido que veste a camisa de goleiro."
         ],
         "facil": [
-          "Usa jaqueta de couro preta e exibe uma tatuagem em espiral nas costas."
+          "Usa jaqueta de couro preta, mora num galpão e exibe tatuagem em espiral nas costas."
         ]
       }
     },
@@ -15404,7 +15404,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "grito",
-      "phrase": "Resolve qualquer equação no quadro enquanto escuta sussurros antes de tragédias.",
+      "phrase": "Resolve equações difíceis no quadro enquanto escuta sussurros que anunciam mortes próximas.",
       "words": [
         "grito",
         "premonição",
@@ -15412,9 +15412,9 @@
         "ruiva"
       ],
       "phrases": [
-        "Escondeu a genialidade por trás da aparência popular até aceitar o próprio dom.",
-        "Resolve qualquer equação no quadro enquanto escuta sussurros antes de tragédias.",
-        "Solta um grito agudo capaz de anunciar uma premonição sombria no corredor."
+        "Melhor amiga ruiva e genial da arqueira, filha da conselheira escolar com grito mortal.",
+        "Resolve equações difíceis no quadro enquanto escuta sussurros que anunciam mortes próximas.",
+        "Descobre ser uma banshee cujo grito agudo prevê tragédias pelos corredores do colégio."
       ],
       "levels": {
         "dificil": [
@@ -15432,13 +15432,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Escondeu a genialidade por trás da aparência popular até aceitar o próprio dom."
+          "Melhor amiga ruiva e genial da arqueira, filha da conselheira escolar com grito mortal."
         ],
         "medio": [
-          "Resolve qualquer equação no quadro enquanto escuta sussurros antes de tragédias."
+          "Resolve equações difíceis no quadro enquanto escuta sussurros que anunciam mortes próximas."
         ],
         "facil": [
-          "Solta um grito agudo capaz de anunciar uma premonição sombria no corredor."
+          "Descobre ser uma banshee cujo grito agudo prevê tragédias pelos corredores do colégio."
         ]
       }
     },
@@ -15447,7 +15447,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "arco",
-      "phrase": "Aprendeu a usar adaga e flecha pela linhagem familiar sem perder a firmeza.",
+      "phrase": "Sobrinha da caçadora cruel e neta do patriarca vingativo que treina com armas da família.",
       "words": [
         "arco",
         "adaga",
@@ -15455,9 +15455,9 @@
         "prata"
       ],
       "phrases": [
-        "Oscila entre a lealdade ao sangue familiar e o afeto por quem deveria caçar.",
-        "Aprendeu a usar adaga e flecha pela linhagem familiar sem perder a firmeza.",
-        "Treina pontaria com arco e uma aljava cheia de pontas feitas para caçada."
+        "Filha do caçador rígido e primeiro grande amor do protagonista mordido na floresta.",
+        "Sobrinha da caçadora cruel e neta do patriarca vingativo que treina com armas da família.",
+        "Atira com arco e aljava de flechas de prata enquanto oscila entre caçar e proteger amigos."
       ],
       "levels": {
         "dificil": [
@@ -15475,13 +15475,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Oscila entre a lealdade ao sangue familiar e o afeto por quem deveria caçar."
+          "Filha do caçador rígido e primeiro grande amor do protagonista mordido na floresta."
         ],
         "medio": [
-          "Aprendeu a usar adaga e flecha pela linhagem familiar sem perder a firmeza."
+          "Sobrinha da caçadora cruel e neta do patriarca vingativo que treina com armas da família."
         ],
         "facil": [
-          "Treina pontaria com arco e uma aljava cheia de pontas feitas para caçada."
+          "Atira com arco e aljava de flechas de prata enquanto oscila entre caçar e proteger amigos."
         ]
       }
     },
@@ -15490,7 +15490,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "coiote",
-      "phrase": "Age com franqueza direta e dormiu em toca fria antes de voltar ao colégio.",
+      "phrase": "Namorada direta do amigo do jipe azul que dormiu em toca fria antes de voltar à escola.",
       "words": [
         "coiote",
         "floresta",
@@ -15498,9 +15498,9 @@
         "toca"
       ],
       "phrases": [
-        "Ainda estranha regras sociais e prefere respostas curtas a rodeios educados.",
-        "Age com franqueza direta e dormiu em toca fria antes de voltar ao colégio.",
-        "Passou anos escondida na floresta vivendo como coiote selvagem perto da represa."
+        "Filha biológica do tio lobisomem vilão que cresceu adotada após acidente na estrada.",
+        "Namorada direta do amigo do jipe azul que dormiu em toca fria antes de voltar à escola.",
+        "Passou oito anos na floresta vivendo como coiote selvagem perto da represa."
       ],
       "levels": {
         "dificil": [
@@ -15518,13 +15518,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Ainda estranha regras sociais e prefere respostas curtas a rodeios educados."
+          "Filha biológica do tio lobisomem vilão que cresceu adotada após acidente na estrada."
         ],
         "medio": [
-          "Age com franqueza direta e dormiu em toca fria antes de voltar ao colégio."
+          "Namorada direta do amigo do jipe azul que dormiu em toca fria antes de voltar à escola."
         ],
         "facil": [
-          "Passou anos escondida na floresta vivendo como coiote selvagem perto da represa."
+          "Passou oito anos na floresta vivendo como coiote selvagem perto da represa."
         ]
       }
     },
@@ -15533,7 +15533,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "katana",
-      "phrase": "Sua aura flamejante lembra uma raposa elétrica quando brande a lâmina em combate.",
+      "phrase": "Segundo amor do protagonista alfa e descendente da mãe que escondeu segredos de guerra.",
       "words": [
         "katana",
         "raposa",
@@ -15541,9 +15541,9 @@
         "trovão"
       ],
       "phrases": [
-        "Tenta se adaptar à cidade nova enquanto teme a entidade antiga dentro de si.",
-        "Sua aura flamejante lembra uma raposa elétrica quando brande a lâmina em combate.",
-        "Carrega uma katana escondida no cinto enquanto canaliza a energia do trovão."
+        "Filha novata do professor de história que desperta um espírito de raposa elétrica no colégio.",
+        "Segundo amor do protagonista alfa e descendente da mãe que escondeu segredos de guerra.",
+        "Empunha katana presa ao cinto enquanto solta aura flamejante de raposa e trovão."
       ],
       "levels": {
         "dificil": [
@@ -15561,13 +15561,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Tenta se adaptar à cidade nova enquanto teme a entidade antiga dentro de si."
+          "Filha novata do professor de história que desperta um espírito de raposa elétrica no colégio."
         ],
         "medio": [
-          "Sua aura flamejante lembra uma raposa elétrica quando brande a lâmina em combate."
+          "Segundo amor do protagonista alfa e descendente da mãe que escondeu segredos de guerra."
         ],
         "facil": [
-          "Carrega uma katana escondida no cinto enquanto canaliza a energia do trovão."
+          "Empunha katana presa ao cinto enquanto solta aura flamejante de raposa e trovão."
         ]
       }
     },
@@ -15576,7 +15576,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "raiva",
-      "phrase": "Caiu num poço antigo antes de ganhar força bruta e aprender a frear o punho.",
+      "phrase": "Caiu no fundo de um poço escuro antes de precisar domar o punho em noites de lua cheia.",
       "words": [
         "raiva",
         "punho",
@@ -15584,9 +15584,9 @@
         "luar"
       ],
       "phrases": [
-        "Precisa domar o próprio temperamento explosivo para não decepcionar seu mentor.",
-        "Caiu num poço antigo antes de ganhar força bruta e aprender a frear o punho.",
-        "Calça a chuteira para o campo, mas precisa conter a raiva crescente sob o luar."
+        "Primeiro beta criado pelo protagonista alfa, calouro de pavio curto do time de lacrosse.",
+        "Caiu no fundo de um poço escuro antes de precisar domar o punho em noites de lua cheia.",
+        "Atleta explosivo que usa a raiva crescente no campo e vira aprendiz do lobisomem gentil."
       ],
       "levels": {
         "dificil": [
@@ -15604,13 +15604,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Precisa domar o próprio temperamento explosivo para não decepcionar seu mentor."
+          "Primeiro beta criado pelo protagonista alfa, calouro de pavio curto do time de lacrosse."
         ],
         "medio": [
-          "Caiu num poço antigo antes de ganhar força bruta e aprender a frear o punho."
+          "Caiu no fundo de um poço escuro antes de precisar domar o punho em noites de lua cheia."
         ],
         "facil": [
-          "Calça a chuteira para o campo, mas precisa conter a raiva crescente sob o luar."
+          "Atleta explosivo que usa a raiva crescente no campo e vira aprendiz do lobisomem gentil."
         ]
       }
     },
@@ -15619,7 +15619,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "cachecol",
-      "phrase": "Sobreviveu a noites trancado no congelador do porão antes de aceitar proteção.",
+      "phrase": "Ficava trancado no congelador do porão pelo pai antes de virar aliado do protagonista.",
       "words": [
         "cachecol",
         "cova",
@@ -15627,9 +15627,9 @@
         "casaco"
       ],
       "phrases": [
-        "Transformou o trauma doméstico em silêncio arredio e lealdade discreta ao grupo.",
-        "Sobreviveu a noites trancado no congelador do porão antes de aceitar proteção.",
-        "Nunca abandona o cachecol comprido nem quando cava cova fria no cemitério."
+        "Primeiro recruta da alcateia do lobisomem cicatrizado, filho de um pai violento do cemitério.",
+        "Ficava trancado no congelador do porão pelo pai antes de virar aliado do protagonista.",
+        "Veste sempre um cachecol comprido mesmo quando cava cova fria no cemitério da cidade."
       ],
       "levels": {
         "dificil": [
@@ -15647,13 +15647,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Transformou o trauma doméstico em silêncio arredio e lealdade discreta ao grupo."
+          "Primeiro recruta da alcateia do lobisomem cicatrizado, filho de um pai violento do cemitério."
         ],
         "medio": [
-          "Sobreviveu a noites trancado no congelador do porão antes de aceitar proteção."
+          "Ficava trancado no congelador do porão pelo pai antes de virar aliado do protagonista."
         ],
         "facil": [
-          "Nunca abandona o cachecol comprido nem quando cava cova fria no cemitério."
+          "Veste sempre um cachecol comprido mesmo quando cava cova fria no cemitério da cidade."
         ]
       }
     },
@@ -15662,7 +15662,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "veneno",
-      "phrase": "Adora se olhar no espelho e dirigir carro esportivo antes de ganhar escama dura.",
+      "phrase": "Dirige carro esportivo caro até virar a criatura escamosa que paralisa rivais na piscina.",
       "words": [
         "veneno",
         "lagarto",
@@ -15670,9 +15670,9 @@
         "esportivo"
       ],
       "phrases": [
-        "Por trás da vaidade de capitão, esconde o pavor de descobrir que foi adotado.",
-        "Adora se olhar no espelho e dirigir carro esportivo antes de ganhar escama dura.",
-        "Seu veneno paralisante transforma o rival da piscina numa criatura de lagarto."
+        "Capitão vaidoso do lacrosse adotado ainda bebê e ex-namorado popular da ruiva genial.",
+        "Dirige carro esportivo caro até virar a criatura escamosa que paralisa rivais na piscina.",
+        "Usa veneno paralisante e escama dura de lagarto antes de ajudar o grupo contra ameaças."
       ],
       "levels": {
         "dificil": [
@@ -15690,13 +15690,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Por trás da vaidade de capitão, esconde o pavor de descobrir que foi adotado."
+          "Capitão vaidoso do lacrosse adotado ainda bebê e ex-namorado popular da ruiva genial."
         ],
         "medio": [
-          "Adora se olhar no espelho e dirigir carro esportivo antes de ganhar escama dura."
+          "Dirige carro esportivo caro até virar a criatura escamosa que paralisa rivais na piscina."
         ],
         "facil": [
-          "Seu veneno paralisante transforma o rival da piscina numa criatura de lagarto."
+          "Usa veneno paralisante e escama dura de lagarto antes de ajudar o grupo contra ameaças."
         ]
       }
     },
@@ -15705,7 +15705,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "farda",
-      "phrase": "Ex-técnico de explosivo que acorda cercado de cinza e chamas no meio da mata.",
+      "phrase": "Ex-técnico de explosivos que acorda nu e cercado de cinza após incêndios na floresta.",
       "words": [
         "farda",
         "fogueira",
@@ -15713,9 +15713,9 @@
         "chamas"
       ],
       "phrases": [
-        "Atende ocorrências comuns de dia sem entender por que o fogo nunca o queima.",
-        "Ex-técnico de explosivo que acorda cercado de cinza e chamas no meio da mata.",
-        "Atravessa uma fogueira inteira com a farda queimada sem sofrer arranhão algum."
+        "Jovem delegado parceiro do xerife que descobre ser um cão do inferno imune às chamas.",
+        "Ex-técnico de explosivos que acorda nu e cercado de cinza após incêndios na floresta.",
+        "Atravessa uma fogueira inteira de farda queimada sem sofrer um único arranhão."
       ],
       "levels": {
         "dificil": [
@@ -15733,13 +15733,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Atende ocorrências comuns de dia sem entender por que o fogo nunca o queima."
+          "Jovem delegado parceiro do xerife que descobre ser um cão do inferno imune às chamas."
         ],
         "medio": [
-          "Ex-técnico de explosivo que acorda cercado de cinza e chamas no meio da mata."
+          "Ex-técnico de explosivos que acorda nu e cercado de cinza após incêndios na floresta."
         ],
         "facil": [
-          "Atravessa uma fogueira inteira com a farda queimada sem sofrer arranhão algum."
+          "Atravessa uma fogueira inteira de farda queimada sem sofrer um único arranhão."
         ]
       }
     },
@@ -15748,7 +15748,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "biblioteca",
-      "phrase": "Ergue haltere no treino e anota pistas num caderno sem possuir poder sobrenatural.",
+      "phrase": "Ergue halteres no treino e anota pistas sobre monstros sem possuir garras nem presas.",
       "words": [
         "biblioteca",
         "estante",
@@ -15756,9 +15756,9 @@
         "óculos"
       ],
       "phrases": [
-        "Nunca foge da discussão mesmo sem contar com garras ou poder especial.",
-        "Ergue haltere no treino e anota pistas num caderno sem possuir poder sobrenatural.",
-        "Passa tardes inteiras na biblioteca consultando enciclopédia sobre mitos antigos."
+        "Melhor amigo humano do calouro explosivo e pesquisador fiel que não tem poderes.",
+        "Ergue halteres no treino e anota pistas sobre monstros sem possuir garras nem presas.",
+        "Passa tardes inteiras na biblioteca consultando enciclopédia sobre mitos e bestiários."
       ],
       "levels": {
         "dificil": [
@@ -15776,13 +15776,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Nunca foge da discussão mesmo sem contar com garras ou poder especial."
+          "Melhor amigo humano do calouro explosivo e pesquisador fiel que não tem poderes."
         ],
         "medio": [
-          "Ergue haltere no treino e anota pistas num caderno sem possuir poder sobrenatural."
+          "Ergue halteres no treino e anota pistas sobre monstros sem possuir garras nem presas."
         ],
         "facil": [
-          "Passa tardes inteiras na biblioteca consultando enciclopédia sobre mitos antigos."
+          "Passa tardes inteiras na biblioteca consultando enciclopédia sobre mitos e bestiários."
         ]
       }
     },
@@ -15791,7 +15791,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "invisível",
-      "phrase": "Escapa de perseguições provocando um sumiço silencioso perto da galeria escolar.",
+      "phrase": "Escapa de perseguidores ficando invisível nos corredores escuros perto do ginásio.",
       "words": [
         "invisível",
         "poeira",
@@ -15799,9 +15799,9 @@
         "sumiço"
       ],
       "phrases": [
-        "A sensação de ser ignorado por todos virou reflexo físico nas horas de perigo.",
-        "Escapa de perseguições provocando um sumiço silencioso perto da galeria escolar.",
-        "Usa camuflagem súbita no corredor para ficar invisível em meio à poeira cinza."
+        "Quimera tímida que vira namorado do amigo humano pesquisador com dom de sumir no ar.",
+        "Escapa de perseguidores ficando invisível nos corredores escuros perto do ginásio.",
+        "Usa camuflagem súbita para desaparecer na poeira e ajudar a equipe do calouro."
       ],
       "levels": {
         "dificil": [
@@ -15819,13 +15819,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "A sensação de ser ignorado por todos virou reflexo físico nas horas de perigo."
+          "Quimera tímida que vira namorado do amigo humano pesquisador com dom de sumir no ar."
         ],
         "medio": [
-          "Escapa de perseguições provocando um sumiço silencioso perto da galeria escolar."
+          "Escapa de perseguidores ficando invisível nos corredores escuros perto do ginásio."
         ],
         "facil": [
-          "Usa camuflagem súbita no corredor para ficar invisível em meio à poeira cinza."
+          "Usa camuflagem súbita para desaparecer na poeira e ajudar a equipe do calouro."
         ]
       }
     },
@@ -15834,7 +15834,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "blefe",
-      "phrase": "Esconde segredos do rio gelado sob uma máscara calculista num porão úmido.",
+      "phrase": "Esconde segredos do rio gelado onde perdeu a irmã enquanto finge ajudar o grupo.",
       "words": [
         "blefe",
         "porão",
@@ -15842,9 +15842,9 @@
         "rio"
       ],
       "phrases": [
-        "Manipula rivalidades antigas com paciência fria até conquistar a vaga que deseja.",
-        "Esconde segredos do rio gelado sob uma máscara calculista num porão úmido.",
-        "Chega numa caminhonete prateada oferecendo ajuda com blefe frio e sorriso calmo."
+        "Quimera manipuladora e ex-colega de infância do protagonista que tenta roubar a alcateia.",
+        "Esconde segredos do rio gelado onde perdeu a irmã enquanto finge ajudar o grupo.",
+        "Chega de caminhonete prateada oferecendo socorro com blefe frio e sorriso calculista."
       ],
       "levels": {
         "dificil": [
@@ -15862,13 +15862,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Manipula rivalidades antigas com paciência fria até conquistar a vaga que deseja."
+          "Quimera manipuladora e ex-colega de infância do protagonista que tenta roubar a alcateia."
         ],
         "medio": [
-          "Esconde segredos do rio gelado sob uma máscara calculista num porão úmido."
+          "Esconde segredos do rio gelado onde perdeu a irmã enquanto finge ajudar o grupo."
         ],
         "facil": [
-          "Chega numa caminhonete prateada oferecendo ajuda com blefe frio e sorriso calmo."
+          "Chega de caminhonete prateada oferecendo socorro com blefe frio e sorriso calculista."
         ]
       }
     },
@@ -15877,7 +15877,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "crise",
-      "phrase": "Abre o armário usando casaco amarelo e confiança renovada pelos corredores.",
+      "phrase": "Parceira do fortão da alcateia rival que troca o jeito discreto por jaqueta amarela.",
       "words": [
         "crise",
         "salto",
@@ -15885,9 +15885,9 @@
         "amarelo"
       ],
       "phrases": [
-        "Cansou de ser invisível e buscou uma transformação que custou caro demais.",
-        "Abre o armário usando casaco amarelo e confiança renovada pelos corredores.",
-        "Após sofrer uma crise na aula, troca o visual tímido por batom e salto alto."
+        "Colega tímida com epilepsia que aceita a mordida do alfa cicatrizado e muda todo o visual.",
+        "Parceira do fortão da alcateia rival que troca o jeito discreto por jaqueta amarela.",
+        "Após sofrer crise na aula de escalada, surge de batom e salto alto pelos corredores."
       ],
       "levels": {
         "dificil": [
@@ -15905,13 +15905,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cansou de ser invisível e buscou uma transformação que custou caro demais."
+          "Colega tímida com epilepsia que aceita a mordida do alfa cicatrizado e muda todo o visual."
         ],
         "medio": [
-          "Abre o armário usando casaco amarelo e confiança renovada pelos corredores."
+          "Parceira do fortão da alcateia rival que troca o jeito discreto por jaqueta amarela."
         ],
         "facil": [
-          "Após sofrer uma crise na aula, troca o visual tímido por batom e salto alto."
+          "Após sofrer crise na aula de escalada, surge de batom e salto alto pelos corredores."
         ]
       }
     },
@@ -15920,7 +15920,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "cofre",
-      "phrase": "Trabalhava vendendo bilhete na pista de patinação antes de virar aliado forte.",
+      "phrase": "Trabalhava vendendo bilhete na pista de patinação antes de virar aliado de grande força.",
       "words": [
         "cofre",
         "banco",
@@ -15928,9 +15928,9 @@
         "músculos"
       ],
       "phrases": [
-        "Procurava apenas companhia de verdade quando aceitou pagar o preço da mordida.",
-        "Trabalhava vendendo bilhete na pista de patinação antes de virar aliado forte.",
-        "Ficou trancado num cofre de banco escuro usando seus músculos contra a corrente."
+        "Colega solitário da piscina recrutado junto da loira de salto pela alcateia cicatrizada.",
+        "Trabalhava vendendo bilhete na pista de patinação antes de virar aliado de grande força.",
+        "Acaba preso num cofre escuro de banco usando seus músculos contra a corrente."
       ],
       "levels": {
         "dificil": [
@@ -15948,13 +15948,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Procurava apenas companhia de verdade quando aceitou pagar o preço da mordida."
+          "Colega solitário da piscina recrutado junto da loira de salto pela alcateia cicatrizada."
         ],
         "medio": [
-          "Trabalhava vendendo bilhete na pista de patinação antes de virar aliado forte."
+          "Trabalhava vendendo bilhete na pista de patinação antes de virar aliado de grande força."
         ],
         "facil": [
-          "Ficou trancado num cofre de banco escuro usando seus músculos contra a corrente."
+          "Acaba preso num cofre escuro de banco usando seus músculos contra a corrente."
         ]
       }
     },
@@ -15963,7 +15963,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "visco",
-      "phrase": "Passou anos em fuga pela selva antes de acabar presa dentro de um cofre fechado.",
+      "phrase": "Sobreviveu sozinha na selva antes de acabar trancada dentro de um cofre de banco.",
       "words": [
         "visco",
         "cofre",
@@ -15971,9 +15971,9 @@
         "irmã"
       ],
       "phrases": [
-        "Sobreviveu sozinha longe de casa e desconfia até das promessas do próprio irmão.",
-        "Passou anos em fuga pela selva antes de acabar presa dentro de um cofre fechado.",
-        "Quase não resiste ao veneno do visco enquanto reencontra a irmã mais velha perdida."
+        "Irmã mais nova do lobisomem cicatrizado que fugiu do incêndio familiar para a mata.",
+        "Sobreviveu sozinha na selva antes de acabar trancada dentro de um cofre de banco.",
+        "Quase sucumbe ao veneno do visco quando reencontra o irmão alfa depois de anos."
       ],
       "levels": {
         "dificil": [
@@ -15991,13 +15991,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Sobreviveu sozinha longe de casa e desconfia até das promessas do próprio irmão."
+          "Irmã mais nova do lobisomem cicatrizado que fugiu do incêndio familiar para a mata."
         ],
         "medio": [
-          "Passou anos em fuga pela selva antes de acabar presa dentro de um cofre fechado."
+          "Sobreviveu sozinha na selva antes de acabar trancada dentro de um cofre de banco."
         ],
         "facil": [
-          "Quase não resiste ao veneno do visco enquanto reencontra a irmã mais velha perdida."
+          "Quase sucumbe ao veneno do visco quando reencontra o irmão alfa depois de anos."
         ]
       }
     },
@@ -16006,7 +16006,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "capacete",
-      "phrase": "Usa jaqueta escura e capacete antes de avançar junto do irmão em dupla perigosa.",
+      "phrase": "Usa jaqueta escura e capacete formando dupla letal sobre duas rodas com o irmão calmo.",
       "words": [
         "capacete",
         "moto",
@@ -16014,9 +16014,9 @@
         "punhos"
       ],
       "phrases": [
-        "Age por impulso e enfrenta consequências duras só para provar que mudou de lado.",
-        "Usa jaqueta escura e capacete antes de avançar junto do irmão em dupla perigosa.",
-        "Ruge pelo escapamento da moto e resolve disputas usando punhos fechados no asfalto."
+        "Metade mais impulsiva da dupla de motoqueiros que se envolve com a ruiva e depois muda de lado.",
+        "Usa jaqueta escura e capacete formando dupla letal sobre duas rodas com o irmão calmo.",
+        "Ruge no escapamento da moto e resolve disputas usando punhos fechados no asfalto."
       ],
       "levels": {
         "dificil": [
@@ -16034,13 +16034,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Age por impulso e enfrenta consequências duras só para provar que mudou de lado."
+          "Metade mais impulsiva da dupla de motoqueiros que se envolve com a ruiva e depois muda de lado."
         ],
         "medio": [
-          "Usa jaqueta escura e capacete antes de avançar junto do irmão em dupla perigosa."
+          "Usa jaqueta escura e capacete formando dupla letal sobre duas rodas com o irmão calmo."
         ],
         "facil": [
-          "Ruge pelo escapamento da moto e resolve disputas usando punhos fechados no asfalto."
+          "Ruge no escapamento da moto e resolve disputas usando punhos fechados no asfalto."
         ]
       }
     },
@@ -16049,7 +16049,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "garupa",
-      "phrase": "Mostra lado leal na garupa de couro enquanto tenta deixar rivalidades para trás.",
+      "phrase": "Mostra lado protetor na garupa de couro enquanto tenta abandonar a guerra das matilhas.",
       "words": [
         "garupa",
         "dupla",
@@ -16057,9 +16057,9 @@
         "couro"
       ],
       "phrases": [
-        "Sempre ponderou mais que a própria dupla, buscando saída longe da guerra de matilhas.",
-        "Mostra lado leal na garupa de couro enquanto tenta deixar rivalidades para trás.",
-        "Firma a bota no pedal e segura o guidão pela estrada ao lado da sua dupla fiel."
+        "Metade mais sensata da dupla de motoqueiros, namorado do goleiro popular e oposto do irmão.",
+        "Mostra lado protetor na garupa de couro enquanto tenta abandonar a guerra das matilhas.",
+        "Firma a bota no pedal pela estrada tentando sobreviver ao lado da própria dupla."
       ],
       "levels": {
         "dificil": [
@@ -16077,13 +16077,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Sempre ponderou mais que a própria dupla, buscando saída longe da guerra de matilhas."
+          "Metade mais sensata da dupla de motoqueiros, namorado do goleiro popular e oposto do irmão."
         ],
         "medio": [
-          "Mostra lado leal na garupa de couro enquanto tenta deixar rivalidades para trás."
+          "Mostra lado protetor na garupa de couro enquanto tenta abandonar a guerra das matilhas."
         ],
         "facil": [
-          "Firma a bota no pedal e segura o guidão pela estrada ao lado da sua dupla fiel."
+          "Firma a bota no pedal pela estrada tentando sobreviver ao lado da própria dupla."
         ]
       }
     },
@@ -16092,7 +16092,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "trave",
-      "phrase": "Treina chute firme perto da trave na grama antes de dividir segredos na escola.",
+      "phrase": "Treina chute firme perto da trave enquanto esconde o segredo para proteger a irmã.",
       "words": [
         "trave",
         "luvas",
@@ -16100,9 +16100,9 @@
         "grama"
       ],
       "phrases": [
-        "Engole o rancor antigo no campo para cuidar da irmã mais velha que cria a casa.",
-        "Treina chute firme perto da trave na grama antes de dividir segredos na escola.",
-        "Trabalha à noite numa boate para pagar boleto e defender a família sem reclamar."
+        "Quimera rival no campo que vira grande amor inicial do calouro explosivo da alcateia.",
+        "Treina chute firme perto da trave enquanto esconde o segredo para proteger a irmã.",
+        "Trabalha à noite numa boate para ajudar em casa sem revelar a vida sobrenatural."
       ],
       "levels": {
         "dificil": [
@@ -16120,13 +16120,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Engole o rancor antigo no campo para cuidar da irmã mais velha que cria a casa."
+          "Quimera rival no campo que vira grande amor inicial do calouro explosivo da alcateia."
         ],
         "medio": [
-          "Treina chute firme perto da trave na grama antes de dividir segredos na escola."
+          "Treina chute firme perto da trave enquanto esconde o segredo para proteger a irmã."
         ],
         "facil": [
-          "Trabalha à noite numa boate para pagar boleto e defender a família sem reclamar."
+          "Trabalha à noite numa boate para ajudar em casa sem revelar a vida sobrenatural."
         ]
       }
     },
@@ -16135,7 +16135,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "taco",
-      "phrase": "Esconde presas afiadas e disciplina serena por baixo do colete do uniforme.",
+      "phrase": "Esconde presas afiadas e disciplina calma por baixo do uniforme da escola rival.",
       "words": [
         "taco",
         "presas",
@@ -16143,9 +16143,9 @@
         "gramado"
       ],
       "phrases": [
-        "Defende o próprio bando com orgulho atlético mesmo quando evita começar brigas.",
-        "Esconde presas afiadas e disciplina serena por baixo do colete do uniforme.",
-        "Ergue o taco no gramado diante do placar apertado como capitão de escola rival."
+        "Capitão rival de lacrosse que estuda com a irmã caçula e defende o bando budista.",
+        "Esconde presas afiadas e disciplina calma por baixo do uniforme da escola rival.",
+        "Ergue o taco no gramado diante do placar apertado e vira aliado do grupo."
       ],
       "levels": {
         "dificil": [
@@ -16163,13 +16163,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Defende o próprio bando com orgulho atlético mesmo quando evita começar brigas."
+          "Capitão rival de lacrosse que estuda com a irmã caçula e defende o bando budista."
         ],
         "medio": [
-          "Esconde presas afiadas e disciplina serena por baixo do colete do uniforme."
+          "Esconde presas afiadas e disciplina calma por baixo do uniforme da escola rival."
         ],
         "facil": [
-          "Ergue o taco no gramado diante do placar apertado como capitão de escola rival."
+          "Ergue o taco no gramado diante do placar apertado e vira aliado do grupo."
         ]
       }
     },
@@ -16178,7 +16178,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "caçula",
-      "phrase": "Mostra coragem de atleta e determinação como a caçula mais atenta do grupo.",
+      "phrase": "Mostra coragem de atleta acompanhando o irmão mais velho nas caçadas noturnas.",
       "words": [
         "caçula",
         "trilha",
@@ -16186,9 +16186,9 @@
         "corrida"
       ],
       "phrases": [
-        "Recusa ficar para trás nas buscas noturnas e encara o perigo sem hesitar.",
-        "Mostra coragem de atleta e determinação como a caçula mais atenta do grupo.",
-        "Dispara pela pista de corrida e segue cada trilha na mata para proteger o irmão."
+        "Irmã caçula e corredora fiel do capitão lobisomem da escola rival que nunca recua.",
+        "Mostra coragem de atleta acompanhando o irmão mais velho nas caçadas noturnas.",
+        "Dispara pela pista e segue cada trilha na mata para defender o bando da escola."
       ],
       "levels": {
         "dificil": [
@@ -16206,13 +16206,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Recusa ficar para trás nas buscas noturnas e encara o perigo sem hesitar."
+          "Irmã caçula e corredora fiel do capitão lobisomem da escola rival que nunca recua."
         ],
         "medio": [
-          "Mostra coragem de atleta e determinação como a caçula mais atenta do grupo."
+          "Mostra coragem de atleta acompanhando o irmão mais velho nas caçadas noturnas."
         ],
         "facil": [
-          "Dispara pela pista de corrida e segue cada trilha na mata para proteger o irmão."
+          "Dispara pela pista e segue cada trilha na mata para defender o bando da escola."
         ]
       }
     },
@@ -16221,7 +16221,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "goleiro",
-      "phrase": "Joga como goleiro no estádio iluminado tentando honrar a família ainda adolescente.",
+      "phrase": "Joga como goleiro no estádio iluminado tentando honrar o nome do pai diante da turma.",
       "words": [
         "goleiro",
         "estádio",
@@ -16229,9 +16229,9 @@
         "adolescente"
       ],
       "phrases": [
-        "Carrega o peso de um sobrenome lendário enquanto tenta superar a própria timidez.",
-        "Joga como goleiro no estádio iluminado tentando honrar a família ainda adolescente.",
-        "Rouba as chaves e solta a trava do jipe antes de encarar o luar com receio."
+        "Filho adolescente do lobisomem de jaqueta preta que ainda esconde o medo da própria herança.",
+        "Joga como goleiro no estádio iluminado tentando honrar o nome do pai diante da turma.",
+        "Rouba as chaves do velho jipe azul do amigo da família antes de encarar o luar."
       ],
       "levels": {
         "dificil": [
@@ -16249,13 +16249,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Carrega o peso de um sobrenome lendário enquanto tenta superar a própria timidez."
+          "Filho adolescente do lobisomem de jaqueta preta que ainda esconde o medo da própria herança."
         ],
         "medio": [
-          "Joga como goleiro no estádio iluminado tentando honrar a família ainda adolescente."
+          "Joga como goleiro no estádio iluminado tentando honrar o nome do pai diante da turma."
         ],
         "facil": [
-          "Rouba as chaves e solta a trava do jipe antes de encarar o luar com receio."
+          "Rouba as chaves do velho jipe azul do amigo da família antes de encarar o luar."
         ]
       }
     },
@@ -16264,7 +16264,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "faísca",
-      "phrase": "Atua como guerreira decidida iluminando o caminho com fogo e lanterna brilhante.",
+      "phrase": "Guerreira decidida que ilumina o caminho sombrio com fogo e lanterna brilhante.",
       "words": [
         "faísca",
         "espada",
@@ -16272,9 +16272,9 @@
         "guerreira"
       ],
       "phrases": [
-        "Mistura disciplina ancestral com determinação firme diante de forças que avançam.",
-        "Atua como guerreira decidida iluminando o caminho com fogo e lanterna brilhante.",
-        "Conduz uma espada envolta em faísca e brasa para enfrentar criaturas das sombras."
+        "Espadachim jovem aliada do calouro explosivo no filme que combate o espírito de raposa.",
+        "Guerreira decidida que ilumina o caminho sombrio com fogo e lanterna brilhante.",
+        "Brandindo espada envolta em faísca e brasa, ajuda o grupo contra criaturas das sombras."
       ],
       "levels": {
         "dificil": [
@@ -16292,13 +16292,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mistura disciplina ancestral com determinação firme diante de forças que avançam."
+          "Espadachim jovem aliada do calouro explosivo no filme que combate o espírito de raposa."
         ],
         "medio": [
-          "Atua como guerreira decidida iluminando o caminho com fogo e lanterna brilhante."
+          "Guerreira decidida que ilumina o caminho sombrio com fogo e lanterna brilhante."
         ],
         "facil": [
-          "Conduz uma espada envolta em faísca e brasa para enfrentar criaturas das sombras."
+          "Brandindo espada envolta em faísca e brasa, ajuda o grupo contra criaturas das sombras."
         ]
       }
     },
@@ -16307,7 +16307,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "distintivo",
-      "phrase": "Empilha pastas de casos antigos na delegacia enquanto ouve alertas pelo rádio.",
+      "phrase": "Empilha pastas sem explicação na delegacia antes de descobrir o mundo sobrenatural do filho.",
       "words": [
         "distintivo",
         "delegacia",
@@ -16315,9 +16315,9 @@
         "algema"
       ],
       "phrases": [
-        "Tenta conciliar o luto familiar com a rotina cheia de ocorrências sem explicação.",
-        "Empilha pastas de casos antigos na delegacia enquanto ouve alertas pelo rádio.",
-        "Carrega o distintivo e a algema na cintura ao sair de viatura na madrugada."
+        "Pai policial da cidade que cria sozinho o melhor amigo sarcástico do protagonista.",
+        "Empilha pastas sem explicação na delegacia antes de descobrir o mundo sobrenatural do filho.",
+        "Carrega distintivo e algema na cintura ao atender alertas de madrugada na viatura."
       ],
       "levels": {
         "dificil": [
@@ -16335,13 +16335,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Tenta conciliar o luto familiar com a rotina cheia de ocorrências sem explicação."
+          "Pai policial da cidade que cria sozinho o melhor amigo sarcástico do protagonista."
         ],
         "medio": [
-          "Empilha pastas de casos antigos na delegacia enquanto ouve alertas pelo rádio."
+          "Empilha pastas sem explicação na delegacia antes de descobrir o mundo sobrenatural do filho."
         ],
         "facil": [
-          "Carrega o distintivo e a algema na cintura ao sair de viatura na madrugada."
+          "Carrega distintivo e algema na cintura ao atender alertas de madrugada na viatura."
         ]
       }
     },
@@ -16350,7 +16350,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "enfermeira",
-      "phrase": "Cumpre longo plantão de estetoscópio no pescoço empurrando maca pelo hospital.",
+      "phrase": "Cumpre longos plantões no hospital e acoberta ferimentos estranhos dos jovens feridos.",
       "words": [
         "enfermeira",
         "maca",
@@ -16358,9 +16358,9 @@
         "hospital"
       ],
       "phrases": [
-        "Aprendeu a manter a calma na emergência mesmo sabendo que os casos não são comuns.",
-        "Cumpre longo plantão de estetoscópio no pescoço empurrando maca pelo hospital.",
-        "Enfermeira de jaleco azul que encobre ferimentos bizarros para salvar adolescentes."
+        "Mãe enfermeira dedicada do protagonista lobisomem que vira abrigo para toda a alcateia.",
+        "Cumpre longos plantões no hospital e acoberta ferimentos estranhos dos jovens feridos.",
+        "De jaleco e estetoscópio, empurra macas salvando aliados sem expor o segredo do filho."
       ],
       "levels": {
         "dificil": [
@@ -16378,13 +16378,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Aprendeu a manter a calma na emergência mesmo sabendo que os casos não são comuns."
+          "Mãe enfermeira dedicada do protagonista lobisomem que vira abrigo para toda a alcateia."
         ],
         "medio": [
-          "Cumpre longo plantão de estetoscópio no pescoço empurrando maca pelo hospital."
+          "Cumpre longos plantões no hospital e acoberta ferimentos estranhos dos jovens feridos."
         ],
         "facil": [
-          "Enfermeira de jaleco azul que encobre ferimentos bizarros para salvar adolescentes."
+          "De jaleco e estetoscópio, empurra macas salvando aliados sem expor o segredo do filho."
         ]
       }
     },
@@ -16393,7 +16393,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "arsenal",
-      "phrase": "Usa luva tática e espingarda mantendo código rígido ao enfrentar ameaças noturnas.",
+      "phrase": "Irmão da caçadora cruel e filho do velho manipulador que esconde um arsenal no porão.",
       "words": [
         "arsenal",
         "luva",
@@ -16401,9 +16401,9 @@
         "espingarda"
       ],
       "phrases": [
-        "Passou a questionar o código antigo quando percebeu quem realmente merecia proteção.",
-        "Usa luva tática e espingarda mantendo código rígido ao enfrentar ameaças noturnas.",
-        "Ajeita o coldre e o cartucho no sobretudo antes de abrir seu arsenal escondido."
+        "Pai caçador rígido da arqueira que abandona o ódio antigo para virar aliado da alcateia.",
+        "Irmão da caçadora cruel e filho do velho manipulador que esconde um arsenal no porão.",
+        "Ajeita o coldre e a espingarda no sobretudo antes de enfrentar ameaças noturnas."
       ],
       "levels": {
         "dificil": [
@@ -16421,13 +16421,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Passou a questionar o código antigo quando percebeu quem realmente merecia proteção."
+          "Pai caçador rígido da arqueira que abandona o ódio antigo para virar aliado da alcateia."
         ],
         "medio": [
-          "Usa luva tática e espingarda mantendo código rígido ao enfrentar ameaças noturnas."
+          "Irmão da caçadora cruel e filho do velho manipulador que esconde um arsenal no porão."
         ],
         "facil": [
-          "Ajeita o coldre e o cartucho no sobretudo antes de abrir seu arsenal escondido."
+          "Ajeita o coldre e a espingarda no sobretudo antes de enfrentar ameaças noturnas."
         ]
       }
     },
@@ -16436,7 +16436,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "bisturi",
-      "phrase": "Traça uma barreira de cinzas no balcão da clínica onde guarda cada frasco raro.",
+      "phrase": "Irmão da conselheira misteriosa que traça barreira de cinzas no balcão do consultório.",
       "words": [
         "bisturi",
         "clínica",
@@ -16444,9 +16444,9 @@
         "veterinário"
       ],
       "phrases": [
-        "Sempre diz só metade da resposta para forçar os jovens a pensar por conta própria.",
-        "Traça uma barreira de cinzas no balcão da clínica onde guarda cada frasco raro.",
-        "Veterinário calmo que larga o bisturi para orientar feridos com conselhos enigmáticos."
+        "Chefe veterinário e mentor enigmático do protagonista na clínica, emissário dos lobisomens.",
+        "Irmão da conselheira misteriosa que traça barreira de cinzas no balcão do consultório.",
+        "Larga o bisturi para curar criaturas feridas dando conselhos cheios de meias respostas."
       ],
       "levels": {
         "dificil": [
@@ -16464,13 +16464,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Sempre diz só metade da resposta para forçar os jovens a pensar por conta própria."
+          "Chefe veterinário e mentor enigmático do protagonista na clínica, emissário dos lobisomens."
         ],
         "medio": [
-          "Traça uma barreira de cinzas no balcão da clínica onde guarda cada frasco raro."
+          "Irmão da conselheira misteriosa que traça barreira de cinzas no balcão do consultório."
         ],
         "facil": [
-          "Veterinário calmo que larga o bisturi para orientar feridos com conselhos enigmáticos."
+          "Larga o bisturi para curar criaturas feridas dando conselhos cheios de meias respostas."
         ]
       }
     },
@@ -16479,7 +16479,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "apito",
-      "phrase": "Risca giz na lousa e toma café da garrafa térmica antes de ironizar o time.",
+      "phrase": "Risca giz na lousa e toma café da garrafa térmica antes de gritar com os reservas.",
       "words": [
         "apito",
         "prancheta",
@@ -16487,9 +16487,9 @@
         "arquibancada"
       ],
       "phrases": [
-        "Esconde algum afeto sincero pelos reservas embaixo de broncas e sarcasmos gritados.",
-        "Risca giz na lousa e toma café da garrafa térmica antes de ironizar o time.",
-        "Sopra o apito com força e grita no megafone apontando a prancheta na arquibancada."
+        "Técnico sarcástico e berrão do time de lacrosse que ironiza o amigo do jipe azul.",
+        "Risca giz na lousa e toma café da garrafa térmica antes de gritar com os reservas.",
+        "Sopra o apito e berra no megafone apontando a prancheta da arquibancada."
       ],
       "levels": {
         "dificil": [
@@ -16507,13 +16507,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Esconde algum afeto sincero pelos reservas embaixo de broncas e sarcasmos gritados."
+          "Técnico sarcástico e berrão do time de lacrosse que ironiza o amigo do jipe azul."
         ],
         "medio": [
-          "Risca giz na lousa e toma café da garrafa térmica antes de ironizar o time."
+          "Risca giz na lousa e toma café da garrafa térmica antes de gritar com os reservas."
         ],
         "facil": [
-          "Sopra o apito com força e grita no megafone apontando a prancheta na arquibancada."
+          "Sopra o apito e berra no megafone apontando a prancheta da arquibancada."
         ]
       }
     },
@@ -16522,7 +16522,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "notebook",
-      "phrase": "Goleiro tranquilo de fone no ouvido que percebe segredos sem perder o humor.",
+      "phrase": "Mantém fone no ouvido e humor tranquilo mesmo sabendo bem mais do que conta.",
       "words": [
         "notebook",
         "rede",
@@ -16530,8 +16530,8 @@
         "goleiro"
       ],
       "phrases": [
-        "Percebe bem mais sobre os mistérios da cidade do que deixa transparecer nos corredores.",
-        "Goleiro tranquilo de fone no ouvido que percebe segredos sem perder o humor.",
+        "Goleiro hacker da escola e namorado do gêmeo alfa mais calmo que desconfia dos mistérios.",
+        "Mantém fone no ouvido e humor tranquilo mesmo sabendo bem mais do que conta.",
         "Mexendo no roteador e no notebook, rastreia falhas suspeitas pela rede do colégio."
       ],
       "levels": {
@@ -16550,10 +16550,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Percebe bem mais sobre os mistérios da cidade do que deixa transparecer nos corredores."
+          "Goleiro hacker da escola e namorado do gêmeo alfa mais calmo que desconfia dos mistérios."
         ],
         "medio": [
-          "Goleiro tranquilo de fone no ouvido que percebe segredos sem perder o humor."
+          "Mantém fone no ouvido e humor tranquilo mesmo sabendo bem mais do que conta."
         ],
         "facil": [
           "Mexendo no roteador e no notebook, rastreia falhas suspeitas pela rede do colégio."
@@ -16565,7 +16565,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "escopeta",
-      "phrase": "Mercenária marcada por cicatriz profunda que cobra caro para resgatar aliados.",
+      "phrase": "Exibe cicatriz marcante e cobra caro para encarar monstros sem discursos heroicos.",
       "words": [
         "escopeta",
         "poeira",
@@ -16573,8 +16573,8 @@
         "mercenária"
       ],
       "phrases": [
-        "Não confia em discursos heroicos e sempre pergunta o preço antes de aceitar missão.",
-        "Mercenária marcada por cicatriz profunda que cobra caro para resgatar aliados.",
+        "Mercenária durona contratada para resgates que vira parceira do lobisomem de jaqueta.",
+        "Exibe cicatriz marcante e cobra caro para encarar monstros sem discursos heroicos.",
         "Cruza a fronteira sob poeira quente portando cartucheira e escopeta de cano duplo."
       ],
       "levels": {
@@ -16593,10 +16593,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Não confia em discursos heroicos e sempre pergunta o preço antes de aceitar missão."
+          "Mercenária durona contratada para resgates que vira parceira do lobisomem de jaqueta."
         ],
         "medio": [
-          "Mercenária marcada por cicatriz profunda que cobra caro para resgatar aliados."
+          "Exibe cicatriz marcante e cobra caro para encarar monstros sem discursos heroicos."
         ],
         "facil": [
           "Cruza a fronteira sob poeira quente portando cartucheira e escopeta de cano duplo."
@@ -16608,7 +16608,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "camisola",
-      "phrase": "Rabisca uma cifra estranha enquanto escuta uma fita velha escondida no quarto.",
+      "phrase": "Rabisca cifras estranhas escutando fita velha antes de avisar sobre mortes próximas.",
       "words": [
         "camisola",
         "sussurro",
@@ -16616,8 +16616,8 @@
         "sanatório"
       ],
       "phrases": [
-        "Repete avisos cifrados sobre tragédias futuras como quem sintoniza um rádio quebrado.",
-        "Rabisca uma cifra estranha enquanto escuta uma fita velha escondida no quarto.",
+        "Banshee frágil trancada no sanatório que ajuda a ruiva genial a entender o próprio grito.",
+        "Rabisca cifras estranhas escutando fita velha antes de avisar sobre mortes próximas.",
         "De camisola no sanatório, ouve sussurro constante através das paredes silenciosas."
       ],
       "levels": {
@@ -16636,10 +16636,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Repete avisos cifrados sobre tragédias futuras como quem sintoniza um rádio quebrado."
+          "Banshee frágil trancada no sanatório que ajuda a ruiva genial a entender o próprio grito."
         ],
         "medio": [
-          "Rabisca uma cifra estranha enquanto escuta uma fita velha escondida no quarto."
+          "Rabisca cifras estranhas escutando fita velha antes de avisar sobre mortes próximas."
         ],
         "facil": [
           "De camisola no sanatório, ouve sussurro constante através das paredes silenciosas."
@@ -16651,7 +16651,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "bengala",
-      "phrase": "Apoia a mão na bengala com calma de monge para guiar refugiados em segurança.",
+      "phrase": "Apoia a mão na bengala com calma de monge para guiar refugiados fora da guerra.",
       "words": [
         "bengala",
         "chá",
@@ -16659,8 +16659,8 @@
         "monge"
       ],
       "phrases": [
-        "Cultiva paz rígida mesmo depois de perder boa parte do bando em emboscadas antigas.",
-        "Apoia a mão na bengala com calma de monge para guiar refugiados em segurança.",
+        "Alfa veterana e pacifista que acolhe o capitão da escola rival numa alcateia budista.",
+        "Apoia a mão na bengala com calma de monge para guiar refugiados fora da guerra.",
         "Serve chá quente do bule junto ao incenso dentro de uma cabana cercada por pinheiros."
       ],
       "levels": {
@@ -16679,10 +16679,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cultiva paz rígida mesmo depois de perder boa parte do bando em emboscadas antigas."
+          "Alfa veterana e pacifista que acolhe o capitão da escola rival numa alcateia budista."
         ],
         "medio": [
-          "Apoia a mão na bengala com calma de monge para guiar refugiados em segurança."
+          "Apoia a mão na bengala com calma de monge para guiar refugiados fora da guerra."
         ],
         "facil": [
           "Serve chá quente do bule junto ao incenso dentro de uma cabana cercada por pinheiros."
@@ -16694,7 +16694,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "adaga",
-      "phrase": "Guarda num baú antigo uma adaga com cabo de marfim trazida de tempos remotos.",
+      "phrase": "Esposa do professor de história que guarda num baú antigo uma adaga com cabo de marfim.",
       "words": [
         "adaga",
         "sala",
@@ -16702,8 +16702,8 @@
         "antiguidade"
       ],
       "phrases": [
-        "Carrega arrependimentos de décadas atrás que ainda ecoam nas noites de guerra atual.",
-        "Guarda num baú antigo uma adaga com cabo de marfim trazida de tempos remotos.",
+        "Mãe guerreira da jovem da katana que despertou o espírito de raposa sombrio na guerra.",
+        "Esposa do professor de história que guarda num baú antigo uma adaga com cabo de marfim.",
         "Veste quimono discreto e esconde uma antiguidade poderosa na sala de casa."
       ],
       "levels": {
@@ -16722,10 +16722,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Carrega arrependimentos de décadas atrás que ainda ecoam nas noites de guerra atual."
+          "Mãe guerreira da jovem da katana que despertou o espírito de raposa sombrio na guerra."
         ],
         "medio": [
-          "Guarda num baú antigo uma adaga com cabo de marfim trazida de tempos remotos."
+          "Esposa do professor de história que guarda num baú antigo uma adaga com cabo de marfim."
         ],
         "facil": [
           "Veste quimono discreto e esconde uma antiguidade poderosa na sala de casa."
@@ -16737,7 +16737,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "livro",
-      "phrase": "Ajeita os óculos sobre a escrivaninha cheia de papelada enquanto prepara um livro.",
+      "phrase": "Ajeita os óculos na escrivaninha cheia de arquivos enquanto protege a filha novata.",
       "words": [
         "livro",
         "óculos",
@@ -16745,9 +16745,9 @@
         "professor"
       ],
       "phrases": [
-        "Prefere o silêncio dos arquivos antigos, mas encara perigos se a família for alvo.",
-        "Ajeita os óculos sobre a escrivaninha cheia de papelada enquanto prepara um livro.",
-        "Professor gentil de avental na cozinha que tenta proteger a filha em silêncio."
+        "Pai professor de história da garota da katana e marido atento da guerreira centenária.",
+        "Ajeita os óculos na escrivaninha cheia de arquivos enquanto protege a filha novata.",
+        "Usa avental na cozinha preparando jantares calmos para uma família cheia de segredos."
       ],
       "levels": {
         "dificil": [
@@ -16765,13 +16765,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Prefere o silêncio dos arquivos antigos, mas encara perigos se a família for alvo."
+          "Pai professor de história da garota da katana e marido atento da guerreira centenária."
         ],
         "medio": [
-          "Ajeita os óculos sobre a escrivaninha cheia de papelada enquanto prepara um livro."
+          "Ajeita os óculos na escrivaninha cheia de arquivos enquanto protege a filha novata."
         ],
         "facil": [
-          "Professor gentil de avental na cozinha que tenta proteger a filha em silêncio."
+          "Usa avental na cozinha preparando jantares calmos para uma família cheia de segredos."
         ]
       }
     },
@@ -16780,7 +16780,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "blazer",
-      "phrase": "Organiza o fichário e a agenda na diretoria tentando manter aparências diante do caos.",
+      "phrase": "Organiza o fichário na diretoria mantendo aparências diante das mortes no colégio.",
       "words": [
         "blazer",
         "diretoria",
@@ -16788,9 +16788,9 @@
         "conselheira"
       ],
       "phrases": [
-        "Esconde o próprio passado conturbado tentando garantir que a filha pareça normal.",
-        "Organiza o fichário e a agenda na diretoria tentando manter aparências diante do caos.",
-        "Conselheira de blazer elegante que atende o telefone apreensiva no fim do turno."
+        "Mãe elegante e conselheira escolar da ruiva genial que tenta esconder a fama da filha.",
+        "Organiza o fichário na diretoria mantendo aparências diante das mortes no colégio.",
+        "De blazer impecável, atende o telefone apreensiva sobre os ataques da madrugada."
       ],
       "levels": {
         "dificil": [
@@ -16808,13 +16808,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Esconde o próprio passado conturbado tentando garantir que a filha pareça normal."
+          "Mãe elegante e conselheira escolar da ruiva genial que tenta esconder a fama da filha."
         ],
         "medio": [
-          "Organiza o fichário e a agenda na diretoria tentando manter aparências diante do caos."
+          "Organiza o fichário na diretoria mantendo aparências diante das mortes no colégio."
         ],
         "facil": [
-          "Conselheira de blazer elegante que atende o telefone apreensiva no fim do turno."
+          "De blazer impecável, atende o telefone apreensiva sobre os ataques da madrugada."
         ]
       }
     },
@@ -16823,7 +16823,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "terno",
-      "phrase": "Senta em sala de interrogatório com maleta preta, terno alinhado e gravata escura.",
+      "phrase": "Senta em sala de interrogatório de terno alinhado tentando compensar anos de distância.",
       "words": [
         "terno",
         "interrogatório",
@@ -16831,9 +16831,9 @@
         "agente"
       ],
       "phrases": [
-        "Tenta compensar ausências de anos passados com investigações rígidas e orgulho ferido.",
-        "Senta em sala de interrogatório com maleta preta, terno alinhado e gravata escura.",
-        "Agente federal hospedado num hotel afastado que busca reconciliar o passado."
+        "Pai ausente e agente federal do protagonista que retorna à cidade e se choca com a mãe.",
+        "Senta em sala de interrogatório de terno alinhado tentando compensar anos de distância.",
+        "Hospedado num hotel afastado, carrega maleta preta e investiga segredos do filho."
       ],
       "levels": {
         "dificil": [
@@ -16851,13 +16851,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Tenta compensar ausências de anos passados com investigações rígidas e orgulho ferido."
+          "Pai ausente e agente federal do protagonista que retorna à cidade e se choca com a mãe."
         ],
         "medio": [
-          "Senta em sala de interrogatório com maleta preta, terno alinhado e gravata escura."
+          "Senta em sala de interrogatório de terno alinhado tentando compensar anos de distância."
         ],
         "facil": [
-          "Agente federal hospedado num hotel afastado que busca reconciliar o passado."
+          "Hospedado num hotel afastado, carrega maleta preta e investiga segredos do filho."
         ]
       }
     },
@@ -16874,7 +16874,7 @@
         "rifle"
       ],
       "phrases": [
-        "O pânico coletivo empurra suas decisões erradas antes de encontrar força para recuar.",
+        "Goleiro assustado da escola que cede ao pânico da caçadora e depois se arrepende do medo.",
         "Sente tremor nas mãos no refeitório antes de agir como vigia armado na escola.",
         "Aponta lanterna e rifle pelo corredor tomado por susto e desconfiança constante."
       ],
@@ -16894,7 +16894,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "O pânico coletivo empurra suas decisões erradas antes de encontrar força para recuar."
+          "Goleiro assustado da escola que cede ao pânico da caçadora e depois se arrepende do medo."
         ],
         "medio": [
           "Sente tremor nas mãos no refeitório antes de agir como vigia armado na escola."
@@ -16917,7 +16917,7 @@
         "amuleto"
       ],
       "phrases": [
-        "Mantém neutralidade calculada e aconselha rivais sem revelar a quem serve de fato.",
+        "Irmã misteriosa do veterinário e orientadora escolar que media acordos entre inimigos.",
         "Guarda ervas secas e frascos discretos numa gaveta trancada do seu consultório.",
         "Prepara poção de equilíbrio usando amuleto silencioso entre grupos rivais."
       ],
@@ -16937,7 +16937,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Mantém neutralidade calculada e aconselha rivais sem revelar a quem serve de fato."
+          "Irmã misteriosa do veterinário e orientadora escolar que media acordos entre inimigos."
         ],
         "medio": [
           "Guarda ervas secas e frascos discretos numa gaveta trancada do seu consultório."
@@ -16952,7 +16952,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "madeira",
-      "phrase": "Deixa uma caixa de madeira talhada com raiz sagrada como herança para o clã.",
+      "phrase": "Irmã do vilão incendiado que guardava caixa de madeira talhada com raiz sagrada.",
       "words": [
         "madeira",
         "matilha",
@@ -16960,9 +16960,9 @@
         "ancestral"
       ],
       "phrases": [
-        "Sua ausência deixou o clã vulnerável e virou memória respeitada em toda a região.",
-        "Deixa uma caixa de madeira talhada com raiz sagrada como herança para o clã.",
-        "Lembrada como ancestral sábia que mantinha a matilha unida na floresta."
+        "Mãe alfa falecida do lobisomem de jaqueta que liderava a família antes do incêndio.",
+        "Irmã do vilão incendiado que guardava caixa de madeira talhada com raiz sagrada.",
+        "Lembrada como ancestral sábia que assumia forma completa na floresta."
       ],
       "levels": {
         "dificil": [
@@ -16980,13 +16980,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Sua ausência deixou o clã vulnerável e virou memória respeitada em toda a região."
+          "Mãe alfa falecida do lobisomem de jaqueta que liderava a família antes do incêndio."
         ],
         "medio": [
-          "Deixa uma caixa de madeira talhada com raiz sagrada como herança para o clã."
+          "Irmã do vilão incendiado que guardava caixa de madeira talhada com raiz sagrada."
         ],
         "facil": [
-          "Lembrada como ancestral sábia que mantinha a matilha unida na floresta."
+          "Lembrada como ancestral sábia que assumia forma completa na floresta."
         ]
       }
     },
@@ -16995,7 +16995,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "enfermaria",
-      "phrase": "Ficou imóvel na cadeira da enfermaria com queimadura grave antes de tramar retorno.",
+      "phrase": "Ficou preso na cadeira da enfermaria com queimadura antes de tramar retorno cruel.",
       "words": [
         "enfermaria",
         "sorriso",
@@ -17003,8 +17003,8 @@
         "queimadura"
       ],
       "phrases": [
-        "Cada favor oferecido por ele esconde uma dívida cobrada no pior momento possível.",
-        "Ficou imóvel na cadeira da enfermaria com queimadura grave antes de tramar retorno.",
+        "Tio sobrevivente do incêndio, alfa que mordeu o protagonista e pai biológico da coiote.",
+        "Ficou preso na cadeira da enfermaria com queimadura antes de tramar retorno cruel.",
         "Veste terno impecável exibindo sorriso ácido junto do símbolo em espiral."
       ],
       "levels": {
@@ -17023,10 +17023,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Cada favor oferecido por ele esconde uma dívida cobrada no pior momento possível."
+          "Tio sobrevivente do incêndio, alfa que mordeu o protagonista e pai biológico da coiote."
         ],
         "medio": [
-          "Ficou imóvel na cadeira da enfermaria com queimadura grave antes de tramar retorno."
+          "Ficou preso na cadeira da enfermaria com queimadura antes de tramar retorno cruel."
         ],
         "facil": [
           "Veste terno impecável exibindo sorriso ácido junto do símbolo em espiral."
@@ -17038,7 +17038,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "onça",
-      "phrase": "Desperta num templo de obsidiana perto de um altar sombrio após trair antigos laços.",
+      "phrase": "Irmã do caçador aliado que desperta num templo de obsidiana como caçadora transformada.",
       "words": [
         "onça",
         "altar",
@@ -17046,8 +17046,8 @@
         "caçadora"
       ],
       "phrases": [
-        "Usa o charme frio para semear intrigas antigas e destruir quem já confiou nela.",
-        "Desperta num templo de obsidiana perto de um altar sombrio após trair antigos laços.",
+        "Tia cruel da arqueira que provocou o incêndio da família do lobisomem de jaqueta.",
+        "Irmã do caçador aliado que desperta num templo de obsidiana como caçadora transformada.",
         "Ex-caçadora implacável que alterna máscara fria com ferocidade de onça noturna."
       ],
       "levels": {
@@ -17066,10 +17066,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Usa o charme frio para semear intrigas antigas e destruir quem já confiou nela."
+          "Tia cruel da arqueira que provocou o incêndio da família do lobisomem de jaqueta."
         ],
         "medio": [
-          "Desperta num templo de obsidiana perto de um altar sombrio após trair antigos laços."
+          "Irmã do caçador aliado que desperta num templo de obsidiana como caçadora transformada."
         ],
         "facil": [
           "Ex-caçadora implacável que alterna máscara fria com ferocidade de onça noturna."
@@ -17081,7 +17081,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "bengala",
-      "phrase": "Carrega veneno num cálice metálico para manipular aliados sem sujar as mãos.",
+      "phrase": "Carrega veneno num cálice metálico para controlar aliados enquanto finge fragilidade.",
       "words": [
         "bengala",
         "veneno",
@@ -17089,9 +17089,9 @@
         "espada"
       ],
       "phrases": [
-        "Transforma ódio hereditário em estratégia paciente enquanto finge ser um idoso frágil.",
-        "Carrega veneno num cálice metálico para manipular aliados sem sujar as mãos.",
-        "Toma pílula amarga e esconde uma espada fina dentro da bengala apesar da velhice."
+        "Avô manipulador da arqueira e pai dos dois caçadores que lidera a cruzada pelo ódio.",
+        "Carrega veneno num cálice metálico para controlar aliados enquanto finge fragilidade.",
+        "Toma pílula amarga e esconde espada fina dentro da bengala apesar da velhice."
       ],
       "levels": {
         "dificil": [
@@ -17109,13 +17109,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Transforma ódio hereditário em estratégia paciente enquanto finge ser um idoso frágil."
+          "Avô manipulador da arqueira e pai dos dois caçadores que lidera a cruzada pelo ódio."
         ],
         "medio": [
-          "Carrega veneno num cálice metálico para manipular aliados sem sujar as mãos."
+          "Carrega veneno num cálice metálico para controlar aliados enquanto finge fragilidade."
         ],
         "facil": [
-          "Toma pílula amarga e esconde uma espada fina dentro da bengala apesar da velhice."
+          "Toma pílula amarga e esconde espada fina dentro da bengala apesar da velhice."
         ]
       }
     },
@@ -17132,7 +17132,7 @@
         "tesoura"
       ],
       "phrases": [
-        "Exige compostura impecável na casa mesmo quando esconde armas e ameaças veladas.",
+        "Mãe rígida da arqueira e esposa do caçador aliado que exige obediência impecável.",
         "Mantém rigor gélido na mesa de jantar arrumando cada talher e xícara na cozinha.",
         "Empunha tesoura com calma assustadora para afastar qualquer perigo da filha."
       ],
@@ -17152,7 +17152,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Exige compostura impecável na casa mesmo quando esconde armas e ameaças veladas."
+          "Mãe rígida da arqueira e esposa do caçador aliado que exige obediência impecável."
         ],
         "medio": [
           "Mantém rigor gélido na mesa de jantar arrumando cada talher e xícara na cozinha."
@@ -17175,7 +17175,7 @@
         "bengala"
       ],
       "phrases": [
-        "Vende a ideia de evolução absoluta para convencer líderes a sacrificar o próprio bando.",
+        "Líder cego da alcateia de alfas que recrutou os gêmeos e corrompeu antigos amigos.",
         "Apoia-se numa bengala metálica usando terno e gravata com postura calculada.",
         "Mesmo cego atrás da lente escura, conduz uma aliança letal com voz serena."
       ],
@@ -17195,7 +17195,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Vende a ideia de evolução absoluta para convencer líderes a sacrificar o próprio bando."
+          "Líder cego da alcateia de alfas que recrutou os gêmeos e corrompeu antigos amigos."
         ],
         "medio": [
           "Apoia-se numa bengala metálica usando terno e gravata com postura calculada."
@@ -17218,9 +17218,9 @@
         "golpe"
       ],
       "phrases": [
-        "Combate sem piedade e valoriza acima de tudo a força brutal sobre qualquer hesitação.",
+        "Alfa descalça da alcateia rival que combate com garras dos pés ao lado do líder cego.",
         "Usa o tornozelo firme num salto ágil para desferir golpe fulminante na arena.",
-        "Caminha descalça deixando marcas de unhas afiadas antes de aplicar um chute rápido."
+        "Caminha descalça deixando marcas de unhas afiadas antes de aplicar chute rápido."
       ],
       "levels": {
         "dificil": [
@@ -17238,13 +17238,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Combate sem piedade e valoriza acima de tudo a força brutal sobre qualquer hesitação."
+          "Alfa descalça da alcateia rival que combate com garras dos pés ao lado do líder cego."
         ],
         "medio": [
           "Usa o tornozelo firme num salto ágil para desferir golpe fulminante na arena."
         ],
         "facil": [
-          "Caminha descalça deixando marcas de unhas afiadas antes de aplicar um chute rápido."
+          "Caminha descalça deixando marcas de unhas afiadas antes de aplicar chute rápido."
         ]
       }
     },
@@ -17261,7 +17261,7 @@
         "bruto"
       ],
       "phrases": [
-        "Avança sem rodeios e acredita que o poder real se impõe na base do medo físico.",
+        "Gigante bruto da alcateia de alfas que se alia ao líder cego e à guerreira descalça.",
         "Avança bruto usando o punho fechado como marreta contra qualquer adversário.",
         "Veste colete pesado com cicatriz no rosto e derruba portas com força de gigante."
       ],
@@ -17281,7 +17281,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Avança sem rodeios e acredita que o poder real se impõe na base do medo físico."
+          "Gigante bruto da alcateia de alfas que se alia ao líder cego e à guerreira descalça."
         ],
         "medio": [
           "Avança bruto usando o punho fechado como marreta contra qualquer adversário."
@@ -17296,7 +17296,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "ritual",
-      "phrase": "Executa cada sacrifício silencioso escondendo marcas sob um sorriso acolhedor.",
+      "phrase": "Esconde cicatrizes de ataque antigo sob um sorriso acolhedor diante da turma.",
       "words": [
         "ritual",
         "giz",
@@ -17304,8 +17304,8 @@
         "lousa"
       ],
       "phrases": [
-        "Esconde sede de vingança por trás de aulas suaves e gestos de doçura estudada.",
-        "Executa cada sacrifício silencioso escondendo marcas sob um sorriso acolhedor.",
+        "Professora de inglês que namora o lobisomem cicatrizado enquanto realiza sacrifícios.",
+        "Esconde cicatrizes de ataque antigo sob um sorriso acolhedor diante da turma.",
         "Escreve de giz na lousa de dia, mas prepara ritual com casca e visco à noite."
       ],
       "levels": {
@@ -17324,10 +17324,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Esconde sede de vingança por trás de aulas suaves e gestos de doçura estudada."
+          "Professora de inglês que namora o lobisomem cicatrizado enquanto realiza sacrifícios."
         ],
         "medio": [
-          "Executa cada sacrifício silencioso escondendo marcas sob um sorriso acolhedor."
+          "Esconde cicatrizes de ataque antigo sob um sorriso acolhedor diante da turma."
         ],
         "facil": [
           "Escreve de giz na lousa de dia, mas prepara ritual com casca e visco à noite."
@@ -17347,7 +17347,7 @@
         "atadura"
       ],
       "phrases": [
-        "Se alimenta de dor, dúvida e caos mental em vez de vencer só pela força física.",
+        "Espírito de raposa milenar que possui o corpo do melhor amigo sarcástico do alfa.",
         "Atrai enxame de moscas e espalha caos sutil cada vez que alguém cede ao ódio.",
         "Enrolado em faixas e atadura velha, desafia rivais num tabuleiro com charada cruel."
       ],
@@ -17367,7 +17367,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Se alimenta de dor, dúvida e caos mental em vez de vencer só pela força física."
+          "Espírito de raposa milenar que possui o corpo do melhor amigo sarcástico do alfa."
         ],
         "medio": [
           "Atrai enxame de moscas e espalha caos sutil cada vez que alguém cede ao ódio."
@@ -17382,7 +17382,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "câmera",
-      "phrase": "Guarda trauma da piscina atrás da lente fria enquanto manipula uma criatura.",
+      "phrase": "Guarda trauma da piscina atrás da lente fria enquanto manipula o lagarto da cidade.",
       "words": [
         "câmera",
         "flash",
@@ -17390,8 +17390,8 @@
         "retrato"
       ],
       "phrases": [
-        "Transforma ressentimento antigo em obsessão silenciosa por registrar cada instante.",
-        "Guarda trauma da piscina atrás da lente fria enquanto manipula uma criatura.",
+        "Fotógrafo da escola que controla a criatura escamosa para se vingar de antigos colegas.",
+        "Guarda trauma da piscina atrás da lente fria enquanto manipula o lagarto da cidade.",
         "Carrega câmera com flash forte para guardar cada retrato num álbum obsessivo."
       ],
       "levels": {
@@ -17410,10 +17410,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Transforma ressentimento antigo em obsessão silenciosa por registrar cada instante."
+          "Fotógrafo da escola que controla a criatura escamosa para se vingar de antigos colegas."
         ],
         "medio": [
-          "Guarda trauma da piscina atrás da lente fria enquanto manipula uma criatura."
+          "Guarda trauma da piscina atrás da lente fria enquanto manipula o lagarto da cidade."
         ],
         "facil": [
           "Carrega câmera com flash forte para guardar cada retrato num álbum obsessivo."
@@ -17425,7 +17425,7 @@
       "sub": "teen_wolf",
       "platform": "paramount",
       "word": "máscara",
-      "phrase": "Operam com alicate e bisturi em galeria subterrânea para criar experimentos raros.",
+      "phrase": "Operam com alicate e bisturi em galeria subterrânea para fabricar experimentos raros.",
       "words": [
         "máscara",
         "tubo",
@@ -17433,8 +17433,8 @@
         "chiado"
       ],
       "phrases": [
-        "Falham em demonstrar emoção humana e repetem frases mecânicas durante os rituais.",
-        "Operam com alicate e bisturi em galeria subterrânea para criar experimentos raros.",
+        "Cientistas mascarados de bronze que criam quimeras adolescentes em galerias ocultas.",
+        "Operam com alicate e bisturi em galeria subterrânea para fabricar experimentos raros.",
         "Usam máscara de bronze com tubo respiratório e avançam sob um chiado metálico."
       ],
       "levels": {
@@ -17453,10 +17453,10 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Falham em demonstrar emoção humana e repetem frases mecânicas durante os rituais."
+          "Cientistas mascarados de bronze que criam quimeras adolescentes em galerias ocultas."
         ],
         "medio": [
-          "Operam com alicate e bisturi em galeria subterrânea para criar experimentos raros."
+          "Operam com alicate e bisturi em galeria subterrânea para fabricar experimentos raros."
         ],
         "facil": [
           "Usam máscara de bronze com tubo respiratório e avançam sob um chiado metálico."
@@ -17476,7 +17476,7 @@
         "pântano"
       ],
       "phrases": [
-        "Reaparece em relatos antigos como sombra impiedosa que nunca respeita fronteiras.",
+        "Fera francesa antiga ligada à linhagem da arqueira que ressuscita por meio de um jovem.",
         "Surgiu em lenda antiga de mosquete deixando pegada funda entre névoa e pântano.",
         "Envolta em fumaça densa, ataca com garra gigante e chifre sombrio na escuridão."
       ],
@@ -17496,7 +17496,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Reaparece em relatos antigos como sombra impiedosa que nunca respeita fronteiras."
+          "Fera francesa antiga ligada à linhagem da arqueira que ressuscita por meio de um jovem."
         ],
         "medio": [
           "Surgiu em lenda antiga de mosquete deixando pegada funda entre névoa e pântano."
@@ -17519,7 +17519,7 @@
         "laço"
       ],
       "phrases": [
-        "Levam embora não só pessoas, mas também toda a memória de que elas existiram.",
+        "Cavalgantes espectrais que apagam até a memória do melhor amigo sarcástico da cidade.",
         "Estalam o chicote sobre o trilho espectral apagando lembranças de quem os vê.",
         "Surgem sob o trovão com chapéu gasto e laço brilhante levando almas pela estação."
       ],
@@ -17539,7 +17539,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Levam embora não só pessoas, mas também toda a memória de que elas existiram."
+          "Cavalgantes espectrais que apagam até a memória do melhor amigo sarcástico da cidade."
         ],
         "medio": [
           "Estalam o chicote sobre o trilho espectral apagando lembranças de quem os vê."
@@ -17562,7 +17562,7 @@
         "lápis"
       ],
       "phrases": [
-        "Troca a paciência didática por ambição sombria assim que desperta sua verdadeira fome.",
+        "Professor de ciências que era soldado nazista congelado e lidera os cavalgantes.",
         "Segura um lápis calmo na aula antes de revelar seus planos no laboratório.",
         "Preso num tanque verde de gelo antigo, carrega um chicote e capacete de guerra."
       ],
@@ -17582,7 +17582,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Troca a paciência didática por ambição sombria assim que desperta sua verdadeira fome."
+          "Professor de ciências que era soldado nazista congelado e lidera os cavalgantes."
         ],
         "medio": [
           "Segura um lápis calmo na aula antes de revelar seus planos no laboratório."
@@ -17605,9 +17605,9 @@
         "pânico"
       ],
       "phrases": [
-        "Alimenta desconfiança nos corredores até transformar vizinhos comuns em perseguidores.",
+        "Orientadora escolar que vira líder da milícia humana armada contra a alcateia do alfa.",
         "Ergue barricada com tranca e distribui armas do caixote sob pânico na escola.",
-        "Comanda uma milícia furiosa gritando ao megafone contra quem ela considera ameaça."
+        "Comanda uma milícia furiosa gritando ao megafone contra quem julga ameaça."
       ],
       "levels": {
         "dificil": [
@@ -17625,13 +17625,13 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Alimenta desconfiança nos corredores até transformar vizinhos comuns em perseguidores."
+          "Orientadora escolar que vira líder da milícia humana armada contra a alcateia do alfa."
         ],
         "medio": [
           "Ergue barricada com tranca e distribui armas do caixote sob pânico na escola."
         ],
         "facil": [
-          "Comanda uma milícia furiosa gritando ao megafone contra quem ela considera ameaça."
+          "Comanda uma milícia furiosa gritando ao megafone contra quem julga ameaça."
         ]
       }
     },
@@ -17648,7 +17648,7 @@
         "rosto"
       ],
       "phrases": [
-        "Se fortalece toda vez que o medo faz duas pessoas olharem uma para a outra desconfiadas.",
+        "Entidade de duas faces que petrifica moradores quando o medo da milícia toma a cidade.",
         "Obriga adversários a lutar usando venda nos olhos para evitar seu rosto terrível.",
         "Transforma vítimas em estátua de pedra fria ao emergir da neblina com face dupla."
       ],
@@ -17668,7 +17668,7 @@
       },
       "phraseLevels": {
         "dificil": [
-          "Se fortalece toda vez que o medo faz duas pessoas olharem uma para a outra desconfiadas."
+          "Entidade de duas faces que petrifica moradores quando o medo da milícia toma a cidade."
         ],
         "medio": [
           "Obriga adversários a lutar usando venda nos olhos para evitar seu rosto terrível."
