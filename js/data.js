@@ -1,5 +1,5 @@
 /**
- * HUB DE JOGOS - MANIFEST LEVE + CARREGADOR ASSÍNCRONO DE TEMAS (v16)
+ * HUB DE JOGOS - MANIFEST LEVE + CARREGADOR ASSÍNCRONO DE TEMAS (v17)
  * Os itens de cada tema vivem em ./data/themes/<slug>.json e os modos
  * Duplas/Perguntas em ./data/modes.json (pré-aquecidos em idle e cacheados pela PWA).
  */
@@ -80,6 +80,20 @@ const THEME_DATABASE = {
       "cw_flash": 51,
       "viloes_pop": 37
     },
+    "famousCount": 249,
+    "famousSubCounts": {
+      "marvel_herois": 44,
+      "anti_herois": 14,
+      "marvel_viloes": 26,
+      "dc_herois": 25,
+      "dc_viloes": 18,
+      "anime_herois": 27,
+      "anime_viloes": 19,
+      "classicos_tv": 21,
+      "the_boys_invincible": 14,
+      "cw_flash": 21,
+      "viloes_pop": 20
+    },
     "_loaded": false,
     "items": []
   },
@@ -139,6 +153,17 @@ const THEME_DATABASE = {
       "atores_int": 75,
       "futebol": 32,
       "outros_esportes": 70
+    },
+    "famousCount": 179,
+    "famousSubCounts": {
+      "tv_humor": 20,
+      "musica_br": 38,
+      "atores_br": 14,
+      "internet_cultura": 14,
+      "musica_int": 15,
+      "atores_int": 34,
+      "futebol": 17,
+      "outros_esportes": 27
     },
     "_loaded": false,
     "items": []
@@ -200,6 +225,17 @@ const THEME_DATABASE = {
       "mundo_oriental": 40,
       "doces_sobremesas": 63
     },
+    "famousCount": 139,
+    "famousSubCounts": {
+      "massas_italiana": 10,
+      "lanches_burgers": 20,
+      "salgados_petiscos": 26,
+      "bebidas_cafe": 10,
+      "brasileira_regional": 22,
+      "churrasco_carnes": 9,
+      "mundo_oriental": 14,
+      "doces_sobremesas": 28
+    },
     "_loaded": false,
     "items": []
   },
@@ -259,6 +295,17 @@ const THEME_DATABASE = {
       "escritorio_escola": 15,
       "ferramentas_oficina": 57,
       "moda_pessoal": 34
+    },
+    "famousCount": 131,
+    "famousSubCounts": {
+      "quarto_banheiro": 21,
+      "sala_decoracao": 12,
+      "cozinha_mesa": 22,
+      "eletronicos_tech": 23,
+      "lazer_viagem": 11,
+      "escritorio_escola": 7,
+      "ferramentas_oficina": 20,
+      "moda_pessoal": 15
     },
     "_loaded": false,
     "items": []
@@ -320,6 +367,17 @@ const THEME_DATABASE = {
       "historicos_ruinas": 40,
       "cidades_regioes": 47
     },
+    "famousCount": 139,
+    "famousSubCounts": {
+      "praias_ilhas": 22,
+      "montanhas_florestas": 20,
+      "rotina_servicos": 17,
+      "comercio_lazer": 17,
+      "monumentos_mundo": 16,
+      "extremos_fantasia": 10,
+      "historicos_ruinas": 14,
+      "cidades_regioes": 23
+    },
     "_loaded": false,
     "items": []
   },
@@ -379,6 +437,17 @@ const THEME_DATABASE = {
       "marinhos_invertebrados": 30,
       "repteis_anfibios": 29,
       "insetos_aracnideos": 25
+    },
+    "famousCount": 147,
+    "famousSubCounts": {
+      "felinos_predadores": 14,
+      "savana_floresta": 21,
+      "domesticos_fazenda": 35,
+      "aves": 28,
+      "peixes_tubaroes": 11,
+      "marinhos_invertebrados": 14,
+      "repteis_anfibios": 12,
+      "insetos_aracnideos": 12
     },
     "_loaded": false,
     "items": []
@@ -440,6 +509,17 @@ const THEME_DATABASE = {
       "oficios_campo": 78,
       "gastronomia_servicos": 29
     },
+    "famousCount": 149,
+    "famousSubCounts": {
+      "medicina_saude": 20,
+      "terapia_cuidados": 9,
+      "ciencia_educacao": 19,
+      "tech_engenharia": 13,
+      "direito_negocios": 12,
+      "artes_midia": 28,
+      "oficios_campo": 34,
+      "gastronomia_servicos": 14
+    },
     "_loaded": false,
     "items": []
   },
@@ -499,6 +579,17 @@ const THEME_DATABASE = {
       "plataforma_indie": 23,
       "retro_classicos": 42,
       "esportes_corrida": 35
+    },
+    "famousCount": 148,
+    "famousSubCounts": {
+      "acao_aventura": 12,
+      "rpg_fantasia": 29,
+      "luta_terror": 20,
+      "tiro_fps": 31,
+      "estrategia_sim": 10,
+      "plataforma_indie": 11,
+      "retro_classicos": 19,
+      "esportes_corrida": 16
     },
     "_loaded": false,
     "items": []
@@ -572,6 +663,19 @@ const THEME_DATABASE = {
       "filmes_comedia": 59,
       "teen_wolf": 56
     },
+    "famousCount": 185,
+    "famousSubCounts": {
+      "filmes_ficcao": 25,
+      "series_fantasia": 11,
+      "animacoes": 37,
+      "series_drama": 12,
+      "filmes_drama": 23,
+      "filmes_acao": 13,
+      "series_comedia": 7,
+      "filmes_terror": 10,
+      "filmes_comedia": 28,
+      "teen_wolf": 19
+    },
     "_loaded": false,
     "items": [],
     "platforms": {
@@ -619,6 +723,15 @@ const THEME_DATABASE = {
       "paramount": 91,
       "outros_streamings": 34,
       "prime": 13
+    },
+    "famousPlatformCounts": {
+      "hbo": 28,
+      "disney": 51,
+      "netflix": 15,
+      "cinema_classicos": 42,
+      "paramount": 31,
+      "outros_streamings": 12,
+      "prime": 6
     }
   },
   "Animes & Desenhos": {
@@ -677,6 +790,17 @@ const THEME_DATABASE = {
       "animacao_adulta": 12,
       "desenhos_modernos": 25,
       "animes_esporte_cotidiano": 35
+    },
+    "famousCount": 127,
+    "famousSubCounts": {
+      "shonen_lutas": 26,
+      "animes_seinen_scifi": 18,
+      "desenhos_classicos": 13,
+      "animes_aventura_fantasia": 18,
+      "cartoon_90_2000": 21,
+      "animacao_adulta": 6,
+      "desenhos_modernos": 12,
+      "animes_esporte_cotidiano": 13
     },
     "_loaded": false,
     "items": []
@@ -738,6 +862,17 @@ const THEME_DATABASE = {
       "atletismo_forca": 21,
       "precisao_mente": 34
     },
+    "famousCount": 107,
+    "famousSubCounts": {
+      "futebol_bola": 15,
+      "rede_raquete": 10,
+      "combate_ringue": 9,
+      "artes_marciais": 13,
+      "radicais_rodas": 19,
+      "aquaticos_gelo": 19,
+      "atletismo_forca": 11,
+      "precisao_mente": 11
+    },
     "_loaded": false,
     "items": []
   },
@@ -796,6 +931,17 @@ const THEME_DATABASE = {
       "amerindias_urbanas": 29,
       "egipcia": 37,
       "oriental_asiatica": 43,
+      "celta_europeia": 4
+    },
+    "famousCount": 127,
+    "famousSubCounts": {
+      "deuses_gregos_romanos": 21,
+      "herois_monstros_gregos": 26,
+      "nordica": 19,
+      "folclore_brasileiro": 23,
+      "amerindias_urbanas": 12,
+      "egipcia": 13,
+      "oriental_asiatica": 9,
       "celta_europeia": 4
     },
     "_loaded": false,
@@ -858,6 +1004,17 @@ const THEME_DATABASE = {
       "sertanejo_forro": 37,
       "rap_hiphop_trap": 51
     },
+    "famousCount": 152,
+    "famousSubCounts": {
+      "mpb_instrumentos": 23,
+      "rock_classico": 25,
+      "metal_punk": 10,
+      "pop_internacional": 22,
+      "funk_pop_br": 14,
+      "samba_pagode": 19,
+      "sertanejo_forro": 18,
+      "rap_hiphop_trap": 21
+    },
     "_loaded": false,
     "items": []
   },
@@ -918,6 +1075,17 @@ const THEME_DATABASE = {
       "moda_luxo": 37,
       "carros_mobilidade": 56
     },
+    "famousCount": 141,
+    "famousSubCounts": {
+      "hardware_games": 14,
+      "big_tech_apps": 19,
+      "varejo_servicos": 15,
+      "alimentos_fastfood": 16,
+      "bebidas_doces": 23,
+      "esportes_calcados": 17,
+      "moda_luxo": 16,
+      "carros_mobilidade": 21
+    },
     "_loaded": false,
     "items": []
   },
@@ -977,6 +1145,17 @@ const THEME_DATABASE = {
       "asia_leste_sul": 60,
       "oceania_ilhas": 26,
       "africa": 61
+    },
+    "famousCount": 125,
+    "famousSubCounts": {
+      "america_sul": 14,
+      "america_norte_central": 16,
+      "europa_ocidental": 20,
+      "europa_leste_norte": 14,
+      "oriente_medio_culturas": 11,
+      "asia_leste_sul": 21,
+      "oceania_ilhas": 9,
+      "africa": 20
     },
     "_loaded": false,
     "items": []
@@ -1116,6 +1295,27 @@ const THEME_DATABASE = {
       "emaus_pentecostes": 7,
       "paulo_igreja": 15
     },
+    "famousCount": 84,
+    "famousSubCounts": {
+      "eden_diluvio": 7,
+      "patriarcas": 5,
+      "jose_egito": 3,
+      "exodo": 6,
+      "conquista_juizes": 3,
+      "sansao_dalila": 3,
+      "rute_samuel_saul": 4,
+      "davi_golias": 3,
+      "salomao_reis": 3,
+      "profetas_at": 6,
+      "daniel_ester": 6,
+      "jo_provacao": 3,
+      "natal_jesus": 9,
+      "doze_apostolos": 6,
+      "milagres_parabolas": 5,
+      "paixao_ressurreicao": 3,
+      "emaus_pentecostes": 3,
+      "paulo_igreja": 6
+    },
     "_loaded": false,
     "items": [],
     "books": {
@@ -1247,6 +1447,26 @@ const THEME_DATABASE = {
       "joao": 15,
       "marcos": 10,
       "atos_epistolas": 17
+    },
+    "famousBookCounts": {
+      "genesis": 15,
+      "exodo": 3,
+      "josue": 2,
+      "numeros": 2,
+      "juizes": 5,
+      "rute": 2,
+      "samuel": 5,
+      "reis": 5,
+      "livros_profeticos": 4,
+      "daniel": 2,
+      "ester": 2,
+      "esdras_neemias": 2,
+      "jo": 3,
+      "lucas": 9,
+      "mateus": 7,
+      "joao": 8,
+      "marcos": 2,
+      "atos_epistolas": 6
     }
   }
 };
@@ -1273,7 +1493,7 @@ function _secureRandIndex(max) {
 }
 
 const HubDataLoader = {
-  DATA_VERSION: "16",
+  DATA_VERSION: "17",
   _themePromises: {},
   _modesPromise: null,
   _modesLoaded: false,
@@ -1288,13 +1508,28 @@ const HubDataLoader = {
     const subCounts = {};
     const bookCounts = {};
     const platformCounts = {};
+    let famousCount = 0;
+    const famousSubCounts = {};
+    const famousBookCounts = {};
+    const famousPlatformCounts = {};
     if (!ITEM_HINTS_BY_THEME[themeName]) ITEM_HINTS_BY_THEME[themeName] = {};
     for (let i = 0; i < items.length; i++) {
       const it = items[i];
       if (!it || !it.name) continue;
-      if (it.sub) subCounts[it.sub] = (subCounts[it.sub] || 0) + 1;
-      if (it.book) bookCounts[it.book] = (bookCounts[it.book] || 0) + 1;
-      if (it.platform) platformCounts[it.platform] = (platformCounts[it.platform] || 0) + 1;
+      const isFamous = it.famous === true;
+      if (isFamous) famousCount++;
+      if (it.sub) {
+        subCounts[it.sub] = (subCounts[it.sub] || 0) + 1;
+        if (isFamous) famousSubCounts[it.sub] = (famousSubCounts[it.sub] || 0) + 1;
+      }
+      if (it.book) {
+        bookCounts[it.book] = (bookCounts[it.book] || 0) + 1;
+        if (isFamous) famousBookCounts[it.book] = (famousBookCounts[it.book] || 0) + 1;
+      }
+      if (it.platform) {
+        platformCounts[it.platform] = (platformCounts[it.platform] || 0) + 1;
+        if (isFamous) famousPlatformCounts[it.platform] = (famousPlatformCounts[it.platform] || 0) + 1;
+      }
       const entry = {
         words: it.words || [it.word || "segredo"],
         phrases: it.phrases || [it.phrase || "Preste muita atenção."],
@@ -1307,8 +1542,16 @@ const HubDataLoader = {
       ITEM_HINTS_BY_THEME[themeName][it.name] = entry;
     }
     tObj.subCounts = subCounts;
-    if (tObj.books) tObj.bookCounts = bookCounts;
-    if (tObj.platforms) tObj.platformCounts = platformCounts;
+    tObj.famousCount = famousCount;
+    tObj.famousSubCounts = famousSubCounts;
+    if (tObj.books) {
+      tObj.bookCounts = bookCounts;
+      tObj.famousBookCounts = famousBookCounts;
+    }
+    if (tObj.platforms) {
+      tObj.platformCounts = platformCounts;
+      tObj.famousPlatformCounts = famousPlatformCounts;
+    }
     return items;
   },
 

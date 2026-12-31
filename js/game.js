@@ -984,14 +984,18 @@ const HubGame = {
         : (tMode === "platforms" ? GameFilters.platformFiltersState[t] : GameFilters.filtersState[t]);
       const totalCats = catState ? Object.keys(catState).length : 0;
       const activeCats = catState ? Object.values(catState).filter(Boolean).length : 0;
-      const isCustomized = totalCats > 0 && activeCats < totalCats;
-      const filterBtnLabel = isCustomized ? `⚙️ ${activeCats}/${totalCats}` : "⚙️ Filtro";
+      const isFamous = typeof GameFilters.isFamousOnly === "function" && GameFilters.isFamousOnly(t);
+      const hasCatCustom = totalCats > 0 && activeCats < totalCats;
+      const isCustomized = hasCatCustom || isFamous;
+      const filterBtnLabel = isFamous
+        ? (hasCatCustom ? `⭐ ${activeCats}/${totalCats}` : "⭐ Famosas")
+        : (hasCatCustom ? `⚙️ ${activeCats}/${totalCats}` : "⚙️ Filtro");
       html += `
         <div class="theme-btn-wrapper">
           <button class="tema" data-action="select-tema" data-tema="${t}" style="border-left: 8px solid ${themeObj.color};">
             <span class="theme-icon">${themeObj.icon || "🎯"}</span>
             <span class="theme-name">${t}</span>
-            <small style="font-size: 0.72rem; opacity: 0.7; font-weight: 700;">${count} palavras</small>
+            <small style="font-size: 0.72rem; opacity: 0.7; font-weight: 700;">${count} ${isFamous ? "famosas" : "palavras"}</small>
           </button>
           <button class="btn-filter-shortcut${isCustomized ? ' customized' : ''}" data-action="open-theme-filter" data-theme="${t}" title="Filtrar categorias de ${t}">${filterBtnLabel}</button>
         </div>
@@ -1000,10 +1004,15 @@ const HubGame = {
 
     const totalThemes = Object.keys(THEME_DATABASE).length;
     const activeMistoThemes = GameFilters.getActiveMistoThemesCount();
-    const mistoCustomized = totalThemes > 0 && activeMistoThemes < totalThemes;
-    const mistoSubtitle = !mistoCustomized
-      ? "Todos os temas ativos"
-      : `${activeMistoThemes} de ${totalThemes} temas`;
+    const mistoFamous = typeof GameFilters.isFamousOnly === "function" && GameFilters.isFamousOnly("Misto");
+    const mistoCatCustom = totalThemes > 0 && activeMistoThemes < totalThemes;
+    const mistoCustomized = mistoCatCustom || mistoFamous;
+    const mistoSubtitle = mistoFamous
+      ? (mistoCatCustom ? `⭐ Famosas | ${activeMistoThemes}/${totalThemes} temas` : "⭐ Só palavras mais famosas")
+      : (!mistoCatCustom ? "Todos os temas ativos" : `${activeMistoThemes} de ${totalThemes} temas`);
+    const mistoBtnLabel = mistoFamous
+      ? (mistoCatCustom ? `⭐ ${activeMistoThemes}/${totalThemes}` : "⭐ Famosas")
+      : (mistoCatCustom ? `⚙️ ${activeMistoThemes}/${totalThemes}` : "⚙️ Filtro");
 
     html += `
       <div class="theme-btn-wrapper">
@@ -1012,7 +1021,7 @@ const HubGame = {
           <span class="theme-name">Misto</span>
           <small style="font-size: 0.72rem; opacity: 0.85; font-weight: 700;">${mistoSubtitle}</small>
         </button>
-        <button class="btn-filter-shortcut${mistoCustomized ? ' customized' : ''}" data-action="open-misto-filter" title="Escolher quais temas entram no Misto">${mistoCustomized ? `⚙️ ${activeMistoThemes}/${totalThemes}` : "⚙️ Filtro"}</button>
+        <button class="btn-filter-shortcut${mistoCustomized ? ' customized' : ''}" data-action="open-misto-filter" title="Escolher quais temas entram no Misto">${mistoBtnLabel}</button>
       </div>
     `;
 
@@ -1038,13 +1047,14 @@ const HubGame = {
 
     const themes = Object.keys(THEME_DATABASE);
     const activeThemesCount = GameFilters.getActiveMistoThemesCount();
+    const mistoFamous = typeof GameFilters.isFamousOnly === "function" && GameFilters.isFamousOnly("Misto");
     const totalWords = GameFilters.getActiveWordsCount("Misto");
 
     let chipsHtml = "";
     themes.forEach(tName => {
       const themeObj = THEME_DATABASE[tName];
       const isActive = GameFilters.isMistoThemeActive(tName);
-      const activeWords = GameFilters.getActiveWordsCount(tName);
+      const activeWords = GameFilters.getActiveWordsCount(tName, mistoFamous);
 
       chipsHtml += `
         <label class="filter-chip ${isActive ? 'active' : ''}">
@@ -1052,7 +1062,7 @@ const HubGame = {
           <span class="chip-badge">${themeObj.icon || "🎯"}</span>
           <div class="chip-info">
             <b>${tName}</b>
-            <small>${activeWords} palavras ativas</small>
+            <small class="misto-chip-count">${activeWords} ${mistoFamous ? "palavras famosas" : "palavras ativas"}</small>
           </div>
         </label>
       `;
@@ -1061,6 +1071,17 @@ const HubGame = {
     const html = `
       <div class="who" style="margin-bottom: 6px">🎲 Filtro: Misto</div>
       <p style="margin-bottom: 10px; font-size: 0.9rem;">Marque os temas que entram no sorteio e desmarque os que ficam de fora:</p>
+
+      <button type="button" class="filter-famous-toggle${mistoFamous ? ' on' : ''}" data-action="misto-toggle-famous" aria-pressed="${mistoFamous ? 'true' : 'false'}">
+        <span class="famous-toggle-left">
+          <span class="famous-toggle-icon">⭐</span>
+          <span class="famous-toggle-text">
+            <b>Só palavras mais famosas</b>
+            <small>${mistoFamous ? "Mostrando apenas as mais conhecidas" : "Ative para filtrar só as mais conhecidas"}</small>
+          </span>
+        </span>
+        <span class="famous-toggle-pill">${mistoFamous ? "ATIVADO" : "TODAS"}</span>
+      </button>
 
       <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px;">
         <button class="sec" data-action="misto-filter-all">✓ Marcar Todos</button>
@@ -1073,7 +1094,7 @@ const HubGame = {
 
       <div class="filter-count-badge" id="misto-filter-count-badge">
         ${activeThemesCount > 0 && totalWords > 0
-          ? `🎲 <b>${activeThemesCount}</b> tema${activeThemesCount === 1 ? '' : 's'} | <b>${totalWords}</b> palavras ativas`
+          ? `${mistoFamous ? '⭐' : '🎲'} <b>${activeThemesCount}</b> tema${activeThemesCount === 1 ? '' : 's'} | <b>${totalWords}</b> ${mistoFamous ? 'palavras famosas' : 'palavras ativas'}`
           : `⚠️ Selecione ao menos 1 tema para jogar`}
       </div>
 
@@ -1091,7 +1112,18 @@ const HubGame = {
     const card = this.elements.card;
     if (!card) return;
     const activeThemesCount = GameFilters.getActiveMistoThemesCount();
+    const mistoFamous = typeof GameFilters.isFamousOnly === "function" && GameFilters.isFamousOnly("Misto");
     const totalWords = GameFilters.getActiveWordsCount("Misto");
+
+    const famousBtn = card.querySelector('[data-action="misto-toggle-famous"]');
+    if (famousBtn) {
+      famousBtn.classList.toggle("on", mistoFamous);
+      famousBtn.setAttribute("aria-pressed", mistoFamous ? "true" : "false");
+      const subEl = famousBtn.querySelector(".famous-toggle-text small");
+      if (subEl) subEl.textContent = mistoFamous ? "Mostrando apenas as mais conhecidas" : "Ative para filtrar só as mais conhecidas";
+      const pillEl = famousBtn.querySelector(".famous-toggle-pill");
+      if (pillEl) pillEl.textContent = mistoFamous ? "ATIVADO" : "TODAS";
+    }
 
     const inputs = card.querySelectorAll('input[data-misto-theme]');
     inputs.forEach(inp => {
@@ -1099,13 +1131,20 @@ const HubGame = {
       const active = GameFilters.isMistoThemeActive(tName);
       inp.checked = active;
       const chip = inp.closest(".filter-chip");
-      if (chip) chip.classList.toggle("active", active);
+      if (chip) {
+        chip.classList.toggle("active", active);
+        const countEl = chip.querySelector(".misto-chip-count");
+        if (countEl) {
+          const activeWords = GameFilters.getActiveWordsCount(tName, mistoFamous);
+          countEl.textContent = `${activeWords} ${mistoFamous ? "palavras famosas" : "palavras ativas"}`;
+        }
+      }
     });
 
     const badge = card.querySelector("#misto-filter-count-badge");
     if (badge) {
       badge.innerHTML = activeThemesCount > 0 && totalWords > 0
-        ? `🎲 <b>${activeThemesCount}</b> tema${activeThemesCount === 1 ? '' : 's'} | <b>${totalWords}</b> palavras ativas`
+        ? `${mistoFamous ? '⭐' : '🎲'} <b>${activeThemesCount}</b> tema${activeThemesCount === 1 ? '' : 's'} | <b>${totalWords}</b> ${mistoFamous ? 'palavras famosas' : 'palavras ativas'}`
         : `⚠️ Selecione ao menos 1 tema para jogar`;
     }
 
@@ -1127,6 +1166,7 @@ const HubGame = {
     const hasBooks = typeof GameFilters.hasBooks === "function" && GameFilters.hasBooks(tema);
     const hasPlatforms = typeof GameFilters.hasPlatforms === "function" && GameFilters.hasPlatforms(tema);
     const filterMode = (hasBooks || hasPlatforms) ? GameFilters.getThemeFilterMode(tema) : "passages";
+    const famousOn = typeof GameFilters.isFamousOnly === "function" && GameFilters.isFamousOnly(tema);
     this.elements.subText.textContent = hasBooks
       ? (filterMode === "books" ? `Escolha os livros de ${tema}` : `Escolha as passagens de ${tema}`)
       : (hasPlatforms && filterMode === "platforms" ? `Escolha o streaming/estúdio em ${tema}` : `Personalize as categorias de ${tema}`);
@@ -1141,15 +1181,15 @@ const HubGame = {
     const buildSubChip = (subKey) => {
       const sub = (themeObj.subcategories || {})[subKey];
       const isActive = GameFilters.isSubActive(tema, subKey);
-      const subItemsCount = themeObj._loaded
-        ? themeObj.items.filter(it => it.sub === subKey).length
-        : ((themeObj.subCounts && themeObj.subCounts[subKey]) || 0);
+      const subItemsCount = typeof GameFilters.getCategoryItemCount === "function"
+        ? GameFilters.getCategoryItemCount(tema, subKey, "passages")
+        : (themeObj._loaded ? themeObj.items.filter(it => it.sub === subKey).length : ((themeObj.subCounts && themeObj.subCounts[subKey]) || 0));
       return `
         <label class="filter-chip ${isActive ? 'active' : ''}">
           <input type="checkbox" data-filter-theme="${tema}" data-filter-sub="${subKey}" ${isActive ? 'checked' : ''}>
           <span class="chip-badge">${sub.icon || "🎯"}</span>
           <div class="chip-info">
-            <b>${sub.label} <small>(${subItemsCount})</small></b>
+            <b>${sub.label} <small class="chip-count">(${subItemsCount})</small></b>
             <small>${sub.desc}</small>
           </div>
         </label>
@@ -1159,15 +1199,15 @@ const HubGame = {
     const buildBookChip = (bookKey) => {
       const book = (themeObj.books || {})[bookKey];
       const isActive = GameFilters.isBookActive(tema, bookKey);
-      const bookItemsCount = themeObj._loaded
-        ? themeObj.items.filter(it => it.book === bookKey).length
-        : ((themeObj.bookCounts && themeObj.bookCounts[bookKey]) || 0);
+      const bookItemsCount = typeof GameFilters.getCategoryItemCount === "function"
+        ? GameFilters.getCategoryItemCount(tema, bookKey, "books")
+        : (themeObj._loaded ? themeObj.items.filter(it => it.book === bookKey).length : ((themeObj.bookCounts && themeObj.bookCounts[bookKey]) || 0));
       return `
         <label class="filter-chip ${isActive ? 'active' : ''}">
           <input type="checkbox" data-filter-book-theme="${tema}" data-filter-book="${bookKey}" ${isActive ? 'checked' : ''}>
           <span class="chip-badge">${book.icon || "📕"}</span>
           <div class="chip-info">
-            <b>${book.label} <small>(${bookItemsCount})</small></b>
+            <b>${book.label} <small class="chip-count">(${bookItemsCount})</small></b>
             <small>${book.desc}</small>
           </div>
         </label>
@@ -1177,15 +1217,15 @@ const HubGame = {
     const buildPlatformChip = (platKey) => {
       const plat = (themeObj.platforms || {})[platKey];
       const isActive = GameFilters.isPlatformActive(tema, platKey);
-      const platItemsCount = themeObj._loaded
-        ? themeObj.items.filter(it => it.platform === platKey).length
-        : ((themeObj.platformCounts && themeObj.platformCounts[platKey]) || 0);
+      const platItemsCount = typeof GameFilters.getCategoryItemCount === "function"
+        ? GameFilters.getCategoryItemCount(tema, platKey, "platforms")
+        : (themeObj._loaded ? themeObj.items.filter(it => it.platform === platKey).length : ((themeObj.platformCounts && themeObj.platformCounts[platKey]) || 0));
       return `
         <label class="filter-chip ${isActive ? 'active' : ''}">
           <input type="checkbox" data-filter-platform-theme="${tema}" data-filter-platform="${platKey}" ${isActive ? 'checked' : ''}>
           <span class="chip-badge">${plat.icon || "📺"}</span>
           <div class="chip-info">
-            <b>${plat.label} <small>(${platItemsCount})</small></b>
+            <b>${plat.label} <small class="chip-count">(${platItemsCount})</small></b>
             <small>${plat.desc}</small>
           </div>
         </label>
@@ -1263,6 +1303,17 @@ const HubGame = {
       ${modeSwitchHtml}
       ${testamentRowHtml}
 
+      <button type="button" class="filter-famous-toggle${famousOn ? ' on' : ''}" data-action="filter-toggle-famous" aria-pressed="${famousOn ? 'true' : 'false'}">
+        <span class="famous-toggle-left">
+          <span class="famous-toggle-icon">⭐</span>
+          <span class="famous-toggle-text">
+            <b>Só palavras mais famosas</b>
+            <small>${famousOn ? "Mostrando apenas as mais conhecidas" : "Ative para filtrar só as mais conhecidas"}</small>
+          </span>
+        </span>
+        <span class="famous-toggle-pill">${famousOn ? "ATIVADO" : "TODAS"}</span>
+      </button>
+
       <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px;">
         <button class="sec" data-action="filter-all-theme">✓ Marcar Todas</button>
         <button class="sec" data-action="filter-clear-theme">✕ Limpar</button>
@@ -1274,7 +1325,9 @@ const HubGame = {
       </div>
 
       <div class="filter-count-badge" id="filter-count-badge">
-        ${totalActive > 0 ? `🎯 <b>${totalActive}</b> palavras ativas no sorteio` : `⚠️ Selecione ao menos 1 categoria para jogar`}
+        ${totalActive > 0
+          ? `${famousOn ? '⭐' : '🎯'} <b>${totalActive}</b> ${famousOn ? 'palavras famosas ativas' : 'palavras ativas'} no sorteio`
+          : `⚠️ Selecione ao menos 1 categoria para jogar`}
       </div>
 
       <div class="grid" style="grid-template-columns: 1fr; gap: 8px; margin-top: 12px">
@@ -1290,7 +1343,18 @@ const HubGame = {
   syncFiltroTemaUI(tema) {
     const card = this.elements.card;
     if (!card) return;
+    const famousOn = typeof GameFilters.isFamousOnly === "function" && GameFilters.isFamousOnly(tema);
     const totalActive = GameFilters.getActiveWordsCount(tema);
+
+    const famousBtn = card.querySelector('[data-action="filter-toggle-famous"]');
+    if (famousBtn) {
+      famousBtn.classList.toggle("on", famousOn);
+      famousBtn.setAttribute("aria-pressed", famousOn ? "true" : "false");
+      const subEl = famousBtn.querySelector(".famous-toggle-text small");
+      if (subEl) subEl.textContent = famousOn ? "Mostrando apenas as mais conhecidas" : "Ative para filtrar só as mais conhecidas";
+      const pillEl = famousBtn.querySelector(".famous-toggle-pill");
+      if (pillEl) pillEl.textContent = famousOn ? "ATIVADO" : "TODAS";
+    }
 
     const subInputs = card.querySelectorAll('input[data-filter-theme][data-filter-sub]');
     subInputs.forEach(inp => {
@@ -1298,7 +1362,13 @@ const HubGame = {
       const active = GameFilters.isSubActive(tema, subKey);
       inp.checked = active;
       const chip = inp.closest(".filter-chip");
-      if (chip) chip.classList.toggle("active", active);
+      if (chip) {
+        chip.classList.toggle("active", active);
+        const countEl = chip.querySelector(".chip-count");
+        if (countEl && typeof GameFilters.getCategoryItemCount === "function") {
+          countEl.textContent = `(${GameFilters.getCategoryItemCount(tema, subKey, "passages")})`;
+        }
+      }
     });
 
     const bookInputs = card.querySelectorAll('input[data-filter-book-theme][data-filter-book]');
@@ -1307,7 +1377,13 @@ const HubGame = {
       const active = GameFilters.isBookActive(tema, bookKey);
       inp.checked = active;
       const chip = inp.closest(".filter-chip");
-      if (chip) chip.classList.toggle("active", active);
+      if (chip) {
+        chip.classList.toggle("active", active);
+        const countEl = chip.querySelector(".chip-count");
+        if (countEl && typeof GameFilters.getCategoryItemCount === "function") {
+          countEl.textContent = `(${GameFilters.getCategoryItemCount(tema, bookKey, "books")})`;
+        }
+      }
     });
 
     const platInputs = card.querySelectorAll('input[data-filter-platform-theme][data-filter-platform]');
@@ -1316,7 +1392,13 @@ const HubGame = {
       const active = GameFilters.isPlatformActive(tema, platKey);
       inp.checked = active;
       const chip = inp.closest(".filter-chip");
-      if (chip) chip.classList.toggle("active", active);
+      if (chip) {
+        chip.classList.toggle("active", active);
+        const countEl = chip.querySelector(".chip-count");
+        if (countEl && typeof GameFilters.getCategoryItemCount === "function") {
+          countEl.textContent = `(${GameFilters.getCategoryItemCount(tema, platKey, "platforms")})`;
+        }
+      }
     });
 
     if (typeof GameFilters.hasBooks === "function" && GameFilters.hasBooks(tema)) {
@@ -1329,7 +1411,7 @@ const HubGame = {
     const badge = card.querySelector(".filter-count-badge");
     if (badge) {
       badge.innerHTML = totalActive > 0
-        ? `🎯 <b>${totalActive}</b> palavras ativas no sorteio`
+        ? `${famousOn ? '⭐' : '🎯'} <b>${totalActive}</b> ${famousOn ? 'palavras famosas ativas' : 'palavras ativas'} no sorteio`
         : `⚠️ Selecione ao menos 1 categoria para jogar`;
     }
 
@@ -1889,6 +1971,13 @@ const HubGame = {
           this.showScreen("filtro_misto");
           break;
 
+        case "misto-toggle-famous":
+          if (typeof GameFilters.toggleFamousOnly === "function") {
+            GameFilters.toggleFamousOnly("Misto");
+            this.syncFiltroMistoUI();
+          }
+          break;
+
         case "misto-filter-all":
           GameFilters.selectAllMisto();
           this.syncFiltroMistoUI();
@@ -1942,6 +2031,13 @@ const HubGame = {
           this.syncFiltroTemaUI(this.filtroTemaAtual);
           break;
         }
+
+        case "filter-toggle-famous":
+          if (typeof GameFilters.toggleFamousOnly === "function") {
+            GameFilters.toggleFamousOnly(this.filtroTemaAtual);
+            this.syncFiltroTemaUI(this.filtroTemaAtual);
+          }
+          break;
 
         case "filter-all-theme":
           GameFilters.selectAll(this.filtroTemaAtual);

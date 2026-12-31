@@ -1746,6 +1746,105 @@ if (typeof HubGame.showAlert !== "function" || typeof HubGame.showConfirm !== "f
   }
 }
 
+// 30) Filtro "Só palavras mais famosas": cobertura 100%, contagens pré/pós-load, in-place UI sem resetar scroll, Misto e persistência
+{
+  let totalFamousAll = 0;
+  for (const tName of themeNames) {
+    const tObj = DB[tName];
+    const items = tObj.items || [];
+    const missingBool = items.filter(it => typeof it.famous !== "boolean");
+    if (missingBool.length > 0) {
+      errors.push(`Tema "${tName}" tem ${missingBool.length} item(ns) sem campo booleano famous`);
+    }
+    const famousItems = items.filter(it => it.famous === true);
+    totalFamousAll += famousItems.length;
+    const ratio = items.length ? famousItems.length / items.length : 0;
+    if (ratio < 0.20 || ratio > 0.65) {
+      errors.push(`Tema "${tName}" com taxa famous fora do intervalo 20%-65%: ${(ratio * 100).toFixed(1)}% (${famousItems.length}/${items.length})`);
+    }
+    // Cada subcategoria precisa ter ao menos 3 famosos (ou 100% se sub <= 4)
+    for (const sk of Object.keys(tObj.subcategories || {})) {
+      const subItems = items.filter(it => it.sub === sk);
+      const subFamous = subItems.filter(it => it.famous === true);
+      const minReq = subItems.length <= 4 ? subItems.length : 3;
+      if (subFamous.length < minReq) {
+        errors.push(`Subcategoria "${tName}/${sk}" tem apenas ${subFamous.length} famosos (mín ${minReq})`);
+      }
+    }
+    if (tObj.books) {
+      for (const bk of Object.keys(tObj.books)) {
+        const bkFamous = items.filter(it => it.book === bk && it.famous === true).length;
+        if (bkFamous < 2) errors.push(`Livro "${tName}/${bk}" tem apenas ${bkFamous} famosos (mín 2)`);
+      }
+    }
+    if (tObj.platforms) {
+      for (const pk of Object.keys(tObj.platforms)) {
+        const pkFamous = items.filter(it => it.platform === pk && it.famous === true).length;
+        if (pkFamous < 5) errors.push(`Streaming "${tName}/${pk}" tem apenas ${pkFamous} famosos (mín 5)`);
+      }
+    }
+    // Confirma que manifesto tem famousCount e famousSubCounts consistentes
+    if (tObj.famousCount !== famousItems.length) {
+      errors.push(`Manifesto "${tName}" famousCount=${tObj.famousCount} != ${famousItems.length}`);
+    }
+  }
+  if (totalFamousAll < 1800) {
+    errors.push(`Total de palavras famosas muito baixo: ${totalFamousAll} (mín 1800)`);
+  }
+
+  // Testa toggle em tema específico + atualização in-place sem destruir innerHTML
+  const shTema = "Super-herói";
+  const allShCount = GameFilters.getActiveWordsCount(shTema);
+  HubGame.filtroTemaAtual = shTema;
+  HubGame.showScreen("filtro_tema");
+  const htmlBefore = elCache.card.innerHTML;
+  if (!htmlBefore.includes('data-action="filter-toggle-famous"') || !htmlBefore.includes("Só palavras mais famosas")) {
+    errors.push("renderFiltroTema não renderizou o toggle 'Só palavras mais famosas'");
+  }
+  GameFilters.toggleFamousOnly(shTema);
+  const famousShCount = GameFilters.getActiveWordsCount(shTema);
+  if (!(famousShCount > 0 && famousShCount < allShCount)) {
+    errors.push(`toggleFamousOnly("${shTema}") não reduziu a contagem corretamente: ${famousShCount} vs ${allShCount}`);
+  }
+  const famousWords = GameFilters.getWordsForTheme(shTema);
+  if (famousWords.length !== famousShCount) {
+    errors.push(`getWordsForTheme("${shTema}").length (${famousWords.length}) != getActiveWordsCount (${famousShCount})`);
+  }
+  // Valida que TODAS as palavras retornadas realmente têm famous === true
+  const famousSet = new Set(DB[shTema].items.filter(it => it.famous === true).map(it => it.name));
+  if (famousWords.some(w => !famousSet.has(w))) {
+    errors.push(`getWordsForTheme("${shTema}") retornou palavra não-famosa com famousOnly ligado`);
+  }
+  // Testa pré-load simulando _loaded=false
+  const prevLoaded = DB[shTema]._loaded;
+  DB[shTema]._loaded = false;
+  const preloadFamousCount = GameFilters.getActiveWordsCount(shTema);
+  DB[shTema]._loaded = prevLoaded;
+  if (preloadFamousCount !== famousShCount) {
+    errors.push(`Contagem pré-load famous (${preloadFamousCount}) divergiu da pós-load (${famousShCount})`);
+  }
+  // Testa in-place syncFiltroTemaUI + persistência no localStorage
+  HubGame.syncFiltroTemaUI(shTema);
+  const savedFamousRaw = localStorageMock.getItem("hub_game_famous_only");
+  if (!savedFamousRaw || !JSON.parse(savedFamousRaw)[shTema]) {
+    errors.push("GameFilters não persistiu hub_game_famous_only no localStorage");
+  }
+  // Testa Misto com Só Mais Famosas
+  const allMisto = GameFilters.getActiveWordsCount("Misto");
+  GameFilters.toggleFamousOnly("Misto");
+  const famousMisto = GameFilters.getActiveWordsCount("Misto");
+  if (!(famousMisto > 0 && famousMisto < allMisto)) {
+    errors.push(`toggleFamousOnly("Misto") não reduziu contagem: ${famousMisto} vs ${allMisto}`);
+  }
+  HubGame.showScreen("filtro_misto");
+  if (!elCache.card.innerHTML.includes('data-action="misto-toggle-famous"')) {
+    errors.push("renderFiltroMisto não renderizou toggle 'Só palavras mais famosas'");
+  }
+  // Restaura estado limpo
+  GameFilters.setFamousOnly(shTema, false);
+  GameFilters.setFamousOnly("Misto", false);
+}
+
 if (errors.length) {
   console.error(JSON.stringify(errors, null, 2));
   process.exit(1);
@@ -1814,7 +1913,7 @@ def run_ci(repo_dir: Path) -> bool:
     errs = check_html_assets(repo_dir)
     all_errors.extend(errs)
 
-    log_step("3/4", "Validando banco de dados e rodando 29 testes funcionais...")
+    log_step("3/4", "Validando banco de dados e rodando 30 testes funcionais...")
     errs = check_data_and_functional_tests(repo_dir)
     all_errors.extend(errs)
 

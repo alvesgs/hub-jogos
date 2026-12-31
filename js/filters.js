@@ -15,6 +15,8 @@ const GameFilters = {
   themeFilterMode: {},
   // Estado do filtro do modo Misto: { [themeName]: boolean }
   mistoState: {},
+  // Filtro de popularidade ("Só palavras mais famosas"): { [themeName | "Misto"]: boolean }
+  famousOnlyState: {},
 
   init() {
     if (typeof THEME_DATABASE === "undefined") {
@@ -22,10 +24,13 @@ const GameFilters = {
       return;
     }
 
+    this.famousOnlyState = { Misto: false };
+
     // 1. Inicializa todas as subcategorias, livros, streamings e o Misto como true por padrão
     Object.keys(THEME_DATABASE).forEach(themeName => {
       this.filtersState[themeName] = {};
       this.mistoState[themeName] = true;
+      this.famousOnlyState[themeName] = false;
       const themeObj = THEME_DATABASE[themeName];
       const subs = themeObj ? themeObj.subcategories : null;
       if (subs) {
@@ -158,6 +163,21 @@ const GameFilters = {
     } catch (e) {
       console.warn("Não foi possível carregar os filtros do Misto:", e);
     }
+
+    // 4. Carrega filtro "Só palavras mais famosas" por tema e no Misto
+    try {
+      const savedFamous = localStorage.getItem("hub_game_famous_only");
+      if (savedFamous) {
+        const parsedFamous = JSON.parse(savedFamous);
+        Object.keys(parsedFamous).forEach(key => {
+          if (this.famousOnlyState.hasOwnProperty(key)) {
+            this.famousOnlyState[key] = Boolean(parsedFamous[key]);
+          }
+        });
+      }
+    } catch (e) {
+      console.warn("Não foi possível carregar o filtro de palavras famosas:", e);
+    }
   },
 
   save() {
@@ -198,6 +218,61 @@ const GameFilters = {
     } catch (e) {
       console.warn("Não foi possível salvar os filtros do Misto:", e);
     }
+  },
+
+  saveFamousOnly() {
+    try {
+      localStorage.setItem("hub_game_famous_only", JSON.stringify(this.famousOnlyState));
+    } catch (e) {
+      console.warn("Não foi possível salvar o filtro de palavras famosas:", e);
+    }
+  },
+
+  isFamousOnly(themeName) {
+    if (!themeName) return false;
+    return Boolean(this.famousOnlyState && this.famousOnlyState[themeName]);
+  },
+
+  setFamousOnly(themeName, enabled) {
+    if (!themeName) return false;
+    if (!this.famousOnlyState) this.famousOnlyState = {};
+    this.famousOnlyState[themeName] = Boolean(enabled);
+    this.saveFamousOnly();
+    return this.famousOnlyState[themeName];
+  },
+
+  toggleFamousOnly(themeName) {
+    return this.setFamousOnly(themeName, !this.isFamousOnly(themeName));
+  },
+
+  getCategoryItemCount(themeName, key, mode) {
+    const themeObj = (typeof THEME_DATABASE !== "undefined") ? THEME_DATABASE[themeName] : null;
+    if (!themeObj) return 0;
+    const onlyFamous = this.isFamousOnly(themeName);
+    const activeMode = mode || this.getThemeFilterMode(themeName);
+    if (themeObj._loaded && Array.isArray(themeObj.items) && themeObj.items.length) {
+      const field = activeMode === "books" ? "book" : (activeMode === "platforms" ? "platform" : "sub");
+      const matching = themeObj.items.filter(it => it[field] === key);
+      if (!onlyFamous) return matching.length;
+      const famousMatching = matching.filter(it => it.famous === true);
+      return famousMatching.length > 0 ? famousMatching.length : matching.length;
+    }
+    if (activeMode === "books") {
+      if (onlyFamous && themeObj.famousBookCounts && themeObj.famousBookCounts[key] > 0) {
+        return themeObj.famousBookCounts[key];
+      }
+      return (themeObj.bookCounts && themeObj.bookCounts[key]) || 0;
+    }
+    if (activeMode === "platforms") {
+      if (onlyFamous && themeObj.famousPlatformCounts && themeObj.famousPlatformCounts[key] > 0) {
+        return themeObj.famousPlatformCounts[key];
+      }
+      return (themeObj.platformCounts && themeObj.platformCounts[key]) || 0;
+    }
+    if (onlyFamous && themeObj.famousSubCounts && themeObj.famousSubCounts[key] > 0) {
+      return themeObj.famousSubCounts[key];
+    }
+    return (themeObj.subCounts && themeObj.subCounts[key]) || 0;
   },
 
   hasBooks(themeName) {
@@ -493,12 +568,13 @@ const GameFilters = {
   },
 
   // Retorna as palavras ativas de um tema conforme os filtros selecionados
-  getWordsForTheme(themeName) {
+  getWordsForTheme(themeName, forceFamous = false) {
     if (themeName === "Misto") {
+      const mistoFamous = Boolean(forceFamous || this.isFamousOnly("Misto"));
       let mixedPool = [];
       Object.keys(THEME_DATABASE).forEach(tName => {
         if (this.isMistoThemeActive(tName)) {
-          mixedPool = mixedPool.concat(this.getWordsForTheme(tName));
+          mixedPool = mixedPool.concat(this.getWordsForTheme(tName, mistoFamous));
         }
       });
       return mixedPool;
@@ -508,23 +584,26 @@ const GameFilters = {
     if (!themeObj) return [];
 
     const mode = this.getThemeFilterMode(themeName);
+    let baseItems;
     if (mode === "books") {
       const bookFilters = this.bookFiltersState[themeName] || {};
-      return themeObj.items
-        .filter(it => bookFilters[it.book] !== false)
-        .map(it => it.name);
-    }
-    if (mode === "platforms") {
+      baseItems = themeObj.items.filter(it => bookFilters[it.book] !== false);
+    } else if (mode === "platforms") {
       const platFilters = this.platformFiltersState[themeName] || {};
-      return themeObj.items
-        .filter(it => platFilters[it.platform] !== false)
-        .map(it => it.name);
+      baseItems = themeObj.items.filter(it => platFilters[it.platform] !== false);
+    } else {
+      const currentFilters = this.filtersState[themeName] || {};
+      baseItems = themeObj.items.filter(it => currentFilters[it.sub] !== false);
     }
 
-    const currentFilters = this.filtersState[themeName] || {};
-    return themeObj.items
-      .filter(it => currentFilters[it.sub] !== false)
-      .map(it => it.name);
+    const onlyFamous = Boolean(forceFamous || this.isFamousOnly(themeName));
+    if (onlyFamous) {
+      const famousItems = baseItems.filter(it => it.famous === true);
+      if (famousItems.length > 0) {
+        return famousItems.map(it => it.name);
+      }
+    }
+    return baseItems.map(it => it.name);
   },
 
   // Retorna os pares de mímica válidos considerando as palavras ativas
@@ -552,42 +631,63 @@ const GameFilters = {
   },
 
   // Retorna a contagem de palavras ativas para um tema (funciona mesmo antes do fetch do JSON)
-  getActiveWordsCount(themeName) {
+  getActiveWordsCount(themeName, forceFamous = false) {
     if (themeName === "Misto") {
       if (typeof THEME_DATABASE === "undefined") return 0;
+      const mistoFamous = Boolean(forceFamous || this.isFamousOnly("Misto"));
       return Object.keys(THEME_DATABASE).reduce((acc, tName) => {
-        return acc + (this.isMistoThemeActive(tName) ? this.getActiveWordsCount(tName) : 0);
+        return acc + (this.isMistoThemeActive(tName) ? this.getActiveWordsCount(tName, mistoFamous) : 0);
       }, 0);
     }
 
     const themeObj = (typeof THEME_DATABASE !== "undefined") ? THEME_DATABASE[themeName] : null;
     if (!themeObj) return 0;
 
+    const onlyFamous = Boolean(forceFamous || this.isFamousOnly(themeName));
+
     if (themeObj._loaded && Array.isArray(themeObj.items) && themeObj.items.length) {
-      return this.getWordsForTheme(themeName).length;
+      return this.getWordsForTheme(themeName, onlyFamous).length;
     }
 
     const mode = this.getThemeFilterMode(themeName);
     if (mode === "books" && themeObj.bookCounts) {
       const bookFilters = this.bookFiltersState[themeName] || {};
-      return Object.keys(themeObj.bookCounts).reduce((sum, bk) => {
-        return sum + (bookFilters[bk] !== false ? themeObj.bookCounts[bk] : 0);
+      const countsMap = (onlyFamous && themeObj.famousBookCounts) ? themeObj.famousBookCounts : themeObj.bookCounts;
+      const sum = Object.keys(themeObj.bookCounts).reduce((acc, bk) => {
+        return acc + (bookFilters[bk] !== false ? (countsMap[bk] || 0) : 0);
+      }, 0);
+      if (sum > 0 || !onlyFamous) return sum;
+      return Object.keys(themeObj.bookCounts).reduce((acc, bk) => {
+        return acc + (bookFilters[bk] !== false ? themeObj.bookCounts[bk] : 0);
       }, 0);
     }
     if (mode === "platforms" && themeObj.platformCounts) {
       const platFilters = this.platformFiltersState[themeName] || {};
-      return Object.keys(themeObj.platformCounts).reduce((sum, pk) => {
-        return sum + (platFilters[pk] !== false ? themeObj.platformCounts[pk] : 0);
+      const countsMap = (onlyFamous && themeObj.famousPlatformCounts) ? themeObj.famousPlatformCounts : themeObj.platformCounts;
+      const sum = Object.keys(themeObj.platformCounts).reduce((acc, pk) => {
+        return acc + (platFilters[pk] !== false ? (countsMap[pk] || 0) : 0);
+      }, 0);
+      if (sum > 0 || !onlyFamous) return sum;
+      return Object.keys(themeObj.platformCounts).reduce((acc, pk) => {
+        return acc + (platFilters[pk] !== false ? themeObj.platformCounts[pk] : 0);
       }, 0);
     }
 
     if (themeObj.subCounts) {
       const currentFilters = this.filtersState[themeName] || {};
-      return Object.keys(themeObj.subCounts).reduce((sum, sk) => {
-        return sum + (currentFilters[sk] !== false ? themeObj.subCounts[sk] : 0);
+      const countsMap = (onlyFamous && themeObj.famousSubCounts) ? themeObj.famousSubCounts : themeObj.subCounts;
+      const sum = Object.keys(themeObj.subCounts).reduce((acc, sk) => {
+        return acc + (currentFilters[sk] !== false ? (countsMap[sk] || 0) : 0);
+      }, 0);
+      if (sum > 0 || !onlyFamous) return sum;
+      return Object.keys(themeObj.subCounts).reduce((acc, sk) => {
+        return acc + (currentFilters[sk] !== false ? themeObj.subCounts[sk] : 0);
       }, 0);
     }
 
+    if (onlyFamous && typeof themeObj.famousCount === "number" && themeObj.famousCount > 0) {
+      return themeObj.famousCount;
+    }
     return themeObj.itemCount || 0;
   },
 

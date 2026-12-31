@@ -867,6 +867,85 @@ button.btn-copy-pin.copied {
   margin-top: 0;
 }
 
+/* Toggle: Só palavras mais famosas */
+.filter-famous-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 10px 0;
+  padding: 10px 12px;
+  background: #ffffff;
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  box-shadow: 3px 3px 0 var(--ink);
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.filter-famous-toggle.on {
+  background: var(--y);
+  color: var(--ink);
+}
+
+.famous-toggle-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.famous-toggle-icon {
+  font-size: 1.35rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.famous-toggle-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.famous-toggle-text b {
+  font-size: 0.94rem;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.famous-toggle-text small {
+  font-size: 0.76rem;
+  line-height: 1.2;
+  color: var(--mut);
+  font-weight: 700;
+}
+
+.filter-famous-toggle.on .famous-toggle-text small {
+  color: var(--ink);
+  opacity: 0.85;
+}
+
+.famous-toggle-pill {
+  flex-shrink: 0;
+  padding: 4px 9px;
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: #ece8ff;
+  color: var(--ink);
+}
+
+.filter-famous-toggle.on .famous-toggle-pill {
+  background: var(--ink);
+  color: var(--y);
+}
+
 .filter-search-wrap {
   margin-bottom: 8px;
 }

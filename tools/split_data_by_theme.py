@@ -20,7 +20,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_VERSION = "16"
+DATA_VERSION = "17"
 
 
 def slugify(name: str) -> str:
@@ -74,13 +74,28 @@ const HubDataLoader = {{
     const subCounts = {{}};
     const bookCounts = {{}};
     const platformCounts = {{}};
+    let famousCount = 0;
+    const famousSubCounts = {{}};
+    const famousBookCounts = {{}};
+    const famousPlatformCounts = {{}};
     if (!ITEM_HINTS_BY_THEME[themeName]) ITEM_HINTS_BY_THEME[themeName] = {{}};
     for (let i = 0; i < items.length; i++) {{
       const it = items[i];
       if (!it || !it.name) continue;
-      if (it.sub) subCounts[it.sub] = (subCounts[it.sub] || 0) + 1;
-      if (it.book) bookCounts[it.book] = (bookCounts[it.book] || 0) + 1;
-      if (it.platform) platformCounts[it.platform] = (platformCounts[it.platform] || 0) + 1;
+      const isFamous = it.famous === true;
+      if (isFamous) famousCount++;
+      if (it.sub) {{
+        subCounts[it.sub] = (subCounts[it.sub] || 0) + 1;
+        if (isFamous) famousSubCounts[it.sub] = (famousSubCounts[it.sub] || 0) + 1;
+      }}
+      if (it.book) {{
+        bookCounts[it.book] = (bookCounts[it.book] || 0) + 1;
+        if (isFamous) famousBookCounts[it.book] = (famousBookCounts[it.book] || 0) + 1;
+      }}
+      if (it.platform) {{
+        platformCounts[it.platform] = (platformCounts[it.platform] || 0) + 1;
+        if (isFamous) famousPlatformCounts[it.platform] = (famousPlatformCounts[it.platform] || 0) + 1;
+      }}
       const entry = {{
         words: it.words || [it.word || "segredo"],
         phrases: it.phrases || [it.phrase || "Preste muita atenção."],
@@ -93,8 +108,16 @@ const HubDataLoader = {{
       ITEM_HINTS_BY_THEME[themeName][it.name] = entry;
     }}
     tObj.subCounts = subCounts;
-    if (tObj.books) tObj.bookCounts = bookCounts;
-    if (tObj.platforms) tObj.platformCounts = platformCounts;
+    tObj.famousCount = famousCount;
+    tObj.famousSubCounts = famousSubCounts;
+    if (tObj.books) {{
+      tObj.bookCounts = bookCounts;
+      tObj.famousBookCounts = famousBookCounts;
+    }}
+    if (tObj.platforms) {{
+      tObj.platformCounts = platformCounts;
+      tObj.famousPlatformCounts = famousPlatformCounts;
+    }}
     return items;
   }},
 
@@ -269,6 +292,8 @@ if (typeof window !== "undefined") {{
 
 def build_manifest_entry(theme_name: str, meta: dict, items: list[dict]) -> dict:
     sub_counts = Counter(it["sub"] for it in items if it.get("sub"))
+    famous_items = [it for it in items if it.get("famous") is True]
+    famous_sub_counts = Counter(it["sub"] for it in famous_items if it.get("sub"))
     entry = {
         "icon": meta.get("icon", "🎮"),
         "color": meta.get("color", "#fff"),
@@ -276,17 +301,23 @@ def build_manifest_entry(theme_name: str, meta: dict, items: list[dict]) -> dict
         "subcategories": meta.get("subcategories", {}),
         "itemCount": len(items),
         "subCounts": dict(sub_counts),
+        "famousCount": len(famous_items),
+        "famousSubCounts": dict(famous_sub_counts),
         "_loaded": False,
         "items": [],
     }
     if meta.get("books"):
         book_counts = Counter(it["book"] for it in items if it.get("book"))
+        famous_book_counts = Counter(it["book"] for it in famous_items if it.get("book"))
         entry["books"] = meta["books"]
         entry["bookCounts"] = dict(book_counts)
+        entry["famousBookCounts"] = dict(famous_book_counts)
     if meta.get("platforms"):
         platform_counts = Counter(it["platform"] for it in items if it.get("platform"))
+        famous_platform_counts = Counter(it["platform"] for it in famous_items if it.get("platform"))
         entry["platforms"] = meta["platforms"]
         entry["platformCounts"] = dict(platform_counts)
+        entry["famousPlatformCounts"] = dict(famous_platform_counts)
     return entry
 
 
