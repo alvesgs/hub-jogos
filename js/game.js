@@ -2172,9 +2172,9 @@ const HubGame = {
             HubSupabase.submitHintRating(payload).then(res => {
               if (!statusEl) return;
               if (res && res.synced) {
-                statusEl.textContent = `✅ Nota ${stars}/5 salva no banco! Obrigado por ajudar a melhorar as dicas.`;
+                statusEl.textContent = `✅ Nota ${stars}/5 registrada! Obrigado por ajudar a melhorar as dicas.`;
               } else {
-                statusEl.textContent = `💾 Nota ${stars}/5 salva offline (será enviada ao banco ao reconectar).`;
+                statusEl.textContent = `💾 Nota ${stars}/5 salva neste aparelho (será enviada ao reconectar).`;
               }
             }).catch(() => {
               if (statusEl) statusEl.textContent = `💾 Nota ${stars}/5 salva localmente.`;

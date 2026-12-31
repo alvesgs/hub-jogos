@@ -915,7 +915,7 @@ const HubRoundMixin = {
         <div class="hint-rating-stars" role="radiogroup" aria-label="Avaliar dica de 1 a 5 estrelas">
           ${[1, 2, 3, 4, 5].map(s => `<button type="button" class="star-btn" data-action="rate-hint" data-stars="${s}" aria-label="${s} estrela${s > 1 ? 's' : ''}" title="${s} estrela${s > 1 ? 's' : ''}">☆</button>`).join("")}
         </div>
-        <div class="hint-rating-status" aria-live="polite">Toque em 1 a 5 estrelas para salvar no banco</div>
+        <div class="hint-rating-status" aria-live="polite">Toque em 1 a 5 estrelas para avaliar.</div>
       </div>
     `;
   },

@@ -112,7 +112,7 @@ const HubSupabase = {
       environment,
       stars,
       feedback_tag: feedbackTag,
-      app_version: "v2.6",
+      app_version: "v2.8",
       round_uid: roundUid
     };
   },
