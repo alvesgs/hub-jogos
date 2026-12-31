@@ -333,15 +333,32 @@ const HubRoundMixin = {
     });
 
     // Dicas dos impostores: CADA IMPOSTOR RECEBE UMA DICA DIFERENTE E INDIVIDUAL!
+    this.roundUid = `${Date.now().toString(36)}-${this.randomInt(1000000).toString(36)}`;
     this.dicasI = [];
+    this.dicasMeta = [];
     const usedHintsThisRound = [];
     let impIndex = 0;
     const sortWords = this.shuffle(sorteadas.slice());
     this.cartas.forEach((c, idx) => {
       if (c === "IMPOSTOR") {
         const wordKey = (this.modo === "impostor") ? sorteadas[0] : sortWords[impIndex % sortWords.length];
-        const uniqueHint = getHintForWord(wordKey, this.hintType, impIndex, usedHintsThisRound, this.hintLevel, this.temaDaPalavra(wordKey));
+        const wordTheme = this.temaDaPalavra(wordKey) || this.tema || "Geral";
+        const uniqueHint = getHintForWord(wordKey, this.hintType, impIndex, usedHintsThisRound, this.hintLevel, wordTheme);
+        const itemObj = THEME_DATABASE[wordTheme] && THEME_DATABASE[wordTheme].items
+          ? THEME_DATABASE[wordTheme].items.find(it => it.name === wordKey)
+          : null;
         this.dicasI[idx] = uniqueHint;
+        this.dicasMeta[idx] = {
+          theme: wordTheme,
+          sub: (itemObj && (itemObj.sub || itemObj.platform)) || null,
+          word: wordKey,
+          hint: uniqueHint,
+          hintType: this.hintType,
+          hintLevel: this.hintLevel,
+          gameMode: this.modo,
+          environment: "offline",
+          roundUid: this.roundUid
+        };
         usedHintsThisRound.push(uniqueHint);
         impIndex++;
       }
@@ -587,15 +604,25 @@ const HubRoundMixin = {
     const assignedMap = {};
     const tableResults = [];
 
+    const onlineRoundUid = `on-${HubOnline.roomPin || "0"}-${Date.now().toString(36)}-${this.randomInt(10000).toString(36)}`;
     let impIndexOnline = 0;
     const usedHintsOnline = [];
     const sortWords = this.shuffle(sorteadas.slice());
     players.forEach((p, idx) => {
       const card = shuffledCards[idx];
       let hint = null;
+      let secretWord = null;
+      let wordTheme = null;
+      let wordSub = null;
       if (card === "IMPOSTOR" && this.usaDica) {
         const wordKey = (this.modo === "impostor") ? sorteadas[0] : sortWords[impIndexOnline % sortWords.length];
-        hint = getHintForWord(wordKey, this.hintType, impIndexOnline, usedHintsOnline, this.hintLevel, this.temaDaPalavra(wordKey));
+        secretWord = wordKey;
+        wordTheme = this.temaDaPalavra(wordKey) || this.tema || "Geral";
+        const itemObj = THEME_DATABASE[wordTheme] && THEME_DATABASE[wordTheme].items
+          ? THEME_DATABASE[wordTheme].items.find(it => it.name === wordKey)
+          : null;
+        wordSub = (itemObj && (itemObj.sub || itemObj.platform)) || null;
+        hint = getHintForWord(wordKey, this.hintType, impIndexOnline, usedHintsOnline, this.hintLevel, wordTheme);
         usedHintsOnline.push(hint);
         impIndexOnline++;
       }
@@ -604,7 +631,13 @@ const HubRoundMixin = {
         name: p.name,
         card: card,
         hint: hint,
-        isImp: card === "IMPOSTOR"
+        isImp: card === "IMPOSTOR",
+        secretWord: secretWord,
+        theme: wordTheme,
+        sub: wordSub,
+        hintType: hint ? this.hintType : null,
+        hintLevel: hint ? this.hintLevel : null,
+        roundUid: hint ? onlineRoundUid : null
       });
     });
 
@@ -854,6 +887,39 @@ const HubRoundMixin = {
     }
   },
 
+  buildHintRatingCardHtml(meta) {
+    if (!meta || !meta.hint || !meta.word) return "";
+    const esc = (v) => this.escapeHtml(v == null ? "" : String(v));
+    const whoLabel = meta.playerName ? ` de <b>${esc(meta.playerName)}</b>` : "";
+    const levelLabel = { dificil: "Difícil", medio: "Médio", facil: "Fácil" }[meta.hintLevel] || "Médio";
+    const typeLabel = meta.hintType === "phrase" ? "Frase" : "Palavra";
+    return `
+      <div class="hint-rating-card"
+           data-theme="${esc(meta.theme || "Geral")}"
+           data-sub="${esc(meta.sub || "")}"
+           data-word="${esc(meta.word)}"
+           data-hint="${esc(meta.hint)}"
+           data-hint-type="${esc(meta.hintType || "word")}"
+           data-hint-level="${esc(meta.hintLevel || "medio")}"
+           data-game-mode="${esc(meta.gameMode || "impostor")}"
+           data-env="${esc(meta.environment || "offline")}"
+           data-round-uid="${esc(meta.roundUid || "")}"
+           data-selected-tag="">
+        <div class="hint-rating-head">⭐ Impostor, avalie a dica${whoLabel} (${typeLabel} | ${levelLabel})</div>
+        <div class="hint-rating-tags" role="group" aria-label="Motivo opcional da avaliação">
+          <button type="button" class="rating-tag-btn" data-action="rate-hint-tag" data-tag="equilibrada">🎯 Equilibrada</button>
+          <button type="button" class="rating-tag-btn" data-action="rate-hint-tag" data-tag="muito_facil">⚡ Fácil demais</button>
+          <button type="button" class="rating-tag-btn" data-action="rate-hint-tag" data-tag="muito_dificil">🧩 Difícil demais</button>
+          <button type="button" class="rating-tag-btn" data-action="rate-hint-tag" data-tag="nao_faz_sentido">❓ Sem sentido</button>
+        </div>
+        <div class="hint-rating-stars" role="radiogroup" aria-label="Avaliar dica de 1 a 5 estrelas">
+          ${[1, 2, 3, 4, 5].map(s => `<button type="button" class="star-btn" data-action="rate-hint" data-stars="${s}" aria-label="${s} estrela${s > 1 ? 's' : ''}" title="${s} estrela${s > 1 ? 's' : ''}">☆</button>`).join("")}
+        </div>
+        <div class="hint-rating-status" aria-live="polite">Toque em 1 a 5 estrelas para salvar no banco</div>
+      </div>
+    `;
+  },
+
   // ================= REVELAR RESULTADOS OFFLINE ================= //
   mostrarTabelaRevelacao() {
     const card = this.elements.card;
@@ -927,6 +993,7 @@ const HubRoundMixin = {
       });
 
       let dicasTxt = "";
+      let ratingCardsHtml = "";
       if (this.usaDica && ids.length) {
         if (ids.length === 1) {
           const k = ids[0];
@@ -936,6 +1003,21 @@ const HubRoundMixin = {
             ids.map(k => `${this.escapeHtml(this.jogadoresImpostor[k])}: <b>${this.escapeHtml(this.dicasI[k])}</b>`).join(' | ') +
             `</div>`;
         }
+        ratingCardsHtml = ids.map(k => {
+          const m = (this.dicasMeta && this.dicasMeta[k]) || {};
+          return this.buildHintRatingCardHtml({
+            playerName: this.jogadoresImpostor[k],
+            theme: m.theme || this.tema || "Geral",
+            sub: m.sub || null,
+            word: m.word || palavra,
+            hint: this.dicasI[k],
+            hintType: m.hintType || this.hintType || "word",
+            hintLevel: m.hintLevel || this.hintLevel || "medio",
+            gameMode: "impostor",
+            environment: "offline",
+            roundUid: m.roundUid || this.roundUid || ""
+          });
+        }).join("");
       }
 
       card.innerHTML = `
@@ -947,6 +1029,7 @@ const HubRoundMixin = {
           </tr>
         </table>
         ${dicasTxt}
+        ${ratingCardsHtml}
       `;
       return;
     }
@@ -960,7 +1043,7 @@ const HubRoundMixin = {
       const pNome = this.jogadoresDuplas[k];
       if (c === "IMPOSTOR") {
         imp.push(pNome);
-        dd.push({ nome: pNome, dica: this.dicasI[k] });
+        dd.push({ idx: k, nome: pNome, dica: this.dicasI[k] });
       } else {
         if (!grupos[c]) grupos[c] = [];
         grupos[c].push(pNome);
@@ -973,7 +1056,8 @@ const HubRoundMixin = {
     `;
 
     let n = 1;
-    Object.keys(grupos).forEach(w => {
+    const allWords = Object.keys(grupos);
+    allWords.forEach(w => {
       html += `<tr><td>${n}</td><td>${grupos[w].map(p => this.escapeHtml(p)).join(' e ')}</td><td>${this.escapeHtml(w)}</td></tr>`;
       n++;
     });
@@ -993,6 +1077,21 @@ const HubRoundMixin = {
       } else {
         html += `<div class="dicas-resultado">💡 Dicas — ${dd.map(x => `${this.escapeHtml(x.nome)}: <b>${this.escapeHtml(x.dica)}</b>`).join(' | ')}</div>`;
       }
+      html += dd.map(x => {
+        const m = (this.dicasMeta && this.dicasMeta[x.idx]) || {};
+        return this.buildHintRatingCardHtml({
+          playerName: x.nome,
+          theme: m.theme || this.tema || "Geral",
+          sub: m.sub || null,
+          word: m.word || allWords[0] || "",
+          hint: x.dica,
+          hintType: m.hintType || this.hintType || "word",
+          hintLevel: m.hintLevel || this.hintLevel || "medio",
+          gameMode: "duplas",
+          environment: "offline",
+          roundUid: m.roundUid || this.roundUid || ""
+        });
+      }).join("");
     }
 
     card.innerHTML = html;

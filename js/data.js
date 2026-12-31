@@ -1,5 +1,5 @@
 /**
- * HUB DE JOGOS - MANIFEST LEVE + CARREGADOR ASSÍNCRONO DE TEMAS (v14)
+ * HUB DE JOGOS - MANIFEST LEVE + CARREGADOR ASSÍNCRONO DE TEMAS (v15)
  * Os itens de cada tema vivem em ./data/themes/<slug>.json e os modos
  * Duplas/Perguntas em ./data/modes.json (pré-aquecidos em idle e cacheados pela PWA).
  */
@@ -66,9 +66,9 @@ const THEME_DATABASE = {
         "desc": "Darth Vader, Lord Voldemort, Sauron, Shredder, Esqueleto, Megatron..."
       }
     },
-    "itemCount": 579,
+    "itemCount": 584,
     "subCounts": {
-      "marvel_herois": 97,
+      "marvel_herois": 102,
       "anti_herois": 33,
       "marvel_viloes": 62,
       "dc_herois": 62,
@@ -559,21 +559,67 @@ const THEME_DATABASE = {
         "desc": "Longas animados para todas as idades"
       }
     },
-    "itemCount": 415,
+    "itemCount": 432,
     "subCounts": {
-      "filmes_ficcao": 61,
-      "series_fantasia": 15,
-      "animacoes": 84,
-      "series_drama": 16,
+      "filmes_ficcao": 59,
+      "series_fantasia": 22,
+      "animacoes": 83,
+      "series_drama": 25,
       "filmes_drama": 61,
       "filmes_acao": 30,
       "series_comedia": 15,
-      "filmes_terror": 19,
-      "filmes_comedia": 58,
+      "filmes_terror": 22,
+      "filmes_comedia": 59,
       "teen_wolf": 56
     },
     "_loaded": false,
-    "items": []
+    "items": [],
+    "platforms": {
+      "disney": {
+        "label": "Disney+ / Pixar / Marvel",
+        "icon": "🏰",
+        "desc": "Disney, Pixar, Marvel (incl. Doomsday) e Star Wars"
+      },
+      "netflix": {
+        "label": "Netflix",
+        "icon": "🔴",
+        "desc": "Séries, filmes e animações marcantes na Netflix"
+      },
+      "hbo": {
+        "label": "HBO / Max / Warner",
+        "icon": "🟣",
+        "desc": "HBO, Max, Warner, DC, Harry Potter e clássicos da casa"
+      },
+      "paramount": {
+        "label": "Paramount+",
+        "icon": "🐺",
+        "desc": "Teen Wolf, franquias Paramount e catálogo"
+      },
+      "prime": {
+        "label": "Prime Video / MGM",
+        "icon": "📦",
+        "desc": "Originais Prime Video, MGM e sucessos"
+      },
+      "outros_streamings": {
+        "label": "Apple TV+ / Outros",
+        "icon": "📺",
+        "desc": "Apple TV+, Globoplay, Peacock e outras emissoras"
+      },
+      "cinema_classicos": {
+        "label": "Cinema & Clássicos",
+        "icon": "🍿",
+        "desc": "Clássicos do cinema mundial, cults e estúdios diversos"
+      }
+    },
+    "platformCounts": {
+      "hbo": 60,
+      "disney": 98,
+      "netflix": 24,
+      "cinema_classicos": 112,
+      "paramount": 91,
+      "outros_streamings": 34,
+      "prime": 13
+    }
   },
   "Animes & Desenhos": {
     "icon": "📺",
@@ -1227,7 +1273,7 @@ function _secureRandIndex(max) {
 }
 
 const HubDataLoader = {
-  DATA_VERSION: "14",
+  DATA_VERSION: "15",
   _themePromises: {},
   _modesPromise: null,
   _modesLoaded: false,
@@ -1241,12 +1287,14 @@ const HubDataLoader = {
     tObj.itemCount = items.length;
     const subCounts = {};
     const bookCounts = {};
+    const platformCounts = {};
     if (!ITEM_HINTS_BY_THEME[themeName]) ITEM_HINTS_BY_THEME[themeName] = {};
     for (let i = 0; i < items.length; i++) {
       const it = items[i];
       if (!it || !it.name) continue;
       if (it.sub) subCounts[it.sub] = (subCounts[it.sub] || 0) + 1;
       if (it.book) bookCounts[it.book] = (bookCounts[it.book] || 0) + 1;
+      if (it.platform) platformCounts[it.platform] = (platformCounts[it.platform] || 0) + 1;
       const entry = {
         words: it.words || [it.word || "segredo"],
         phrases: it.phrases || [it.phrase || "Preste muita atenção."],
@@ -1260,6 +1308,7 @@ const HubDataLoader = {
     }
     tObj.subCounts = subCounts;
     if (tObj.books) tObj.bookCounts = bookCounts;
+    if (tObj.platforms) tObj.platformCounts = platformCounts;
     return items;
   },
 

@@ -24376,6 +24376,216 @@
           "Versão alternativa blindada com orelhas de morcego que veste armadura carmesim e corre com fúria."
         ]
       }
+    },
+    {
+      "name": "Yelena Belova",
+      "sub": "marvel_herois",
+      "word": "colete",
+      "phrase": "Usa trança loira, bastões elétricos e adagas ocultas em missões sujas longe dos holofotes oficiais.",
+      "words": [
+        "colete",
+        "trança",
+        "espionagem",
+        "adagas"
+      ],
+      "phrases": [
+        "Adora seu colete cheio de bolsos práticos e debocha com ironia seca das poses heroicas da irmã mais velha.",
+        "Usa trança loira, bastões elétricos e adagas ocultas em missões sujas longe dos holofotes oficiais.",
+        "Treinada desde criança em espionagem pesada, virou mercenária letal em busca de independência real."
+      ],
+      "levels": {
+        "dificil": [
+          "colete",
+          "bolsos"
+        ],
+        "medio": [
+          "trança",
+          "adagas"
+        ],
+        "facil": [
+          "espionagem",
+          "mercenária"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Adora seu colete cheio de bolsos práticos e debocha com ironia seca das poses heroicas da irmã mais velha."
+        ],
+        "medio": [
+          "Usa trança loira, bastões elétricos e adagas ocultas em missões sujas longe dos holofotes oficiais."
+        ],
+        "facil": [
+          "Treinada desde criança em espionagem pesada, virou mercenária letal em busca de independência real."
+        ]
+      }
+    },
+    {
+      "name": "Fantasma (Ava Starr)",
+      "sub": "marvel_herois",
+      "word": "intangível",
+      "phrase": "Veste traje branco com capuz e máscara vermelha enquanto fica intangível para escapar de armadilhas.",
+      "words": [
+        "intangível",
+        "capuz",
+        "quântica",
+        "fases"
+      ],
+      "phrases": [
+        "Dores agudas e instabilidade em suas moléculas exigem descanso dentro de uma câmara especial de vidro.",
+        "Veste traje branco com capuz e máscara vermelha enquanto fica intangível para escapar de armadilhas.",
+        "Um acidente quântico deixou seu corpo oscilando em fases, permitindo atravessar paredes sólidas sem esforço."
+      ],
+      "levels": {
+        "dificil": [
+          "câmara",
+          "moléculas"
+        ],
+        "medio": [
+          "intangível",
+          "capuz"
+        ],
+        "facil": [
+          "fases",
+          "paredes"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Dores agudas e instabilidade em suas moléculas exigem descanso dentro de uma câmara especial de vidro."
+        ],
+        "medio": [
+          "Veste traje branco com capuz e máscara vermelha enquanto fica intangível para escapar de armadilhas."
+        ],
+        "facil": [
+          "Um acidente quântico deixou seu corpo oscilando em fases, permitindo atravessar paredes sólidas sem esforço."
+        ]
+      }
+    },
+    {
+      "name": "M'Baku",
+      "sub": "marvel_herois",
+      "word": "cajado",
+      "phrase": "Lidera sua tribo orgulhosa vestindo mantos de pelagem espessa e peitoral reforçado de madeira antiga.",
+      "words": [
+        "cajado",
+        "neve",
+        "pelagem",
+        "tribo"
+      ],
+      "phrases": [
+        "Governa um salão elevado na montanha fria, desprezando tecnologias excessivas que outros veneram.",
+        "Lidera sua tribo orgulhosa vestindo mantos de pelagem espessa e peitoral reforçado de madeira antiga.",
+        "Empunha um cajado pesado de batalha e defende fronteiras cercadas de neve com humor firme e honra rústica."
+      ],
+      "levels": {
+        "dificil": [
+          "montanha",
+          "salão"
+        ],
+        "medio": [
+          "pelagem",
+          "tribo"
+        ],
+        "facil": [
+          "cajado",
+          "neve"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Governa um salão elevado na montanha fria, desprezando tecnologias excessivas que outros veneram."
+        ],
+        "medio": [
+          "Lidera sua tribo orgulhosa vestindo mantos de pelagem espessa e peitoral reforçado de madeira antiga."
+        ],
+        "facil": [
+          "Empunha um cajado pesado de batalha e defende fronteiras cercadas de neve com humor firme e honra rústica."
+        ]
+      }
+    },
+    {
+      "name": "Peggy Carter",
+      "sub": "marvel_herois",
+      "word": "batom",
+      "phrase": "Usa chapéu de abas largas e guarda uma bússola antiga como lembrança de uma dança que ficou pendente.",
+      "words": [
+        "batom",
+        "chapéu",
+        "agência",
+        "bússola"
+      ],
+      "phrases": [
+        "Mantém postura impecável com batom vermelho enquanto rebate machismo e assina cada dossiê secreto.",
+        "Usa chapéu de abas largas e guarda uma bússola antiga como lembrança de uma dança que ficou pendente.",
+        "Brilhante espiã nos anos quarenta, ajudou a fundar uma agência estratégica após perder seu grande amor."
+      ],
+      "levels": {
+        "dificil": [
+          "batom",
+          "dossiê"
+        ],
+        "medio": [
+          "chapéu",
+          "bússola"
+        ],
+        "facil": [
+          "agência",
+          "espiã"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Mantém postura impecável com batom vermelho enquanto rebate machismo e assina cada dossiê secreto."
+        ],
+        "medio": [
+          "Usa chapéu de abas largas e guarda uma bússola antiga como lembrança de uma dança que ficou pendente."
+        ],
+        "facil": [
+          "Brilhante espiã nos anos quarenta, ajudou a fundar uma agência estratégica após perder seu grande amor."
+        ]
+      }
+    },
+    {
+      "name": "Joaquin Torres (Falcão)",
+      "sub": "marvel_herois",
+      "word": "asas",
+      "phrase": "Promovido a tenente da força aérea, combina viseira tática com sorriso otimista nas missões de risco.",
+      "words": [
+        "asas",
+        "tenente",
+        "avião",
+        "viseira"
+      ],
+      "phrases": [
+        "Passa horas entre o hangar e a oficina estudando peças metálicas antes de testar novos propulsores.",
+        "Promovido a tenente da força aérea, combina viseira tática com sorriso otimista nas missões de risco.",
+        "Herdou um traje verde com asas retráteis para voar lado a lado com um avião militar em alta velocidade."
+      ],
+      "levels": {
+        "dificil": [
+          "hangar",
+          "oficina"
+        ],
+        "medio": [
+          "tenente",
+          "viseira"
+        ],
+        "facil": [
+          "asas",
+          "avião"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Passa horas entre o hangar e a oficina estudando peças metálicas antes de testar novos propulsores."
+        ],
+        "medio": [
+          "Promovido a tenente da força aérea, combina viseira tática com sorriso otimista nas missões de risco."
+        ],
+        "facil": [
+          "Herdou um traje verde com asas retráteis para voar lado a lado com um avião militar em alta velocidade."
+        ]
+      }
     }
   ]
 }

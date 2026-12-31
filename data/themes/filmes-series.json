@@ -53,10 +53,48 @@
       "desc": "Longas animados para todas as idades"
     }
   },
+  "platforms": {
+    "disney": {
+      "label": "Disney+ / Pixar / Marvel",
+      "icon": "🏰",
+      "desc": "Disney, Pixar, Marvel (incl. Doomsday) e Star Wars"
+    },
+    "netflix": {
+      "label": "Netflix",
+      "icon": "🔴",
+      "desc": "Séries, filmes e animações marcantes na Netflix"
+    },
+    "hbo": {
+      "label": "HBO / Max / Warner",
+      "icon": "🟣",
+      "desc": "HBO, Max, Warner, DC, Harry Potter e clássicos da casa"
+    },
+    "paramount": {
+      "label": "Paramount+",
+      "icon": "🐺",
+      "desc": "Teen Wolf, franquias Paramount e catálogo"
+    },
+    "prime": {
+      "label": "Prime Video / MGM",
+      "icon": "📦",
+      "desc": "Originais Prime Video, MGM e sucessos"
+    },
+    "outros_streamings": {
+      "label": "Apple TV+ / Outros",
+      "icon": "📺",
+      "desc": "Apple TV+, Globoplay, Peacock e outras emissoras"
+    },
+    "cinema_classicos": {
+      "label": "Cinema & Clássicos",
+      "icon": "🍿",
+      "desc": "Clássicos do cinema mundial, cults e estúdios diversos"
+    }
+  },
   "items": [
     {
       "name": "Harry Potter",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "internato",
       "phrase": "Amizades crescem num internato antigo cheio de escadas móveis e segredos.",
       "words": [
@@ -99,6 +137,7 @@
     {
       "name": "O Senhor dos Anéis",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "comitiva",
       "phrase": "Uma comitiva improvável atravessa montanhas e pântanos carregando um fardo oculto.",
       "words": [
@@ -141,6 +180,7 @@
     {
       "name": "Star Wars",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "rebelião",
       "phrase": "Uma rebelião improvisada enfrenta um império autoritário em planetas distantes.",
       "words": [
@@ -183,6 +223,7 @@
     {
       "name": "Matrix",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "simulação",
       "phrase": "Trajes escuros e óculos acompanham acrobacias que desafiam a gravidade.",
       "words": [
@@ -225,6 +266,7 @@
     {
       "name": "Vingadores: Ultimato",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "joias",
       "phrase": "Sobreviventes arriscam uma viagem temporal para reverter um estalo devastador.",
       "words": [
@@ -267,6 +309,7 @@
     {
       "name": "Stranger Things",
       "sub": "series_fantasia",
+      "platform": "netflix",
       "word": "bicicleta",
       "phrase": "Pisca-piscas na parede servem de recado para quem ficou preso do lado invertido.",
       "words": [
@@ -309,6 +352,7 @@
     {
       "name": "Game of Thrones",
       "sub": "series_fantasia",
+      "platform": "hbo",
       "word": "inverno",
       "phrase": "Alianças em banquetes terminam em traições súbitas pelo domínio de sete reinos.",
       "words": [
@@ -351,6 +395,7 @@
     {
       "name": "Jurassic Park",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "ilha",
       "phrase": "Sangue preservado em âmbar transforma um parque ambicioso em armadilha mortal.",
       "words": [
@@ -393,6 +438,7 @@
     {
       "name": "Interestelar",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "órbita",
       "phrase": "Tempestades de poeira ameaçam lavouras e empurram a humanidade para novas órbitas.",
       "words": [
@@ -435,6 +481,7 @@
     {
       "name": "Shrek",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "burro",
       "phrase": "Um burro falante insiste em acompanhar a jornada até uma torre vigiada por fogo.",
       "words": [
@@ -477,6 +524,7 @@
     {
       "name": "Toy Story",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "caubói",
       "phrase": "Bonecos de plástico ganham vida no quarto assim que a maçaneta gira.",
       "words": [
@@ -519,6 +567,7 @@
     {
       "name": "O Rei Leão",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "filhote",
       "phrase": "Um tio invejoso se alia a hienas famintas para usurpar o comando do bando.",
       "words": [
@@ -561,6 +610,7 @@
     {
       "name": "Monstros S.A.",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "portas",
       "phrase": "Dois colegas descobrem que a risada de uma garotinha rende mais do que sustos.",
       "words": [
@@ -603,6 +653,7 @@
     {
       "name": "Procurando Nemo",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "aquário",
       "phrase": "Uma companheira esquecida ajuda a decifrar o endereço escrito numa máscara.",
       "words": [
@@ -645,6 +696,7 @@
     {
       "name": "Os Incríveis",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "uniforme",
       "phrase": "Uma costureira excêntrica proíbe o uso de capa ao desenhar cada uniforme.",
       "words": [
@@ -687,6 +739,7 @@
     {
       "name": "Breaking Bad",
       "sub": "series_drama",
+      "platform": "outros_streamings",
       "word": "química",
       "phrase": "O deserto vira laboratório improvisado para uma parceria tensa com um ex-aluno.",
       "words": [
@@ -729,6 +782,7 @@
     {
       "name": "Peaky Blinders",
       "sub": "series_drama",
+      "platform": "netflix",
       "word": "boina",
       "phrase": "Lâminas ocultas na aba do chapéu impõem respeito nos becos perto do pub.",
       "words": [
@@ -771,6 +825,7 @@
     {
       "name": "Titanic",
       "sub": "filmes_drama",
+      "platform": "disney",
       "word": "convés",
       "phrase": "Um desenho a carvão e um colar azul sobrevivem ao choque com um iceberg.",
       "words": [
@@ -813,6 +868,7 @@
     {
       "name": "Coringa",
       "sub": "filmes_drama",
+      "platform": "hbo",
       "word": "escadaria",
       "phrase": "A dança na escadaria de terno colorido coroa a transformação de um excluído.",
       "words": [
@@ -855,6 +911,7 @@
     {
       "name": "La Casa de Papel",
       "sub": "series_drama",
+      "platform": "netflix",
       "word": "macacão",
       "phrase": "Um mentor meticuloso negocia por telefone enquanto reféns cavam um túnel.",
       "words": [
@@ -897,6 +954,7 @@
     {
       "name": "O Poderoso Chefão",
       "sub": "filmes_drama",
+      "platform": "paramount",
       "word": "máfia",
       "phrase": "Um casamento festivo abre espaço para acordos sigilosos no escritório do padrinho.",
       "words": [
@@ -939,6 +997,7 @@
     {
       "name": "Piratas do Caribe",
       "sub": "filmes_acao",
+      "platform": "disney",
       "word": "bússola",
       "phrase": "Um capitão cambaleante carrega uma bússola que aponta para o desejo do dono.",
       "words": [
@@ -981,6 +1040,7 @@
     {
       "name": "Round 6",
       "sub": "series_drama",
+      "platform": "netflix",
       "word": "boneca",
       "phrase": "Endividados recebem um cartão enigmático e acordam de agasalho verde numa ilha.",
       "words": [
@@ -1023,6 +1083,7 @@
     {
       "name": "Chaves",
       "sub": "series_comedia",
+      "platform": "outros_streamings",
       "word": "sanduíche",
       "phrase": "Um garoto de chapéu xadrez sonha com sanduíche de presunto no pátio da vila.",
       "words": [
@@ -1065,6 +1126,7 @@
     {
       "name": "The Office",
       "sub": "series_comedia",
+      "platform": "outros_streamings",
       "word": "papel",
       "phrase": "Olhadas cúmplices para a câmera salvam funcionários de reuniões constrangedoras.",
       "words": [
@@ -1107,6 +1169,7 @@
     {
       "name": "Friends",
       "sub": "series_comedia",
+      "platform": "hbo",
       "word": "sofá",
       "phrase": "Dois apartamentos frente a frente concentram namoros, mudanças e jantares caóticos.",
       "words": [
@@ -1149,6 +1212,7 @@
     {
       "name": "Todo Mundo Odeia o Chris",
       "sub": "series_comedia",
+      "platform": "outros_streamings",
       "word": "colégio",
       "phrase": "O pai econômico calcula até o centavo da mesada enquanto a mãe impõe autoridade.",
       "words": [
@@ -1191,6 +1255,7 @@
     {
       "name": "Wandinha",
       "sub": "series_fantasia",
+      "platform": "netflix",
       "word": "colégio",
       "phrase": "Uma mãozinha fiel ajuda a decifrar enigmas enquanto ela toca violoncelo na sacada.",
       "words": [
@@ -1233,6 +1298,7 @@
     {
       "name": "Avatar",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "floresta",
       "phrase": "Uma corporação armada explora minério raro e enfrenta nativos ligados pela trança.",
       "words": [
@@ -1275,6 +1341,7 @@
     {
       "name": "De Volta para o Futuro",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "relâmpago",
       "phrase": "Um cientista excêntrico precisa de um relâmpago na torre do relógio para retornar.",
       "words": [
@@ -1317,6 +1384,7 @@
     {
       "name": "Duna",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "deserto",
       "phrase": "Casas nobres disputam a especiaria mais valiosa escondida sob montes de areia escaldante.",
       "words": [
@@ -1359,6 +1427,7 @@
     {
       "name": "Viva - A Vida é uma Festa",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "violão",
       "phrase": "Uma ponte de pétalas alaranjadas leva ao colorido feriado habitado por esqueletos.",
       "words": [
@@ -1401,6 +1470,7 @@
     {
       "name": "Como Treinar o Seu Dragão",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "aldeia",
       "phrase": "Uma prótese na cauda e uma sela artesanal selam uma parceria pelos céus.",
       "words": [
@@ -1443,6 +1513,7 @@
     {
       "name": "Divertida Mente",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "painel",
       "phrase": "Esferas coloridas guardam memórias que podem desabar das ilhas da personalidade.",
       "words": [
@@ -1485,6 +1556,7 @@
     {
       "name": "Frozen",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "castelo",
       "phrase": "Luvas escondem poderes gélidos até o dia em que a coroação congela todo o reino.",
       "words": [
@@ -1527,6 +1599,7 @@
     {
       "name": "Clube da Luta",
       "sub": "filmes_terror",
+      "platform": "disney",
       "word": "porão",
       "phrase": "Um funcionário tomado pela insônia conhece um vendedor de sabonete nada convencional.",
       "words": [
@@ -1569,6 +1642,7 @@
     {
       "name": "The Boys",
       "sub": "series_fantasia",
+      "platform": "prime",
       "word": "celebridade",
       "phrase": "Por trás da torre corporativa e das capas sorridentes, um composto cria monstros.",
       "words": [
@@ -1611,6 +1685,7 @@
     {
       "name": "Dark",
       "sub": "series_fantasia",
+      "platform": "netflix",
       "word": "caverna",
       "phrase": "Quatro clãs locais descobrem que ciclos repetidos conectam passado e futuro.",
       "words": [
@@ -1653,6 +1728,7 @@
     {
       "name": "As Branquelas",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "agentes",
       "phrase": "Um disfarce improvável num resort chique rende disputas de dança e um leilão.",
       "words": [
@@ -1695,6 +1771,7 @@
     {
       "name": "Brooklyn Nine-Nine",
       "sub": "series_comedia",
+      "platform": "outros_streamings",
       "word": "delegacia",
       "phrase": "Disputas anuais no halloween testam quem consegue roubar o troféu dos colegas.",
       "words": [
@@ -1737,6 +1814,7 @@
     {
       "name": "Se Beber, Não Case!",
       "sub": "filmes_comedia",
+      "platform": "hbo",
       "word": "tigre",
       "phrase": "Amigos acordam numa suíte destruída após uma despedida de solteiro sem lembrar nada.",
       "words": [
@@ -1779,6 +1857,7 @@
     {
       "name": "O Exterminador do Futuro",
       "sub": "filmes_ficcao",
+      "platform": "prime",
       "word": "ciborgue",
       "phrase": "Um soldado rebelde tenta protegê-la antes que o robô encontre o endereço certo.",
       "words": [
@@ -1821,6 +1900,7 @@
     {
       "name": "Planeta dos Macacos",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "astronautas",
       "phrase": "Astronautas caem num mundo hostil onde símios montados a cavalo dominam humanos.",
       "words": [
@@ -1863,6 +1943,7 @@
     {
       "name": "Mad Max: Estrada da Fúria",
       "sub": "filmes_acao",
+      "platform": "hbo",
       "word": "caminhão",
       "phrase": "Um caminhão blindado rasga o deserto fugindo de um tirano que controla a água.",
       "words": [
@@ -1905,6 +1986,7 @@
     {
       "name": "Blade Runner",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "chuva",
       "phrase": "Testes de empatia e pequenos origamis colocam em dúvida quem realmente é humano.",
       "words": [
@@ -1947,6 +2029,7 @@
     {
       "name": "Ratatouille",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "roedor",
       "phrase": "Escondido sob o chapéu de um aprendiz desajeitado, ele guia cada receita pelos cabelos.",
       "words": [
@@ -1989,6 +2072,7 @@
     {
       "name": "WALL-E",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "sucata",
       "phrase": "Uma sonda branca e moderna o leva a uma nave luxuosa cheia de humanos acomodados.",
       "words": [
@@ -2031,6 +2115,7 @@
     {
       "name": "Madagascar",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "zoológico",
       "phrase": "Um leão acostumado a bifes precisa conter o instinto diante do amigo zebra.",
       "words": [
@@ -2073,6 +2158,7 @@
     {
       "name": "Up: Altas Aventuras",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "cachoeira",
       "phrase": "Um escoteiro tagarela embarca por acidente na varanda antes da decolagem.",
       "words": [
@@ -2115,6 +2201,7 @@
     {
       "name": "Cidadão Kane",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "jornal",
       "phrase": "Um globo de neve cai da mão na mansão vazia onde imperava um dono de jornal.",
       "words": [
@@ -2157,6 +2244,7 @@
     {
       "name": "Succession",
       "sub": "series_drama",
+      "platform": "hbo",
       "word": "herdeiros",
       "phrase": "Um patriarca bilionário testa os filhos entre viagens de helicóptero e reuniões tensas.",
       "words": [
@@ -2199,6 +2287,7 @@
     {
       "name": "Curtindo a Vida Adoidado",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "gazeta",
       "phrase": "Enquanto o diretor persegue o farsante, ele canta em cima de um carro de desfile.",
       "words": [
@@ -2241,6 +2330,7 @@
     {
       "name": "Legalmente Loira",
       "sub": "filmes_comedia",
+      "platform": "prime",
       "word": "tribunal",
       "phrase": "Subestimada no tribunal, a nova advogada resolve um caso usando truques de salão.",
       "words": [
@@ -2283,6 +2373,7 @@
     {
       "name": "Debi & Lóide",
       "sub": "filmes_comedia",
+      "platform": "hbo",
       "word": "estrada",
       "phrase": "Sem saber que carregam dinheiro de resgate, colecionam enrascadas com pimenta e neve.",
       "words": [
@@ -2325,6 +2416,9 @@
     {
       "name": "Alien, o Oitavo Passageiro",
       "sub": "filmes_terror",
+      "platform": "disney",
+      "word": "nave",
+      "phrase": "Uma tripulação comercial investiga um sinal desconhecido e traz um ovo a bordo da nave.",
       "words": [
         "nave",
         "ovo",
@@ -2336,8 +2430,6 @@
         "Uma tripulação comercial investiga um sinal desconhecido e traz um ovo a bordo da nave.",
         "Uma criatura de sangue ácido caça cada sobrevivente pelos corredores e dutos escuros."
       ],
-      "word": "nave",
-      "phrase": "Uma tripulação comercial investiga um sinal desconhecido e traz um ovo a bordo da nave.",
       "levels": {
         "dificil": [
           "duto",
@@ -2367,6 +2459,9 @@
     {
       "name": "O Exterminador do Futuro 2",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
+      "word": "caminhão",
+      "phrase": "Caixas de rosas escondem uma espingarda antes da perseguição de caminhão nos canais.",
       "words": [
         "caminhão",
         "líquido",
@@ -2378,8 +2473,6 @@
         "Caixas de rosas escondem uma espingarda antes da perseguição de caminhão nos canais.",
         "Um ciborgue de moto protege um garoto de um perseguidor feito de metal líquido."
       ],
-      "word": "caminhão",
-      "phrase": "Caixas de rosas escondem uma espingarda antes da perseguição de caminhão nos canais.",
       "levels": {
         "dificil": [
           "fundição",
@@ -2409,6 +2502,9 @@
     {
       "name": "Blade Runner 2049",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
+      "word": "neve",
+      "phrase": "Caminha sob a neve e letreiros de neon tendo como companhia um holograma fiel.",
       "words": [
         "neve",
         "replicante",
@@ -2420,8 +2516,6 @@
         "Caminha sob a neve e letreiros de neon tendo como companhia um holograma fiel.",
         "Um policial replicante descobre um segredo enterrado que abala suas próprias memórias."
       ],
-      "word": "neve",
-      "phrase": "Caminha sob a neve e letreiros de neon tendo como companhia um holograma fiel.",
       "levels": {
         "dificil": [
           "cavalinho",
@@ -2451,6 +2545,9 @@
     {
       "name": "Distrito 9",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
+      "word": "favela",
+      "phrase": "Um burocrata contaminado por fluido estranho começa a sofrer mutações no braço.",
       "words": [
         "favela",
         "burocrata",
@@ -2462,8 +2559,6 @@
         "Um burocrata contaminado por fluido estranho começa a sofrer mutações no braço.",
         "Refugiados espaciais vivem confinados numa favela sob uma nave parada há décadas."
       ],
-      "word": "favela",
-      "phrase": "Um burocrata contaminado por fluido estranho começa a sofrer mutações no braço.",
       "levels": {
         "dificil": [
           "camarão",
@@ -2493,6 +2588,9 @@
     {
       "name": "A Viagem de Chihiro",
       "sub": "animacoes",
+      "platform": "cinema_classicos",
+      "word": "banhos",
+      "phrase": "Os progenitores viram porcos e um contrato mágico ameaça apagar seu próprio nome.",
       "words": [
         "banhos",
         "espíritos",
@@ -2504,8 +2602,6 @@
         "Os progenitores viram porcos e um contrato mágico ameaça apagar seu próprio nome.",
         "Uma garota trabalha numa casa de banhos para espíritos para desfazer o feitiço familiar."
       ],
-      "word": "banhos",
-      "phrase": "Os progenitores viram porcos e um contrato mágico ameaça apagar seu próprio nome.",
       "levels": {
         "dificil": [
           "porcos",
@@ -2535,6 +2631,9 @@
     {
       "name": "Princesa Mononoke",
       "sub": "animacoes",
+      "platform": "cinema_classicos",
+      "word": "lobos",
+      "phrase": "Um príncipe amaldiçoado por um javali busca cura entre a forja humana e os deuses.",
       "words": [
         "lobos",
         "floresta",
@@ -2546,8 +2645,6 @@
         "Um príncipe amaldiçoado por um javali busca cura entre a forja humana e os deuses.",
         "Uma jovem adotada por lobos gigantes defende a floresta contra uma vila de ferro."
       ],
-      "word": "lobos",
-      "phrase": "Um príncipe amaldiçoado por um javali busca cura entre a forja humana e os deuses.",
       "levels": {
         "dificil": [
           "javali",
@@ -2577,6 +2674,9 @@
     {
       "name": "Coraline e o Mundo Secreto",
       "sub": "animacoes",
+      "platform": "cinema_classicos",
+      "word": "portinha",
+      "phrase": "Uma portinha atrás do papel de parede leva a um lar perfeito demais para ser seguro.",
       "words": [
         "portinha",
         "boneca",
@@ -2588,8 +2688,6 @@
         "Uma portinha atrás do papel de parede leva a um lar perfeito demais para ser seguro.",
         "Olhos de botões e uma boneca idêntica denunciam a armadilha de costura no outro lado."
       ],
-      "word": "portinha",
-      "phrase": "Uma portinha atrás do papel de parede leva a um lar perfeito demais para ser seguro.",
       "levels": {
         "dificil": [
           "botões",
@@ -2619,6 +2717,9 @@
     {
       "name": "Kung Fu Panda",
       "sub": "animacoes",
+      "platform": "paramount",
+      "word": "barriga",
+      "phrase": "Disputando bolinhos com o mestre, descobre que sua barriga vira golpe imbatível.",
       "words": [
         "barriga",
         "templo",
@@ -2630,8 +2731,6 @@
         "Disputando bolinhos com o mestre, descobre que sua barriga vira golpe imbatível.",
         "Um aprendiz guloso de restaurante de macarrão é escolhido por acaso no templo."
       ],
-      "word": "barriga",
-      "phrase": "Disputando bolinhos com o mestre, descobre que sua barriga vira golpe imbatível.",
       "levels": {
         "dificil": [
           "macarrão",
@@ -2661,6 +2760,9 @@
     {
       "name": "Whiplash: Em Busca da Perfeição",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
+      "word": "bateria",
+      "phrase": "Baquetas voam e cadeiras são arremessadas nos ensaios do conservatório de jazz.",
       "words": [
         "bateria",
         "conservatório",
@@ -2672,8 +2774,6 @@
         "Baquetas voam e cadeiras são arremessadas nos ensaios do conservatório de jazz.",
         "Um jovem músico sangra as mãos na bateria sob a pressão brutal de um maestro."
       ],
-      "word": "bateria",
-      "phrase": "Baquetas voam e cadeiras são arremessadas nos ensaios do conservatório de jazz.",
       "levels": {
         "dificil": [
           "prato",
@@ -2703,6 +2803,9 @@
     {
       "name": "O Resgate do Soldado Ryan",
       "sub": "filmes_acao",
+      "platform": "paramount",
+      "word": "praia",
+      "phrase": "Um pelotão atravessa vilarejos destruídos para resgatar o último irmão sobrevivente.",
       "words": [
         "praia",
         "pelotão",
@@ -2714,8 +2817,6 @@
         "Um pelotão atravessa vilarejos destruídos para resgatar o último irmão sobrevivente.",
         "Um desembarque brutal na praia sob fogo de metralhadoras abre uma missão de busca."
       ],
-      "word": "praia",
-      "phrase": "Um pelotão atravessa vilarejos destruídos para resgatar o último irmão sobrevivente.",
       "levels": {
         "dificil": [
           "bunker",
@@ -2745,6 +2846,9 @@
     {
       "name": "Seven: Os Sete Crimes Capitais",
       "sub": "filmes_terror",
+      "platform": "hbo",
+      "word": "chuva",
+      "phrase": "Uma caixa entregue de surpresa no deserto encerra o plano de um assassino metódico.",
       "words": [
         "chuva",
         "pecados",
@@ -2756,8 +2860,6 @@
         "Uma caixa entregue de surpresa no deserto encerra o plano de um assassino metódico.",
         "Dois detetives de perfis opostos perseguem assassinatos ligados aos pecados mortais."
       ],
-      "word": "chuva",
-      "phrase": "Uma caixa entregue de surpresa no deserto encerra o plano de um assassino metódico.",
       "levels": {
         "dificil": [
           "caderno",
@@ -2787,6 +2889,9 @@
     {
       "name": "Superbad: É Hoje",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
+      "word": "identidade",
+      "phrase": "Uma identidade falsa ridícula coloca o terceiro colega numa noite caótica de viatura.",
       "words": [
         "identidade",
         "bebidas",
@@ -2798,8 +2903,6 @@
         "Uma identidade falsa ridícula coloca o terceiro colega numa noite caótica de viatura.",
         "Dois amigos inseparáveis antes da faculdade prometem levar bebidas para uma festa."
       ],
-      "word": "identidade",
-      "phrase": "Uma identidade falsa ridícula coloca o terceiro colega numa noite caótica de viatura.",
       "levels": {
         "dificil": [
           "colete",
@@ -2829,6 +2932,9 @@
     {
       "name": "Monty Python: Em Busca do Cálice Sagrado",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
+      "word": "cocos",
+      "phrase": "Um coelho feroz, guardas debochados no castelo e um duelo sem braços desafiam a lógica.",
       "words": [
         "cocos",
         "coelho",
@@ -2840,8 +2946,6 @@
         "Um coelho feroz, guardas debochados no castelo e um duelo sem braços desafiam a lógica.",
         "Cavaleiros medievais marcham batendo cascas de coco como se montassem cavalos."
       ],
-      "word": "cocos",
-      "phrase": "Um coelho feroz, guardas debochados no castelo e um duelo sem braços desafiam a lógica.",
       "levels": {
         "dificil": [
           "andorinha",
@@ -2871,6 +2975,9 @@
     {
       "name": "O Grande Lebowski",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
+      "word": "tapete",
+      "phrase": "Entre partidas de boliche e um coquetel cremoso, ele acaba envolvido num falso sequestro.",
       "words": [
         "tapete",
         "roupão",
@@ -2882,8 +2989,6 @@
         "Entre partidas de boliche e um coquetel cremoso, ele acaba envolvido num falso sequestro.",
         "Um sujeito pacato de roupão só quer compensação depois que arruínam seu tapete."
       ],
-      "word": "tapete",
-      "phrase": "Entre partidas de boliche e um coquetel cremoso, ele acaba envolvido num falso sequestro.",
       "levels": {
         "dificil": [
           "cinzas",
@@ -2913,6 +3018,9 @@
     {
       "name": "Zoolander",
       "sub": "filmes_comedia",
+      "platform": "paramount",
+      "word": "passarela",
+      "phrase": "Duelos de passarela e poses exageradas decidem quem merece a capa da revista.",
       "words": [
         "passarela",
         "revista",
@@ -2924,8 +3032,6 @@
         "Duelos de passarela e poses exageradas decidem quem merece a capa da revista.",
         "Um modelo vaidoso incapaz de virar à esquerda vira peão numa conspiração da moda."
       ],
-      "word": "passarela",
-      "phrase": "Duelos de passarela e poses exageradas decidem quem merece a capa da revista.",
       "levels": {
         "dificil": [
           "gasolina",
@@ -2955,6 +3061,7 @@
     {
       "name": "A Origem (Inception)",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "totem",
       "phrase": "Especialistas invadem o subconsciente de alvos adormecidos para plantar uma ideia.",
       "words": [
@@ -2997,6 +3104,7 @@
     {
       "name": "Star Wars: O Império Contra-Ataca",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "neve",
       "phrase": "Um duelo de sabre numa passarela suspensa termina em revelação devastadora.",
       "words": [
@@ -3039,6 +3147,7 @@
     {
       "name": "Black Mirror",
       "sub": "series_fantasia",
+      "platform": "netflix",
       "word": "telas",
       "phrase": "Telas brilhantes, chips na memória e notas sociais expõem obsessões modernas.",
       "words": [
@@ -3081,6 +3190,7 @@
     {
       "name": "Arquivo X",
       "sub": "series_fantasia",
+      "platform": "disney",
       "word": "dossiê",
       "phrase": "Dossiês arquivados num porão ligam sumiços estranhos a uma conspiração do governo.",
       "words": [
@@ -3123,6 +3233,7 @@
     {
       "name": "Westworld",
       "sub": "series_fantasia",
+      "platform": "hbo",
       "word": "saloon",
       "phrase": "Quando robôs começam a guardar lembranças entre reinícios, o saloon vira revolta.",
       "words": [
@@ -3163,50 +3274,9 @@
       }
     },
     {
-      "name": "Planeta dos Macacos: A Origem",
-      "sub": "filmes_ficcao",
-      "word": "santuário",
-      "phrase": "Preso num santuário cruel, ele liberta os outros animais das gaiolas durante a noite.",
-      "words": [
-        "santuário",
-        "experimento",
-        "ponte",
-        "chimpanzé"
-      ],
-      "phrases": [
-        "A revolta atravessa uma ponte suspensa coberta de neblina rumo à floresta.",
-        "Preso num santuário cruel, ele liberta os outros animais das gaiolas durante a noite.",
-        "Um experimento contra doença degenerativa desperta inteligência rara num chimpanzé."
-      ],
-      "levels": {
-        "dificil": [
-          "ponte",
-          "gaiola"
-        ],
-        "medio": [
-          "santuário",
-          "experimento"
-        ],
-        "facil": [
-          "chimpanzé",
-          "revolta"
-        ]
-      },
-      "phraseLevels": {
-        "dificil": [
-          "A revolta atravessa uma ponte suspensa coberta de neblina rumo à floresta."
-        ],
-        "medio": [
-          "Preso num santuário cruel, ele liberta os outros animais das gaiolas durante a noite."
-        ],
-        "facil": [
-          "Um experimento contra doença degenerativa desperta inteligência rara num chimpanzé."
-        ]
-      }
-    },
-    {
       "name": "Homens de Preto",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "terno",
       "phrase": "Um flash luminoso apaga a memória recente de testemunhas que viram demais.",
       "words": [
@@ -3249,6 +3319,7 @@
     {
       "name": "O Quinto Elemento",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "táxi",
       "phrase": "Uma jovem ruiva cai do céu dentro de um táxi voador numa metrópole caótica.",
       "words": [
@@ -3291,6 +3362,7 @@
     {
       "name": "Doctor Who",
       "sub": "series_fantasia",
+      "platform": "outros_streamings",
       "word": "cabine",
       "phrase": "Armado apenas com uma chave sônica, ele salva mundos ao lado de uma companheira.",
       "words": [
@@ -3333,6 +3405,7 @@
     {
       "name": "The Mandalorian",
       "sub": "series_fantasia",
+      "platform": "disney",
       "word": "capacete",
       "phrase": "Seguindo um credo rígido que proíbe tirar o capacete, ele cruza planetas áridos.",
       "words": [
@@ -3375,6 +3448,7 @@
     {
       "name": "Perdido em Marte",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "batatas",
       "phrase": "Dado como morto após uma tempestade, um botânico fica preso sozinho no planeta vermelho.",
       "words": [
@@ -3417,6 +3491,7 @@
     {
       "name": "E.T. O Extraterrestre",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "bicicleta",
       "phrase": "Um garoto atrai um visitante perdido com balas doces e o esconde no armário.",
       "words": [
@@ -3459,6 +3534,7 @@
     {
       "name": "O Show de Truman",
       "sub": "filmes_comedia",
+      "platform": "paramount",
       "word": "cúpula",
       "phrase": "Um holofote cai do céu azul e desperta desconfiança num morador sempre sorridente.",
       "words": [
@@ -3501,6 +3577,7 @@
     {
       "name": "Gattaca: Experiência Genética",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "exame",
       "phrase": "Ele assume outra identidade e burla cada exame diário de sangue e pele.",
       "words": [
@@ -3543,6 +3620,7 @@
     {
       "name": "A Era do Gelo",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "mamute",
       "phrase": "Enquanto a manada migra para o sul, um esquilo provoca rachaduras atrás de uma bolota.",
       "words": [
@@ -3585,6 +3663,7 @@
     {
       "name": "Zootopia",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "coelha",
       "phrase": "Para investigar predadores sumidos na metrópole, ela faz acordo com uma raposa esperta.",
       "words": [
@@ -3627,6 +3706,7 @@
     {
       "name": "Carros (Cars)",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "asfalto",
       "phrase": "Um caminhão guincho simpático e um velho mecânico mudam seu jeito de ver cada corrida.",
       "words": [
@@ -3669,6 +3749,7 @@
     {
       "name": "Homem-Aranha no Aranhaverso",
       "sub": "animacoes",
+      "platform": "cinema_classicos",
       "word": "retículas",
       "phrase": "Um mentor cansado ensina o jovem a proteger um pendrive capaz de deter o vilão.",
       "words": [
@@ -3711,6 +3792,7 @@
     {
       "name": "O Castelo Animado",
       "sub": "animacoes",
+      "platform": "cinema_classicos",
       "word": "lareira",
       "phrase": "Um demônio de fogo na lareira mantém as pernas metálicas andando enquanto a guerra avança.",
       "words": [
@@ -3753,6 +3835,7 @@
     {
       "name": "Meu Vizinho Totoro",
       "sub": "animacoes",
+      "platform": "cinema_classicos",
       "word": "ônibus",
       "phrase": "Duas irmãs se mudam para uma casa velha no campo e encontram espíritos na floresta.",
       "words": [
@@ -3795,6 +3878,7 @@
     {
       "name": "Aladdin",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "tapete",
       "phrase": "Um ladrão simpático acompanhado de um macaco entra numa caverna proibida no deserto.",
       "words": [
@@ -3837,6 +3921,7 @@
     {
       "name": "A Bela e a Fera",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "biblioteca",
       "phrase": "Uma leitora apaixonada troca a liberdade pelo pai num castelo onde até o bule conversa.",
       "words": [
@@ -3879,6 +3964,7 @@
     {
       "name": "Enrolados",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "lanternas",
       "phrase": "Ela sonha em ver de perto as lanternas flutuantes que iluminam o céu no seu aniversário.",
       "words": [
@@ -3921,6 +4007,7 @@
     {
       "name": "Megamente",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "capa",
       "phrase": "Com ajuda de um peixe robótico, ele decide fabricar um novo herói, mas o plano sai do rumo.",
       "words": [
@@ -3963,6 +4050,7 @@
     {
       "name": "Pinóquio",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "nariz",
       "phrase": "Um carpinteiro solitário entalha uma marionete de madeira que ganha vida durante a noite.",
       "words": [
@@ -4005,6 +4093,7 @@
     {
       "name": "Um Sonho de Liberdade",
       "sub": "filmes_drama",
+      "platform": "hbo",
       "word": "cela",
       "phrase": "Um banqueiro condenado injustamente conquista respeito organizando a biblioteca da prisão.",
       "words": [
@@ -4047,6 +4136,7 @@
     {
       "name": "Forrest Gump",
       "sub": "filmes_drama",
+      "platform": "paramount",
       "word": "banco",
       "phrase": "De craque de tênis de mesa a capitão de barco de camarão, ele cruza décadas sem malícia.",
       "words": [
@@ -4089,6 +4179,7 @@
     {
       "name": "A Lista de Schindler",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "máquina",
       "phrase": "Uma máquina de escrever registra nomes que separam a sobrevivência dos campos sombrios.",
       "words": [
@@ -4131,6 +4222,7 @@
     {
       "name": "Pulp Fiction: Tempo de Violência",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "maleta",
       "phrase": "Uma maleta que brilha dourado e um relógio herdado movimentam conversas absurdas.",
       "words": [
@@ -4173,6 +4265,7 @@
     {
       "name": "Parasita",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "motorista",
       "phrase": "Uma escada escondida atrás da despensa revela um bunker secreto debaixo do jardim.",
       "words": [
@@ -4215,6 +4308,7 @@
     {
       "name": "Cidade de Deus",
       "sub": "filmes_drama",
+      "platform": "outros_streamings",
       "word": "morro",
       "phrase": "Um jovem fotógrafo usa a câmera para registrar o morro sem entrar na guerra do tráfico.",
       "words": [
@@ -4257,6 +4351,7 @@
     {
       "name": "Central do Brasil",
       "sub": "filmes_drama",
+      "platform": "outros_streamings",
       "word": "estação",
       "phrase": "Envelopes guardados na gaveta dão lugar a uma viagem de ônibus e caminhão pelo sertão.",
       "words": [
@@ -4299,6 +4394,7 @@
     {
       "name": "O Náufrago",
       "sub": "filmes_drama",
+      "platform": "disney",
       "word": "encomenda",
       "phrase": "Sobrevivente de um acidente aéreo, um executivo passa anos isolado numa ilha deserta.",
       "words": [
@@ -4341,6 +4437,7 @@
     {
       "name": "Gladiador",
       "sub": "filmes_acao",
+      "platform": "paramount",
       "word": "arena",
       "phrase": "Escondido sob um elmo metálico, ele conquista a plateia com estratégia e espada.",
       "words": [
@@ -4383,6 +4480,7 @@
     {
       "name": "O Lobo de Wall Street",
       "sub": "filmes_drama",
+      "platform": "paramount",
       "word": "ações",
       "phrase": "Com microfone em punho, transforma a bolsa em circo de festas, luxo e excesso.",
       "words": [
@@ -4425,6 +4523,7 @@
     {
       "name": "Sociedade dos Poetas Mortos",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "poesia",
       "phrase": "Subir sobre a carteira escolar vira gesto inesquecível de lealdade diante da diretoria.",
       "words": [
@@ -4467,6 +4566,7 @@
     {
       "name": "O Silêncio dos Inocentes",
       "sub": "filmes_terror",
+      "platform": "prime",
       "word": "psiquiatra",
       "phrase": "Para capturar um sequestrador, ela precisa trocar memórias pessoais por pistas enigmáticas.",
       "words": [
@@ -4509,6 +4609,7 @@
     {
       "name": "Beleza Americana",
       "sub": "filmes_drama",
+      "platform": "paramount",
       "word": "pétalas",
       "phrase": "No tédio de um subúrbio impecável, um pai em crise larga o emprego e malha na garagem.",
       "words": [
@@ -4551,6 +4652,7 @@
     {
       "name": "Bastardos Inglórios",
       "sub": "filmes_acao",
+      "platform": "cinema_classicos",
       "word": "cinema",
       "phrase": "Um interrogatório educado com copo de leite e cachimbo inaugura uma caçada implacável.",
       "words": [
@@ -4593,6 +4695,7 @@
     {
       "name": "12 Homens e uma Sentença",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "jurados",
       "phrase": "Um único voto contrário levanta dúvida razoável usando um canivete igual ao do processo.",
       "words": [
@@ -4635,6 +4738,7 @@
     {
       "name": "A Bela da Tarde",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "vespertino",
       "phrase": "Entre fantasias de desejo e clientes excêntricos, uma caixa misteriosa desperta curiosidade.",
       "words": [
@@ -4677,6 +4781,7 @@
     {
       "name": "Brilho Eterno de uma Mente sem Lembranças",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "clínica",
       "phrase": "Enquanto cenas sobre o gelo se dissolvem, ele corre pelas recordações para salvar o casal.",
       "words": [
@@ -4719,6 +4824,7 @@
     {
       "name": "Gran Torino",
       "sub": "filmes_drama",
+      "platform": "hbo",
       "word": "cupê",
       "phrase": "Depois de flagrar um jovem tentando roubar o carro, ele cria laço inesperado com os vizinhos.",
       "words": [
@@ -4761,6 +4867,7 @@
     {
       "name": "O Menino do Pijama Listrado",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "cerca",
       "phrase": "Levando comida escondida, ele acha que o uniforme riscado no cercado é roupa de dormir.",
       "words": [
@@ -4803,6 +4910,7 @@
     {
       "name": "Taxi Driver",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "volante",
       "phrase": "Diante do espelho, ele ensaia frases duras com um mecanismo escondido na manga.",
       "words": [
@@ -4845,6 +4953,7 @@
     {
       "name": "À Espera de um Milagre",
       "sub": "filmes_drama",
+      "platform": "hbo",
       "word": "corredor",
       "phrase": "Lâmpadas estouram quando ele absorve a dor alheia e solta nuvens escuras pelo ar.",
       "words": [
@@ -4887,6 +4996,7 @@
     {
       "name": "Todo Mundo em Pânico",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "paródia",
       "phrase": "Uma figura de capa preta e máscara boba atende o telefone com piadas nada assustadoras.",
       "words": [
@@ -4929,6 +5039,7 @@
     {
       "name": "O Máskara",
       "sub": "filmes_comedia",
+      "platform": "hbo",
       "word": "bancário",
       "phrase": "Dobrando balões e dançando na boate, desafia mafiosos com física de desenho animado.",
       "words": [
@@ -4971,6 +5082,7 @@
     {
       "name": "Minha Mãe é uma Peça",
       "sub": "filmes_comedia",
+      "platform": "outros_streamings",
       "word": "filhos",
       "phrase": "Ao ouvir que atrapalha demais, ela sai de casa e desabafa no sofá da irmã.",
       "words": [
@@ -5013,6 +5125,7 @@
     {
       "name": "O Auto da Compadecida",
       "sub": "filmes_comedia",
+      "platform": "outros_streamings",
       "word": "padaria",
       "phrase": "Um enterro de cachorra em latim e uma gaita milagrosa rendem confusão sem tamanho.",
       "words": [
@@ -5055,6 +5168,7 @@
     {
       "name": "Gente Grande (Grown Ups)",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "chalé",
       "phrase": "Entre provocações no parque aquático e partidas de basquete, revivem piadas antigas.",
       "words": [
@@ -5097,6 +5211,7 @@
     {
       "name": "Trovão Tropical",
       "sub": "filmes_comedia",
+      "platform": "paramount",
       "word": "selva",
       "phrase": "Achando que cada explosão faz parte da filmagem, enfrentam criminosos seguindo o roteiro.",
       "words": [
@@ -5139,6 +5254,7 @@
     {
       "name": "Click",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "botões",
       "phrase": "Ao adiantar discussões e engarrafamentos, o recurso entra em piloto automático.",
       "words": [
@@ -5181,6 +5297,7 @@
     {
       "name": "Apertem os Cintos... O Piloto Sumiu!",
       "sub": "filmes_comedia",
+      "platform": "paramount",
       "word": "cabine",
       "phrase": "Um boneco inflável no assento do comando e trocadilhos literais transformam a cabine em caos.",
       "words": [
@@ -5223,6 +5340,7 @@
     {
       "name": "Borat",
       "sub": "filmes_comedia",
+      "platform": "prime",
       "word": "repórter",
       "phrase": "De bigode marcante e microfone na mão, sua viagem vira sátira afiada sobre preconceitos.",
       "words": [
@@ -5265,6 +5383,7 @@
     {
       "name": "Ted",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "pelúcia",
       "phrase": "Décadas depois, o companheiro de sofá atrapalha o namoro do adulto com festas barulhentas.",
       "words": [
@@ -5307,6 +5426,7 @@
     {
       "name": "Escola de Rock",
       "sub": "filmes_comedia",
+      "platform": "paramount",
       "word": "guitarra",
       "phrase": "Ao descobrir o dom musical da turma, monta uma banda secreta para uma batalha de palcos.",
       "words": [
@@ -5349,6 +5469,7 @@
     {
       "name": "Uma Babá Quase Perfeita",
       "sub": "filmes_comedia",
+      "platform": "disney",
       "word": "peruca",
       "phrase": "O disfarce quase desmorona num jantar onde precisa trocar de roupa várias vezes no banheiro.",
       "words": [
@@ -5391,6 +5512,7 @@
     {
       "name": "O Pai da Noiva",
       "sub": "filmes_comedia",
+      "platform": "disney",
       "word": "cerimonialista",
       "phrase": "Um cerimonialista extravagante multiplica os gastos da festa em cada detalhe do jardim.",
       "words": [
@@ -5433,6 +5555,7 @@
     {
       "name": "Quero Ser Grande (Big)",
       "sub": "filmes_comedia",
+      "platform": "disney",
       "word": "piano",
       "phrase": "Uma dança sobre teclas gigantes de piano numa loja vira a cena mais alegre do filme.",
       "words": [
@@ -5475,6 +5598,7 @@
     {
       "name": "Austin Powers: O Agente Bond Cama",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "criogenia",
       "phrase": "Seu vilão careca acaricia um gato e pede resgates absurdos com o mindinho na boca.",
       "words": [
@@ -5517,6 +5641,7 @@
     {
       "name": "Spaceballs: S.O.S. - Tem um Louco Solto no Espaço",
       "sub": "filmes_comedia",
+      "platform": "prime",
       "word": "capacete",
       "phrase": "Um piloto endividado resgata uma princesa mimada voando num trailer espacial.",
       "words": [
@@ -5559,6 +5684,7 @@
     {
       "name": "Loucademia de Polícia",
       "sub": "filmes_comedia",
+      "platform": "hbo",
       "word": "recrutas",
       "phrase": "Um cadete imita sirene e tiros com a boca enquanto outro causa caos em cada trote.",
       "words": [
@@ -5601,6 +5727,7 @@
     {
       "name": "O Âncora: A Lenda de Ron Burgundy",
       "sub": "filmes_comedia",
+      "platform": "paramount",
       "word": "teleprompter",
       "phrase": "A chegada de uma colega talentosa desencadeia ciúmes e sabotagens na redação.",
       "words": [
@@ -5643,6 +5770,7 @@
     {
       "name": "A Entrevista (The Interview)",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "apresentador",
       "phrase": "Agentes secretos transformam a viagem ao palácio numa missão atrapalhada de espionagem.",
       "words": [
@@ -5685,6 +5813,7 @@
     {
       "name": "Clube dos Cinco (The Breakfast Club)",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "biblioteca",
       "phrase": "Obrigados a escrever uma redação sobre quem são, derrubam rótulos e confessam medos.",
       "words": [
@@ -5727,6 +5856,7 @@
     {
       "name": "Psicose (1960)",
       "sub": "filmes_terror",
+      "platform": "cinema_classicos",
       "word": "motel",
       "phrase": "Uma fugitiva com dinheiro roubado se hospeda num motel vazio à beira da estrada.",
       "words": [
@@ -5769,6 +5899,7 @@
     {
       "name": "Tubarão (Jaws)",
       "sub": "filmes_terror",
+      "platform": "cinema_classicos",
       "word": "praia",
       "phrase": "Um chefe de polícia tenta fechar a praia no verão enquanto o prefeito teme perder turistas.",
       "words": [
@@ -5811,6 +5942,7 @@
     {
       "name": "La La Land: Cantando Estações",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "piano",
       "phrase": "Entre testes frustrados de atuação e noites de piano no clube de jazz, nasce um romance.",
       "words": [
@@ -5853,6 +5985,7 @@
     {
       "name": "Cães de Aluguel (Reservoir Dogs)",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "galpão",
       "phrase": "Após um assalto a joalheria dar errado, sobreviventes se acusam dentro de um galpão.",
       "words": [
@@ -5895,6 +6028,7 @@
     {
       "name": "Os Intocáveis (1987)",
       "sub": "filmes_acao",
+      "platform": "paramount",
       "word": "escadaria",
       "phrase": "Um tiroteio em câmera lenta numa escadaria com um carrinho de bebê vira cena antológica.",
       "words": [
@@ -5937,6 +6071,7 @@
     {
       "name": "História de um Casamento",
       "sub": "filmes_drama",
+      "platform": "netflix",
       "word": "guarda",
       "phrase": "Advogados afiados transformam a guarda do filho numa disputa custosa entre duas costas.",
       "words": [
@@ -5979,6 +6114,7 @@
     {
       "name": "O Pianista",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "gueto",
       "phrase": "Lutando por sobrevivência, passa fome até achar uma lata fechada num prédio abandonado.",
       "words": [
@@ -6021,6 +6157,7 @@
     {
       "name": "O Labirinto do Fauno",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "fada",
       "phrase": "Um giz mágico desenha portas na parede enquanto um padrasto militar espalha crueldade.",
       "words": [
@@ -6063,6 +6200,7 @@
     {
       "name": "A Chegada",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "acampamento",
       "phrase": "Usando uma lousa branca diante de uma parede de vidro, ela conversa com visitantes colossais.",
       "words": [
@@ -6105,6 +6243,7 @@
     {
       "name": "O Grande Ditador",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "barbeiro",
       "phrase": "O líder ridicularizado brinca com um globo inflável como se o planeta fosse brinquedo.",
       "words": [
@@ -6147,6 +6286,7 @@
     {
       "name": "Psicopata Americano",
       "sub": "filmes_terror",
+      "platform": "cinema_classicos",
       "word": "executivo",
       "phrase": "Entre máscaras faciais, reservas disputadas e vaidade doentia, esconde delírios violentos.",
       "words": [
@@ -6187,50 +6327,9 @@
       }
     },
     {
-      "name": "Tubarão 2",
-      "sub": "filmes_terror",
-      "word": "veleiros",
-      "phrase": "Um grupo de adolescentes em pequenos veleiros fica à deriva longe da costa.",
-      "words": [
-        "veleiros",
-        "adolescentes",
-        "cabo",
-        "praia"
-      ],
-      "phrases": [
-        "Um cabo elétrico submerso vira a última cartada do chefe de polícia para salvar os jovens.",
-        "Um grupo de adolescentes em pequenos veleiros fica à deriva longe da costa.",
-        "Anos depois do primeiro susto, outro predador marinho volta a rondar a mesma praia."
-      ],
-      "levels": {
-        "dificil": [
-          "cabo",
-          "helicóptero"
-        ],
-        "medio": [
-          "veleiros",
-          "adolescentes"
-        ],
-        "facil": [
-          "praia",
-          "predador"
-        ]
-      },
-      "phraseLevels": {
-        "dificil": [
-          "Um cabo elétrico submerso vira a última cartada do chefe de polícia para salvar os jovens."
-        ],
-        "medio": [
-          "Um grupo de adolescentes em pequenos veleiros fica à deriva longe da costa."
-        ],
-        "facil": [
-          "Anos depois do primeiro susto, outro predador marinho volta a rondar a mesma praia."
-        ]
-      }
-    },
-    {
       "name": "Cinquenta Tons de Cinza",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "entrevista",
       "phrase": "Um contrato cheio de cláusulas e um quarto trancado testam os limites do casal.",
       "words": [
@@ -6273,6 +6372,7 @@
     {
       "name": "Midsommar: O Mal Não Espera a Noite",
       "sub": "filmes_terror",
+      "platform": "cinema_classicos",
       "word": "flores",
       "phrase": "Vestes brancas, coroas de flores e sorrisos gentis encobrem um ritual cada vez mais macabro.",
       "words": [
@@ -6315,6 +6415,7 @@
     {
       "name": "Hereditário",
       "sub": "filmes_terror",
+      "platform": "cinema_classicos",
       "word": "sótão",
       "phrase": "Um estalido de língua e descobertas macabras no sótão revelam os segredos de uma seita.",
       "words": [
@@ -6357,6 +6458,7 @@
     {
       "name": "Birdman",
       "sub": "filmes_drama",
+      "platform": "disney",
       "word": "teatro",
       "phrase": "A câmera desliza sem cortes pelos bastidores e camarins ao som frenético de bateria.",
       "words": [
@@ -6399,6 +6501,7 @@
     {
       "name": "Spotlight: Segredos Revelados",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "redação",
       "phrase": "Telefonemas pacientes na redação do jornal revelam um padrão silenciado por décadas.",
       "words": [
@@ -6441,6 +6544,7 @@
     {
       "name": "Mad Max 2: A Caçada Continua",
       "sub": "filmes_acao",
+      "platform": "hbo",
       "word": "refinaria",
       "phrase": "Carros de sucata e motos disputam cada gota de gasolina numa estrada poeirenta.",
       "words": [
@@ -6483,6 +6587,7 @@
     {
       "name": "Scarface (1983)",
       "sub": "filmes_acao",
+      "platform": "cinema_classicos",
       "word": "mansão",
       "phrase": "Cercado por luxo exagerado na mansão, perde a confiança nos aliados e enfrenta o cartel.",
       "words": [
@@ -6525,6 +6630,7 @@
     {
       "name": "O Grande Hotel Budapeste",
       "sub": "filmes_comedia",
+      "platform": "disney",
       "word": "concierge",
       "phrase": "Fugas de prisão usam ferramentas escondidas dentro de caixas delicadas de confeitaria.",
       "words": [
@@ -6567,6 +6673,7 @@
     {
       "name": "A Bruxa (The Witch)",
       "sub": "filmes_terror",
+      "platform": "cinema_classicos",
       "word": "floresta",
       "phrase": "O medo religioso transforma irmãos em suspeitos diante da floresta escura e silenciosa.",
       "words": [
@@ -6609,6 +6716,7 @@
     {
       "name": "Corra! (Get Out)",
       "sub": "filmes_terror",
+      "platform": "cinema_classicos",
       "word": "hipnose",
       "phrase": "Um fotógrafo visita os sogros numa fazenda e nota sorrisos rígidos nos empregados.",
       "words": [
@@ -6651,6 +6759,7 @@
     {
       "name": "Oppenheimer",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "deserto",
       "phrase": "Anos depois do teste silencioso seguido de estrondo, ele encara uma audiência hostil.",
       "words": [
@@ -6693,6 +6802,7 @@
     {
       "name": "Barbie (O Filme)",
       "sub": "filmes_comedia",
+      "platform": "hbo",
       "word": "plástico",
       "phrase": "De patins vibrantes, ela cruza portais para entender por que sua dona anda triste.",
       "words": [
@@ -6735,6 +6845,7 @@
     {
       "name": "Duna: Parte 2",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "tempestade",
       "phrase": "Enquanto um rival cruel duela numa arena em preto e branco, cresce uma profecia perigosa.",
       "words": [
@@ -6777,6 +6888,7 @@
     {
       "name": "Filhos da Esperança",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "infertilidade",
       "phrase": "Um ex-ativista cansado aceita levar uma jovem em meio a refugiados e fogos de guerrilha.",
       "words": [
@@ -6819,6 +6931,7 @@
     {
       "name": "Ex Machina",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "chalé",
       "phrase": "Através de paredes de vidro, ele aplica um teste de consciência numa androide cativante.",
       "words": [
@@ -6861,6 +6974,7 @@
     {
       "name": "Aniquilação",
       "sub": "filmes_ficcao",
+      "platform": "paramount",
       "word": "pântano",
       "phrase": "No pântano colorido, plantas e animais sofrem mutação e ecoam vozes humanas.",
       "words": [
@@ -6903,6 +7017,7 @@
     {
       "name": "Contra o Tempo",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "vagão",
       "phrase": "A cada falha, volta a uma cápsula fria com ordens de achar a bomba antes do atentado.",
       "words": [
@@ -6945,6 +7060,7 @@
     {
       "name": "No Limite do Amanhã",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "praia",
       "phrase": "Ao morrer coberto de sangue alienígena, ele acorda no dia anterior preso num reinício.",
       "words": [
@@ -6987,6 +7103,7 @@
     {
       "name": "Minority Report A Nova Lei",
       "sub": "filmes_ficcao",
+      "platform": "paramount",
       "word": "piscina",
       "phrase": "Nomes gravados em bolinhas de madeira acusam o próprio chefe da divisão de um futuro homicídio.",
       "words": [
@@ -7029,6 +7146,7 @@
     {
       "name": "Gravidade",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "destroços",
       "phrase": "Com pouco oxigênio no traje, ela tenta alcançar outra estação espacial antes da próxima volta.",
       "words": [
@@ -7071,6 +7189,7 @@
     {
       "name": "A Forma da Água",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "faxineira",
       "phrase": "Levando ovos cozidos e música de vinil, ela planeja resgatá-lo antes de um chefe cruel.",
       "words": [
@@ -7113,6 +7232,7 @@
     {
       "name": "Hellboy II O Exército Dourado",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "príncipe",
       "phrase": "O artefato pode despertar legiões de autômatos de ouro capazes de varrer a humanidade.",
       "words": [
@@ -7155,6 +7275,7 @@
     {
       "name": "Constantine",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "exorcista",
       "phrase": "Usando uma banheira com água e um gato, ele atravessa para o outro plano em busca de pistas.",
       "words": [
@@ -7197,6 +7318,7 @@
     {
       "name": "A Lenda do Cavaleiro sem Cabeça",
       "sub": "filmes_terror",
+      "platform": "paramount",
       "word": "neblina",
       "phrase": "Sob a neblina espessa, moradores juram ouvir um galope espectral empunhando um machado.",
       "words": [
@@ -7239,6 +7361,7 @@
     {
       "name": "Sombras da Noite",
       "sub": "filmes_terror",
+      "platform": "hbo",
       "word": "mansão",
       "phrase": "Seus herdeiros excêntricos tentam salvar o negócio de pescaria diante de uma bruxa rival.",
       "words": [
@@ -7281,6 +7404,7 @@
     {
       "name": "A Noiva Cadáver",
       "sub": "animacoes",
+      "platform": "hbo",
       "word": "aliança",
       "phrase": "Levado ao colorido reino dos esqueletos, descobre que acabou prometido a uma defunta.",
       "words": [
@@ -7323,6 +7447,7 @@
     {
       "name": "Frankenweenie",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "feira",
       "phrase": "Com ajuda de pipas e um raio na tempestade, o animal volta à vida cheio de costuras.",
       "words": [
@@ -7365,6 +7490,7 @@
     {
       "name": "Edward Mãos de Tesoura",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "lâminas",
       "phrase": "Um jovem criado num castelo no alto da colina é acolhido por uma vendedora do subúrbio.",
       "words": [
@@ -7407,6 +7533,7 @@
     {
       "name": "O Estranho Mundo de Jack",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "abóbora",
       "phrase": "Encantado com luzes e neve, decide sequestrar o bom velhinho e assumir o outro feriado.",
       "words": [
@@ -7449,6 +7576,7 @@
     {
       "name": "Kubo e as Cordas Mágicas",
       "sub": "animacoes",
+      "platform": "cinema_classicos",
       "word": "origami",
       "phrase": "Acompanhado de um macaco rigoroso e um besouro guerreiro, busca peças de uma armadura.",
       "words": [
@@ -7491,6 +7619,7 @@
     {
       "name": "Os Fantasmas se Divertem Beetlejuice",
       "sub": "filmes_comedia",
+      "platform": "hbo",
       "word": "sótão",
       "phrase": "Um casal falecido tenta expulsar os novos moradores barulhentos usando truques de assombração.",
       "words": [
@@ -7533,6 +7662,7 @@
     {
       "name": "A Lenda do Tesouro Perdido",
       "sub": "filmes_acao",
+      "platform": "disney",
       "word": "pergaminho",
       "phrase": "Lentes coloridas e suco de limão revelam pistas invisíveis deixadas pelos fundadores.",
       "words": [
@@ -7575,6 +7705,7 @@
     {
       "name": "A Múmia 1999",
       "sub": "filmes_acao",
+      "platform": "cinema_classicos",
       "word": "sarcófago",
       "phrase": "Escaravelhos velozes e tempestades de areia cercam a expedição perdida no deserto.",
       "words": [
@@ -7617,6 +7748,7 @@
     {
       "name": "O Retorno da Múmia",
       "sub": "filmes_acao",
+      "platform": "cinema_classicos",
       "word": "oásis",
       "phrase": "A bordo de um dirigível, pais aventureiros correm contra a ressurreição de um sacerdote.",
       "words": [
@@ -7659,6 +7791,7 @@
     {
       "name": "Círculo de Fogo Pacific Rim",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "pilotos",
       "phrase": "Dois pilotos ligam a mente por sinapse para comandar robôs gigantes em combate.",
       "words": [
@@ -7701,6 +7834,7 @@
     {
       "name": "Guardiões da Galáxia Vol 3",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "guaxinim",
       "phrase": "Lembranças dolorosas de jaulas revelam os experimentos cruéis de um cientista obcecado.",
       "words": [
@@ -7743,6 +7877,7 @@
     {
       "name": "Tudo em Todo Lugar ao Mesmo Tempo",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "lavanderia",
       "phrase": "Realidades com dedos de salsichas e uma rosquinha sombria testam o laço com a filha.",
       "words": [
@@ -7785,6 +7920,7 @@
     {
       "name": "Scott Pilgrim contra o Mundo",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "baixo",
       "phrase": "Cada duelo explode em moedas, efeitos de fliperama e guitarras sobre o palco da banda.",
       "words": [
@@ -7827,6 +7963,7 @@
     {
       "name": "Tron O Legado",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "motos",
       "phrase": "Trilhas luminosas de motos e batalhas com disco nas costas decidem quem sobrevive.",
       "words": [
@@ -7869,6 +8006,7 @@
     {
       "name": "Ready Player One Jogador Número Um",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "óculos",
       "phrase": "Uma caçada por três chaves escondidas promete entregar a fortuna do criador falecido.",
       "words": [
@@ -7911,6 +8049,7 @@
     {
       "name": "Free Guy Assumindo o Controle",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "bancário",
       "phrase": "Ao roubar um par de óculos, passa a enxergar missões, kits de cura e armas pela rua.",
       "words": [
@@ -7953,6 +8092,7 @@
     {
       "name": "O Menino e a Garça",
       "sub": "animacoes",
+      "platform": "cinema_classicos",
       "word": "torre",
       "phrase": "Por dentro da construção, encontra mares estranhos, periquitos famintos e espíritos brancos.",
       "words": [
@@ -7995,6 +8135,7 @@
     {
       "name": "Akira",
       "sub": "animacoes",
+      "platform": "cinema_classicos",
       "word": "moto",
       "phrase": "Um acidente na estrada desperta telecinese incontrolável num jovem marcado por inveja.",
       "words": [
@@ -8037,6 +8178,7 @@
     {
       "name": "Ghost in the Shell 1995",
       "sub": "animacoes",
+      "platform": "cinema_classicos",
       "word": "ciborgue",
       "phrase": "Entre mergulhos silenciosos e cabos ligados à nuca, ela questiona onde termina a máquina.",
       "words": [
@@ -8079,6 +8221,7 @@
     {
       "name": "Cowboy Bebop O Filme",
       "sub": "animacoes",
+      "platform": "cinema_classicos",
       "word": "recompensa",
       "phrase": "Um ataque em plena avenida espalha nuvens de borboletas invisíveis que derrubam vítimas.",
       "words": [
@@ -8121,6 +8264,7 @@
     {
       "name": "V de Vingança",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "máscara",
       "phrase": "Rosas deixadas para trás e peças de dominó marcam sua retaliação meticulosa na tevê.",
       "words": [
@@ -8163,6 +8307,7 @@
     {
       "name": "Watchmen O Filme",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "aposentados",
       "phrase": "Mascarados aposentados suspeitam de uma conspiração enquanto um relógio aponta o fim.",
       "words": [
@@ -8205,6 +8350,7 @@
     {
       "name": "Sin City A Cidade do Pecado",
       "sub": "filmes_acao",
+      "platform": "cinema_classicos",
       "word": "quadros",
       "phrase": "Policiais corruptos, becos chuvosos e vingadores brutais compõem quadros quase desenhados.",
       "words": [
@@ -8247,6 +8393,7 @@
     {
       "name": "300",
       "sub": "filmes_acao",
+      "platform": "hbo",
       "word": "escudos",
       "phrase": "Escudos erguidos em muralha resistem a nuvens de flechas que chegam a tapar o sol.",
       "words": [
@@ -8287,92 +8434,9 @@
       }
     },
     {
-      "name": "Planeta dos Macacos O Confronto",
-      "sub": "filmes_ficcao",
-      "word": "trégua",
-      "phrase": "Humanos precisam reativar uma barragem antiga enquanto um líder rival incita a guerra.",
-      "words": [
-        "trégua",
-        "floresta",
-        "barragem",
-        "símios"
-      ],
-      "phrases": [
-        "Lanças, cavalos e fogo noturno transformam a cidade vazia em campo de batalha.",
-        "Humanos precisam reativar uma barragem antiga enquanto um líder rival incita a guerra.",
-        "Uma trégua frágil entre sobreviventes da gripe e símios da floresta desaba por traição."
-      ],
-      "levels": {
-        "dificil": [
-          "barragem",
-          "torre"
-        ],
-        "medio": [
-          "trégua",
-          "floresta"
-        ],
-        "facil": [
-          "símios",
-          "sobreviventes"
-        ]
-      },
-      "phraseLevels": {
-        "dificil": [
-          "Lanças, cavalos e fogo noturno transformam a cidade vazia em campo de batalha."
-        ],
-        "medio": [
-          "Humanos precisam reativar uma barragem antiga enquanto um líder rival incita a guerra."
-        ],
-        "facil": [
-          "Uma trégua frágil entre sobreviventes da gripe e símios da floresta desaba por traição."
-        ]
-      }
-    },
-    {
-      "name": "Planeta dos Macacos A Guerra",
-      "sub": "filmes_ficcao",
-      "word": "coronel",
-      "phrase": "No caminho, o grupo acolhe uma menina muda que carrega uma boneca e devolve compaixão.",
-      "words": [
-        "coronel",
-        "prisão",
-        "neve",
-        "símios"
-      ],
-      "phrases": [
-        "Uma fuga engenhosa da prisão militar culmina numa avalanche que muda o rumo de tudo.",
-        "No caminho, o grupo acolhe uma menina muda que carrega uma boneca e devolve compaixão.",
-        "Em busca de vingança contra um coronel implacável, o líder dos símios cruza terras de neve."
-      ],
-      "levels": {
-        "dificil": [
-          "neve",
-          "muda"
-        ],
-        "medio": [
-          "coronel",
-          "prisão"
-        ],
-        "facil": [
-          "símios",
-          "avalanche"
-        ]
-      },
-      "phraseLevels": {
-        "dificil": [
-          "Uma fuga engenhosa da prisão militar culmina numa avalanche que muda o rumo de tudo."
-        ],
-        "medio": [
-          "No caminho, o grupo acolhe uma menina muda que carrega uma boneca e devolve compaixão."
-        ],
-        "facil": [
-          "Em busca de vingança contra um coronel implacável, o líder dos símios cruza terras de neve."
-        ]
-      }
-    },
-    {
       "name": "Godzilla Minus One",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "piloto",
       "phrase": "Sem apoio militar, civis reúnem barcos pesqueiros, minas e cilindros para uma armadilha.",
       "words": [
@@ -8415,6 +8479,7 @@
     {
       "name": "Godzilla vs Kong",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "convés",
       "phrase": "Uma expedição ao mundo subterrâneo descobre um machado antigo carregado de energia.",
       "words": [
@@ -8457,6 +8522,7 @@
     {
       "name": "Kong A Ilha da Caveira",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "helicópteros",
       "phrase": "Contra o sol poente, um gorila colossal derruba helicópteros que lançavam bombas sísmicas.",
       "words": [
@@ -8499,6 +8565,7 @@
     {
       "name": "Gato de Botas 2 O Último Pedido",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "estrela",
       "phrase": "Um assobio gelado anuncia um perseguidor implacável na caçada por uma estrela cadente.",
       "words": [
@@ -8541,6 +8608,7 @@
     {
       "name": "Como Treinar o Seu Dragão 2",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "mapa",
       "phrase": "Ali descobre que sua mãe desaparecida passou décadas protegendo criaturas aladas.",
       "words": [
@@ -8581,92 +8649,9 @@
       }
     },
     {
-      "name": "Kung Fu Panda 2",
-      "sub": "animacoes",
-      "word": "canhão",
-      "phrase": "Visões de um berço e da própria adoção abalam a confiança do guerreiro durante a missão.",
-      "words": [
-        "canhão",
-        "bolinhos",
-        "pavão",
-        "guerreiro"
-      ],
-      "phrases": [
-        "Aprender a desviar projéteis com leveza exige fazer as pazes com o passado.",
-        "Visões de um berço e da própria adoção abalam a confiança do guerreiro durante a missão.",
-        "Um pavão ambicioso usa pólvora e canhão para tentar extinguir as artes marciais."
-      ],
-      "levels": {
-        "dificil": [
-          "pavão",
-          "berço"
-        ],
-        "medio": [
-          "canhão",
-          "bolinhos"
-        ],
-        "facil": [
-          "guerreiro",
-          "adoção"
-        ]
-      },
-      "phraseLevels": {
-        "dificil": [
-          "Aprender a desviar projéteis com leveza exige fazer as pazes com o passado."
-        ],
-        "medio": [
-          "Visões de um berço e da própria adoção abalam a confiança do guerreiro durante a missão."
-        ],
-        "facil": [
-          "Um pavão ambicioso usa pólvora e canhão para tentar extinguir as artes marciais."
-        ]
-      }
-    },
-    {
-      "name": "Madagascar 2 A Grande Fuga",
-      "sub": "animacoes",
-      "word": "savana",
-      "phrase": "O felino reencontra os pais, mas decepciona o líder ao vencer lutas com passos de dança.",
-      "words": [
-        "savana",
-        "dança",
-        "avião",
-        "bando"
-      ],
-      "phrases": [
-        "Quando o rio seca de repente, a turma descobre uma represa construída por turistas perdidos.",
-        "O felino reencontra os pais, mas decepciona o líder ao vencer lutas com passos de dança.",
-        "Um avião remendado por aves cai no meio de uma reserva selvagem na savana."
-      ],
-      "levels": {
-        "dificil": [
-          "avião",
-          "represa"
-        ],
-        "medio": [
-          "savana",
-          "dança"
-        ],
-        "facil": [
-          "bando",
-          "reserva"
-        ]
-      },
-      "phraseLevels": {
-        "dificil": [
-          "Quando o rio seca de repente, a turma descobre uma represa construída por turistas perdidos."
-        ],
-        "medio": [
-          "O felino reencontra os pais, mas decepciona o líder ao vencer lutas com passos de dança."
-        ],
-        "facil": [
-          "Um avião remendado por aves cai no meio de uma reserva selvagem na savana."
-        ]
-      }
-    },
-    {
       "name": "Os Pinguins de Madagascar O Filme",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "polvo",
       "phrase": "Entre perseguições por canais e um estoque de salgadinho de queijo, recrutam ajuda de elite.",
       "words": [
@@ -8709,6 +8694,7 @@
     {
       "name": "Monstros vs Alienígenas",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "geleia",
       "phrase": "Ao lado de uma geleia azul e de um inseto cientista, precisa deter um invasor espacial.",
       "words": [
@@ -8751,6 +8737,7 @@
     {
       "name": "A Era do Gelo 2 O Degelo",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "geleira",
       "phrase": "A caminho de um barco encalhado, o mamute conhece uma fêmea adotada por dois gambás.",
       "words": [
@@ -8793,6 +8780,7 @@
     {
       "name": "A Era do Gelo 3 Despertar dos Dinossauros",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "selva",
       "phrase": "Uma doninha excêntrica de tapa-olho guia o bando numa missão de resgate entre répteis.",
       "words": [
@@ -8835,6 +8823,7 @@
     {
       "name": "Rio",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "gaiola",
       "phrase": "Capturada por contrabandistas, fica presa por uma corrente a uma parceira selvagem e brava.",
       "words": [
@@ -8877,6 +8866,7 @@
     {
       "name": "Rio 2",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "floresta",
       "phrase": "O pai urbano sofre para agradar o sogro rígido e ainda disputa uma partida de futebol aérea.",
       "words": [
@@ -8919,6 +8909,7 @@
     {
       "name": "O Touro Ferdinando",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "flores",
       "phrase": "Confundido com fera brava, é enviado para treinar longe de casa rumo à arena.",
       "words": [
@@ -8961,6 +8952,7 @@
     {
       "name": "Operação Big Hero",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "inflável",
       "phrase": "Microbôs magnéticos roubados caem nas mãos de um mascarado movido por vingança.",
       "words": [
@@ -9003,6 +8995,7 @@
     {
       "name": "Valente Brave",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "arco",
       "phrase": "Um feitiço encomendado numa torta transforma sua mãe em urso e coloca o reino em risco.",
       "words": [
@@ -9045,6 +9038,7 @@
     {
       "name": "Moana Um Mar de Aventuras",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "canoa",
       "phrase": "Com um galo atrapalhado a bordo, precisa convencer um semideus vaidoso que perdeu o anzol.",
       "words": [
@@ -9087,6 +9081,7 @@
     {
       "name": "Raya e o Último Dragão",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "pedras",
       "phrase": "Uma criatura aquática otimista tenta ensinar confiança enquanto um nevoeiro petrifica tudo.",
       "words": [
@@ -9129,6 +9124,7 @@
     {
       "name": "Encanto",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "portas",
       "phrase": "A jovem de óculos sem poderes nota rachaduras crescendo enquanto a vela enfraquece.",
       "words": [
@@ -9171,6 +9167,7 @@
     {
       "name": "Detona Ralph",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "fliperama",
       "phrase": "Num jogo colorido de corrida feito de doces, ele ajuda uma garotinha vista como bug.",
       "words": [
@@ -9213,6 +9210,7 @@
     {
       "name": "WiFi Ralph Quebrando a Internet",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "leilão",
       "phrase": "Fazer vídeos virais rende moedas, mas uma pista radical encanta a amiga inseparável.",
       "words": [
@@ -9255,6 +9253,7 @@
     {
       "name": "A Princesa e o Sapo",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "pântano",
       "phrase": "Um beijo inesperado num baile dá errado e transforma os dois em anfíbios no pântano.",
       "words": [
@@ -9297,6 +9296,7 @@
     {
       "name": "Irmão Urso",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "aurora",
       "phrase": "Um filhote tagarela o guia até a montanha onde a aurora toca o gelo entre corridas de salmão.",
       "words": [
@@ -9339,6 +9339,7 @@
     {
       "name": "Atlantis O Reino Perdido",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "submarino",
       "phrase": "Nas profundezas do oceano, encontram um povo submerso mantido vivo por um cristal azul.",
       "words": [
@@ -9381,6 +9382,7 @@
     {
       "name": "O Planeta do Tesouro",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "prancha",
       "phrase": "Embarcado num galeão espacial, ele cria laço com o cozinheiro ciborgue antes do motim.",
       "words": [
@@ -9423,6 +9425,7 @@
     {
       "name": "As Peripécias do Ratinho Detetive",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "lupa",
       "phrase": "Um vilão teatral planeja substituir a rainha por um autômato mecânico no palácio.",
       "words": [
@@ -9465,6 +9468,7 @@
     {
       "name": "Pocahontas",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "bússola",
       "phrase": "Entre a cobiça por ouro e a desconfiança, ela ensina um colono a ouvir as cores do vento.",
       "words": [
@@ -9507,6 +9511,7 @@
     {
       "name": "Mulan",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "armadura",
       "phrase": "Um dragão minúsculo e um grilo da sorte tentam ajudar nos treinos duros do acampamento.",
       "words": [
@@ -9549,6 +9554,7 @@
     {
       "name": "O Corcunda de Notre Dame",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "sinos",
       "phrase": "Durante um festival colorido, uma dançarina generosa defende o rapaz diante de um juiz cruel.",
       "words": [
@@ -9591,6 +9597,7 @@
     {
       "name": "Tarzan",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "gorilas",
       "phrase": "Deslizando por galhos e cipós, ele cresce ágil até cruzar com uma expedição inglesa.",
       "words": [
@@ -9633,6 +9640,7 @@
     {
       "name": "Hércules",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "treinador",
       "phrase": "Musas cantoras narram suas vitórias contra monstros enquanto um tio de cabelo azul conspira.",
       "words": [
@@ -9675,6 +9683,7 @@
     {
       "name": "Robin Hood Disney",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "arco",
       "phrase": "Usando disfarces num torneio de arco, o bando devolve impostos cobrados por um leão covarde.",
       "words": [
@@ -9717,6 +9726,7 @@
     {
       "name": "Aristogatas",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "gatinhos",
       "phrase": "Um malandro de rua guia a volta pelos telhados ao som animado de uma banda de jazz.",
       "words": [
@@ -9759,6 +9769,7 @@
     {
       "name": "101 Dálmatas",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "filhotes",
       "phrase": "Uma rede noturna de latidos pelos bairros localiza o esconderijo no meio da neve.",
       "words": [
@@ -9801,6 +9812,7 @@
     {
       "name": "A Dama e o Vagabundo",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "espaguete",
       "phrase": "Uma cadelinha mimada de coleira foge após maus-tratos e conhece um viralata livre.",
       "words": [
@@ -9843,6 +9855,7 @@
     {
       "name": "Dumbo 1941",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "circo",
       "phrase": "Com ajuda de um ratinho fiel e de uma pena supostamente mágica, ele descobre que pode voar.",
       "words": [
@@ -9885,6 +9898,7 @@
     {
       "name": "Bambi",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "clareira",
       "phrase": "A chegada do inverno traz perda dolorosa quando caçadores rompem a paz do prado.",
       "words": [
@@ -9927,6 +9941,7 @@
     {
       "name": "Cinderela 1950",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "sapatinho",
       "phrase": "Explorada pela madrasta e pelas irmãs invejosas, uma jovem faz amizade com ratos costureiros.",
       "words": [
@@ -9969,6 +9984,7 @@
     {
       "name": "A Bela Adormecida",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "fadas",
       "phrase": "Três fadas coloridas escondem a princesa na floresta para fugir de uma maldição antiga.",
       "words": [
@@ -10011,6 +10027,7 @@
     {
       "name": "Branca de Neve e os Sete Anões",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "maçã",
       "phrase": "Uma rainha vaidosa consulta o espelho todo dia e manda um caçador eliminar a enteada.",
       "words": [
@@ -10053,6 +10070,7 @@
     {
       "name": "Peter Pan 1953",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "ilhas",
       "phrase": "Num refúgio habitado por garotos perdidos e sereias, ele enfrenta um capitão pirata.",
       "words": [
@@ -10095,6 +10113,7 @@
     {
       "name": "Alice no País das Maravilhas 1951",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "toca",
       "phrase": "Poções que mudam de tamanho, um gato sorridente e um chá maluco desafiam qualquer regra.",
       "words": [
@@ -10137,6 +10156,7 @@
     {
       "name": "Igor",
       "sub": "animacoes",
+      "platform": "cinema_classicos",
       "word": "feira",
       "phrase": "Na feira anual de invenções ruins, sua criação gigante acaba doce demais e sonha em atuar.",
       "words": [
@@ -10179,6 +10199,7 @@
     {
       "name": "Festa no Céu O Livro da Vida",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "violão",
       "phrase": "Um músico de violão recusa a tradição de toureiro e desce ao reino das caveiras.",
       "words": [
@@ -10221,6 +10242,7 @@
     {
       "name": "O Príncipe do Egito",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "faraó",
       "phrase": "Dois irmãos criados no palácio do faraó se separam ao descobrir uma verdade de berço.",
       "words": [
@@ -10263,6 +10285,7 @@
     {
       "name": "O Caminho para El Dorado",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "golpistas",
       "phrase": "Confundidos com deuses num templo antigo, mantêm a farsa com ajuda de um cavalo esperto.",
       "words": [
@@ -10305,6 +10328,7 @@
     {
       "name": "Sinbad A Lenda dos Sete Mares",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "navio",
       "phrase": "Para salvar o amigo que ficou como refém, ele cruza oceanos enfrentando monstros e sereias.",
       "words": [
@@ -10347,6 +10371,7 @@
     {
       "name": "Espanta Tubarões",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "recife",
       "phrase": "Ele fecha um acordo com um predador vegetariano que quer fugir da máfia submarina.",
       "words": [
@@ -10389,6 +10414,7 @@
     {
       "name": "FormiguinhaZ",
       "sub": "animacoes",
+      "platform": "paramount",
       "word": "colônia",
       "phrase": "Ao trocar de lugar com um soldado para ver a princesa, sobrevive a uma batalha contra cupins.",
       "words": [
@@ -10431,6 +10457,7 @@
     {
       "name": "Vida de Inseto",
       "sub": "animacoes",
+      "platform": "disney",
       "word": "gafanhotos",
       "phrase": "Em busca de guerreiros para salvar o formigueiro, ele contrata artistas de circo por engano.",
       "words": [
@@ -10473,6 +10500,7 @@
     {
       "name": "Assassinos da Lua das Flores",
       "sub": "filmes_drama",
+      "platform": "outros_streamings",
       "word": "petróleo",
       "phrase": "Sob aparência de proteção, um fazendeiro incentiva casamentos para desviar heranças.",
       "words": [
@@ -10515,6 +10543,7 @@
     {
       "name": "Tár",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "orquestra",
       "phrase": "Um metrônomo misterioso e denúncias de antigos alunos abalam seu poder na orquestra.",
       "words": [
@@ -10557,6 +10586,7 @@
     {
       "name": "Os Banshees de Inisherin",
       "sub": "filmes_drama",
+      "platform": "disney",
       "word": "pub",
       "phrase": "O amigo rejeitado insiste em conversar no pub, mesmo sob ameaça chocante contra os dedos.",
       "words": [
@@ -10599,6 +10629,7 @@
     {
       "name": "Nada de Novo no Front",
       "sub": "filmes_drama",
+      "platform": "netflix",
       "word": "trincheiras",
       "phrase": "Botas retiradas de mortos e noites na lama destroem qualquer ilusão de glória.",
       "words": [
@@ -10641,6 +10672,7 @@
     {
       "name": "Zona de Interesse",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "jardim",
       "phrase": "Gritos abafados e fumaça constante contrastam com almoços tranquilos na vizinhança.",
       "words": [
@@ -10683,6 +10715,7 @@
     {
       "name": "Anatomia de uma Queda",
       "sub": "filmes_terror",
+      "platform": "cinema_classicos",
       "word": "chalé",
       "phrase": "Uma gravação de briga conjugal expõe ressentimentos íntimos diante do filho com baixa visão.",
       "words": [
@@ -10725,6 +10758,7 @@
     {
       "name": "Pobres Criaturas",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "cirurgião",
       "phrase": "Entre navios, doces e cidades exageradas, sua curiosidade desafia convenções rígidas.",
       "words": [
@@ -10767,6 +10801,7 @@
     {
       "name": "Decisão de Partir",
       "sub": "filmes_terror",
+      "platform": "cinema_classicos",
       "word": "montanha",
       "phrase": "Vigilâncias noturnas e um aplicativo tradutor alimentam um jogo sutil de sedução.",
       "words": [
@@ -10809,6 +10844,7 @@
     {
       "name": "Drive My Car",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "motorista",
       "phrase": "Fitas cassete com a voz da esposa acompanham cada ensaio de uma peça multilíngue.",
       "words": [
@@ -10851,6 +10887,7 @@
     {
       "name": "O Brutalista",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "concreto",
       "phrase": "Encarregado de erguer um centro monumental em concreto e mármore, enfrenta humilhações.",
       "words": [
@@ -10893,6 +10930,7 @@
     {
       "name": "Dunkirk",
       "sub": "filmes_acao",
+      "platform": "hbo",
       "word": "barcos",
       "phrase": "Três linhas paralelas acompanham o molhe, pilotos de caças no ar e civis em barcos pequenos.",
       "words": [
@@ -10935,6 +10973,7 @@
     {
       "name": "1917",
       "sub": "filmes_acao",
+      "platform": "cinema_classicos",
       "word": "trincheiras",
       "phrase": "Filmado como um plano contínuo, o trajeto vira corrida desesperada sob luz de sinalizador.",
       "words": [
@@ -10977,6 +11016,7 @@
     {
       "name": "Até o Último Homem",
       "sub": "filmes_acao",
+      "platform": "cinema_classicos",
       "word": "socorrista",
       "phrase": "No alto de um penhasco sob fogo pesado, ele desce feridos um a um com ajuda de uma corda.",
       "words": [
@@ -11019,6 +11059,7 @@
     {
       "name": "O Jogo da Imitação",
       "sub": "filmes_drama",
+      "platform": "prime",
       "word": "cifra",
       "phrase": "Palavras cruzadas de jornal servem de teste para recrutar mentes brilhantes num galpão secreto.",
       "words": [
@@ -11061,6 +11102,7 @@
     {
       "name": "Green Book O Guia",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "pianista",
       "phrase": "Um caderno de viagem indica quais hotéis e restaurantes aceitam hóspedes negros na estrada.",
       "words": [
@@ -11103,6 +11145,7 @@
     {
       "name": "O Irlandês",
       "sub": "filmes_drama",
+      "platform": "netflix",
       "word": "sindicato",
       "phrase": "O código de pintar casas esconde execuções encomendadas em disputas por um grande sindicato.",
       "words": [
@@ -11145,6 +11188,7 @@
     {
       "name": "Era uma Vez em Hollywood",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "dublê",
       "phrase": "Enquanto uma cachorra obedece a estalos de dedo, um rancho abandonado guarda um encontro tenso.",
       "words": [
@@ -11187,6 +11231,7 @@
     {
       "name": "Django Livre",
       "sub": "filmes_acao",
+      "platform": "cinema_classicos",
       "word": "fazenda",
       "phrase": "A parceria mira o resgate da esposa presa numa fazenda de algodão luxuosa e cruel.",
       "words": [
@@ -11229,6 +11274,7 @@
     {
       "name": "O Regresso",
       "sub": "filmes_acao",
+      "platform": "disney",
       "word": "ursa",
       "phrase": "Arrastando-se pela neve e abrigando-se até num cavalo, ele sobrevive movido por vingança.",
       "words": [
@@ -11271,6 +11317,7 @@
     {
       "name": "O Som do Silêncio",
       "sub": "filmes_drama",
+      "platform": "prime",
       "word": "baterista",
       "phrase": "Acolhido por uma comunidade que usa sinais, descobre calma longe do barulho dos palcos.",
       "words": [
@@ -11313,6 +11360,7 @@
     {
       "name": "Cisne Negro",
       "sub": "filmes_terror",
+      "platform": "disney",
       "word": "sapatilhas",
       "phrase": "Alucinações diante do espelho, penas imaginárias e feridas nas sapatilhas aumentam a pressão.",
       "words": [
@@ -11355,6 +11403,7 @@
     {
       "name": "A Baleia The Whale",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "webcam",
       "phrase": "Com a saúde no limite no sofá, tenta reconquistar a filha adolescente rebelde antes do fim.",
       "words": [
@@ -11397,6 +11446,7 @@
     {
       "name": "Roma",
       "sub": "filmes_drama",
+      "platform": "netflix",
       "word": "empregada",
       "phrase": "Enquanto enfrenta uma gravidez solitária, protestos violentos invadem as ruas da capital.",
       "words": [
@@ -11439,6 +11489,7 @@
     {
       "name": "O Quarto de Jack",
       "sub": "filmes_terror",
+      "platform": "cinema_classicos",
       "word": "cativeiro",
       "phrase": "Enrolado num tapete dentro de uma caminhonete, ele executa o plano de fuga da mãe.",
       "words": [
@@ -11481,6 +11532,7 @@
     {
       "name": "Manchester à Beira Mar",
       "sub": "filmes_drama",
+      "platform": "prime",
       "word": "zelador",
       "phrase": "Ao descobrir que ficou com a guarda do sobrinho adolescente, velhas culpas ressurgem.",
       "words": [
@@ -11523,6 +11575,7 @@
     {
       "name": "Três Anúncios Para Um Crime",
       "sub": "filmes_drama",
+      "platform": "disney",
       "word": "outdoors",
       "phrase": "O protesto provoca fúria na cidade pequena e coloca um xerife doente no meio do fogo cruzado.",
       "words": [
@@ -11565,6 +11618,7 @@
     {
       "name": "Bacurau",
       "sub": "filmes_terror",
+      "platform": "outros_streamings",
       "word": "mapa",
       "phrase": "Um drone em forma de disco sobrevoa as casas antes de caçadores estrangeiros chegarem.",
       "words": [
@@ -11607,6 +11661,7 @@
     {
       "name": "Tropa de Elite",
       "sub": "filmes_acao",
+      "platform": "outros_streamings",
       "word": "batalhão",
       "phrase": "O curso severo na lama testa recrutas enquanto a corrupção corrói a polícia convencional.",
       "words": [
@@ -11649,6 +11704,7 @@
     {
       "name": "Que Horas Ela Volta",
       "sub": "filmes_drama",
+      "platform": "outros_streamings",
       "word": "vestibular",
       "phrase": "Quando sua filha chega para prestar vestibular, ignora regras veladas e entra na piscina.",
       "words": [
@@ -11691,6 +11747,7 @@
     {
       "name": "Aquarius",
       "sub": "filmes_drama",
+      "platform": "outros_streamings",
       "word": "prédio",
       "phrase": "Cercada por discos de vinil e lembranças, ela resiste às pressões de uma construtora.",
       "words": [
@@ -11733,6 +11790,7 @@
     {
       "name": "Carandiru",
       "sub": "filmes_drama",
+      "platform": "outros_streamings",
       "word": "pavilhão",
       "phrase": "Entre histórias de amor, futebol no pátio e rivalidades, revela a rotina de cada pavilhão.",
       "words": [
@@ -11775,6 +11833,7 @@
     {
       "name": "Bicho de Sete Cabeças",
       "sub": "filmes_drama",
+      "platform": "outros_streamings",
       "word": "manicômio",
       "phrase": "Jogado num manicômio desumano, o adolescente enfrenta remédios pesados e tratamento cruel.",
       "words": [
@@ -11817,6 +11876,7 @@
     {
       "name": "Capitães da Areia",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "meninos",
       "phrase": "Entre corridas pelo litoral, paixões juvenis e um carrossel iluminado, o bando se protege.",
       "words": [
@@ -11859,6 +11919,7 @@
     {
       "name": "O Céu de Suely",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "sorteio",
       "phrase": "Vendendo cada bilhete de uma rifa polêmica, ela só quer pagar a viagem para um recomeço.",
       "words": [
@@ -11901,6 +11962,7 @@
     {
       "name": "Madame Satã",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "cabaré",
       "phrase": "Mestre da capoeira e hábil com a navalha, desafia preconceitos e batidas policiais.",
       "words": [
@@ -11943,6 +12005,7 @@
     {
       "name": "Praia do Futuro",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "afogamento",
       "phrase": "Anos depois, seu irmão caçula cruza o oceano no inverno frio em busca de explicações.",
       "words": [
@@ -11985,6 +12048,7 @@
     {
       "name": "Hoje Eu Quero Voltar Sozinho",
       "sub": "filmes_comedia",
+      "platform": "outros_streamings",
       "word": "braile",
       "phrase": "A chegada de um colega novo traz passeios de bicicleta, música clássica e um eclipse.",
       "words": [
@@ -12027,6 +12091,7 @@
     {
       "name": "Marighella",
       "sub": "filmes_acao",
+      "platform": "outros_streamings",
       "word": "ditadura",
       "phrase": "Transmitindo recados de rádio e driblando cercos, vira o alvo principal da perseguição.",
       "words": [
@@ -12069,6 +12134,7 @@
     {
       "name": "O Cheiro do Ralo",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "encanamento",
       "phrase": "Um odor vindo do encanamento do banheiro cresce na mesma medida em que sua obsessão aumenta.",
       "words": [
@@ -12111,6 +12177,7 @@
     {
       "name": "Estômago",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "boteco",
       "phrase": "Seu sucesso num restaurante italiano se alterna no tempo com a rotina dura dentro de uma cela.",
       "words": [
@@ -12153,6 +12220,7 @@
     {
       "name": "O Palhaço",
       "sub": "filmes_comedia",
+      "platform": "outros_streamings",
       "word": "picadeiro",
       "phrase": "Sem documentos de identidade nem endereço fixo, sonha em ter casa própria e um ventilador.",
       "words": [
@@ -12195,6 +12263,7 @@
     {
       "name": "Lisbela e o Prisioneiro",
       "sub": "filmes_comedia",
+      "platform": "outros_streamings",
       "word": "matador",
       "phrase": "A noiva já tem casamento marcado, enquanto um matador ciumento jura vingança ao rival.",
       "words": [
@@ -12237,6 +12306,7 @@
     {
       "name": "Gonzaga de Pai pra Filho",
       "sub": "filmes_drama",
+      "platform": "outros_streamings",
       "word": "sanfona",
       "phrase": "Entre lembranças do sertão, chapéu de couro e sucesso no rádio, o baião vira ponte entre gerações.",
       "words": [
@@ -12279,6 +12349,7 @@
     {
       "name": "Tim Maia O Filme",
       "sub": "filmes_drama",
+      "platform": "outros_streamings",
       "word": "palco",
       "phrase": "Faltas a shows, brigas no microfone e uma fase mística em seita marcam sua vida turbulenta.",
       "words": [
@@ -12321,6 +12392,7 @@
     {
       "name": "Cazuza O Tempo Não Pára",
       "sub": "filmes_drama",
+      "platform": "outros_streamings",
       "word": "poesia",
       "phrase": "Versos rabiscados no caderno e noites intensas transformam seus shows em catarse coletiva.",
       "words": [
@@ -12363,6 +12435,7 @@
     {
       "name": "Elis",
       "sub": "filmes_drama",
+      "platform": "outros_streamings",
       "word": "microfone",
       "phrase": "Braços abertos no festival e temperamento forte rendem embates na gravadora e nos estúdios.",
       "words": [
@@ -12405,6 +12478,7 @@
     {
       "name": "Pixinguinha Um Homem Carinhoso",
       "sub": "filmes_drama",
+      "platform": "outros_streamings",
       "word": "flauta",
       "phrase": "Arranjos inovadores para orquestra levam a música brasileira a turnês internacionais inéditas.",
       "words": [
@@ -12447,6 +12521,7 @@
     {
       "name": "Meninas Malvadas",
       "sub": "filmes_comedia",
+      "platform": "paramount",
       "word": "refeitório",
       "phrase": "Criada fora do país por pais cientistas, uma novata entra num colégio cheio de panelinhas.",
       "words": [
@@ -12489,6 +12564,7 @@
     {
       "name": "Quase Irmãos",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "enteados",
       "phrase": "Após brigarem por causa de uma bateria, viram inseparáveis construindo um beliche desastrado.",
       "words": [
@@ -12531,6 +12607,7 @@
     {
       "name": "Entrando Numa Fria",
       "sub": "filmes_comedia",
+      "platform": "paramount",
       "word": "sogro",
       "phrase": "Um gato mimado, uma mala perdida e um teste no polígrafo transformam a visita em pesadelo.",
       "words": [
@@ -12573,6 +12650,7 @@
     {
       "name": "O Mentiroso",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "tribunal",
       "phrase": "Um pedido feito ao soprar as velas o obriga a ser sincero por um dia inteiro.",
       "words": [
@@ -12615,6 +12693,7 @@
     {
       "name": "Todo Poderoso",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "preces",
       "phrase": "Ele puxa a lua para impressionar a namorada e abre o trânsito como se fosse sopa no prato.",
       "words": [
@@ -12657,6 +12736,7 @@
     {
       "name": "Um Príncipe em Nova York",
       "sub": "filmes_comedia",
+      "platform": "paramount",
       "word": "lanchonete",
       "phrase": "Trabalhando de esfregão numa lanchonete simples, esconde sua fortuna até da paixão recente.",
       "words": [
@@ -12699,6 +12779,7 @@
     {
       "name": "Trocando as Bolas",
       "sub": "filmes_comedia",
+      "platform": "paramount",
       "word": "bolsa",
       "phrase": "Quando descobrem a farsa, os dois rivais unem forças para dar o troco no pregão da bolsa.",
       "words": [
@@ -12741,6 +12822,7 @@
     {
       "name": "Como Se Fosse a Primeira Vez",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "lanchonete",
       "phrase": "Para conquistá-la todo amanhecer, ele reinventa o encontro e grava uma fita de resumo diário.",
       "words": [
@@ -12783,6 +12865,7 @@
     {
       "name": "Esposa de Mentirinha",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "aliança",
       "phrase": "Os filhos dela entram no plano e toda a turma acaba numa viagem ensolarada de praia.",
       "words": [
@@ -12825,6 +12908,7 @@
     {
       "name": "Corra que a Polícia Vem Aí",
       "sub": "filmes_comedia",
+      "platform": "paramount",
       "word": "tenente",
       "phrase": "Disfarçado de árbitro de beisebol, ele revista jogadores e dança no meio do estádio.",
       "words": [
@@ -12867,6 +12951,7 @@
     {
       "name": "Top Gang As Asas da Confusão",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "caças",
       "phrase": "A paródia debocha de romances aéreos com acidentes bobos no convés do navio.",
       "words": [
@@ -12909,6 +12994,7 @@
     {
       "name": "Feitiço do Tempo",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "inverno",
       "phrase": "Ele aproveita o inverno interminável para aprender piano e virar uma pessoa melhor.",
       "words": [
@@ -12951,6 +13037,7 @@
     {
       "name": "Os Caça Fantasmas 1984",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "ectoplasma",
       "phrase": "Cientistas demitidos abrem num antigo quartel de bombeiros um serviço de captura paranormal.",
       "words": [
@@ -12993,6 +13080,7 @@
     {
       "name": "Jovem Frankenstein",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "diário",
       "phrase": "Ao encontrar o velho diário, repete o experimento com ajuda de um assistente corcunda.",
       "words": [
@@ -13035,6 +13123,7 @@
     {
       "name": "A Vida de Brian",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "profeta",
       "phrase": "Um guarda corrige sua gramática em latim enquanto ele tenta fazer uma pichação rebelde.",
       "words": [
@@ -13077,6 +13166,7 @@
     {
       "name": "Ace Ventura Um Detetive Diferente",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "apartamento",
       "phrase": "Um anel de campeonato roubado leva a pistas bizarras envolvendo um time profissional.",
       "words": [
@@ -13119,6 +13209,7 @@
     {
       "name": "Irmãos Caras de Pau",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "óculos",
       "phrase": "A missão musical busca pagar os impostos atrasados do orfanato onde cresceram juntos.",
       "words": [
@@ -13161,6 +13252,7 @@
     {
       "name": "Dr. Fantástico",
       "sub": "filmes_comedia",
+      "platform": "cinema_classicos",
       "word": "general",
       "phrase": "Um general paranoico ordena um ataque nuclear unilateral sem autorização da presidência.",
       "words": [
@@ -13203,6 +13295,7 @@
     {
       "name": "Os Produtores",
       "sub": "filmes_comedia",
+      "platform": "prime",
       "word": "musical",
       "phrase": "Eles aplicam um golpe vendendo cotas a velhinhas e escolhem o pior roteiro possível.",
       "words": [
@@ -13245,6 +13338,7 @@
     {
       "name": "Feitiço de Áquila",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "gavião",
       "phrase": "Um bispo ciumento lança uma maldição que separa dois apaixonados entre o dia e a noite.",
       "words": [
@@ -13287,6 +13381,7 @@
     {
       "name": "Krull",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "estrela",
       "phrase": "Armado com uma estrela metálica de cinco lâminas, reúne ladrões e um ciclope fiel.",
       "words": [
@@ -13329,6 +13424,7 @@
     {
       "name": "Willow na Terra da Magia",
       "sub": "filmes_ficcao",
+      "platform": "disney",
       "word": "bebê",
       "phrase": "A criança carrega uma marca temida por uma bruxa tirana que domina o castelo sombrio.",
       "words": [
@@ -13371,6 +13467,7 @@
     {
       "name": "O Cristal Encantado",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "marionetes",
       "phrase": "Dois jovens buscam um estilhaço perdido para restaurar a paz antes da conjunção dos sóis.",
       "words": [
@@ -13413,6 +13510,7 @@
     {
       "name": "Labirinto A Magia do Tempo",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "duendes",
       "phrase": "Ela tem poucas horas para vencer enigmas e escadas impossíveis até o castelo do rei.",
       "words": [
@@ -13455,6 +13553,7 @@
     {
       "name": "História Sem Fim",
       "sub": "filmes_ficcao",
+      "platform": "hbo",
       "word": "livro",
       "phrase": "Escondido no sótão da escola, um garoto mergulha num livro antigo durante a tempestade.",
       "words": [
@@ -13497,6 +13596,7 @@
     {
       "name": "Highlander O Guerreiro Imortal",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "espada",
       "phrase": "Um confronto de espada numa garagem moderna libera raios elétricos que tremem o prédio.",
       "words": [
@@ -13539,6 +13639,7 @@
     {
       "name": "Conan o Bárbaro",
       "sub": "filmes_acao",
+      "platform": "cinema_classicos",
       "word": "espada",
       "phrase": "Empunhando uma espada forjada no aço, parte em vingança contra o líder de um culto.",
       "words": [
@@ -13581,6 +13682,7 @@
     {
       "name": "Coração de Dragão",
       "sub": "filmes_ficcao",
+      "platform": "cinema_classicos",
       "word": "cavaleiro",
       "phrase": "Um pacto antigo liga a vida da criatura nobre ao destino de um jovem rei que virou tirano.",
       "words": [
@@ -13623,6 +13725,7 @@
     {
       "name": "Lancelot O Primeiro Cavaleiro",
       "sub": "filmes_acao",
+      "platform": "cinema_classicos",
       "word": "rainha",
       "phrase": "Dividido entre o juramento ao rei da távola e o amor pela rainha, testa sua lealdade.",
       "words": [
@@ -13665,6 +13768,7 @@
     {
       "name": "Robin Hood O Príncipe dos Ladrões",
       "sub": "filmes_acao",
+      "platform": "hbo",
       "word": "bosque",
       "phrase": "Refugiado num bosque fechado, treina camponeses com arco e flechas para devolver impostos.",
       "words": [
@@ -13707,6 +13811,7 @@
     {
       "name": "O Homem da Máscara de Ferro",
       "sub": "filmes_acao",
+      "platform": "prime",
       "word": "mosqueteiros",
       "phrase": "Numa masmorra isolada, resgatam um prisioneiro misterioso que é o irmão gêmeo do rei.",
       "words": [
@@ -13749,6 +13854,7 @@
     {
       "name": "A Lenda do Zorro",
       "sub": "filmes_acao",
+      "platform": "cinema_classicos",
       "word": "máscara",
       "phrase": "Um ladrão impulsivo treina duro com florete e chicote numa caverna sob um mentor veterano.",
       "words": [
@@ -13791,6 +13897,7 @@
     {
       "name": "Cruzada Kingdom of Heaven",
       "sub": "filmes_acao",
+      "platform": "disney",
       "word": "cerco",
       "phrase": "Entre intrigas de cavaleiros radicais e um rei doente, tenta preservar uma trégua frágil.",
       "words": [
@@ -13833,6 +13940,7 @@
     {
       "name": "Coração Valente",
       "sub": "filmes_acao",
+      "platform": "disney",
       "word": "clãs",
       "phrase": "Após perder a esposa em segredo, um rebelde escocês incendeia uma revolta contra a coroa.",
       "words": [
@@ -13875,6 +13983,7 @@
     {
       "name": "O Último Samurai",
       "sub": "filmes_acao",
+      "platform": "hbo",
       "word": "aldeia",
       "phrase": "Passando o inverno numa aldeia serena, aprende o manejo da catana e a disciplina dos locais.",
       "words": [
@@ -13917,6 +14026,7 @@
     {
       "name": "Tróia",
       "sub": "filmes_acao",
+      "platform": "hbo",
       "word": "madeira",
       "phrase": "A fuga de uma rainha leva mil navios a cruzar o mar para montar um cerco gigantesco.",
       "words": [
@@ -13959,6 +14069,7 @@
     {
       "name": "Alexandre",
       "sub": "filmes_acao",
+      "platform": "hbo",
       "word": "falange",
       "phrase": "Montado em seu cavalo negro fiel, avança por desertos até enfrentar elefantes na selva.",
       "words": [
@@ -14001,6 +14112,7 @@
     {
       "name": "Ted Lasso",
       "sub": "series_comedia",
+      "platform": "outros_streamings",
       "word": "vestiário",
       "phrase": "Levando biscoitos caseiros para a chefe todo dia, ele conquista até jogadores arrogantes.",
       "words": [
@@ -14043,6 +14155,7 @@
     {
       "name": "Fleabag",
       "sub": "series_comedia",
+      "platform": "prime",
       "word": "câmera",
       "phrase": "Jantares tensos com a madrasta e a relação frágil entre irmãs rendem humor desconfortável.",
       "words": [
@@ -14085,6 +14198,7 @@
     {
       "name": "Barry",
       "sub": "series_comedia",
+      "platform": "hbo",
       "word": "aulas",
       "phrase": "Enquanto ensaia um monólogo nas aulas de atuação, mafiosos exigem novos serviços brutais.",
       "words": [
@@ -14127,6 +14241,7 @@
     {
       "name": "Família Soprano",
       "sub": "series_drama",
+      "platform": "hbo",
       "word": "terapia",
       "phrase": "Em sessões secretas de terapia, desabafa sobre a mãe difícil, filhos e rivais perigosos.",
       "words": [
@@ -14169,6 +14284,7 @@
     {
       "name": "A Escuta The Wire",
       "sub": "series_drama",
+      "platform": "hbo",
       "word": "grampos",
       "phrase": "Cada temporada amplia o retrato urbano passando pelo porto, prefeitura, escolas e redação.",
       "words": [
@@ -14211,6 +14327,7 @@
     {
       "name": "Better Call Saul",
       "sub": "series_drama",
+      "platform": "outros_streamings",
       "word": "tribunal",
       "phrase": "A rivalidade amarga com o irmão brilhante o afasta dos grandes escritórios de tribunal.",
       "words": [
@@ -14253,6 +14370,7 @@
     {
       "name": "Mad Men",
       "sub": "series_drama",
+      "platform": "outros_streamings",
       "word": "anúncios",
       "phrase": "O diretor criativo impecável esconde uma identidade falsa sob ternos perfeitos e segredos.",
       "words": [
@@ -14295,6 +14413,7 @@
     {
       "name": "Twin Peaks",
       "sub": "series_fantasia",
+      "platform": "outros_streamings",
       "word": "café",
       "phrase": "Por trás da serraria pacata, moradores escondem segredos bizarros e sonhos com cortinas vermelhas.",
       "words": [
@@ -14337,6 +14456,7 @@
     {
       "name": "Fringe Fronteiras",
       "sub": "series_fantasia",
+      "platform": "prime",
       "word": "laboratório",
       "phrase": "Num laboratório universitário que abriga até uma vaca, investigam fendas para um lado paralelo.",
       "words": [
@@ -14379,6 +14499,7 @@
     {
       "name": "Ruptura Severance",
       "sub": "series_fantasia",
+      "platform": "outros_streamings",
       "word": "corredores",
       "phrase": "Em corredores brancos infinitos, funcionários ordenam números sem saber o que realmente fazem.",
       "words": [
@@ -14421,6 +14542,7 @@
     {
       "name": "Andor",
       "sub": "series_fantasia",
+      "platform": "disney",
       "word": "espionagem",
       "phrase": "Sem sabres nem profecias, mostra espionagem tensa e uma fuga desesperada numa prisão industrial.",
       "words": [
@@ -14463,6 +14585,7 @@
     {
       "name": "The Last of Us Série",
       "sub": "series_fantasia",
+      "platform": "hbo",
       "word": "fungo",
       "phrase": "Ruínas tomadas por vegetação escondem infectados que se guiam pelo som em corredores escuros.",
       "words": [
@@ -14505,6 +14628,7 @@
     {
       "name": "Chernobyl Minissérie",
       "sub": "series_drama",
+      "platform": "hbo",
       "word": "reator",
       "phrase": "Cientistas enfrentam a burocracia estatal que insiste em negar blocos de grafite no telhado.",
       "words": [
@@ -14547,6 +14671,7 @@
     {
       "name": "Mare of Easttown",
       "sub": "series_drama",
+      "platform": "hbo",
       "word": "subúrbio",
       "phrase": "Celebrada por um arremesso antigo de basquete, ela carrega o luto familiar enquanto busca pistas.",
       "words": [
@@ -14589,6 +14714,7 @@
     {
       "name": "True Detective Primeira Temporada",
       "sub": "series_drama",
+      "platform": "hbo",
       "word": "pântano",
       "phrase": "Símbolos em espiral e galhos de chifres num pântano úmido apontam para um culto escondido.",
       "words": [
@@ -14631,6 +14757,7 @@
     {
       "name": "Mindhunter",
       "sub": "series_drama",
+      "platform": "netflix",
       "word": "entrevistas",
       "phrase": "Com um gravador na mesa, criam perfis comportamentais para entender mentes criminosas.",
       "words": [
@@ -14673,6 +14800,7 @@
     {
       "name": "Ozark",
       "sub": "series_drama",
+      "platform": "netflix",
       "word": "lago",
       "phrase": "Para sobreviver, precisa fazer lavagem de fortunas usando pousadas, igrejas e um barco cassino.",
       "words": [
@@ -14715,6 +14843,7 @@
     {
       "name": "Narcos",
       "sub": "series_drama",
+      "platform": "netflix",
       "word": "cartel",
       "phrase": "De uma fazenda luxuosa com zoológico particular até a política, o cartel desafia o estado.",
       "words": [
@@ -14757,6 +14886,7 @@
     {
       "name": "O Gambito da Rainha",
       "sub": "series_drama",
+      "platform": "netflix",
       "word": "orfanato",
       "phrase": "Olhando para o teto sob efeito de pílulas verdes, visualiza jogadas inteiras na mente.",
       "words": [
@@ -14799,6 +14929,7 @@
     {
       "name": "Parks and Recreation",
       "sub": "series_comedia",
+      "platform": "outros_streamings",
       "word": "terreno",
       "phrase": "Seu chefe bigodudo odeia o governo, ama madeira e só concorda com ela sobre waffles.",
       "words": [
@@ -14841,6 +14972,7 @@
     {
       "name": "Modern Family",
       "sub": "series_comedia",
+      "platform": "disney",
       "word": "parentes",
       "phrase": "Do degrau quebrado na escada às manias competitivas dos casais, o cotidiano vira comédia.",
       "words": [
@@ -14883,6 +15015,7 @@
     {
       "name": "Como Eu Conheci Sua Mãe",
       "sub": "series_comedia",
+      "platform": "disney",
       "word": "bar",
       "phrase": "Entre noites fixas num bar com amigos inseparáveis, uma trompa azul vira símbolo de paixão.",
       "words": [
@@ -14925,6 +15058,7 @@
     {
       "name": "Seinfeld",
       "sub": "series_comedia",
+      "platform": "outros_streamings",
       "word": "lanchonete",
       "phrase": "Um vizinho espalhafatoso desliza pela porta do apartamento sem bater em busca de lanches.",
       "words": [
@@ -14967,6 +15101,7 @@
     {
       "name": "Curb Your Enthusiasm",
       "sub": "series_comedia",
+      "platform": "hbo",
       "word": "etiqueta",
       "phrase": "Entre partidas de golfe, jantares chiques e gafes sem filtro, acumula inimigos na vizinhança.",
       "words": [
@@ -15009,6 +15144,7 @@
     {
       "name": "Arrested Development",
       "sub": "series_comedia",
+      "platform": "disney",
       "word": "barraca",
       "phrase": "Parentes mimados, um irmão metido a mágica e uma barraca de banana geram caos constante.",
       "words": [
@@ -15051,6 +15187,7 @@
     {
       "name": "Community",
       "sub": "series_comedia",
+      "platform": "outros_streamings",
       "word": "faculdade",
       "phrase": "Ao redor de uma mesa de estudos, colegas excêntricos viram amigos leais em episódios criativos.",
       "words": [
@@ -15093,6 +15230,7 @@
     {
       "name": "Gênio Indomável",
       "sub": "filmes_drama",
+      "platform": "cinema_classicos",
       "word": "faxineiro",
       "phrase": "Para escapar da cadeia, o prodígio em matemática aceita sessões com um terapeuta paciente.",
       "words": [
@@ -15135,6 +15273,7 @@
     {
       "name": "Scott McCall",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "asma",
       "phrase": "Divide o turno numa clínica de animais com os treinos do colégio e sua moto.",
       "words": [
@@ -15177,6 +15316,7 @@
     {
       "name": "Stiles Stilinski",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "bastão",
       "phrase": "Liga pistas com barbante vermelho num quadro gigante cheio de recortes.",
       "words": [
@@ -15219,6 +15359,7 @@
     {
       "name": "Derek Hale",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "jaqueta",
       "phrase": "Vive isolado num galpão de ferro após fugir dos escombros da casa queimada.",
       "words": [
@@ -15261,6 +15402,7 @@
     {
       "name": "Lydia Martin",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "grito",
       "phrase": "Resolve qualquer equação no quadro enquanto escuta sussurros antes de tragédias.",
       "words": [
@@ -15303,6 +15445,7 @@
     {
       "name": "Allison Argent",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "arco",
       "phrase": "Aprendeu a usar adaga e flecha pela linhagem familiar sem perder a firmeza.",
       "words": [
@@ -15345,6 +15488,7 @@
     {
       "name": "Malia Tate",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "coiote",
       "phrase": "Age com franqueza direta e dormiu em toca fria antes de voltar ao colégio.",
       "words": [
@@ -15387,6 +15531,7 @@
     {
       "name": "Kira Yukimura",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "katana",
       "phrase": "Sua aura flamejante lembra uma raposa elétrica quando brande a lâmina em combate.",
       "words": [
@@ -15429,6 +15574,7 @@
     {
       "name": "Liam Dunbar",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "raiva",
       "phrase": "Caiu num poço antigo antes de ganhar força bruta e aprender a frear o punho.",
       "words": [
@@ -15471,6 +15617,7 @@
     {
       "name": "Isaac Lahey",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "cachecol",
       "phrase": "Sobreviveu a noites trancado no congelador do porão antes de aceitar proteção.",
       "words": [
@@ -15513,6 +15660,7 @@
     {
       "name": "Jackson Whittemore",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "veneno",
       "phrase": "Adora se olhar no espelho e dirigir carro esportivo antes de ganhar escama dura.",
       "words": [
@@ -15555,6 +15703,7 @@
     {
       "name": "Jordan Parrish",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "farda",
       "phrase": "Ex-técnico de explosivo que acorda cercado de cinza e chamas no meio da mata.",
       "words": [
@@ -15597,6 +15746,7 @@
     {
       "name": "Mason Hewitt",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "biblioteca",
       "phrase": "Ergue haltere no treino e anota pistas num caderno sem possuir poder sobrenatural.",
       "words": [
@@ -15639,6 +15789,7 @@
     {
       "name": "Corey Bryant",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "invisível",
       "phrase": "Escapa de perseguições provocando um sumiço silencioso perto da galeria escolar.",
       "words": [
@@ -15681,6 +15832,7 @@
     {
       "name": "Theo Raeken",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "blefe",
       "phrase": "Esconde segredos do rio gelado sob uma máscara calculista num porão úmido.",
       "words": [
@@ -15723,6 +15875,7 @@
     {
       "name": "Erica Reyes",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "crise",
       "phrase": "Abre o armário usando casaco amarelo e confiança renovada pelos corredores.",
       "words": [
@@ -15765,6 +15918,7 @@
     {
       "name": "Vernon Boyd",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "cofre",
       "phrase": "Trabalhava vendendo bilhete na pista de patinação antes de virar aliado forte.",
       "words": [
@@ -15807,6 +15961,7 @@
     {
       "name": "Cora Hale",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "visco",
       "phrase": "Passou anos em fuga pela selva antes de acabar presa dentro de um cofre fechado.",
       "words": [
@@ -15849,6 +16004,7 @@
     {
       "name": "Aiden (Gêmeo Alfa)",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "capacete",
       "phrase": "Usa jaqueta escura e capacete antes de avançar junto do irmão em dupla perigosa.",
       "words": [
@@ -15891,6 +16047,7 @@
     {
       "name": "Ethan (Gêmeo Alfa)",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "garupa",
       "phrase": "Mostra lado leal na garupa de couro enquanto tenta deixar rivalidades para trás.",
       "words": [
@@ -15933,6 +16090,7 @@
     {
       "name": "Hayden Romero",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "trave",
       "phrase": "Treina chute firme perto da trave na grama antes de dividir segredos na escola.",
       "words": [
@@ -15975,6 +16133,7 @@
     {
       "name": "Brett Talbot",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "taco",
       "phrase": "Esconde presas afiadas e disciplina serena por baixo do colete do uniforme.",
       "words": [
@@ -16017,6 +16176,7 @@
     {
       "name": "Lori Rohr",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "caçula",
       "phrase": "Mostra coragem de atleta e determinação como a caçula mais atenta do grupo.",
       "words": [
@@ -16059,6 +16219,7 @@
     {
       "name": "Eli Hale",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "goleiro",
       "phrase": "Joga como goleiro no estádio iluminado tentando honrar a família ainda adolescente.",
       "words": [
@@ -16101,6 +16262,7 @@
     {
       "name": "Hikari Zhang",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "faísca",
       "phrase": "Atua como guerreira decidida iluminando o caminho com fogo e lanterna brilhante.",
       "words": [
@@ -16143,6 +16305,7 @@
     {
       "name": "Xerife Noah Stilinski",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "distintivo",
       "phrase": "Empilha pastas de casos antigos na delegacia enquanto ouve alertas pelo rádio.",
       "words": [
@@ -16185,6 +16348,7 @@
     {
       "name": "Melissa McCall",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "enfermeira",
       "phrase": "Cumpre longo plantão de estetoscópio no pescoço empurrando maca pelo hospital.",
       "words": [
@@ -16227,6 +16391,7 @@
     {
       "name": "Chris Argent",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "arsenal",
       "phrase": "Usa luva tática e espingarda mantendo código rígido ao enfrentar ameaças noturnas.",
       "words": [
@@ -16269,6 +16434,7 @@
     {
       "name": "Alan Deaton",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "bisturi",
       "phrase": "Traça uma barreira de cinzas no balcão da clínica onde guarda cada frasco raro.",
       "words": [
@@ -16311,6 +16477,7 @@
     {
       "name": "Treinador Bobby Finstock",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "apito",
       "phrase": "Risca giz na lousa e toma café da garrafa térmica antes de ironizar o time.",
       "words": [
@@ -16353,6 +16520,7 @@
     {
       "name": "Danny Mahealani",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "notebook",
       "phrase": "Goleiro tranquilo de fone no ouvido que percebe segredos sem perder o humor.",
       "words": [
@@ -16395,6 +16563,7 @@
     {
       "name": "Braeden",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "escopeta",
       "phrase": "Mercenária marcada por cicatriz profunda que cobra caro para resgatar aliados.",
       "words": [
@@ -16437,6 +16606,7 @@
     {
       "name": "Meredith Walker",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "camisola",
       "phrase": "Rabisca uma cifra estranha enquanto escuta uma fita velha escondida no quarto.",
       "words": [
@@ -16479,6 +16649,7 @@
     {
       "name": "Satomi Ito",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "bengala",
       "phrase": "Apoia a mão na bengala com calma de monge para guiar refugiados em segurança.",
       "words": [
@@ -16521,6 +16692,7 @@
     {
       "name": "Noshiko Yukimura",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "adaga",
       "phrase": "Guarda num baú antigo uma adaga com cabo de marfim trazida de tempos remotos.",
       "words": [
@@ -16563,6 +16735,7 @@
     {
       "name": "Ken Yukimura",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "livro",
       "phrase": "Ajeita os óculos sobre a escrivaninha cheia de papelada enquanto prepara um livro.",
       "words": [
@@ -16605,6 +16778,7 @@
     {
       "name": "Natalie Martin",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "blazer",
       "phrase": "Organiza o fichário e a agenda na diretoria tentando manter aparências diante do caos.",
       "words": [
@@ -16647,6 +16821,7 @@
     {
       "name": "Rafael McCall",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "terno",
       "phrase": "Senta em sala de interrogatório com maleta preta, terno alinhado e gravata escura.",
       "words": [
@@ -16689,6 +16864,7 @@
     {
       "name": "Nolan Holloway",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "vigia",
       "phrase": "Sente tremor nas mãos no refeitório antes de agir como vigia armado na escola.",
       "words": [
@@ -16731,6 +16907,7 @@
     {
       "name": "Marin Morrell",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "poção",
       "phrase": "Guarda ervas secas e frascos discretos numa gaveta trancada do seu consultório.",
       "words": [
@@ -16773,6 +16950,7 @@
     {
       "name": "Talia Hale",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "madeira",
       "phrase": "Deixa uma caixa de madeira talhada com raiz sagrada como herança para o clã.",
       "words": [
@@ -16815,6 +16993,7 @@
     {
       "name": "Peter Hale",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "enfermaria",
       "phrase": "Ficou imóvel na cadeira da enfermaria com queimadura grave antes de tramar retorno.",
       "words": [
@@ -16857,6 +17036,7 @@
     {
       "name": "Kate Argent",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "onça",
       "phrase": "Desperta num templo de obsidiana perto de um altar sombrio após trair antigos laços.",
       "words": [
@@ -16899,6 +17079,7 @@
     {
       "name": "Gerard Argent",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "bengala",
       "phrase": "Carrega veneno num cálice metálico para manipular aliados sem sujar as mãos.",
       "words": [
@@ -16941,6 +17122,7 @@
     {
       "name": "Victoria Argent",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "jantar",
       "phrase": "Mantém rigor gélido na mesa de jantar arrumando cada talher e xícara na cozinha.",
       "words": [
@@ -16983,6 +17165,7 @@
     {
       "name": "Deucalion",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "cego",
       "phrase": "Apoia-se numa bengala metálica usando terno e gravata com postura calculada.",
       "words": [
@@ -17025,6 +17208,7 @@
     {
       "name": "Kali",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "descalça",
       "phrase": "Usa o tornozelo firme num salto ágil para desferir golpe fulminante na arena.",
       "words": [
@@ -17067,6 +17251,7 @@
     {
       "name": "Ennis",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "gigante",
       "phrase": "Avança bruto usando o punho fechado como marreta contra qualquer adversário.",
       "words": [
@@ -17109,6 +17294,7 @@
     {
       "name": "Jennifer Blake (Darach)",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "ritual",
       "phrase": "Executa cada sacrifício silencioso escondendo marcas sob um sorriso acolhedor.",
       "words": [
@@ -17151,6 +17337,7 @@
     {
       "name": "Nogitsune (Void Stiles)",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "moscas",
       "phrase": "Atrai enxame de moscas e espalha caos sutil cada vez que alguém cede ao ódio.",
       "words": [
@@ -17193,6 +17380,7 @@
     {
       "name": "Matt Daehler",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "câmera",
       "phrase": "Guarda trauma da piscina atrás da lente fria enquanto manipula uma criatura.",
       "words": [
@@ -17235,6 +17423,7 @@
     {
       "name": "Médicos do Medo",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "máscara",
       "phrase": "Operam com alicate e bisturi em galeria subterrânea para criar experimentos raros.",
       "words": [
@@ -17277,6 +17466,7 @@
     {
       "name": "Besta de Gévaudan",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "fumaça",
       "phrase": "Surgiu em lenda antiga de mosquete deixando pegada funda entre névoa e pântano.",
       "words": [
@@ -17319,6 +17509,7 @@
     {
       "name": "Cavaleiros Fantasmas",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "estação",
       "phrase": "Estalam o chicote sobre o trilho espectral apagando lembranças de quem os vê.",
       "words": [
@@ -17361,6 +17552,7 @@
     {
       "name": "Garrett Douglas",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "gelo",
       "phrase": "Segura um lápis calmo na aula antes de revelar seus planos no laboratório.",
       "words": [
@@ -17403,6 +17595,7 @@
     {
       "name": "Tamora Monroe",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "milícia",
       "phrase": "Ergue barricada com tranca e distribui armas do caixote sob pânico na escola.",
       "words": [
@@ -17445,6 +17638,7 @@
     {
       "name": "Anuk-Ite",
       "sub": "teen_wolf",
+      "platform": "paramount",
       "word": "pedra",
       "phrase": "Obriga adversários a lutar usando venda nos olhos para evitar seu rosto terrível.",
       "words": [
@@ -17481,6 +17675,995 @@
         ],
         "facil": [
           "Transforma vítimas em estátua de pedra fria ao emergir da neblina com face dupla."
+        ]
+      }
+    },
+    {
+      "name": "Vingadores: Doomsday",
+      "sub": "filmes_ficcao",
+      "platform": "disney",
+      "word": "multiverso",
+      "phrase": "Equipes de mundos distintos cruzam portais do multiverso para enfrentar uma ameaça com manto e armadura.",
+      "words": [
+        "multiverso",
+        "armadura",
+        "colisão",
+        "incursão"
+      ],
+      "phrases": [
+        "Realidades paralelas entram em rota de colisão e forçam alianças improváveis para conter a ruína.",
+        "Equipes de mundos distintos cruzam portais do multiverso para enfrentar uma ameaça com manto e armadura.",
+        "Heróis clássicos, mutantes e um quarteto científico se unem contra um monarca mascarado no cinema."
+      ],
+      "levels": {
+        "dificil": [
+          "incursão",
+          "equipes"
+        ],
+        "medio": [
+          "multiverso",
+          "colisão"
+        ],
+        "facil": [
+          "armadura",
+          "heróis"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Realidades paralelas entram em rota de colisão e forçam alianças improváveis para conter a ruína."
+        ],
+        "medio": [
+          "Equipes de mundos distintos cruzam portais do multiverso para enfrentar uma ameaça com manto e armadura."
+        ],
+        "facil": [
+          "Heróis clássicos, mutantes e um quarteto científico se unem contra um monarca mascarado no cinema."
+        ]
+      }
+    },
+    {
+      "name": "Lilo & Stitch",
+      "sub": "animacoes",
+      "platform": "disney",
+      "word": "havaiano",
+      "phrase": "Um experimento fugitivo cai no arquipélago havaiano e aprende o valor do lar com uma menina surfista.",
+      "words": [
+        "havaiano",
+        "experimento",
+        "surfista",
+        "ukulele"
+      ],
+      "phrases": [
+        "Discos antigos de vinil e acordes de ukulele acalmam a solidão de duas irmãs na ilha tropical.",
+        "Um experimento fugitivo cai no arquipélago havaiano e aprende o valor do lar com uma menina surfista.",
+        "Criaturinha azul com quatro braços finge ser cachorro doméstico para escapar de caçadores espaciais."
+      ],
+      "levels": {
+        "dificil": [
+          "ukulele",
+          "vinil"
+        ],
+        "medio": [
+          "experimento",
+          "surfista"
+        ],
+        "facil": [
+          "havaiano",
+          "alienígena"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Discos antigos de vinil e acordes de ukulele acalmam a solidão de duas irmãs na ilha tropical."
+        ],
+        "medio": [
+          "Um experimento fugitivo cai no arquipélago havaiano e aprende o valor do lar com uma menina surfista."
+        ],
+        "facil": [
+          "Criaturinha azul com quatro braços finge ser cachorro doméstico para escapar de caçadores espaciais."
+        ]
+      }
+    },
+    {
+      "name": "Loki",
+      "sub": "series_fantasia",
+      "platform": "disney",
+      "word": "variante",
+      "phrase": "Uma variante presa após roubar um cubo azul atravessa corredores de arquivo para corrigir a cronologia.",
+      "words": [
+        "variante",
+        "escritório",
+        "cronologia",
+        "poda"
+      ],
+      "phrases": [
+        "Burocratas retrô de um escritório fora das horas vigiam fitas douradas com réguas luminosas.",
+        "Uma variante presa após roubar um cubo azul atravessa corredores de arquivo para corrigir a cronologia.",
+        "Um trapaceiro de chifres dourados e bastão precisa impedir que galhos da linha temporal entrem em colapso."
+      ],
+      "levels": {
+        "dificil": [
+          "poda",
+          "arquivo"
+        ],
+        "medio": [
+          "variante",
+          "escritório"
+        ],
+        "facil": [
+          "cronologia",
+          "bastão"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Burocratas retrô de um escritório fora das horas vigiam fitas douradas com réguas luminosas."
+        ],
+        "medio": [
+          "Uma variante presa após roubar um cubo azul atravessa corredores de arquivo para corrigir a cronologia."
+        ],
+        "facil": [
+          "Um trapaceiro de chifres dourados e bastão precisa impedir que galhos da linha temporal entrem em colapso."
+        ]
+      }
+    },
+    {
+      "name": "WandaVision",
+      "sub": "series_fantasia",
+      "platform": "disney",
+      "word": "sitcom",
+      "phrase": "Uma redoma em forma de hexágono esconde uma vizinha sorridente que parece saber demais sobre o bairro.",
+      "words": [
+        "sitcom",
+        "antena",
+        "hexágono",
+        "vizinha"
+      ],
+      "phrases": [
+        "Cada episódio troca a moldura da tela, o figurino e a estática de antena para imitar décadas da tevê.",
+        "Uma redoma em forma de hexágono esconde uma vizinha sorridente que parece saber demais sobre o bairro.",
+        "Um casal improvável vive uma sitcom tranquila num subúrbio perfeito até surgirem falhas de realidade."
+      ],
+      "levels": {
+        "dificil": [
+          "antena",
+          "estática"
+        ],
+        "medio": [
+          "hexágono",
+          "vizinha"
+        ],
+        "facil": [
+          "sitcom",
+          "subúrbio"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Cada episódio troca a moldura da tela, o figurino e a estática de antena para imitar décadas da tevê."
+        ],
+        "medio": [
+          "Uma redoma em forma de hexágono esconde uma vizinha sorridente que parece saber demais sobre o bairro."
+        ],
+        "facil": [
+          "Um casal improvável vive uma sitcom tranquila num subúrbio perfeito até surgirem falhas de realidade."
+        ]
+      }
+    },
+    {
+      "name": "Percy Jackson e os Olimpianos",
+      "sub": "series_fantasia",
+      "platform": "disney",
+      "word": "acampamento",
+      "phrase": "Um semideus acusado de roubo parte do acampamento de verão com dois amigos para evitar guerra divina.",
+      "words": [
+        "acampamento",
+        "semideus",
+        "tridente",
+        "oráculo"
+      ],
+      "phrases": [
+        "Garotos de chalés temáticos ouvem profecias num sótão empoeirado antes de cruzar a fronteira segura.",
+        "Um semideus acusado de roubo parte do acampamento de verão com dois amigos para evitar guerra divina.",
+        "Armado com espada que vira caneta e protegido pelo tridente paterno, o jovem busca o raio desaparecido."
+      ],
+      "levels": {
+        "dificil": [
+          "oráculo",
+          "chalé"
+        ],
+        "medio": [
+          "acampamento",
+          "semideus"
+        ],
+        "facil": [
+          "tridente",
+          "raio"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Garotos de chalés temáticos ouvem profecias num sótão empoeirado antes de cruzar a fronteira segura."
+        ],
+        "medio": [
+          "Um semideus acusado de roubo parte do acampamento de verão com dois amigos para evitar guerra divina."
+        ],
+        "facil": [
+          "Armado com espada que vira caneta e protegido pelo tridente paterno, o jovem busca o raio desaparecido."
+        ]
+      }
+    },
+    {
+      "name": "O Urso (The Bear)",
+      "sub": "series_drama",
+      "platform": "disney",
+      "word": "cozinha",
+      "phrase": "Um chef exigente larga a alta gastronomia para tentar salvar a lanchonete de sanduíche e frigideira velha.",
+      "words": [
+        "cozinha",
+        "frigideira",
+        "sanduíche",
+        "brigada"
+      ],
+      "phrases": [
+        "Comandas impressas sem parar e gritos no corredor deixam a brigada inteira à beira do colapso.",
+        "Um chef exigente larga a alta gastronomia para tentar salvar a lanchonete de sanduíche e frigideira velha.",
+        "Aventais azuis, facas afiadas e caldo de carne marcam a corrida frenética para reabrir uma cozinha."
+      ],
+      "levels": {
+        "dificil": [
+          "brigada",
+          "comanda"
+        ],
+        "medio": [
+          "sanduíche",
+          "frigideira"
+        ],
+        "facil": [
+          "cozinha",
+          "avental"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Comandas impressas sem parar e gritos no corredor deixam a brigada inteira à beira do colapso."
+        ],
+        "medio": [
+          "Um chef exigente larga a alta gastronomia para tentar salvar a lanchonete de sanduíche e frigideira velha."
+        ],
+        "facil": [
+          "Aventais azuis, facas afiadas e caldo de carne marcam a corrida frenética para reabrir uma cozinha."
+        ]
+      }
+    },
+    {
+      "name": "Bridgerton",
+      "sub": "series_drama",
+      "platform": "netflix",
+      "word": "baile",
+      "phrase": "Jovens da nobreza trocam olhares por trás do leque enquanto dançam valsa ao som de cordas pop.",
+      "words": [
+        "baile",
+        "leque",
+        "fofoca",
+        "valsa"
+      ],
+      "phrases": [
+        "Panfletos anônimos entregues nas carruagens arruínam reputações antes mesmo do café da manhã.",
+        "Jovens da nobreza trocam olhares por trás do leque enquanto dançam valsa ao som de cordas pop.",
+        "Salões iluminados a vela e cada baile de temporada servem para casamentos cheios de vestido e intriga."
+      ],
+      "levels": {
+        "dificil": [
+          "leque",
+          "carruagem"
+        ],
+        "medio": [
+          "fofoca",
+          "valsa"
+        ],
+        "facil": [
+          "baile",
+          "vestido"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Panfletos anônimos entregues nas carruagens arruínam reputações antes mesmo do café da manhã."
+        ],
+        "medio": [
+          "Jovens da nobreza trocam olhares por trás do leque enquanto dançam valsa ao som de cordas pop."
+        ],
+        "facil": [
+          "Salões iluminados a vela e cada baile de temporada servem para casamentos cheios de vestido e intriga."
+        ]
+      }
+    },
+    {
+      "name": "Cobra Kai",
+      "sub": "series_drama",
+      "platform": "netflix",
+      "word": "dojo",
+      "phrase": "Alunos deslocados treinam golpes duros no tatame de um dojo decadente em busca de autoconfiança.",
+      "words": [
+        "dojo",
+        "tatame",
+        "faixa",
+        "torneio"
+      ],
+      "phrases": [
+        "Um troféu empoeirado dos anos oitenta reacende rivalidades antigas entre dois ex-finalistas ressentidos.",
+        "Alunos deslocados treinam golpes duros no tatame de um dojo decadente em busca de autoconfiança.",
+        "Disputas de faixa preta e lições de karatê levam adolescentes e veteranos ao grande torneio anual."
+      ],
+      "levels": {
+        "dificil": [
+          "tatame",
+          "troféu"
+        ],
+        "medio": [
+          "dojo",
+          "faixa"
+        ],
+        "facil": [
+          "torneio",
+          "karatê"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Um troféu empoeirado dos anos oitenta reacende rivalidades antigas entre dois ex-finalistas ressentidos."
+        ],
+        "medio": [
+          "Alunos deslocados treinam golpes duros no tatame de um dojo decadente em busca de autoconfiança."
+        ],
+        "facil": [
+          "Disputas de faixa preta e lições de karatê levam adolescentes e veteranos ao grande torneio anual."
+        ]
+      }
+    },
+    {
+      "name": "Lupin",
+      "sub": "series_drama",
+      "platform": "netflix",
+      "word": "colar",
+      "phrase": "O protagonista alterna profissões com disfarce impecável para recuperar um colar valioso e limpar o nome do pai.",
+      "words": [
+        "colar",
+        "disfarce",
+        "museu",
+        "ladrão"
+      ],
+      "phrases": [
+        "Um velho livro policial inspira planos engenhosos montados durante um leilão de luxo cheio de seguranças.",
+        "O protagonista alterna profissões com disfarce impecável para recuperar um colar valioso e limpar o nome do pai.",
+        "Um ladrão cavalheiro engata fuga brilhante por baixo de vitrines famosas dentro de um enorme museu."
+      ],
+      "levels": {
+        "dificil": [
+          "leilão",
+          "romance"
+        ],
+        "medio": [
+          "colar",
+          "disfarce"
+        ],
+        "facil": [
+          "museu",
+          "ladrão"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Um velho livro policial inspira planos engenhosos montados durante um leilão de luxo cheio de seguranças."
+        ],
+        "medio": [
+          "O protagonista alterna profissões com disfarce impecável para recuperar um colar valioso e limpar o nome do pai."
+        ],
+        "facil": [
+          "Um ladrão cavalheiro engata fuga brilhante por baixo de vitrines famosas dentro de um enorme museu."
+        ]
+      }
+    },
+    {
+      "name": "The Witcher",
+      "sub": "series_fantasia",
+      "platform": "netflix",
+      "word": "medalhão",
+      "phrase": "Um bardo tagarela compõe versos de taverna enquanto o caçador bebe poção antes de cruzar pântanos.",
+      "words": [
+        "medalhão",
+        "poção",
+        "bardo",
+        "monstro"
+      ],
+      "phrases": [
+        "Um pingente no pescoço vibra de leve quando uma criatura ou magia oculta se aproxima da estrada.",
+        "Um bardo tagarela compõe versos de taverna enquanto o caçador bebe poção antes de cruzar pântanos.",
+        "Duas espadas nas costas, cabelos brancos e feitiço rápido ajudam a vencer cada monstro contratado."
+      ],
+      "levels": {
+        "dificil": [
+          "medalhão",
+          "elmo"
+        ],
+        "medio": [
+          "poção",
+          "bardo"
+        ],
+        "facil": [
+          "monstro",
+          "feitiço"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Um pingente no pescoço vibra de leve quando uma criatura ou magia oculta se aproxima da estrada."
+        ],
+        "medio": [
+          "Um bardo tagarela compõe versos de taverna enquanto o caçador bebe poção antes de cruzar pântanos."
+        ],
+        "facil": [
+          "Duas espadas nas costas, cabelos brancos e feitiço rápido ajudam a vencer cada monstro contratado."
+        ]
+      }
+    },
+    {
+      "name": "The Crown",
+      "sub": "series_drama",
+      "platform": "netflix",
+      "word": "palácio",
+      "phrase": "Décadas de crises políticas atravessam corredores dourados do palácio enquanto um longo reinado amadurece.",
+      "words": [
+        "palácio",
+        "protocolo",
+        "trono",
+        "reinado"
+      ],
+      "phrases": [
+        "Regras rígidas de protocolo e silêncio em reuniões semanais desgastam casamentos diante dos fotógrafos.",
+        "Décadas de crises políticas atravessam corredores dourados do palácio enquanto um longo reinado amadurece.",
+        "Discursos pela televisão, peso no trono e deveres da monarquia colocam o dever acima dos afetos."
+      ],
+      "levels": {
+        "dificil": [
+          "protocolo",
+          "carimbo"
+        ],
+        "medio": [
+          "palácio",
+          "reinado"
+        ],
+        "facil": [
+          "trono",
+          "monarquia"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Regras rígidas de protocolo e silêncio em reuniões semanais desgastam casamentos diante dos fotógrafos."
+        ],
+        "medio": [
+          "Décadas de crises políticas atravessam corredores dourados do palácio enquanto um longo reinado amadurece."
+        ],
+        "facil": [
+          "Discursos pela televisão, peso no trono e deveres da monarquia colocam o dever acima dos afetos."
+        ]
+      }
+    },
+    {
+      "name": "O Poço",
+      "sub": "filmes_terror",
+      "platform": "netflix",
+      "word": "plataforma",
+      "phrase": "Uma plataforma desce carregada de banquete farto que vira restos disputados nos níveis inferiores.",
+      "words": [
+        "plataforma",
+        "banquete",
+        "andar",
+        "prisioneiro"
+      ],
+      "phrases": [
+        "Cada mês muda aleatoriamente a altura da cela de concreto e testa quem escolhe dividir o mínimo.",
+        "Uma plataforma desce carregada de banquete farto que vira restos disputados nos níveis inferiores.",
+        "Cada prisioneiro acorda num andar diferente com apenas um objeto escolhido antes de entrar na torre."
+      ],
+      "levels": {
+        "dificil": [
+          "concreto",
+          "mês"
+        ],
+        "medio": [
+          "plataforma",
+          "banquete"
+        ],
+        "facil": [
+          "andar",
+          "prisioneiro"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Cada mês muda aleatoriamente a altura da cela de concreto e testa quem escolhe dividir o mínimo."
+        ],
+        "medio": [
+          "Uma plataforma desce carregada de banquete farto que vira restos disputados nos níveis inferiores."
+        ],
+        "facil": [
+          "Cada prisioneiro acorda num andar diferente com apenas um objeto escolhido antes de entrar na torre."
+        ]
+      }
+    },
+    {
+      "name": "Bird Box",
+      "sub": "filmes_terror",
+      "platform": "netflix",
+      "word": "venda",
+      "phrase": "Uma mãe rema de canoa pela correnteza e atravessa a floresta sem jamais encarar o céu aberto.",
+      "words": [
+        "venda",
+        "canoa",
+        "floresta",
+        "crianças"
+      ],
+      "phrases": [
+        "Gaiolas com aves pequenas inquietas servem de alarme improvisado antes de qualquer janela se abrir.",
+        "Uma mãe rema de canoa pela correnteza e atravessa a floresta sem jamais encarar o céu aberto.",
+        "Usando venda nos olhos para sobreviver, ela guia duas crianças apenas pelos sons do rio até o abrigo."
+      ],
+      "levels": {
+        "dificil": [
+          "alarme",
+          "sino"
+        ],
+        "medio": [
+          "canoa",
+          "floresta"
+        ],
+        "facil": [
+          "venda",
+          "crianças"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Gaiolas com aves pequenas inquietas servem de alarme improvisado antes de qualquer janela se abrir."
+        ],
+        "medio": [
+          "Uma mãe rema de canoa pela correnteza e atravessa a floresta sem jamais encarar o céu aberto."
+        ],
+        "facil": [
+          "Usando venda nos olhos para sobreviver, ela guia duas crianças apenas pelos sons do rio até o abrigo."
+        ]
+      }
+    },
+    {
+      "name": "Não Olhe para Cima",
+      "sub": "filmes_comedia",
+      "platform": "netflix",
+      "word": "cometa",
+      "phrase": "Dois astrônomos descobrem pelo telescópio um cometa mortal e tentam convencer um estúdio inteiro.",
+      "words": [
+        "cometa",
+        "telescópio",
+        "estúdio",
+        "apocalipse"
+      ],
+      "phrases": [
+        "Apresentadores sorridentes cortam um alerta sério para manter a audiência leve no café da manhã.",
+        "Dois astrônomos descobrem pelo telescópio um cometa mortal e tentam convencer um estúdio inteiro.",
+        "Cientistas desesperados viram piada na televisão enquanto o apocalipse cresce no céu noturno."
+      ],
+      "levels": {
+        "dificil": [
+          "telescópio",
+          "audiência"
+        ],
+        "medio": [
+          "cometa",
+          "estúdio"
+        ],
+        "facil": [
+          "apocalipse",
+          "cientistas"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Apresentadores sorridentes cortam um alerta sério para manter a audiência leve no café da manhã."
+        ],
+        "medio": [
+          "Dois astrônomos descobrem pelo telescópio um cometa mortal e tentam convencer um estúdio inteiro."
+        ],
+        "facil": [
+          "Cientistas desesperados viram piada na televisão enquanto o apocalipse cresce no céu noturno."
+        ]
+      }
+    },
+    {
+      "name": "One Piece (Live-Action)",
+      "sub": "series_fantasia",
+      "platform": "netflix",
+      "word": "chapéu",
+      "phrase": "Punhos que esticam como borracha e uma bússola estranha guiam a tripulação novata rumo ao mapa lendário.",
+      "words": [
+        "chapéu",
+        "pirata",
+        "bússola",
+        "borracha"
+      ],
+      "phrases": [
+        "Um cartaz de recompensa pregado no porto desperta a fúria de oficiais fardados em perseguição no mar.",
+        "Punhos que esticam como borracha e uma bússola estranha guiam a tripulação novata rumo ao mapa lendário.",
+        "De chapéu de palha e caravela colorida, o jovem capitão pirata recruta espadachim, ladra e cozinheiro."
+      ],
+      "levels": {
+        "dificil": [
+          "caravela",
+          "cartaz"
+        ],
+        "medio": [
+          "bússola",
+          "borracha"
+        ],
+        "facil": [
+          "chapéu",
+          "pirata"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Um cartaz de recompensa pregado no porto desperta a fúria de oficiais fardados em perseguição no mar."
+        ],
+        "medio": [
+          "Punhos que esticam como borracha e uma bússola estranha guiam a tripulação novata rumo ao mapa lendário."
+        ],
+        "facil": [
+          "De chapéu de palha e caravela colorida, o jovem capitão pirata recruta espadachim, ladra e cozinheiro."
+        ]
+      }
+    },
+    {
+      "name": "A Casa do Dragão",
+      "sub": "series_fantasia",
+      "platform": "hbo",
+      "word": "dinastia",
+      "phrase": "A disputa pela sucessão racha uma dinastia de cabelos prateados em facções de cores opostas.",
+      "words": [
+        "dinastia",
+        "sucessão",
+        "corvo",
+        "herdeira"
+      ],
+      "phrases": [
+        "Mensagens levadas por corvo e sussurros no conselho dividem velhos aliados antes da tempestade.",
+        "A disputa pela sucessão racha uma dinastia de cabelos prateados em facções de cores opostas.",
+        "A herdeira escolhida desafia rivais de sua linhagem pelo assento de ferro em voos sobre cinzas e fogo."
+      ],
+      "levels": {
+        "dificil": [
+          "corvo",
+          "conselho"
+        ],
+        "medio": [
+          "sucessão",
+          "dinastia"
+        ],
+        "facil": [
+          "herdeira",
+          "ferro"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Mensagens levadas por corvo e sussurros no conselho dividem velhos aliados antes da tempestade."
+        ],
+        "medio": [
+          "A disputa pela sucessão racha uma dinastia de cabelos prateados em facções de cores opostas."
+        ],
+        "facil": [
+          "A herdeira escolhida desafia rivais de sua linhagem pelo assento de ferro em voos sobre cinzas e fogo."
+        ]
+      }
+    },
+    {
+      "name": "Euphoria",
+      "sub": "series_drama",
+      "platform": "hbo",
+      "word": "glitter",
+      "phrase": "Luzes de neon banham festas lotadas enquanto a protagonista pedala de bicicleta pelos quarteirões vazios.",
+      "words": [
+        "glitter",
+        "neon",
+        "adolescente",
+        "bicicleta"
+      ],
+      "phrases": [
+        "Maquiagem carregada de glitter contrasta com o silêncio pesado na volta para casa ao amanhecer.",
+        "Luzes de neon banham festas lotadas enquanto a protagonista pedala de bicicleta pelos quarteirões vazios.",
+        "Conflitos de identidade, vícios e paixões intensas marcam cada festa adolescente sob trilha vibrante."
+      ],
+      "levels": {
+        "dificil": [
+          "glitter",
+          "caderno"
+        ],
+        "medio": [
+          "neon",
+          "bicicleta"
+        ],
+        "facil": [
+          "adolescente",
+          "festa"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Maquiagem carregada de glitter contrasta com o silêncio pesado na volta para casa ao amanhecer."
+        ],
+        "medio": [
+          "Luzes de neon banham festas lotadas enquanto a protagonista pedala de bicicleta pelos quarteirões vazios."
+        ],
+        "facil": [
+          "Conflitos de identidade, vícios e paixões intensas marcam cada festa adolescente sob trilha vibrante."
+        ]
+      }
+    },
+    {
+      "name": "The White Lotus",
+      "sub": "series_drama",
+      "platform": "hbo",
+      "word": "resort",
+      "phrase": "Férias tropicais desmascaram privilégios quando um hóspede rico cruza os limites com a equipe do hotel.",
+      "words": [
+        "resort",
+        "hóspede",
+        "piscina",
+        "gerente"
+      ],
+      "phrases": [
+        "Um gerente estressado engole ofensas e sorri diante de cada gorjeta mesquinha dentro da suíte cara.",
+        "Férias tropicais desmascaram privilégios quando um hóspede rico cruza os limites com a equipe do hotel.",
+        "À beira da piscina de um resort paradisíaco, intrigas crescem até uma morte misteriosa encerrar a semana."
+      ],
+      "levels": {
+        "dificil": [
+          "suíte",
+          "gorjeta"
+        ],
+        "medio": [
+          "hóspede",
+          "gerente"
+        ],
+        "facil": [
+          "resort",
+          "piscina"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Um gerente estressado engole ofensas e sorri diante de cada gorjeta mesquinha dentro da suíte cara."
+        ],
+        "medio": [
+          "Férias tropicais desmascaram privilégios quando um hóspede rico cruza os limites com a equipe do hotel."
+        ],
+        "facil": [
+          "À beira da piscina de um resort paradisíaco, intrigas crescem até uma morte misteriosa encerrar a semana."
+        ]
+      }
+    },
+    {
+      "name": "Pinguim",
+      "sub": "series_drama",
+      "platform": "hbo",
+      "word": "submundo",
+      "phrase": "Cicatrizes antigas no rosto e ambição crua impulsionam sua escalada implacável no submundo urbano.",
+      "words": [
+        "submundo",
+        "guarda",
+        "cicatrizes",
+        "limusine"
+      ],
+      "phrases": [
+        "Um homem manco de terno surrado observa rivais pela janela da limusine planejando cada traição.",
+        "Cicatrizes antigas no rosto e ambição crua impulsionam sua escalada implacável no submundo urbano.",
+        "Famílias da máfia disputam território e drogas nos bairros alagados sob chuva fria e jogos de poder."
+      ],
+      "levels": {
+        "dificil": [
+          "limusine",
+          "muleta"
+        ],
+        "medio": [
+          "submundo",
+          "cicatrizes"
+        ],
+        "facil": [
+          "máfia",
+          "bairros"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Um homem manco de terno surrado observa rivais pela janela da limusine planejando cada traição."
+        ],
+        "medio": [
+          "Cicatrizes antigas no rosto e ambição crua impulsionam sua escalada implacável no submundo urbano."
+        ],
+        "facil": [
+          "Famílias da máfia disputam território e drogas nos bairros alagados sob chuva fria e jogos de poder."
+        ]
+      }
+    },
+    {
+      "name": "Pacificador",
+      "sub": "series_fantasia",
+      "platform": "hbo",
+      "word": "capacete",
+      "phrase": "Uma águia de estimação abraça o dono musculoso que troca vinil antigo antes de sair em missão suja.",
+      "words": [
+        "capacete",
+        "águia",
+        "vinil",
+        "motel"
+      ],
+      "phrases": [
+        "Um quarto bagunçado de motel e discos de rock pesado acompanham a busca secreta por uma invasão oculta.",
+        "Uma águia de estimação abraça o dono musculoso que troca vinil antigo antes de sair em missão suja.",
+        "Usando capacete cromado e uniforme colorido, ele promete manter a paz custe o que custar."
+      ],
+      "levels": {
+        "dificil": [
+          "motel",
+          "borboleta"
+        ],
+        "medio": [
+          "águia",
+          "vinil"
+        ],
+        "facil": [
+          "capacete",
+          "uniforme"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Um quarto bagunçado de motel e discos de rock pesado acompanham a busca secreta por uma invasão oculta."
+        ],
+        "medio": [
+          "Uma águia de estimação abraça o dono musculoso que troca vinil antigo antes de sair em missão suja."
+        ],
+        "facil": [
+          "Usando capacete cromado e uniforme colorido, ele promete manter a paz custe o que custar."
+        ]
+      }
+    },
+    {
+      "name": "Band of Brothers",
+      "sub": "series_drama",
+      "platform": "hbo",
+      "word": "paraquedas",
+      "phrase": "A companhia atravessa a floresta congelada dividindo pouca comida dentro de cada trincheira estreita.",
+      "words": [
+        "paraquedas",
+        "trincheira",
+        "companhia",
+        "inverno"
+      ],
+      "phrases": [
+        "Cartas molhadas no bolso e botas encharcadas unem recrutas exaustos após meses longe de casa.",
+        "A companhia atravessa a floresta congelada dividindo pouca comida dentro de cada trincheira estreita.",
+        "Saltos noturnos de paraquedas abrem a campanha militar que avança pelo inverno europeu até a rendição."
+      ],
+      "levels": {
+        "dificil": [
+          "bota",
+          "carta"
+        ],
+        "medio": [
+          "trincheira",
+          "companhia"
+        ],
+        "facil": [
+          "paraquedas",
+          "inverno"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Cartas molhadas no bolso e botas encharcadas unem recrutas exaustos após meses longe de casa."
+        ],
+        "medio": [
+          "A companhia atravessa a floresta congelada dividindo pouca comida dentro de cada trincheira estreita."
+        ],
+        "facil": [
+          "Saltos noturnos de paraquedas abrem a campanha militar que avança pelo inverno europeu até a rendição."
+        ]
+      }
+    },
+    {
+      "name": "It: A Coisa",
+      "sub": "filmes_terror",
+      "platform": "hbo",
+      "word": "bueiro",
+      "phrase": "Um balão solitário flutua perto do bueiro aberto enquanto crianças fogem pelos terrenos baldios.",
+      "words": [
+        "bueiro",
+        "balão",
+        "palhaço",
+        "bicicletas"
+      ],
+      "phrases": [
+        "Um barquinho de papel perdido na chuva arrasta um garoto de galocha amarela para perto da calçada.",
+        "Um balão solitário flutua perto do bueiro aberto enquanto crianças fogem pelos terrenos baldios.",
+        "Um grupo de amigos em bicicletas investiga sumiços ligados a um palhaço que desperta a cada geração."
+      ],
+      "levels": {
+        "dificil": [
+          "galocha",
+          "papel"
+        ],
+        "medio": [
+          "bueiro",
+          "balão"
+        ],
+        "facil": [
+          "palhaço",
+          "bicicletas"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Um barquinho de papel perdido na chuva arrasta um garoto de galocha amarela para perto da calçada."
+        ],
+        "medio": [
+          "Um balão solitário flutua perto do bueiro aberto enquanto crianças fogem pelos terrenos baldios."
+        ],
+        "facil": [
+          "Um grupo de amigos em bicicletas investiga sumiços ligados a um palhaço que desperta a cada geração."
+        ]
+      }
+    },
+    {
+      "name": "Invocação do Mal",
+      "sub": "filmes_terror",
+      "platform": "hbo",
+      "word": "porão",
+      "phrase": "Paredes rangem perto do porão lacrado e uma boneca de pano guarda avisos perturbadores na prateleira.",
+      "words": [
+        "porão",
+        "palmas",
+        "boneca",
+        "armário"
+      ],
+      "phrases": [
+        "Um relógio para na madrugada exatamente antes de duas palmas ecoarem do corredor totalmente escuro.",
+        "Paredes rangem perto do porão lacrado e uma boneca de pano guarda avisos perturbadores na prateleira.",
+        "Investigadores paranormais enfrentam uma assombração violenta que se esconde atrás do armário da casa."
+      ],
+      "levels": {
+        "dificil": [
+          "palmas",
+          "relógio"
+        ],
+        "medio": [
+          "porão",
+          "boneca"
+        ],
+        "facil": [
+          "armário",
+          "assombração"
+        ]
+      },
+      "phraseLevels": {
+        "dificil": [
+          "Um relógio para na madrugada exatamente antes de duas palmas ecoarem do corredor totalmente escuro."
+        ],
+        "medio": [
+          "Paredes rangem perto do porão lacrado e uma boneca de pano guarda avisos perturbadores na prateleira."
+        ],
+        "facil": [
+          "Investigadores paranormais enfrentam uma assombração violenta que se esconde atrás do armário da casa."
         ]
       }
     }

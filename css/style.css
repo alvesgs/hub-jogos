@@ -1008,6 +1008,93 @@ tr.imp td {
   margin-bottom: 12px;
 }
 
+/* Avaliação da Dica pelo Impostor (1 a 5 estrelas) */
+.hint-rating-card {
+  background: #fffdf7;
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  padding: 10px 12px;
+  margin: 0 0 12px;
+  box-shadow: 3px 3px 0 var(--ink);
+  text-align: center;
+}
+
+.hint-rating-head {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.hint-rating-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+
+.rating-tag-btn {
+  width: auto;
+  margin: 0;
+  padding: 4px 8px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  background: #ffffff;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.rating-tag-btn.on {
+  background: #ece8ff;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.hint-rating-stars {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.star-btn {
+  width: 40px;
+  height: 40px;
+  margin: 0;
+  padding: 0;
+  font-size: 1.35rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: var(--mut);
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 2px 2px 0 var(--ink);
+  transition: transform 0.12s ease, background 0.12s ease;
+}
+
+.star-btn.filled {
+  background: var(--y);
+  color: var(--ink);
+}
+
+.star-btn:disabled {
+  opacity: 0.92;
+  cursor: default;
+}
+
+.hint-rating-status {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #157a40;
+  min-height: 1.1em;
+}
+
 .success-title {
   color: var(--accent);
 }

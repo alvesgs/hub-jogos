@@ -8,19 +8,21 @@ Um aplicativo web interativo, rápido e responsivo para jogar em grupo com amigo
 
 ---
 
-## ✨ Recursos Principais (`v2.5`)
+## ✨ Recursos Principais (`v2.6`)
 
 - **4 Modos de Jogo:** Impostor, Duplas, Mímica e Pergunta & Resposta (Invertida).
-- **16 Temas · `5.597` palavras únicas · `143` filtros granulares (8 a 18 categorias por tema):**
-  - `Super-herói` (11 filtros, incluindo **⚡ The Flash (CW)** com 51 personagens), `Filmes & Séries` (10 filtros, incluindo **🐺 Teen Wolf (Paramount)** com 56 personagens), `Famosos`, `Comida`, `Objeto`, `Lugar`, `Animal`, `Profissão`, `Jogos & Games`, `Animes & Desenhos`, `Esportes`, `Mitologia & Lendas`, `Música & Ritmos`, `Marcas & Empresas`, `Países & Culturas` (8 filtros cada) e **`Personagens Bíblicos`** (Velho e Novo Testamento, alternável entre *Por Passagens* e *Por Livros* — 18 livros).
+- **16 Temas · `5.619` palavras únicas · `143` filtros granulares + filtro `Por Streaming`:**
+  - `Super-herói` (11 filtros, incluindo **⚡ The Flash (CW)** com 51 personagens e elenco de **Vingadores: Doomsday**), `Filmes & Séries` (alternável entre **`🎬 Por Gênero`** com 10 categorias incl. **🐺 Teen Wolf (Paramount)** e **`📺 Por Streaming`** — **Disney+**, **Netflix**, **HBO/Max**, **Paramount+**, **Prime Video**, **Apple TV+/Outros** e **Cinema & Clássicos**, incl. **Vingadores: Doomsday**), `Personagens Bíblicos` (Velho e Novo Testamento, alternável entre *Por Passagens* e *Por Livros* — 18 livros) e os outros 13 temas com 8 categorias cada.
   - Busca rápida de categorias nos filtros, indicador de filtro ativo (`⚙️ X/Y`) nos cards e filtro também no modo **Misto**.
 - **Dicas equilibradas e 100% únicas em 3 graus (`Difícil` | `Médio` | `Fácil`) para Palavra E Frase:**
-  - Todas as **`33.582` palavras-dica** e **`16.791` frases** calibradas nos 3 níveis (tanto no Offline quanto no Online), auditadas com `tools/hint_balance_analyzer.py` (coerência 100% e equilíbrio 100% em todos os 16 temas, zero duplicatas e zero spoilers) e indexadas por **chave composta de tema** para evitar colisões de homônimos.
+  - **`33.714` palavras-dica** e **`16.857` frases** calibradas nos 3 níveis (Offline e Online), auditadas com `tools/hint_balance_analyzer.py` (coerência 100% e equilíbrio 100% nos 16 temas, zero duplicatas e zero spoilers).
+- **Avaliação das dicas pelo Impostor (1 a 5 estrelas) + Banco Supabase:**
+  - Ao revelar a rodada (Offline e Online), o impostor avalia a dica de **1 a 5 estrelas** (com tags opcionais: *Equilibrada*, *Fácil demais*, *Difícil demais*, *Sem sentido*), gravando na tabela `hint_ratings` do Supabase (com fila offline automática) para análise contínua de padrões via `tools/analyze_hint_ratings.py`.
 - **Modo "Segurar para Ver" (*Hold-to-Peek*):** no presencial, a carta só aparece enquanto o dedo pressiona o botão — soltou, escondeu na hora.
 - **QR Code instantâneo no Lobby Online:** gerado localmente em SVG (zero dependências externas) apontando direto para `?pin=<PIN>`.
 - **Modo Offline completo:** arraste e solte para reordenar jogadores, placar acumulado, apuração de rodada, histórico anti-repetição persistente e sessão salva contra F5 acidental.
 - **Modo Online (WebRTC / PeerJS):** salas privadas com PIN de 6 dígitos (CSPRNG), tolerância a queda de 90 s, reconexão automática do host, reenvio de carta privada, chat, cronômetro sincronizado e votação.
-- **PWA Offline-First (`v14`):** instalável no Android, iOS e Desktop, com pré-cache dos 16 temas e fallback rápido de 2,5 s em redes fracas.
+- **PWA Offline-First (`v15`):** instalável no Android, iOS e Desktop, com pré-cache dos 16 temas e fallback rápido de 2,5 s em redes fracas.
 
 ---
 
@@ -28,7 +30,7 @@ Um aplicativo web interativo, rápido e responsivo para jogar em grupo com amigo
 
 ```text
 hub-jogos/
-├── index.html              # Shell leve + open graph + assets versionados (?v=14)
+├── index.html              # Shell leve + open graph + assets versionados (?v=15)
 ├── manifest.webmanifest    # Configuração PWA
 ├── sw.js                   # Service Worker (Network-First 2,5s + Cache-First data/)
 ├── css/                    # style.css, online.css, tour.css, animations.css
@@ -37,25 +39,26 @@ hub-jogos/
 │   └── themes/*.json       # 16 pacotes independentes carregados sob demanda
 ├── icons/                  # Ícones PWA e maskable
 ├── js/
-│   ├── data.js             # Manifest leve (~45 KB) + HubDataLoader + CSPRNG hints
+│   ├── data.js             # Manifest leve (~47 KB) + HubDataLoader + CSPRNG hints
 │   ├── qr.js               # Gerador local de QR Code SVG (versões 1-6, GF(256))
 │   ├── ui-modal.js         # escapeHtml() + modais acessíveis (focus trap)
 │   ├── game.js             # Estado, navegação, jogadores (drag-and-drop) e filtros
 │   ├── game-online-ui.js   # Interface e callbacks do modo Online (incl. QR Code)
-│   ├── game-round.js       # Sorteio assíncrono, Hold-to-Peek, placar e revelação
+│   ├── game-round.js       # Sorteio assíncrono, Hold-to-Peek, placar, revelação e notas
 │   ├── online*.js          # PeerJS, chat, timer e votação
-│   ├── filters.js          # Filtros persistentes por tema, livros e Misto
-│   ├── supabase.js         # Sincronização opcional em nuvem
+│   ├── filters.js          # Filtros persistentes por gênero, streaming, livros e Misto
+│   ├── supabase.js         # Sincronização em nuvem + envio/fila offline de hint_ratings
 │   ├── tour.js             # Tour guiado e tutorial recolhível
 │   └── animations.js       # Feedback háptico sutil
 └── tools/                  # Ferramentas fora do deploy (.vercelignore)
-    ├── ci_cd_bot.py        # Pipeline CI/CD (27 testes E2E, qualidade e deploy CF Pages)
+    ├── ci_cd_bot.py        # Pipeline CI/CD (29 testes E2E, qualidade e deploy CF Pages)
+    ├── analyze_hint_ratings.py # Análise de padrões das dicas avaliadas no Supabase
     ├── hint_balance_analyzer.py
     ├── split_data_by_theme.py
     └── generators/         # Scripts geradores históricos por tema
 ```
 
-> **Performance:** o carregamento inicial caiu de **`5,5 MB` (`js/data.js` monolítico)** para **`~45 KB`** no manifest leve, com cada tema carregado sob demanda e cacheado pela PWA para uso offline.
+> **Performance:** o carregamento inicial caiu de **`5,5 MB` (`js/data.js` monolítico)** para **`~47 KB`** no manifest leve, com cada tema carregado sob demanda e cacheado pela PWA para uso offline.
 
 ---
 

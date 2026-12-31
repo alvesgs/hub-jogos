@@ -741,6 +741,22 @@ const HubOnlineUiMixin = {
     const hintRows = t.filter(row => row.hint);
     if (hintRows.length) {
       html += `<div class="dicas-resultado">💡 Dica${hintRows.length > 1 ? 's' : ''} do impostor: ${hintRows.map(r => `<b>${this.escapeHtml(r.name)}</b>: ${this.escapeHtml(r.hint)}`).join(' | ')}</div>`;
+      const myImpRow = hintRows.find(r => r.isImp && r.name === HubOnline.playerName);
+      if (myImpRow && typeof this.buildHintRatingCardHtml === "function") {
+        const fallbackSecret = (t.find(r => !r.isImp && r.card && r.card !== "IMPOSTOR") || {}).card || "";
+        html += this.buildHintRatingCardHtml({
+          playerName: myImpRow.name,
+          theme: myImpRow.theme || HubOnline.currentTema || "Geral",
+          sub: myImpRow.sub || null,
+          word: myImpRow.secretWord || fallbackSecret,
+          hint: myImpRow.hint,
+          hintType: myImpRow.hintType || this.hintType || "word",
+          hintLevel: myImpRow.hintLevel || this.hintLevel || "medio",
+          gameMode: activeMode === "duplas" ? "duplas" : "impostor",
+          environment: "online",
+          roundUid: myImpRow.roundUid || `on-${HubOnline.roomPin || "0"}-${Date.now().toString(36)}`
+        });
+      }
     }
 
     if (HubOnline.isHost) {

@@ -380,6 +380,7 @@ _loader._modesLoaded = true;
 
 loadJs("js/qr.js");
 loadJs("js/ui-modal.js");
+loadJs("js/supabase.js");
 loadJs("js/filters.js");
 loadJs("js/online.js");
 loadJs("js/online-chat.js");
@@ -393,6 +394,7 @@ const DB = vm.runInNewContext("THEME_DATABASE", sandbox);
 const PARES = vm.runInNewContext("PARES", sandbox);
 const getHintForWord = vm.runInNewContext("getHintForWord", sandbox);
 const HubQR = vm.runInNewContext("HubQR", sandbox);
+const HubSupabase = vm.runInNewContext("HubSupabase", sandbox);
 const GameFilters = vm.runInNewContext("GameFilters", sandbox);
 const HubGame = vm.runInNewContext("HubGame", sandbox);
 const HubOnline = vm.runInNewContext("HubOnline", sandbox);
@@ -1626,6 +1628,124 @@ if (typeof HubGame.showAlert !== "function" || typeof HubGame.showConfirm !== "f
   HubGame.hintLevel = "medio";
 }
 
+// 28) Filtro Por Streaming em Filmes & Séries (Disney, Netflix, HBO, Paramount...) + Vingadores: Doomsday + zero repetição de It/Pennywise
+{
+  const fsTheme = DB["Filmes & Séries"];
+  if (!fsTheme.platforms || Object.keys(fsTheme.platforms).length < 7) {
+    errors.push("Filmes & Séries não possui mapa de plataformas/streamings com 7 opções");
+  } else {
+    for (const pk of ["disney", "netflix", "hbo", "paramount", "prime", "outros_streamings", "cinema_classicos"]) {
+      if (!fsTheme.platforms[pk]) errors.push(`Filmes & Séries sem plataforma obrigatória: ${pk}`);
+      const cnt = fsTheme.items.filter(it => it.platform === pk).length;
+      if (cnt === 0) errors.push(`Plataforma "${pk}" em Filmes & Séries está vazia`);
+    }
+    const doomsday = fsTheme.items.find(it => it.name === "Vingadores: Doomsday");
+    if (!doomsday || doomsday.platform !== "disney") {
+      errors.push("Filmes & Séries não contém 'Vingadores: Doomsday' na plataforma disney");
+    }
+    const itEntries = fsTheme.items.filter(it => /pennywise|it:\s*a coisa/i.test(it.name));
+    if (itEntries.length > 1) {
+      errors.push(`Filmes & Séries repetiu Pennywise/It (${itEntries.length}x): ${itEntries.map(x => x.name).join(", ")}`);
+    }
+    // Testa alternância para modo platforms e filtragem exclusiva por Disney, Netflix e HBO
+    GameFilters.setThemeFilterMode("Filmes & Séries", "platforms");
+    GameFilters.clearAll("Filmes & Séries");
+    GameFilters.togglePlatformFilter("Filmes & Séries", "disney");
+    const disneyWords = GameFilters.getWordsForTheme("Filmes & Séries");
+    if (!disneyWords.includes("Vingadores: Doomsday") || disneyWords.includes("Round 6")) {
+      errors.push("Filtro exclusivo Disney em Filmes & Séries não isolou catálogo corretamente");
+    }
+    GameFilters.clearAll("Filmes & Séries");
+    GameFilters.togglePlatformFilter("Filmes & Séries", "netflix");
+    const netflixWords = GameFilters.getWordsForTheme("Filmes & Séries");
+    if (!netflixWords.includes("Round 6") || netflixWords.includes("Vingadores: Doomsday")) {
+      errors.push("Filtro exclusivo Netflix em Filmes & Séries não isolou catálogo corretamente");
+    }
+    GameFilters.clearAll("Filmes & Séries");
+    GameFilters.togglePlatformFilter("Filmes & Séries", "hbo");
+    const hboWords = GameFilters.getWordsForTheme("Filmes & Séries");
+    if (!hboWords.includes("A Casa do Dragão") || hboWords.includes("Round 6")) {
+      errors.push("Filtro exclusivo HBO em Filmes & Séries não isolou catálogo corretamente");
+    }
+    // Renderização do switch Por Gênero | Por Streaming
+    HubGame.filtroTemaAtual = "Filmes & Séries";
+    HubGame.showScreen("filtro_tema");
+    if (!elCache.card.innerHTML.includes("Por Streaming") || !elCache.card.innerHTML.includes("Por Gênero")) {
+      errors.push("renderFiltroTema não exibiu abas 'Por Gênero' e 'Por Streaming' em Filmes & Séries");
+    }
+    GameFilters.selectAll("Filmes & Séries");
+    GameFilters.setThemeFilterMode("Filmes & Séries", "passages");
+  }
+}
+
+// 29) Avaliação de dicas pelo Impostor (1 a 5 estrelas) + normalização e fila offline no Supabase
+{
+  HubGame.gameEnvironment = "offline";
+  HubGame.modo = "impostor";
+  HubGame.tema = "Filmes & Séries";
+  HubGame.usaDica = true;
+  HubGame.hintType = "phrase";
+  HubGame.hintLevel = "medio";
+  HubGame.jogadoresImpostor = ["Gustavo", "Ana", "Bia"];
+  HubGame.cartas = ["IMPOSTOR", "Vingadores: Doomsday", "Vingadores: Doomsday"];
+  HubGame.dicasI = ["Multiverso em colisão.", "", ""];
+  HubGame.dicasMeta = [{
+    theme: "Filmes & Séries",
+    sub: "filmes_ficcao",
+    word: "Vingadores: Doomsday",
+    hint: "Multiverso em colisão.",
+    hintType: "phrase",
+    hintLevel: "medio",
+    gameMode: "impostor",
+    environment: "offline",
+    roundUid: "ci-round-29"
+  }];
+  HubGame.mostrarTabelaRevelacao();
+  const revHtml = elCache.card.innerHTML;
+  if (!revHtml.includes("hint-rating-card") || !revHtml.includes('data-action="rate-hint" data-stars="5"')) {
+    errors.push("mostrarTabelaRevelacao (Offline) não renderizou card de avaliação de 1 a 5 estrelas");
+  }
+
+  // Online reveal mostra avaliação apenas para o impostor local
+  HubOnline.isOnline = true;
+  HubOnline.isHost = false;
+  HubOnline.playerName = "Gustavo";
+  HubOnline.currentMode = "impostor";
+  HubOnline.currentTema = "Filmes & Séries";
+  HubOnline.isPerguntaMode = false;
+  HubOnline.tableResults = [
+    { name: "Gustavo", card: "IMPOSTOR", hint: "Multiverso em colisão.", isImp: true, secretWord: "Vingadores: Doomsday", theme: "Filmes & Séries", hintType: "phrase", hintLevel: "medio", roundUid: "ci-on-29" },
+    { name: "Ana", card: "Vingadores: Doomsday", hint: null, isImp: false },
+    { name: "Bia", card: "Vingadores: Doomsday", hint: null, isImp: false }
+  ];
+  HubGame.mostrarTabelaRevelacaoOnline();
+  if (!elCache.card.innerHTML.includes("hint-rating-card")) {
+    errors.push("mostrarTabelaRevelacaoOnline não exibiu avaliação de 1 a 5 estrelas para o impostor");
+  }
+  HubOnline.playerName = "Ana";
+  HubGame.mostrarTabelaRevelacaoOnline();
+  if (elCache.card.innerHTML.includes("hint-rating-card")) {
+    errors.push("mostrarTabelaRevelacaoOnline exibiu avaliação de dica para jogador inocente");
+  }
+  HubOnline.leaveRoom();
+
+  // Normalização de payload e rejeição de nota fora de 1..5
+  const goodRow = HubSupabase.normalizeHintRatingPayload({
+    theme: "Filmes & Séries", word: "Vingadores: Doomsday", hint_text: "Multiverso em colisão.",
+    hint_type: "phrase", hint_level: "medio", game_mode: "impostor", environment: "offline",
+    stars: 5, feedback_tag: "equilibrada", round_uid: "ci-29"
+  });
+  if (!goodRow || goodRow.stars !== 5 || goodRow.feedback_tag !== "equilibrada") {
+    errors.push("HubSupabase.normalizeHintRatingPayload rejeitou payload válido");
+  }
+  const badRow = HubSupabase.normalizeHintRatingPayload({
+    theme: "Filmes & Séries", word: "Vingadores: Doomsday", hint_text: "x", stars: 9
+  });
+  if (badRow !== null) {
+    errors.push("HubSupabase.normalizeHintRatingPayload aceitou stars=9 fora de 1..5");
+  }
+}
+
 if (errors.length) {
   console.error(JSON.stringify(errors, null, 2));
   process.exit(1);
@@ -1694,7 +1814,7 @@ def run_ci(repo_dir: Path) -> bool:
     errs = check_html_assets(repo_dir)
     all_errors.extend(errs)
 
-    log_step("3/4", "Validando banco de dados e rodando 27 testes funcionais...")
+    log_step("3/4", "Validando banco de dados e rodando 29 testes funcionais...")
     errs = check_data_and_functional_tests(repo_dir)
     all_errors.extend(errs)
 

@@ -9,7 +9,9 @@ const GameFilters = {
   filtersState: {},
   // Estado dos filtros por livro: { [themeName]: { [bookKey]: boolean } }
   bookFiltersState: {},
-  // Modo de filtro por tema: { [themeName]: "passages" | "books" }
+  // Estado dos filtros por streaming/plataforma: { [themeName]: { [platformKey]: boolean } }
+  platformFiltersState: {},
+  // Modo de filtro por tema: { [themeName]: "passages" | "books" | "platforms" }
   themeFilterMode: {},
   // Estado do filtro do modo Misto: { [themeName]: boolean }
   mistoState: {},
@@ -20,7 +22,7 @@ const GameFilters = {
       return;
     }
 
-    // 1. Inicializa todas as subcategorias, livros e o Misto como true por padrão
+    // 1. Inicializa todas as subcategorias, livros, streamings e o Misto como true por padrão
     Object.keys(THEME_DATABASE).forEach(themeName => {
       this.filtersState[themeName] = {};
       this.mistoState[themeName] = true;
@@ -37,6 +39,14 @@ const GameFilters = {
         this.themeFilterMode[themeName] = "passages";
         Object.keys(books).forEach(bookKey => {
           this.bookFiltersState[themeName][bookKey] = true;
+        });
+      }
+      const platforms = themeObj ? themeObj.platforms : null;
+      if (platforms) {
+        this.platformFiltersState[themeName] = {};
+        if (!this.themeFilterMode[themeName]) this.themeFilterMode[themeName] = "passages";
+        Object.keys(platforms).forEach(platKey => {
+          this.platformFiltersState[themeName][platKey] = true;
         });
       }
     });
@@ -91,12 +101,38 @@ const GameFilters = {
       console.warn("Não foi possível carregar os filtros de livros:", e);
     }
 
+    // 2c. Carrega configurações salvas de streamings/plataformas
+    try {
+      const savedPlatforms = localStorage.getItem("hub_game_platform_filters");
+      if (savedPlatforms) {
+        const parsedPlat = JSON.parse(savedPlatforms);
+        Object.keys(parsedPlat).forEach(tName => {
+          if (this.platformFiltersState[tName] && parsedPlat[tName]) {
+            Object.keys(parsedPlat[tName]).forEach(platKey => {
+              if (this.platformFiltersState[tName].hasOwnProperty(platKey)) {
+                this.platformFiltersState[tName][platKey] = Boolean(parsedPlat[tName][platKey]);
+              }
+            });
+            if (!Object.values(this.platformFiltersState[tName]).some(Boolean)) {
+              Object.keys(this.platformFiltersState[tName]).forEach(platKey => {
+                this.platformFiltersState[tName][platKey] = true;
+              });
+            }
+          }
+        });
+      }
+    } catch (e) {
+      console.warn("Não foi possível carregar os filtros de streaming:", e);
+    }
+
     try {
       const savedModes = localStorage.getItem("hub_game_filter_modes");
       if (savedModes) {
         const parsedModes = JSON.parse(savedModes);
         Object.keys(parsedModes).forEach(tName => {
           if (this.hasBooks(tName) && (parsedModes[tName] === "books" || parsedModes[tName] === "passages")) {
+            this.themeFilterMode[tName] = parsedModes[tName];
+          } else if (this.hasPlatforms(tName) && (parsedModes[tName] === "platforms" || parsedModes[tName] === "passages")) {
             this.themeFilterMode[tName] = parsedModes[tName];
           }
         });
@@ -140,6 +176,14 @@ const GameFilters = {
     }
   },
 
+  savePlatforms() {
+    try {
+      localStorage.setItem("hub_game_platform_filters", JSON.stringify(this.platformFiltersState));
+    } catch (e) {
+      console.warn("Não foi possível salvar os filtros de streaming:", e);
+    }
+  },
+
   saveFilterModes() {
     try {
       localStorage.setItem("hub_game_filter_modes", JSON.stringify(this.themeFilterMode));
@@ -165,19 +209,74 @@ const GameFilters = {
     );
   },
 
+  hasPlatforms(themeName) {
+    return Boolean(
+      typeof THEME_DATABASE !== "undefined" &&
+      THEME_DATABASE[themeName] &&
+      THEME_DATABASE[themeName].platforms &&
+      Object.keys(THEME_DATABASE[themeName].platforms).length > 0
+    );
+  },
+
   getThemeFilterMode(themeName) {
     if (this.hasBooks(themeName) && this.themeFilterMode[themeName] === "books") {
       return "books";
+    }
+    if (this.hasPlatforms(themeName) && this.themeFilterMode[themeName] === "platforms") {
+      return "platforms";
     }
     return "passages";
   },
 
   setThemeFilterMode(themeName, mode) {
-    if (!this.hasBooks(themeName)) return;
-    const nextMode = mode === "books" ? "books" : "passages";
+    if (!this.hasBooks(themeName) && !this.hasPlatforms(themeName)) return;
+    let nextMode = "passages";
+    if (mode === "books" && this.hasBooks(themeName)) nextMode = "books";
+    else if (mode === "platforms" && this.hasPlatforms(themeName)) nextMode = "platforms";
     this.themeFilterMode[themeName] = nextMode;
     this.ensureAtLeastOne(themeName);
     this.saveFilterModes();
+  },
+
+  isPlatformActive(themeName, platKey) {
+    if (this.platformFiltersState[themeName] && this.platformFiltersState[themeName].hasOwnProperty(platKey)) {
+      return this.platformFiltersState[themeName][platKey];
+    }
+    return true;
+  },
+
+  togglePlatformFilter(themeName, platKey) {
+    if (!this.platformFiltersState[themeName] || !this.platformFiltersState[themeName].hasOwnProperty(platKey)) {
+      return false;
+    }
+    const current = this.platformFiltersState[themeName];
+    current[platKey] = !current[platKey];
+    if (Object.values(current).filter(Boolean).length > 0) {
+      this.savePlatforms();
+    }
+    return true;
+  },
+
+  clearAllPlatforms(themeName) {
+    if (!this.platformFiltersState[themeName]) return;
+    Object.keys(this.platformFiltersState[themeName]).forEach(platKey => {
+      this.platformFiltersState[themeName][platKey] = false;
+    });
+  },
+
+  selectAllPlatforms(themeName) {
+    if (!this.platformFiltersState[themeName]) return;
+    Object.keys(this.platformFiltersState[themeName]).forEach(platKey => {
+      this.platformFiltersState[themeName][platKey] = true;
+    });
+    this.savePlatforms();
+  },
+
+  ensureAtLeastOnePlatform(themeName) {
+    if (!this.platformFiltersState[themeName]) return;
+    if (!Object.values(this.platformFiltersState[themeName]).some(Boolean)) {
+      this.selectAllPlatforms(themeName);
+    }
   },
 
   isBookActive(themeName, bookKey) {
@@ -330,10 +429,15 @@ const GameFilters = {
     return true;
   },
 
-  // Desmarca todos os itens do modo atual (passagens ou livros)
+  // Desmarca todos os itens do modo atual (passagens, livros ou streamings)
   clearAll(themeName) {
-    if (this.getThemeFilterMode(themeName) === "books") {
+    const mode = this.getThemeFilterMode(themeName);
+    if (mode === "books") {
       this.clearAllBooks(themeName);
+      return;
+    }
+    if (mode === "platforms") {
+      this.clearAllPlatforms(themeName);
       return;
     }
     if (this.filtersState[themeName]) {
@@ -345,8 +449,13 @@ const GameFilters = {
 
   // Garante ao menos um item ativo no modo atual ao sair da tela de filtro
   ensureAtLeastOne(themeName) {
-    if (this.getThemeFilterMode(themeName) === "books") {
+    const mode = this.getThemeFilterMode(themeName);
+    if (mode === "books") {
       this.ensureAtLeastOneBook(themeName);
+      return;
+    }
+    if (mode === "platforms") {
+      this.ensureAtLeastOnePlatform(themeName);
       return;
     }
     if (!this.filtersState[themeName]) return;
@@ -356,10 +465,15 @@ const GameFilters = {
     }
   },
 
-  // Seleciona todos os itens do modo atual (passagens ou livros)
+  // Seleciona todos os itens do modo atual (passagens, livros ou streamings)
   selectAll(themeName) {
-    if (this.getThemeFilterMode(themeName) === "books") {
+    const mode = this.getThemeFilterMode(themeName);
+    if (mode === "books") {
       this.selectAllBooks(themeName);
+      return;
+    }
+    if (mode === "platforms") {
+      this.selectAllPlatforms(themeName);
       return;
     }
     if (this.filtersState[themeName]) {
@@ -393,10 +507,17 @@ const GameFilters = {
     const themeObj = THEME_DATABASE[themeName];
     if (!themeObj) return [];
 
-    if (this.getThemeFilterMode(themeName) === "books") {
+    const mode = this.getThemeFilterMode(themeName);
+    if (mode === "books") {
       const bookFilters = this.bookFiltersState[themeName] || {};
       return themeObj.items
         .filter(it => bookFilters[it.book] !== false)
+        .map(it => it.name);
+    }
+    if (mode === "platforms") {
+      const platFilters = this.platformFiltersState[themeName] || {};
+      return themeObj.items
+        .filter(it => platFilters[it.platform] !== false)
         .map(it => it.name);
     }
 
@@ -446,10 +567,17 @@ const GameFilters = {
       return this.getWordsForTheme(themeName).length;
     }
 
-    if (this.getThemeFilterMode(themeName) === "books" && themeObj.bookCounts) {
+    const mode = this.getThemeFilterMode(themeName);
+    if (mode === "books" && themeObj.bookCounts) {
       const bookFilters = this.bookFiltersState[themeName] || {};
       return Object.keys(themeObj.bookCounts).reduce((sum, bk) => {
         return sum + (bookFilters[bk] !== false ? themeObj.bookCounts[bk] : 0);
+      }, 0);
+    }
+    if (mode === "platforms" && themeObj.platformCounts) {
+      const platFilters = this.platformFiltersState[themeName] || {};
+      return Object.keys(themeObj.platformCounts).reduce((sum, pk) => {
+        return sum + (platFilters[pk] !== false ? themeObj.platformCounts[pk] : 0);
       }, 0);
     }
 

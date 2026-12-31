@@ -20,7 +20,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_VERSION = "14"
+DATA_VERSION = "15"
 
 
 def slugify(name: str) -> str:
@@ -73,12 +73,14 @@ const HubDataLoader = {{
     tObj.itemCount = items.length;
     const subCounts = {{}};
     const bookCounts = {{}};
+    const platformCounts = {{}};
     if (!ITEM_HINTS_BY_THEME[themeName]) ITEM_HINTS_BY_THEME[themeName] = {{}};
     for (let i = 0; i < items.length; i++) {{
       const it = items[i];
       if (!it || !it.name) continue;
       if (it.sub) subCounts[it.sub] = (subCounts[it.sub] || 0) + 1;
       if (it.book) bookCounts[it.book] = (bookCounts[it.book] || 0) + 1;
+      if (it.platform) platformCounts[it.platform] = (platformCounts[it.platform] || 0) + 1;
       const entry = {{
         words: it.words || [it.word || "segredo"],
         phrases: it.phrases || [it.phrase || "Preste muita atenção."],
@@ -92,6 +94,7 @@ const HubDataLoader = {{
     }}
     tObj.subCounts = subCounts;
     if (tObj.books) tObj.bookCounts = bookCounts;
+    if (tObj.platforms) tObj.platformCounts = platformCounts;
     return items;
   }},
 
@@ -280,6 +283,10 @@ def build_manifest_entry(theme_name: str, meta: dict, items: list[dict]) -> dict
         book_counts = Counter(it["book"] for it in items if it.get("book"))
         entry["books"] = meta["books"]
         entry["bookCounts"] = dict(book_counts)
+    if meta.get("platforms"):
+        platform_counts = Counter(it["platform"] for it in items if it.get("platform"))
+        entry["platforms"] = meta["platforms"]
+        entry["platformCounts"] = dict(platform_counts)
     return entry
 
 
@@ -360,6 +367,8 @@ def refresh_manifest(repo_root: Path) -> None:
         merged_meta = dict(meta)
         if isinstance(payload.get("subcategories"), dict) and payload["subcategories"]:
             merged_meta["subcategories"] = payload["subcategories"]
+        if isinstance(payload.get("platforms"), dict) and payload["platforms"]:
+            merged_meta["platforms"] = payload["platforms"]
         manifest[theme_name] = build_manifest_entry(theme_name, merged_meta, items)
     write_manifest(manifest, out_js)
     print(f"Manifest atualizado: {len(manifest)} temas, {total_items} itens ({out_js.stat().st_size} bytes)")

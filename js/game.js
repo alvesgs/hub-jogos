@@ -978,8 +978,10 @@ const HubGame = {
     Object.keys(THEME_DATABASE).forEach(t => {
       const themeObj = THEME_DATABASE[t];
       const count = GameFilters.getActiveWordsCount(t);
-      const isBooksMode = typeof GameFilters.hasBooks === "function" && GameFilters.hasBooks(t) && GameFilters.getThemeFilterMode(t) === "books";
-      const catState = isBooksMode ? GameFilters.bookFiltersState[t] : GameFilters.filtersState[t];
+      const tMode = typeof GameFilters.getThemeFilterMode === "function" ? GameFilters.getThemeFilterMode(t) : "passages";
+      const catState = tMode === "books"
+        ? GameFilters.bookFiltersState[t]
+        : (tMode === "platforms" ? GameFilters.platformFiltersState[t] : GameFilters.filtersState[t]);
       const totalCats = catState ? Object.keys(catState).length : 0;
       const activeCats = catState ? Object.values(catState).filter(Boolean).length : 0;
       const isCustomized = totalCats > 0 && activeCats < totalCats;
@@ -1123,10 +1125,11 @@ const HubGame = {
     }
 
     const hasBooks = typeof GameFilters.hasBooks === "function" && GameFilters.hasBooks(tema);
-    const filterMode = hasBooks ? GameFilters.getThemeFilterMode(tema) : "passages";
+    const hasPlatforms = typeof GameFilters.hasPlatforms === "function" && GameFilters.hasPlatforms(tema);
+    const filterMode = (hasBooks || hasPlatforms) ? GameFilters.getThemeFilterMode(tema) : "passages";
     this.elements.subText.textContent = hasBooks
       ? (filterMode === "books" ? `Escolha os livros de ${tema}` : `Escolha as passagens de ${tema}`)
-      : `Personalize as categorias de ${tema}`;
+      : (hasPlatforms && filterMode === "platforms" ? `Escolha o streaming/estúdio em ${tema}` : `Personalize as categorias de ${tema}`);
     this.hideActionButtons();
 
     const totalActive = GameFilters.getActiveWordsCount(tema);
@@ -1171,6 +1174,24 @@ const HubGame = {
       `;
     };
 
+    const buildPlatformChip = (platKey) => {
+      const plat = (themeObj.platforms || {})[platKey];
+      const isActive = GameFilters.isPlatformActive(tema, platKey);
+      const platItemsCount = themeObj._loaded
+        ? themeObj.items.filter(it => it.platform === platKey).length
+        : ((themeObj.platformCounts && themeObj.platformCounts[platKey]) || 0);
+      return `
+        <label class="filter-chip ${isActive ? 'active' : ''}">
+          <input type="checkbox" data-filter-platform-theme="${tema}" data-filter-platform="${platKey}" ${isActive ? 'checked' : ''}>
+          <span class="chip-badge">${plat.icon || "📺"}</span>
+          <div class="chip-info">
+            <b>${plat.label} <small>(${platItemsCount})</small></b>
+            <small>${plat.desc}</small>
+          </div>
+        </label>
+      `;
+    };
+
     if (hasBooks) {
       const atAllOn = GameFilters.isTestamentAllActive(tema, "AT");
       const ntAllOn = GameFilters.isTestamentAllActive(tema, "NT");
@@ -1202,6 +1223,18 @@ const HubGame = {
         chipsHtml += `<div class="filter-group-heading">✝️ Novo Testamento</div>`;
         chipsHtml += ntKeys.map(builder).join("");
       }
+    } else if (hasPlatforms) {
+      modeSwitchHtml = `
+        <div class="filter-mode-switch" role="tablist" aria-label="Modo de filtro">
+          <button type="button" class="${filterMode !== 'platforms' ? 'on' : ''}" data-action="filter-mode-switch" data-mode="passages">🎬 Por Gênero</button>
+          <button type="button" class="${filterMode === 'platforms' ? 'on' : ''}" data-action="filter-mode-switch" data-mode="platforms">📺 Por Streaming</button>
+        </div>
+      `;
+      if (filterMode === "platforms") {
+        chipsHtml = Object.keys(themeObj.platforms || {}).map(buildPlatformChip).join("");
+      } else {
+        chipsHtml = Object.keys(themeObj.subcategories || {}).map(buildSubChip).join("");
+      }
     } else {
       const subcategories = themeObj.subcategories || {};
       chipsHtml = Object.keys(subcategories).map(buildSubChip).join("");
@@ -1211,12 +1244,16 @@ const HubGame = {
       ? (filterMode === "books"
           ? "Marque os livros bíblicos ou alterne Velho/Novo Testamento:"
           : "Marque as passagens ou alterne Velho/Novo Testamento:")
-      : "Escolha quais grupos você deseja no sorteio:";
+      : (hasPlatforms && filterMode === "platforms"
+          ? "Jogue só com Disney+, Netflix, HBO/Max, Paramount+ ou misture:"
+          : "Escolha quais grupos você deseja no sorteio:");
 
     const categoryCount = hasBooks
       ? Object.keys(filterMode === "books" ? (themeObj.books || {}) : (themeObj.subcategories || {})).length
-      : Object.keys(themeObj.subcategories || {}).length;
-    const searchHtml = categoryCount >= 8
+      : (hasPlatforms && filterMode === "platforms"
+          ? Object.keys(themeObj.platforms || {}).length
+          : Object.keys(themeObj.subcategories || {}).length);
+    const searchHtml = categoryCount >= 7
       ? `<div class="filter-search-wrap"><input type="search" class="filter-search-input" data-action="filter-search" placeholder="🔎 Buscar categoria..." autocomplete="off" aria-label="Buscar categoria do filtro"></div>`
       : "";
 
@@ -1268,6 +1305,15 @@ const HubGame = {
     bookInputs.forEach(inp => {
       const bookKey = inp.getAttribute("data-filter-book");
       const active = GameFilters.isBookActive(tema, bookKey);
+      inp.checked = active;
+      const chip = inp.closest(".filter-chip");
+      if (chip) chip.classList.toggle("active", active);
+    });
+
+    const platInputs = card.querySelectorAll('input[data-filter-platform-theme][data-filter-platform]');
+    platInputs.forEach(inp => {
+      const platKey = inp.getAttribute("data-filter-platform");
+      const active = GameFilters.isPlatformActive(tema, platKey);
       inp.checked = active;
       const chip = inp.closest(".filter-chip");
       if (chip) chip.classList.toggle("active", active);
@@ -1980,6 +2026,69 @@ const HubGame = {
           }
           break;
 
+        case "rate-hint-tag": {
+          const rCard = target.closest ? target.closest(".hint-rating-card") : null;
+          if (!rCard || rCard.getAttribute("data-rated") === "1") break;
+          const tag = target.getAttribute("data-tag") || "";
+          const prev = rCard.getAttribute("data-selected-tag") || "";
+          const nextTag = prev === tag ? "" : tag;
+          rCard.setAttribute("data-selected-tag", nextTag);
+          if (typeof rCard.querySelectorAll === "function") {
+            rCard.querySelectorAll(".rating-tag-btn").forEach(b => {
+              b.classList.toggle("on", b.getAttribute("data-tag") === nextTag);
+            });
+          }
+          break;
+        }
+
+        case "rate-hint": {
+          const rCard = target.closest ? target.closest(".hint-rating-card") : null;
+          if (!rCard || rCard.getAttribute("data-rated") === "1") break;
+          const stars = parseInt(target.getAttribute("data-stars"), 10);
+          if (!(stars >= 1 && stars <= 5)) break;
+          rCard.setAttribute("data-rated", "1");
+          if (typeof rCard.querySelectorAll === "function") {
+            rCard.querySelectorAll(".star-btn").forEach(btn => {
+              const s = parseInt(btn.getAttribute("data-stars"), 10);
+              const filled = s <= stars;
+              btn.classList.toggle("filled", filled);
+              btn.textContent = filled ? "★" : "☆";
+              btn.disabled = true;
+            });
+            rCard.querySelectorAll(".rating-tag-btn").forEach(btn => { btn.disabled = true; });
+          }
+          const statusEl = typeof rCard.querySelector === "function" ? rCard.querySelector(".hint-rating-status") : null;
+          if (statusEl) statusEl.textContent = `Enviando nota ${stars}/5...`;
+          const payload = {
+            theme: rCard.getAttribute("data-theme"),
+            sub: rCard.getAttribute("data-sub") || null,
+            word: rCard.getAttribute("data-word"),
+            hint_text: rCard.getAttribute("data-hint"),
+            hint_type: rCard.getAttribute("data-hint-type"),
+            hint_level: rCard.getAttribute("data-hint-level"),
+            game_mode: rCard.getAttribute("data-game-mode"),
+            environment: rCard.getAttribute("data-env"),
+            round_uid: rCard.getAttribute("data-round-uid") || null,
+            feedback_tag: rCard.getAttribute("data-selected-tag") || null,
+            stars
+          };
+          if (typeof HubSupabase !== "undefined" && typeof HubSupabase.submitHintRating === "function") {
+            HubSupabase.submitHintRating(payload).then(res => {
+              if (!statusEl) return;
+              if (res && res.synced) {
+                statusEl.textContent = `✅ Nota ${stars}/5 salva no banco! Obrigado por ajudar a melhorar as dicas.`;
+              } else {
+                statusEl.textContent = `💾 Nota ${stars}/5 salva offline (será enviada ao banco ao reconectar).`;
+              }
+            }).catch(() => {
+              if (statusEl) statusEl.textContent = `💾 Nota ${stars}/5 salva localmente.`;
+            });
+          } else if (statusEl) {
+            statusEl.textContent = `✅ Nota ${stars}/5 registrada!`;
+          }
+          break;
+        }
+
         case "toggle-tutorial": {
           const panel = document.getElementById("home-tutorial");
           if (panel) {
@@ -2015,6 +2124,11 @@ const HubGame = {
         const t = e.target.getAttribute("data-filter-book-theme");
         const b = e.target.getAttribute("data-filter-book");
         GameFilters.toggleBookFilter(t, b);
+        this.syncFiltroTemaUI(t);
+      } else if (e.target.matches("[data-filter-platform-theme][data-filter-platform]")) {
+        const t = e.target.getAttribute("data-filter-platform-theme");
+        const p = e.target.getAttribute("data-filter-platform");
+        GameFilters.togglePlatformFilter(t, p);
         this.syncFiltroTemaUI(t);
       } else if (e.target.matches("[data-misto-theme]")) {
         const t = e.target.getAttribute("data-misto-theme");
